@@ -1,0 +1,938 @@
+[
+  {
+    "cityId": "W0001",
+    "artId": "city-01",
+    "intro": {
+      "pt-BR": "A capital do norte reúne os grandes eixos cerimoniais do poder imperial e a vida de uma metrópole contemporânea.",
+      "en": "The northern capital brings together monumental imperial ceremonial axes and modern metropolitan life.",
+      "zh-CN": "北方的首都把宏大的帝王礼制建筑与现代都市生活融为一体。"
+    },
+    "sceneIds": [
+      "scene-airport",
+      "scene-metro",
+      "scene-tour",
+      "scene-hotel"
+    ],
+    "cultureKeys": [
+      "history",
+      "architecture",
+      "script"
+    ],
+    "highlights": [
+      {
+        "id": "forbidden",
+        "title": {
+          "pt-BR": "Cidade Proibida",
+          "en": "Forbidden City",
+          "zh-CN": "故宫"
+        },
+        "body": {
+          "pt-BR": "Construído de 1406 a 1420 sob o imperador Yongle, o palácio foi residência de soberanos Ming e Qing. Pátios e portões organizavam o acesso à corte e materializavam suas hierarquias.",
+          "en": "Built from 1406 to 1420 under the Yongle emperor, the palace housed Ming and Qing rulers. Courts and gates regulated access and embodied court hierarchy.",
+          "zh-CN": "故宫始建于1406年，1420年建成，是明清两代皇帝的宫殿。层层院落和宫门体现了宫廷礼制与等级秩序。"
+        },
+        "observe": {
+          "pt-BR": "Compare os portões e encontre as placas de entrada e saída.",
+          "en": "Compare the gateways and find entrance and exit signs.",
+          "zh-CN": "比较宫门，寻找入口和出口的标志。"
+        },
+        "sourceIds": [
+          "palace"
+        ],
+        "entryIds": [
+          "W0053",
+          "W0305",
+          "W0304",
+          "E0185"
+        ],
+        "mediaIds": [
+          "photo-beijing"
+        ]
+      },
+      {
+        "id": "heaven",
+        "title": {
+          "pt-BR": "Templo do Céu",
+          "en": "Temple of Heaven",
+          "zh-CN": "天坛"
+        },
+        "body": {
+          "pt-BR": "O complexo imperial de altares e salões servia a rituais em homenagem ao Céu. O desenho circular de edifícios e a organização dos espaços expressam conceitos cosmológicos da tradição imperial.",
+          "en": "The imperial complex of altars and halls served rituals honouring Heaven. Circular forms and spatial arrangements express imperial cosmological ideas.",
+          "zh-CN": "天坛是明清皇帝祭天等礼仪活动的场所。圆形建筑与整体布局体现了传统宇宙观。"
+        },
+        "observe": {
+          "pt-BR": "Observe a geometria dos telhados e o contraste entre o céu e os pátios.",
+          "en": "Notice the geometry of the roofs and the contrast between sky and courts.",
+          "zh-CN": "观察屋顶的几何形状，以及天空与庭院的对比。"
+        },
+        "sourceIds": [
+          "temple"
+        ],
+        "entryIds": [
+          "W0055",
+          "E0165"
+        ],
+        "mediaIds": []
+      },
+      {
+        "id": "great-wall",
+        "title": {
+          "pt-BR": "Grande Muralha",
+          "en": "Great Wall",
+          "zh-CN": "长城"
+        },
+        "body": {
+          "pt-BR": "A Muralha resulta de sucessivas fases de fortificação ao longo de muitos séculos. As seções Ming, com torres e passagens, são parte de um sistema defensivo muito mais amplo do que os trechos turísticos.",
+          "en": "The Wall emerged from many centuries of fortification. Ming sections with watchtowers and passes belong to a defensive system far larger than the visitor sections.",
+          "zh-CN": "长城是在多个历史时期不断修筑的防御体系。明代长城的敌楼和关隘只是庞大体系的一部分，远不止今日的旅游路段。"
+        },
+        "observe": {
+          "pt-BR": "Procure a relação entre a muralha e as cristas das montanhas.",
+          "en": "Look at how the wall follows mountain ridges.",
+          "zh-CN": "观察长城如何沿山脊延伸。"
+        },
+        "sourceIds": [
+          "wall"
+        ],
+        "entryIds": [
+          "W0056",
+          "E0184"
+        ],
+        "mediaIds": []
+      }
+    ]
+  },
+  {
+    "cityId": "W0002",
+    "artId": "city-02",
+    "intro": {
+      "pt-BR": "A capital do sul convida a ler a história entre muralhas Ming e lanternas nas margens do Qinhuai.",
+      "en": "The southern capital reveals history through its Ming walls and lanterns beside the Qinhuai.",
+      "zh-CN": "南方古都的明城墙与秦淮河畔的灯彩诉说着历史。"
+    },
+    "sceneIds": [
+      "scene-rail",
+      "scene-tour",
+      "scene-food"
+    ],
+    "cultureKeys": [
+      "history",
+      "festivals",
+      "painting"
+    ],
+    "highlights": [
+      {
+        "id": "ming-wall",
+        "title": {
+          "pt-BR": "Muralha Ming",
+          "en": "Ming city wall",
+          "zh-CN": "明城墙"
+        },
+        "body": {
+          "pt-BR": "A construção começou em 1366 e durou cerca de 28 anos. O sistema de muralhas distinguia o recinto palaciano, a cidade imperial, a capital e o perímetro exterior.",
+          "en": "Construction began in 1366 and lasted around 28 years. The wall system distinguished the palace, imperial city, capital and outer enclosure.",
+          "zh-CN": "南京明城墙自1366年开始修筑，历时约28年。城垣分为宫城、皇城、京城和外郭等层次。"
+        },
+        "observe": {
+          "pt-BR": "Compare a cidade murada com os portões da Cidade Proibida.",
+          "en": "Compare the walled city with the gates of the Forbidden City.",
+          "zh-CN": "把南京城墙与故宫的宫门进行比较。"
+        },
+        "sourceIds": [
+          "nanjing-wall",
+          "palace"
+        ],
+        "entryIds": [
+          "W0002",
+          "W0053",
+          "E0164",
+          "W1016"
+        ],
+        "mediaIds": []
+      },
+      {
+        "id": "qinhuai",
+        "title": {
+          "pt-BR": "Qinhuai e Templo de Confúcio",
+          "en": "Qinhuai and Confucius Temple",
+          "zh-CN": "秦淮河与夫子庙"
+        },
+        "body": {
+          "pt-BR": "O entorno do Templo de Confúcio é o coração das celebrações de lanternas de Qinhuai, também chamadas de Jinling. As lanternas ligam o espaço histórico à sociabilidade festiva do Ano Novo.",
+          "en": "The Confucius Temple area is central to the Qinhuai lantern celebrations, also known as Jinling lantern festivities. Lanterns connect the historic setting to New Year festivities.",
+          "zh-CN": "夫子庙一带是秦淮灯会的核心区域，灯会也称金陵灯会。灯彩把历史街区与春节期间的民间庆祝活动联系起来。"
+        },
+        "observe": {
+          "pt-BR": "Observe como as lanternas se refletem na água e reconheça o nome do rio.",
+          "en": "Notice the lantern reflections and recognise the river’s name.",
+          "zh-CN": "观察灯彩在水中的倒影，认出河流名称。"
+        },
+        "sourceIds": [
+          "nanjing-fest",
+          "lantern"
+        ],
+        "entryIds": [
+          "W0059",
+          "W0060",
+          "W0855",
+          "E0176",
+          "E0186",
+          "W1017"
+        ],
+        "mediaIds": [
+          "photo-nanjing"
+        ]
+      },
+      {
+        "id": "plum-festival",
+        "title": {
+          "pt-BR": "Festival da ameixeira",
+          "en": "Plum Blossom Festival",
+          "zh-CN": "梅花节"
+        },
+        "body": {
+          "pt-BR": "Nanjing promove um festival dedicado às ameixeiras desde 1996, habitualmente entre fevereiro e março. A flor que dá nome ao Meihua une pintura, poesia e a observação da primavera.",
+          "en": "Nanjing has held a plum blossom festival since 1996, typically in February and March. Meihua’s namesake links painting, poetry and springtime observation.",
+          "zh-CN": "南京自1996年起举办梅花节，通常在二月至三月间举行。梅花把绘画、诗歌与赏春活动联系在一起。"
+        },
+        "observe": {
+          "pt-BR": "Compare botão, flor aberta e galho nas ilustrações do aplicativo. Consulte a programação do ano antes de ir.",
+          "en": "Compare buds, open flowers and branches in the app artwork. Check the year’s programme before visiting.",
+          "zh-CN": "比较应用插画中的花蕾、盛开的花朵和枝条；出行前查看当年活动安排。"
+        },
+        "sourceIds": [
+          "nanjing-fest",
+          "nijing"
+        ],
+        "entryIds": [
+          "E0168",
+          "E0169"
+        ],
+        "mediaIds": [
+          "met-plum-winter"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0004",
+    "artId": "city-03",
+    "intro": {
+      "pt-BR": "Pilares de arenito, matas e nuvens fazem de Zhangjiajie uma oportunidade de reconhecer a paisagem chinesa em escala real.",
+      "en": "Sandstone pillars, forests and cloud make Zhangjiajie a place to recognise Chinese landscape painting on a grand scale.",
+      "zh-CN": "砂岩峰柱、森林与云雾让张家界成为感受真实山水的地方。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-rail",
+      "scene-hotel"
+    ],
+    "cultureKeys": [
+      "geography",
+      "painting"
+    ],
+    "highlights": [
+      {
+        "id": "wulingyuan",
+        "title": {
+          "pt-BR": "Wulingyuan",
+          "en": "Wulingyuan",
+          "zh-CN": "武陵源"
+        },
+        "body": {
+          "pt-BR": "O patrimônio mundial de Wulingyuan foi inscrito em 1992. Sua paisagem é marcada por milhares de pilares e picos estreitos de arenito, contrastando com desfiladeiros e cursos d’água.",
+          "en": "Wulingyuan was inscribed as World Heritage in 1992. Thousands of narrow sandstone peaks and pillars contrast with ravines and streams.",
+          "zh-CN": "武陵源于1992年列入世界遗产名录。数以千计的砂岩峰柱与峡谷、溪流形成独特景观。"
+        },
+        "observe": {
+          "pt-BR": "Diferencie as colunas de arenito do carste calcário que verá em Guilin.",
+          "en": "Distinguish the sandstone pillars from the limestone karst you will see in Guilin.",
+          "zh-CN": "区分这里的砂岩峰柱与桂林的石灰岩喀斯特地貌。"
+        },
+        "sourceIds": [
+          "wulingyuan",
+          "karst"
+        ],
+        "entryIds": [
+          "W0004",
+          "W0062",
+          "E0190",
+          "W0063",
+          "W1020"
+        ],
+        "mediaIds": [
+          "photo-zhang"
+        ]
+      },
+      {
+        "id": "mountain-ink",
+        "title": {
+          "pt-BR": "Névoa e profundidade",
+          "en": "Mist and depth",
+          "zh-CN": "云雾与层次"
+        },
+        "body": {
+          "pt-BR": "As formas que desaparecem na névoa ajudam a compreender por que a pintura de paisagem chinesa usa áreas vazias para sugerir distância. A comparação é uma leitura visual, não uma afirmação de que determinada pintura retrata Zhangjiajie.",
+          "en": "Forms disappearing into haze help explain how empty space can suggest distance in Chinese landscape painting. This is a visual comparison, not a claim that a particular painting depicts Zhangjiajie.",
+          "zh-CN": "山峰在云雾中若隐若现，有助于理解中国山水画如何通过留白表现远近。这是视觉上的比较，并不意味着某幅古画描绘了张家界。"
+        },
+        "observe": {
+          "pt-BR": "Veja quais picos parecem próximos e quais se dissolvem na névoa.",
+          "en": "Notice which peaks appear close and which dissolve into haze.",
+          "zh-CN": "观察哪些山峰在近处，哪些隐入云雾。"
+        },
+        "sourceIds": [
+          "painting",
+          "wulingyuan"
+        ],
+        "entryIds": [
+          "W0890",
+          "E0190",
+          "W1024"
+        ],
+        "mediaIds": [
+          "met-landscape"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0005",
+    "artId": "city-04",
+    "intro": {
+      "pt-BR": "Furong é uma pequena povoação histórica de Xiangxi conhecida pelo encontro entre cachoeira e arquitetura de madeira.",
+      "en": "Furong is a historic settlement in Xiangxi known for its waterfall and timber architecture.",
+      "zh-CN": "芙蓉镇位于湘西，以瀑布和木构建筑相依的景观闻名。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-hotel",
+      "scene-food"
+    ],
+    "cultureKeys": [
+      "architecture",
+      "geography"
+    ],
+    "highlights": [
+      {
+        "id": "furong-waterfall",
+        "title": {
+          "pt-BR": "Vila sobre a cachoeira",
+          "en": "Town above the waterfall",
+          "zh-CN": "瀑布上的古镇"
+        },
+        "body": {
+          "pt-BR": "A cachoeira atravessa o cenário da vila e as construções se adaptam à encosta. Furong, antes chamada Wangcun, tem vínculos com a história e a cultura Tujia de Xiangxi.",
+          "en": "The waterfall shapes the village scenery and buildings adapt to the hillside. Furong, formerly known as Wangcun, is linked to Xiangxi’s Tujia history and culture.",
+          "zh-CN": "瀑布构成古镇的重要景观，房屋依山而建。芙蓉镇原名王村，与湘西土家族的历史文化密切相关。"
+        },
+        "observe": {
+          "pt-BR": "Observe a passagem de água e a diferença de altura entre as casas.",
+          "en": "Notice the watercourse and changes of elevation between houses.",
+          "zh-CN": "观察水流以及房屋之间的高低变化。"
+        },
+        "sourceIds": [
+          "furong"
+        ],
+        "entryIds": [
+          "W0005",
+          "W0189",
+          "E0167"
+        ],
+        "mediaIds": [
+          "photo-furong"
+        ]
+      },
+      {
+        "id": "furong-lanes",
+        "title": {
+          "pt-BR": "Ruas de pedra e madeira",
+          "en": "Stone lanes and timber",
+          "zh-CN": "石板街与木屋"
+        },
+        "body": {
+          "pt-BR": "As ruas antigas permitem perceber a relação entre terreno, comércio local e a arquitetura tradicional. As tradições Tujia são uma parte específica do mosaico cultural chinês, não um estilo único de toda a China.",
+          "en": "Old streets reveal the relationship between terrain, local trade and traditional architecture. Tujia traditions are a distinct part of China’s cultural mosaic.",
+          "zh-CN": "古老街巷体现了地形、地方商业与传统建筑之间的联系。土家族传统是中国多元文化的重要组成部分。"
+        },
+        "observe": {
+          "pt-BR": "Procure entradas, escadas e pontes; pergunte antes de fotografar pessoas.",
+          "en": "Look for entrances, stairs and bridges; ask before photographing people.",
+          "zh-CN": "寻找入口、台阶和桥梁；拍摄他人前先征得同意。"
+        },
+        "sourceIds": [
+          "furong"
+        ],
+        "entryIds": [
+          "W0305",
+          "E0075",
+          "E0165"
+        ],
+        "mediaIds": []
+      }
+    ]
+  },
+  {
+    "cityId": "W0006",
+    "artId": "city-05",
+    "intro": {
+      "pt-BR": "Fenghuang, cujo nome é uma ave mítica, preserva uma paisagem fluvial com casas elevadas, pontes e vielas.",
+      "en": "Fenghuang, named after a mythical bird, preserves a riverside landscape of stilted houses, bridges and lanes.",
+      "zh-CN": "凤凰古城以神鸟凤凰命名，保留着吊脚楼、桥梁和街巷构成的河畔景观。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-food",
+      "scene-hotel"
+    ],
+    "cultureKeys": [
+      "architecture",
+      "myths"
+    ],
+    "highlights": [
+      {
+        "id": "tuojiang",
+        "title": {
+          "pt-BR": "Rio Tuojiang e casas sobre estacas",
+          "en": "Tuojiang River and stilt houses",
+          "zh-CN": "沱江与吊脚楼"
+        },
+        "body": {
+          "pt-BR": "O Tuojiang atravessa a antiga cidade. Casas sobre estacas acompanham suas margens, enquanto ruas de pedra e construções de épocas Ming e Qing ajudam a contar sua história urbana.",
+          "en": "The Tuojiang runs through the old town. Stilt houses follow its banks, while stone lanes and buildings from Ming and Qing periods tell its urban history.",
+          "zh-CN": "沱江穿过古城，吊脚楼沿河分布。石板街和明清时期的建筑反映了古城的发展历史。"
+        },
+        "observe": {
+          "pt-BR": "Veja de perto como os pilares sustentam casas junto à água.",
+          "en": "Look at how posts support homes near the water.",
+          "zh-CN": "观察木柱如何支撑临水房屋。"
+        },
+        "sourceIds": [
+          "fenghuang"
+        ],
+        "entryIds": [
+          "W0006",
+          "W0064",
+          "E0165",
+          "W1015",
+          "W1018"
+        ],
+        "mediaIds": [
+          "photo-feng"
+        ]
+      },
+      {
+        "id": "fenghuang-name",
+        "title": {
+          "pt-BR": "A ave no nome da cidade",
+          "en": "The bird in the town’s name",
+          "zh-CN": "城名中的凤凰"
+        },
+        "body": {
+          "pt-BR": "O nome 凤凰 designa uma ave mítica chinesa. Em obras da corte, ela aparece com o dragão; a associação com a fênix ocidental é uma aproximação, pois suas tradições narrativas são distintas.",
+          "en": "凤凰 names a mythical Chinese bird. In court art it appears with the dragon; the Western phoenix is only an approximate equivalent, since their traditions differ.",
+          "zh-CN": "凤凰是中国神话中的神鸟，在宫廷艺术中常与龙搭配。西方不死鸟与中国凤凰并非同一种文化意象。"
+        },
+        "observe": {
+          "pt-BR": "Compare o nome da cidade com a peça de porcelana Ming no módulo de mitologia.",
+          "en": "Compare the town name with the Ming porcelain in the mythology module.",
+          "zh-CN": "把古城名称与神话专题中的明代龙凤瓷盘联系起来。"
+        },
+        "sourceIds": [
+          "fenghuang",
+          "phoenix"
+        ],
+        "entryIds": [
+          "W0006"
+        ],
+        "mediaIds": [
+          "met-phoenix"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0007",
+    "artId": "city-06",
+    "intro": {
+      "pt-BR": "Guilin é um dos grandes encontros entre rio, relevo calcário e imaginário da pintura de paisagem.",
+      "en": "Guilin offers a remarkable meeting of river, limestone terrain and the imagery of landscape painting.",
+      "zh-CN": "桂林的江水、石灰岩地貌与山水画意相互呼应。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-rail",
+      "scene-food"
+    ],
+    "cultureKeys": [
+      "geography",
+      "painting"
+    ],
+    "highlights": [
+      {
+        "id": "li-river",
+        "title": {
+          "pt-BR": "Rio Li e carste",
+          "en": "Li River and karst",
+          "zh-CN": "漓江与喀斯特"
+        },
+        "body": {
+          "pt-BR": "A parte de Guilin do sítio Carste do Sul da China foi incluída no patrimônio mundial em 2014. Dissolução e erosão do calcário formaram colinas isoladas e grupos de picos que desenham o horizonte.",
+          "en": "The Guilin component of South China Karst joined the World Heritage property in 2014. Limestone dissolution and erosion created isolated hills and clustered peaks that shape the skyline.",
+          "zh-CN": "中国南方喀斯特的桂林组成部分于2014年列入世界遗产。石灰岩的溶蚀与侵蚀形成了孤立山峰和成群峰丛。"
+        },
+        "observe": {
+          "pt-BR": "Encontre formas de pico isolado e grupos de colinas; associe água e montanha aos caracteres conhecidos.",
+          "en": "Find isolated peaks and clustered hills; connect water and mountain with familiar characters.",
+          "zh-CN": "辨认孤峰与成群山峰，把水和山与已学汉字联系起来。"
+        },
+        "sourceIds": [
+          "karst"
+        ],
+        "entryIds": [
+          "W0065",
+          "W0890",
+          "E0191",
+          "W1021"
+        ],
+        "mediaIds": [
+          "photo-guilin"
+        ]
+      },
+      {
+        "id": "guilin-painting",
+        "title": {
+          "pt-BR": "Montanhas e água",
+          "en": "Mountains and water",
+          "zh-CN": "山水"
+        },
+        "body": {
+          "pt-BR": "A expressão 山水画 reúne montanha e água para denominar a pintura de paisagem. A leitura de Guilin pode se tornar um exercício de comparação entre as proporções da paisagem real e as formas condensadas em tinta.",
+          "en": "山水画 combines mountain and water in the term for landscape painting. Guilin offers an exercise in comparing real proportions with forms condensed into ink.",
+          "zh-CN": "山水画一词由山、水、画组成。在桂林，可以比较真实景观的比例与水墨画中提炼出的形态。"
+        },
+        "observe": {
+          "pt-BR": "Procure as silhuetas em tinta nas artes do Meihua e compare com uma fotografia do rio.",
+          "en": "Find ink silhouettes in the Meihua art and compare them with a photograph of the river.",
+          "zh-CN": "找出Meihua插画中的水墨轮廓，并与漓江照片比较。"
+        },
+        "sourceIds": [
+          "painting",
+          "karst"
+        ],
+        "entryIds": [
+          "W0890",
+          "W0065"
+        ],
+        "mediaIds": [
+          "met-landscape"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0008",
+    "artId": "city-07",
+    "intro": {
+      "pt-BR": "Yangshuo aproxima o viajante das aldeias, pontes e águas mais tranquilas do vale do Yulong.",
+      "en": "Yangshuo brings travellers closer to villages, bridges and the quieter waters of the Yulong valley.",
+      "zh-CN": "阳朔的乡村、桥梁与遇龙河缓缓流淌的河水，让游客亲近山水。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-ride",
+      "scene-food"
+    ],
+    "cultureKeys": [
+      "geography",
+      "painting",
+      "myths"
+    ],
+    "highlights": [
+      {
+        "id": "yulong-river",
+        "title": {
+          "pt-BR": "Rio Yulong",
+          "en": "Yulong River",
+          "zh-CN": "遇龙河"
+        },
+        "body": {
+          "pt-BR": "O Yulong é um afluente do rio Li. O trecho entre a Ponte Yulong e a área da Ponte Gongnong é conhecido pelo cenário de colinas cársticas, campos e passeios de jangada; o próprio nome contém 龙, dragão.",
+          "en": "The Yulong is a tributary of the Li. The stretch between Yulong Bridge and the Gongnong Bridge area is known for karst hills, fields and rafting; its name contains 龙, dragon.",
+          "zh-CN": "遇龙河是漓江的支流。遇龙桥至工农桥一带以喀斯特山峰、田野和竹筏游览闻名；河名中有龙字。"
+        },
+        "observe": {
+          "pt-BR": "Identifique o rio no mapa, compare com o Li e procure o caractere 龙.",
+          "en": "Identify the river on a map, compare it with the Li, and spot the character 龙.",
+          "zh-CN": "在地图上找到遇龙河，与漓江比较，并认出龙字。"
+        },
+        "sourceIds": [
+          "yulong",
+          "karst"
+        ],
+        "entryIds": [
+          "W0066",
+          "W0065",
+          "E0191",
+          "E0192",
+          "W1019"
+        ],
+        "mediaIds": [
+          "photo-yulong"
+        ]
+      },
+      {
+        "id": "raft",
+        "title": {
+          "pt-BR": "Jangadas e pontes",
+          "en": "Rafts and bridges",
+          "zh-CN": "竹筏与古桥"
+        },
+        "body": {
+          "pt-BR": "As jangadas são uma forma de explorar o vale e observar os contornos das colinas a partir do nível da água. Pontes históricas são pontos de referência na paisagem; condições de operação variam conforme local e época.",
+          "en": "Rafts provide a way to explore the valley and see hill outlines from water level. Historic bridges are landmarks; operating conditions vary by site and season.",
+          "zh-CN": "乘竹筏是游览河谷、从水面观察山峰轮廓的一种方式。古桥是重要的地标，运营情况会随地点和季节变化。"
+        },
+        "observe": {
+          "pt-BR": "Treine perguntar o preço, o ponto de embarque e o tempo do passeio.",
+          "en": "Practise asking about the price, boarding point and trip duration.",
+          "zh-CN": "练习询问价格、上船地点和游览时长。"
+        },
+        "sourceIds": [
+          "yulong"
+        ],
+        "entryIds": [
+          "W0066",
+          "E0192",
+          "E0064",
+          "W1019"
+        ],
+        "mediaIds": [
+          "photo-yulong"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0009",
+    "artId": "city-08",
+    "intro": {
+      "pt-BR": "Guangzhou conecta a tradição comercial e gastronômica cantonesa à arquitetura contemporânea do rio das Pérolas.",
+      "en": "Guangzhou connects Cantonese commerce and cuisine with contemporary architecture along the Pearl River.",
+      "zh-CN": "广州把岭南商业饮食传统与珠江两岸的现代建筑联系起来。"
+    },
+    "sceneIds": [
+      "scene-food",
+      "scene-tea",
+      "scene-metro",
+      "scene-tour"
+    ],
+    "cultureKeys": [
+      "food",
+      "architecture",
+      "technology"
+    ],
+    "highlights": [
+      {
+        "id": "canton-tower",
+        "title": {
+          "pt-BR": "Torre de Cantão",
+          "en": "Canton Tower",
+          "zh-CN": "广州塔"
+        },
+        "body": {
+          "pt-BR": "A torre de televisão e observação tornou-se um marco da Guangzhou contemporânea, junto ao rio das Pérolas. Sua forma estreita no centro contrasta com a silhueta histórica de torres e pagodes.",
+          "en": "The television and observation tower became a landmark of modern Guangzhou by the Pearl River. Its slender waist contrasts with historical tower and pagoda silhouettes.",
+          "zh-CN": "广州塔是珠江边的现代电视与观光地标，纤细的塔腰与传统塔式建筑形成鲜明对比。"
+        },
+        "observe": {
+          "pt-BR": "Reconheça a forma da torre e o nome do rio. Compare-a com a Pérola Oriental de Xangai.",
+          "en": "Recognise the tower’s outline and river name. Compare it with Shanghai’s Oriental Pearl.",
+          "zh-CN": "辨认塔身轮廓与珠江的名称，再与上海东方明珠比较。"
+        },
+        "sourceIds": [
+          "canton-tower",
+          "pearl"
+        ],
+        "entryIds": [
+          "W0069",
+          "W0070",
+          "W0074",
+          "E0164"
+        ],
+        "mediaIds": [
+          "photo-canton"
+        ]
+      },
+      {
+        "id": "morning-tea",
+        "title": {
+          "pt-BR": "Chá matinal cantonês",
+          "en": "Cantonese morning tea",
+          "zh-CN": "广式早茶"
+        },
+        "body": {
+          "pt-BR": "O hábito de reunir-se em casas de chá para pedir pequenas porções é uma expressão da vida social local. Har gow, siu mai, pãezinhos de porco assado e tortas de ovo são exemplos de pratos do repertório.",
+          "en": "Gathering in tea houses for small dishes is part of local social life. Har gow, siu mai, roast pork buns and egg tarts are examples of the repertoire.",
+          "zh-CN": "在茶楼相聚、点心配茶是当地重要的社交习惯。虾饺、烧卖、叉烧包和蛋挞都是常见点心。"
+        },
+        "observe": {
+          "pt-BR": "Use o modo restaurante para pedir uma porção, chá e a conta.",
+          "en": "Use restaurant mode to order a portion, tea and the bill.",
+          "zh-CN": "使用餐厅模式练习点心、茶和结账。"
+        },
+        "sourceIds": [
+          "dim-sum",
+          "tea"
+        ],
+        "entryIds": [
+          "W0587",
+          "E0193",
+          "E0115",
+          "E0120"
+        ],
+        "mediaIds": []
+      }
+    ]
+  },
+  {
+    "cityId": "W0010",
+    "artId": "city-09",
+    "intro": {
+      "pt-BR": "Conghua oferece outra face de Guangzhou: um distrito de vales, fontes termais e paisagens junto ao Liuxi.",
+      "en": "Conghua offers another side of Guangzhou: valleys, hot springs and scenery near the Liuxi River.",
+      "zh-CN": "从化展现了广州的另一面：河谷、温泉与流溪河一带的山水。"
+    },
+    "sceneIds": [
+      "scene-spa",
+      "scene-hotel",
+      "scene-ride"
+    ],
+    "cultureKeys": [
+      "geography",
+      "poetry"
+    ],
+    "highlights": [
+      {
+        "id": "hot-springs",
+        "title": {
+          "pt-BR": "Fontes termais de Conghua",
+          "en": "Conghua hot springs",
+          "zh-CN": "从化温泉"
+        },
+        "body": {
+          "pt-BR": "A região de turismo termal do Liuxi reúne fontes naturais, alojamentos e instalações culturais. Na experiência turística, diferencie a paisagem do vale das regras e serviços específicos de cada estabelecimento.",
+          "en": "The Liuxi hot spring resort area brings together natural springs, accommodation and cultural facilities. Distinguish the valley scenery from each establishment’s individual rules and services.",
+          "zh-CN": "流溪温泉旅游度假区拥有温泉资源、住宿和文化设施。游览时应区分自然山水与各家场所的具体规定和服务。"
+        },
+        "observe": {
+          "pt-BR": "Antes da visita, confirme roupa de banho, armário e horário no estabelecimento.",
+          "en": "Before visiting, confirm swimwear, lockers and opening hours with the establishment.",
+          "zh-CN": "出发前向场所确认泳衣、储物柜和开放时间。"
+        },
+        "sourceIds": [
+          "conghua"
+        ],
+        "entryIds": [
+          "W0794",
+          "W0799",
+          "E0177",
+          "E0178",
+          "E0180"
+        ],
+        "mediaIds": [
+          "photo-conghua"
+        ]
+      },
+      {
+        "id": "lychee",
+        "title": {
+          "pt-BR": "Conghua na literatura moderna",
+          "en": "Conghua in modern literature",
+          "zh-CN": "现代文学中的从化"
+        },
+        "body": {
+          "pt-BR": "O ensaio Mel de lichia, de Yang Shuo, evoca a paisagem e as fontes termais de Conghua. É uma conexão entre um destino de viagem e a literatura chinesa moderna, distinta da poesia clássica da unidade de pintura.",
+          "en": "Yang Shuo’s essay Lychee Honey recalls Conghua’s scenery and hot springs. It links a travel destination with modern Chinese literature, distinct from the classical poetry in the painting unit.",
+          "zh-CN": "杨朔的散文《荔枝蜜》写到了从化的山水与温泉。这把旅行目的地与现代中国文学联系起来，也区别于绘画专题中的古典诗歌。"
+        },
+        "observe": {
+          "pt-BR": "Relacione a paisagem da imagem do itinerário com os motivos água, calor e montanha.",
+          "en": "Relate the itinerary illustration to water, warmth and mountains.",
+          "zh-CN": "把行程插画与水、温暖和山的意象联系起来。"
+        },
+        "sourceIds": [
+          "conghua-literature"
+        ],
+        "entryIds": [
+          "W0010",
+          "W0794"
+        ],
+        "mediaIds": []
+      }
+    ]
+  },
+  {
+    "cityId": "W0011",
+    "artId": "city-10",
+    "intro": {
+      "pt-BR": "Shenzhen é um capítulo sobre a transformação econômica e urbana chinesa, perceptível em estações, torres e serviços digitais.",
+      "en": "Shenzhen is a chapter in China’s economic and urban transformation, visible in stations, towers and digital services.",
+      "zh-CN": "深圳是中国经济与城市转型的一章，可从车站、高楼与数字化服务中感受到。"
+    },
+    "sceneIds": [
+      "scene-metro",
+      "scene-pay",
+      "scene-shopping"
+    ],
+    "cultureKeys": [
+      "technology",
+      "architecture"
+    ],
+    "highlights": [
+      {
+        "id": "sez",
+        "title": {
+          "pt-BR": "Zona econômica especial",
+          "en": "Special Economic Zone",
+          "zh-CN": "经济特区"
+        },
+        "body": {
+          "pt-BR": "Em 1980, Shenzhen tornou-se uma das primeiras zonas econômicas especiais da China. O crescimento posterior transformou a região em uma metrópole intimamente ligada a manufatura, comércio e inovação.",
+          "en": "In 1980, Shenzhen became one of China’s first special economic zones. Subsequent growth transformed the area into a metropolis closely associated with manufacturing, trade and innovation.",
+          "zh-CN": "1980年，深圳成为中国最早设立的经济特区之一。此后的发展使其成为与制造业、贸易和创新密切相关的大都市。"
+        },
+        "observe": {
+          "pt-BR": "Compare a silhueta urbana atual com os marcos imperiais de Pequim.",
+          "en": "Compare the modern skyline with Beijing’s imperial monuments.",
+          "zh-CN": "将现代城市天际线与北京的帝王建筑进行比较。"
+        },
+        "sourceIds": [
+          "shenzhen"
+        ],
+        "entryIds": [
+          "W0011",
+          "W0755",
+          "W1027"
+        ],
+        "mediaIds": [
+          "photo-shenzhen"
+        ]
+      },
+      {
+        "id": "digital",
+        "title": {
+          "pt-BR": "Leitura da vida digital",
+          "en": "Reading digital life",
+          "zh-CN": "数字生活"
+        },
+        "body": {
+          "pt-BR": "O itinerário usa Shenzhen como contexto de prática de leitura de interfaces, pagamentos e serviços. A atividade não pressupõe que um local aceite determinado aplicativo, cartão ou forma de pagamento.",
+          "en": "The itinerary uses Shenzhen to practise reading interfaces, payments and services. The activity does not assume any particular app, card or payment method is accepted at a venue.",
+          "zh-CN": "本行程以深圳为背景练习界面、付款和服务相关词汇，不预设任何场所一定支持某个应用、银行卡或付款方式。"
+        },
+        "observe": {
+          "pt-BR": "Reconheça um código QR e pratique confirmar a transação antes de autorizar.",
+          "en": "Recognise a QR code and practise confirming the transaction before authorising it.",
+          "zh-CN": "辨认二维码，练习在确认付款前核对交易。"
+        },
+        "sourceIds": [
+          "shenzhen"
+        ],
+        "entryIds": [
+          "W0690",
+          "W0755",
+          "E0132",
+          "E0136",
+          "E0137"
+        ],
+        "mediaIds": [
+          "photo-shenzhen"
+        ]
+      }
+    ]
+  },
+  {
+    "cityId": "W0003",
+    "artId": "city-11",
+    "intro": {
+      "pt-BR": "Xangai encerra a jornada com um diálogo visual entre o Bund histórico, o Huangpu e a arquitetura de Pudong.",
+      "en": "Shanghai closes the journey with a visual dialogue between the historic Bund, Huangpu and Pudong skyline.",
+      "zh-CN": "上海以外滩、黄浦江与浦东天际线之间的视觉对话为旅程收尾。"
+    },
+    "sceneIds": [
+      "scene-tour",
+      "scene-metro",
+      "scene-return",
+      "scene-hotel"
+    ],
+    "cultureKeys": [
+      "history",
+      "architecture",
+      "technology"
+    ],
+    "highlights": [
+      {
+        "id": "oriental-pearl",
+        "title": {
+          "pt-BR": "Torre Pérola Oriental",
+          "en": "Oriental Pearl Tower",
+          "zh-CN": "东方明珠广播电视塔"
+        },
+        "body": {
+          "pt-BR": "Inaugurada em 1º de outubro de 1994, a torre de 468 metros ergue-se em Lujiazui, em Pudong. Tornou-se um símbolo da transformação urbana de Xangai e é reconhecível pelas formas esféricas de sua estrutura.",
+          "en": "Inaugurated on 1 October 1994, the 468-metre tower rises in Lujiazui, Pudong. It became an emblem of Shanghai’s urban transformation, recognisable by its spherical forms.",
+          "zh-CN": "东方明珠广播电视塔于1994年10月1日开放，高468米，位于浦东陆家嘴。球形结构使它成为上海城市发展中极具辨识度的地标。"
+        },
+        "observe": {
+          "pt-BR": "Reconheça as esferas e leia 东方 como leste, 明珠 como pérola brilhante.",
+          "en": "Recognise the spheres and read 东方 as east, 明珠 as a bright pearl.",
+          "zh-CN": "辨认球形结构，把东方理解为东边，把明珠理解为珍贵而明亮的珠子。"
+        },
+        "sourceIds": [
+          "pearl"
+        ],
+        "entryIds": [
+          "W0074",
+          "E0195",
+          "W0073"
+        ],
+        "mediaIds": [
+          "photo-pearl"
+        ]
+      },
+      {
+        "id": "bund-huangpu",
+        "title": {
+          "pt-BR": "Bund e rio Huangpu",
+          "en": "The Bund and Huangpu River",
+          "zh-CN": "外滩与黄浦江"
+        },
+        "body": {
+          "pt-BR": "O Bund desenvolveu-se como centro comercial e financeiro da antiga Xangai. Seus edifícios de diferentes estilos registram a história da cidade; do outro lado do Huangpu, a linha de edifícios de Pudong expressa uma fase posterior de crescimento.",
+          "en": "The Bund developed as old Shanghai’s commercial and financial centre. Its varied architectural styles record the city’s history; across the Huangpu, Pudong’s skyline expresses a later phase of growth.",
+          "zh-CN": "外滩曾是老上海的商业和金融中心，多样的建筑风格记录了城市历史。黄浦江对岸的浦东天际线则体现了后来的城市发展。"
+        },
+        "observe": {
+          "pt-BR": "Compare as duas margens e pratique perguntar de onde é possível ver a torre.",
+          "en": "Compare the two banks and practise asking where the tower can be seen.",
+          "zh-CN": "比较黄浦江两岸，练习询问从哪里可以看到东方明珠。"
+        },
+        "sourceIds": [
+          "bund",
+          "pearl"
+        ],
+        "entryIds": [
+          "W0071",
+          "W0075",
+          "E0194",
+          "E0195"
+        ],
+        "mediaIds": [
+          "photo-pearl"
+        ]
+      }
+    ]
+  }
+]

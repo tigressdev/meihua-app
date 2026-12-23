@@ -1,0 +1,2606 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Meihua",
+  "song": {
+    "title": "一剪梅",
+    "artist": "費玉清",
+    "recordingLabel": "2026 Remaster (as supplied)",
+    "sourceFiles": [
+      {
+        "name": "費玉清  -  一剪梅 Xue Hua Piao Piao  Official Lyric Video  2026 Remaster (word by word) (1)(1).lrc",
+        "role": "enhanced_lrc_primary_reference_only"
+      },
+      {
+        "name": "費玉清  -  一剪梅 Xue Hua Piao Piao  Official Lyric Video  2026 Remaster(1).srt",
+        "role": "line_srt_reference_only"
+      },
+      {
+        "name": "費玉清  -  一剪梅 Xue Hua Piao Piao  Official Lyric Video  2026 Remaster (word by word)(1).lrc",
+        "role": "enhanced_lrc_alternative"
+      },
+      {
+        "name": "費玉清  -  一剪梅 Xue Hua Piao Piao  Official Lyric Video  2026 Remaster (word by word)(1).srt",
+        "role": "character_srt_reference"
+      }
+    ]
+  },
+  "integration": {
+    "timingPolicy": "App-adjusted solo/instrumental timing is authoritative. Never overwrite the app timeline with the reference timestamps in this JSON. Match occurrences by order and normalized Chinese text; timestamps here are for diagnostics only.",
+    "keyPolicy": "hanziTraditional is canonical content; verseId identifies unique text; occurrenceId identifies each sung occurrence, including repetitions.",
+    "translationPolicy": "Full-line poetic translations and token semantic glosses are distinct. Glosses are not guaranteed to be literal substrings of full-line translations. Highlight the semantic group, not arbitrary character offsets in translated text.",
+    "phoneticPolicy": "customPt preserves user-provided approximate phonetics, not standardized romanization. Pinyin is independently drafted and should be checked for sung pronunciations and tone sandhi.",
+    "instrumentalPolicy": "Instrumental/solo gaps remain governed by existing app player. No phantom lyrics or generated timestamps."
+  },
+  "languages": [
+    "zh-Hant",
+    "zh-Latn-pinyin",
+    "custom-pt-phonetic",
+    "en",
+    "pt-BR",
+    "ru"
+  ],
+  "verses": [
+    {
+      "verseId": "v01",
+      "hanziTraditional": "真情像草原廣闊",
+      "phonetics": {
+        "pinyin": "zhēn qíng xiàng cǎo yuán guǎng kuò",
+        "customPt": "Djân tchíng shiâng tsáu iuên guáng kuô"
+      },
+      "translations": {
+        "en": "True love is as vast as the grasslands.",
+        "pt-BR": "O amor verdadeiro é tão vasto quanto as pradarias.",
+        "ru": "Истинная любовь необъятна, словно степные просторы."
+      },
+      "tokens": [
+        {
+          "tokenId": "v01-t01",
+          "hanzi": "真情",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "zhēn qíng",
+            "customPt": "Djân tchíng"
+          },
+          "semantic": {
+            "en": "true love",
+            "pt-BR": "amor verdadeiro",
+            "ru": "истинная любовь"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v01-t02",
+          "hanzi": "像",
+          "charRange": [
+            2,
+            3
+          ],
+          "phonetics": {
+            "pinyin": "xiàng",
+            "customPt": "shiâng"
+          },
+          "semantic": {
+            "en": "is like",
+            "pt-BR": "é como",
+            "ru": "словно"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v01-t03",
+          "hanzi": "草原",
+          "charRange": [
+            3,
+            5
+          ],
+          "phonetics": {
+            "pinyin": "cǎo yuán",
+            "customPt": "tsáu iuên"
+          },
+          "semantic": {
+            "en": "grasslands",
+            "pt-BR": "pradarias",
+            "ru": "степные просторы"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v01-t04",
+          "hanzi": "廣闊",
+          "charRange": [
+            5,
+            7
+          ],
+          "phonetics": {
+            "pinyin": "guǎng kuò",
+            "customPt": "guáng kuô"
+          },
+          "semantic": {
+            "en": "vast",
+            "pt-BR": "vastas",
+            "ru": "необъятные"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v02",
+      "hanziTraditional": "層層風雨不能阻隔",
+      "phonetics": {
+        "pinyin": "céng céng fēng yǔ bù néng zǔ gé",
+        "customPt": "Tsâng tsâng fâng iü bú nâng dzú gâ"
+      },
+      "translations": {
+        "en": "Not even countless storms can stand in its way.",
+        "pt-BR": "Nem incontáveis tempestades conseguem impedi-lo.",
+        "ru": "Даже бесчисленные бури не смогут встать у неё на пути."
+      },
+      "tokens": [
+        {
+          "tokenId": "v02-t01",
+          "hanzi": "層層",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "céng céng",
+            "customPt": "Tsâng tsâng"
+          },
+          "semantic": {
+            "en": "countless",
+            "pt-BR": "incontáveis",
+            "ru": "бесчисленные"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v02-t02",
+          "hanzi": "風雨",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "fēng yǔ",
+            "customPt": "fâng iü"
+          },
+          "semantic": {
+            "en": "storms",
+            "pt-BR": "tempestades",
+            "ru": "бури"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v02-t03",
+          "hanzi": "不能",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "bù néng",
+            "customPt": "bú nâng"
+          },
+          "semantic": {
+            "en": "cannot",
+            "pt-BR": "não conseguem",
+            "ru": "не смогут"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v02-t04",
+          "hanzi": "阻隔",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "zǔ gé",
+            "customPt": "dzú gâ"
+          },
+          "semantic": {
+            "en": "stand in its way",
+            "pt-BR": "impedir",
+            "ru": "встать на пути"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v03",
+      "hanziTraditional": "總有雲開日出時候",
+      "phonetics": {
+        "pinyin": "zǒng yǒu yún kāi rì chū shí hou",
+        "customPt": "Dzông iôu iün kai hì tchú shí hou"
+      },
+      "translations": {
+        "en": "The moment always comes when the clouds part and the sun rises.",
+        "pt-BR": "Sempre chega o momento em que as nuvens se abrem e o sol nasce.",
+        "ru": "Всегда наступает миг, когда тучи расходятся и восходит солнце."
+      },
+      "tokens": [
+        {
+          "tokenId": "v03-t01",
+          "hanzi": "總有",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "zǒng yǒu",
+            "customPt": "Dzông iôu"
+          },
+          "semantic": {
+            "en": "always comes",
+            "pt-BR": "sempre chega",
+            "ru": "всегда наступает"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v03-t02",
+          "hanzi": "雲開",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "yún kāi",
+            "customPt": "iün kai"
+          },
+          "semantic": {
+            "en": "clouds part",
+            "pt-BR": "nuvens se abrem",
+            "ru": "тучи расходятся"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v03-t03",
+          "hanzi": "日出",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "rì chū",
+            "customPt": "hì tchú"
+          },
+          "semantic": {
+            "en": "sun rises",
+            "pt-BR": "sol nasce",
+            "ru": "восходит солнце"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v03-t04",
+          "hanzi": "時候",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "shí hou",
+            "customPt": "shí hou"
+          },
+          "semantic": {
+            "en": "the moment",
+            "pt-BR": "o momento",
+            "ru": "миг"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v04",
+      "hanziTraditional": "萬丈陽光照耀你我",
+      "phonetics": {
+        "pinyin": "wàn zhàng yáng guāng zhào yào nǐ wǒ",
+        "customPt": "Uân djâng iáng guáng djáu iáu ní uó"
+      },
+      "translations": {
+        "en": "And radiant sunlight shines upon us both in all its splendour.",
+        "pt-BR": "E a luz radiante do sol ilumina nós dois em todo o seu esplendor.",
+        "ru": "И сияющий солнечный свет озаряет нас обоих во всём своём великолепии."
+      },
+      "tokens": [
+        {
+          "tokenId": "v04-t01",
+          "hanzi": "萬丈",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "wàn zhàng",
+            "customPt": "Uân djâng"
+          },
+          "semantic": {
+            "en": "in all its splendour",
+            "pt-BR": "em todo o seu esplendor",
+            "ru": "во всём великолепии"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v04-t02",
+          "hanzi": "陽光",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "yáng guāng",
+            "customPt": "iáng guáng"
+          },
+          "semantic": {
+            "en": "radiant sunlight",
+            "pt-BR": "luz radiante do sol",
+            "ru": "сияющий солнечный свет"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v04-t03",
+          "hanzi": "照耀",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "zhào yào",
+            "customPt": "djáu iáu"
+          },
+          "semantic": {
+            "en": "shines upon",
+            "pt-BR": "ilumina",
+            "ru": "озаряет"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v04-t04",
+          "hanzi": "你我",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "nǐ wǒ",
+            "customPt": "ní uó"
+          },
+          "semantic": {
+            "en": "us both",
+            "pt-BR": "nós dois",
+            "ru": "нас обоих"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v05",
+      "hanziTraditional": "真情像梅花開過",
+      "phonetics": {
+        "pinyin": "zhēn qíng xiàng méi huā kāi guò",
+        "customPt": "Djân tchíng shiâng mêi huá kai guô"
+      },
+      "translations": {
+        "en": "True love is like a plum blossom coming into bloom.",
+        "pt-BR": "O amor verdadeiro é como uma flor de ameixeira desabrochando.",
+        "ru": "Истинная любовь подобна распускающемуся цветку сливы."
+      },
+      "tokens": [
+        {
+          "tokenId": "v05-t01",
+          "hanzi": "真情",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "zhēn qíng",
+            "customPt": "Djân tchíng"
+          },
+          "semantic": {
+            "en": "true love",
+            "pt-BR": "amor verdadeiro",
+            "ru": "истинная любовь"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v05-t02",
+          "hanzi": "像",
+          "charRange": [
+            2,
+            3
+          ],
+          "phonetics": {
+            "pinyin": "xiàng",
+            "customPt": "shiâng"
+          },
+          "semantic": {
+            "en": "is like",
+            "pt-BR": "é como",
+            "ru": "подобна"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v05-t03",
+          "hanzi": "梅花",
+          "charRange": [
+            3,
+            5
+          ],
+          "phonetics": {
+            "pinyin": "méi huā",
+            "customPt": "mêi huá"
+          },
+          "semantic": {
+            "en": "plum blossom",
+            "pt-BR": "flor de ameixeira",
+            "ru": "цветку сливы"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v05-t04",
+          "hanzi": "開過",
+          "charRange": [
+            5,
+            7
+          ],
+          "phonetics": {
+            "pinyin": "kāi guò",
+            "customPt": "kai guô"
+          },
+          "semantic": {
+            "en": "coming into bloom",
+            "pt-BR": "desabrochando",
+            "ru": "распускающемуся"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v06",
+      "hanziTraditional": "冷冷冰雪不能淹沒",
+      "phonetics": {
+        "pinyin": "lěng lěng bīng xuě bù néng yān mò",
+        "customPt": "Lâng lâng bíng shiüê bú nâng iên mô"
+      },
+      "translations": {
+        "en": "Not even the bitterest ice and snow can bury it.",
+        "pt-BR": "Nem o gelo e a neve mais intensos conseguem sepultá-lo.",
+        "ru": "Даже самый лютый лёд и снег не могут поглотить её."
+      },
+      "tokens": [
+        {
+          "tokenId": "v06-t01",
+          "hanzi": "冷冷",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "lěng lěng",
+            "customPt": "Lâng lâng"
+          },
+          "semantic": {
+            "en": "bitterest",
+            "pt-BR": "mais intensos",
+            "ru": "самый лютый"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v06-t02",
+          "hanzi": "冰雪",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "bīng xuě",
+            "customPt": "bíng shiüê"
+          },
+          "semantic": {
+            "en": "ice and snow",
+            "pt-BR": "gelo e neve",
+            "ru": "лёд и снег"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v06-t03",
+          "hanzi": "不能",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "bù néng",
+            "customPt": "bú nâng"
+          },
+          "semantic": {
+            "en": "cannot",
+            "pt-BR": "não conseguem",
+            "ru": "не могут"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v06-t04",
+          "hanzi": "淹沒",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "yān mò",
+            "customPt": "iên mô"
+          },
+          "semantic": {
+            "en": "bury it",
+            "pt-BR": "sepultá-lo",
+            "ru": "поглотить её"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v07",
+      "hanziTraditional": "就在最冷枝頭綻放",
+      "phonetics": {
+        "pinyin": "jiù zài zuì lěng zhī tóu zhàn fàng",
+        "customPt": "Djiôu dzai dzuêi lâng djí tôu djân fâng"
+      },
+      "translations": {
+        "en": "It blossoms upon the coldest branch of all.",
+        "pt-BR": "Ela floresce no mais frio dos ramos.",
+        "ru": "Она расцветает на самой холодной ветви."
+      },
+      "tokens": [
+        {
+          "tokenId": "v07-t01",
+          "hanzi": "就在",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "jiù zài",
+            "customPt": "Djiôu dzai"
+          },
+          "semantic": {
+            "en": "upon",
+            "pt-BR": "no",
+            "ru": "на"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v07-t02",
+          "hanzi": "最冷",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "zuì lěng",
+            "customPt": "dzuêi lâng"
+          },
+          "semantic": {
+            "en": "coldest",
+            "pt-BR": "mais frio",
+            "ru": "самой холодной"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v07-t03",
+          "hanzi": "枝頭",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "zhī tóu",
+            "customPt": "djí tôu"
+          },
+          "semantic": {
+            "en": "branch",
+            "pt-BR": "ramo",
+            "ru": "ветви"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v07-t04",
+          "hanzi": "綻放",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "zhàn fàng",
+            "customPt": "djân fâng"
+          },
+          "semantic": {
+            "en": "blossoms",
+            "pt-BR": "floresce",
+            "ru": "расцветает"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v08",
+      "hanziTraditional": "看見春天走向你我",
+      "phonetics": {
+        "pinyin": "kàn jiàn chūn tiān zǒu xiàng nǐ wǒ",
+        "customPt": "Kân djiên tchún tiên dzôu shiâng ní uó"
+      },
+      "translations": {
+        "en": "And sees spring drawing nearer to us both.",
+        "pt-BR": "E vê a primavera se aproximar de nós dois.",
+        "ru": "И видит, как весна приближается к нам обоим."
+      },
+      "tokens": [
+        {
+          "tokenId": "v08-t01",
+          "hanzi": "看見",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "kàn jiàn",
+            "customPt": "Kân djiên"
+          },
+          "semantic": {
+            "en": "sees",
+            "pt-BR": "vê",
+            "ru": "видит"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v08-t02",
+          "hanzi": "春天",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "chūn tiān",
+            "customPt": "tchún tiên"
+          },
+          "semantic": {
+            "en": "spring",
+            "pt-BR": "primavera",
+            "ru": "весна"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v08-t03",
+          "hanzi": "走向",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "zǒu xiàng",
+            "customPt": "dzôu shiâng"
+          },
+          "semantic": {
+            "en": "drawing nearer",
+            "pt-BR": "se aproximar",
+            "ru": "приближается"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v08-t04",
+          "hanzi": "你我",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "nǐ wǒ",
+            "customPt": "ní uó"
+          },
+          "semantic": {
+            "en": "us both",
+            "pt-BR": "nós dois",
+            "ru": "к нам обоим"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v09",
+      "hanziTraditional": "雪花飄飄北風蕭蕭",
+      "phonetics": {
+        "pinyin": "xuě huā piāo piāo běi fēng xiāo xiāo",
+        "customPt": "SHIÜÊ HUÁ PIÁU PIÁU BÊI FÂNG SHIÁU SHIÁU"
+      },
+      "translations": {
+        "en": "Snowflakes drift through the air; the northern wind whistles.",
+        "pt-BR": "Flocos de neve flutuam pelo ar; o vento do norte assobia.",
+        "ru": "Снежинки кружатся в воздухе; северный ветер завывает."
+      },
+      "tokens": [
+        {
+          "tokenId": "v09-t01",
+          "hanzi": "雪花",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "xuě huā",
+            "customPt": "SHIÜÊ HUÁ"
+          },
+          "semantic": {
+            "en": "snowflakes",
+            "pt-BR": "flocos de neve",
+            "ru": "снежинки"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v09-t02",
+          "hanzi": "飄飄",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "piāo piāo",
+            "customPt": "PIÁU PIÁU"
+          },
+          "semantic": {
+            "en": "drift through the air",
+            "pt-BR": "flutuam pelo ar",
+            "ru": "кружатся в воздухе"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v09-t03",
+          "hanzi": "北風",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "běi fēng",
+            "customPt": "BÊI FÂNG"
+          },
+          "semantic": {
+            "en": "northern wind",
+            "pt-BR": "vento do norte",
+            "ru": "северный ветер"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v09-t04",
+          "hanzi": "蕭蕭",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "xiāo xiāo",
+            "customPt": "SHIÁU SHIÁU"
+          },
+          "semantic": {
+            "en": "whistles",
+            "pt-BR": "assobia",
+            "ru": "завывает"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v10",
+      "hanziTraditional": "天地一片蒼茫",
+      "phonetics": {
+        "pinyin": "tiān dì yí piàn cāng máng",
+        "customPt": "Tiên dì í piên tsâng máng"
+      },
+      "translations": {
+        "en": "Heaven and earth fade into a vast, misty wilderness.",
+        "pt-BR": "Céu e terra se perdem numa imensidão enevoada.",
+        "ru": "Небо и земля теряются в бескрайней туманной дали."
+      },
+      "tokens": [
+        {
+          "tokenId": "v10-t01",
+          "hanzi": "天地",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "tiān dì",
+            "customPt": "Tiên dì"
+          },
+          "semantic": {
+            "en": "heaven and earth",
+            "pt-BR": "céu e terra",
+            "ru": "небо и земля"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v10-t02",
+          "hanzi": "一片",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "yí piàn",
+            "customPt": "í piên"
+          },
+          "semantic": {
+            "en": "fade into a",
+            "pt-BR": "se perdem numa",
+            "ru": "теряются в"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v10-t03",
+          "hanzi": "蒼茫",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "cāng máng",
+            "customPt": "tsâng máng"
+          },
+          "semantic": {
+            "en": "vast, misty wilderness",
+            "pt-BR": "imensidão enevoada",
+            "ru": "бескрайней туманной дали"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v11",
+      "hanziTraditional": "一翦寒梅傲立雪中",
+      "phonetics": {
+        "pinyin": "yì jiǎn hán méi ào lì xuě zhōng",
+        "customPt": "Í djiên hán mêi àu lì shiüê djông"
+      },
+      "translations": {
+        "en": "A sprig of winter plum blossom stands proudly amidst the snow.",
+        "pt-BR": "Um ramo de ameixeira de inverno ergue-se orgulhoso em meio à neve.",
+        "ru": "Веточка зимней сливы гордо стоит посреди снега."
+      },
+      "tokens": [
+        {
+          "tokenId": "v11-t01",
+          "hanzi": "一翦",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "yì jiǎn",
+            "customPt": "Í djiên"
+          },
+          "semantic": {
+            "en": "a sprig of",
+            "pt-BR": "um ramo de",
+            "ru": "веточка"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v11-t02",
+          "hanzi": "寒梅",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "hán méi",
+            "customPt": "hán mêi"
+          },
+          "semantic": {
+            "en": "winter plum blossom",
+            "pt-BR": "ameixeira de inverno",
+            "ru": "зимней сливы"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v11-t03",
+          "hanzi": "傲立",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "ào lì",
+            "customPt": "àu lì"
+          },
+          "semantic": {
+            "en": "stands proudly",
+            "pt-BR": "ergue-se orgulhoso",
+            "ru": "гордо стоит"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v11-t04",
+          "hanzi": "雪中",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "xuě zhōng",
+            "customPt": "shiüê djông"
+          },
+          "semantic": {
+            "en": "amidst the snow",
+            "pt-BR": "em meio à neve",
+            "ru": "посреди снега"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v12",
+      "hanziTraditional": "只為伊人飄香",
+      "phonetics": {
+        "pinyin": "zhǐ wèi yī rén piāo xiāng",
+        "customPt": "Djí uêi í hân piáu shiâng"
+      },
+      "translations": {
+        "en": "Releasing its fragrance for that beloved one alone.",
+        "pt-BR": "Exalando seu perfume apenas para a pessoa amada.",
+        "ru": "Даря свой аромат лишь возлюбленному человеку."
+      },
+      "tokens": [
+        {
+          "tokenId": "v12-t01",
+          "hanzi": "只為",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "zhǐ wèi",
+            "customPt": "Djí uêi"
+          },
+          "semantic": {
+            "en": "for ... alone",
+            "pt-BR": "apenas para",
+            "ru": "лишь для"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v12-t02",
+          "hanzi": "伊人",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "yī rén",
+            "customPt": "í hân"
+          },
+          "semantic": {
+            "en": "that beloved one",
+            "pt-BR": "a pessoa amada",
+            "ru": "возлюбленного человека"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v12-t03",
+          "hanzi": "飄香",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "piāo xiāng",
+            "customPt": "piáu shiâng"
+          },
+          "semantic": {
+            "en": "releasing its fragrance",
+            "pt-BR": "exalando seu perfume",
+            "ru": "даря свой аромат"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v13",
+      "hanziTraditional": "愛我所愛無怨無悔",
+      "phonetics": {
+        "pinyin": "ài wǒ suǒ ài wú yuàn wú huǐ",
+        "customPt": "ÀI UÓ SUÓ ÀI U IÜÊN U HUÊI"
+      },
+      "translations": {
+        "en": "I love the one I love, without complaint or regret.",
+        "pt-BR": "Amo quem amo, sem queixas nem arrependimentos.",
+        "ru": "Я люблю того, кого люблю, без обид и сожалений."
+      },
+      "tokens": [
+        {
+          "tokenId": "v13-t01",
+          "hanzi": "愛",
+          "charRange": [
+            0,
+            1
+          ],
+          "phonetics": {
+            "pinyin": "ài",
+            "customPt": "ÀI"
+          },
+          "semantic": {
+            "en": "love",
+            "pt-BR": "amo",
+            "ru": "люблю"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v13-t02",
+          "hanzi": "我",
+          "charRange": [
+            1,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "wǒ",
+            "customPt": "UÓ"
+          },
+          "semantic": {
+            "en": "I",
+            "pt-BR": "eu",
+            "ru": "я"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v13-t03",
+          "hanzi": "所愛",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "suǒ ài",
+            "customPt": "SUÓ ÀI"
+          },
+          "semantic": {
+            "en": "the one I love",
+            "pt-BR": "quem amo",
+            "ru": "того, кого люблю"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v13-t04",
+          "hanzi": "無怨",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "wú yuàn",
+            "customPt": "U IÜÊN"
+          },
+          "semantic": {
+            "en": "without complaint",
+            "pt-BR": "sem queixas",
+            "ru": "без обид"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v13-t05",
+          "hanzi": "無悔",
+          "charRange": [
+            6,
+            8
+          ],
+          "phonetics": {
+            "pinyin": "wú huǐ",
+            "customPt": "U HUÊI"
+          },
+          "semantic": {
+            "en": "without regret",
+            "pt-BR": "sem arrependimentos",
+            "ru": "без сожалений"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    },
+    {
+      "verseId": "v14",
+      "hanziTraditional": "此情長留心間",
+      "phonetics": {
+        "pinyin": "cǐ qíng cháng liú xīn jiān",
+        "customPt": "Tsí tchíng Tcháng liôu shin djiên"
+      },
+      "translations": {
+        "en": "May this love remain forever within my heart.",
+        "pt-BR": "Que este amor permaneça para sempre em meu coração.",
+        "ru": "Пусть эта любовь навсегда останется в моём сердце."
+      },
+      "tokens": [
+        {
+          "tokenId": "v14-t01",
+          "hanzi": "此情",
+          "charRange": [
+            0,
+            2
+          ],
+          "phonetics": {
+            "pinyin": "cǐ qíng",
+            "customPt": "Tsí tchíng"
+          },
+          "semantic": {
+            "en": "this love",
+            "pt-BR": "este amor",
+            "ru": "эта любовь"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v14-t02",
+          "hanzi": "長留",
+          "charRange": [
+            2,
+            4
+          ],
+          "phonetics": {
+            "pinyin": "cháng liú",
+            "customPt": "Tcháng liôu"
+          },
+          "semantic": {
+            "en": "remain forever",
+            "pt-BR": "permaneça para sempre",
+            "ru": "навсегда останется"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        },
+        {
+          "tokenId": "v14-t03",
+          "hanzi": "心間",
+          "charRange": [
+            4,
+            6
+          ],
+          "phonetics": {
+            "pinyin": "xīn jiān",
+            "customPt": "shin djiên"
+          },
+          "semantic": {
+            "en": "within my heart",
+            "pt-BR": "em meu coração",
+            "ru": "в моём сердце"
+          },
+          "alignmentType": "semantic_gloss_not_exact_substring"
+        }
+      ],
+      "editorialStatus": "draft_requires_native_review"
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrenceId": "oc01",
+      "verseId": "v01",
+      "section": "verse_1",
+      "srtLineStartMs": 26930,
+      "srtLineEndMs": 32390,
+      "lrcFirstCharMs": 26930,
+      "characters": [
+        {
+          "hanzi": "真",
+          "startMs": 26930,
+          "index": 0
+        },
+        {
+          "hanzi": "情",
+          "startMs": 27450,
+          "index": 1
+        },
+        {
+          "hanzi": "像",
+          "startMs": 28610,
+          "index": 2
+        },
+        {
+          "hanzi": "草",
+          "startMs": 29170,
+          "index": 3
+        },
+        {
+          "hanzi": "原",
+          "startMs": 29620,
+          "index": 4
+        },
+        {
+          "hanzi": "廣",
+          "startMs": 30090,
+          "index": 5
+        },
+        {
+          "hanzi": "闊",
+          "startMs": 30970,
+          "index": 6
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v01-t01",
+          "startMs": 26930,
+          "endMs": 28610
+        },
+        {
+          "tokenId": "v01-t02",
+          "startMs": 28610,
+          "endMs": 29170
+        },
+        {
+          "tokenId": "v01-t03",
+          "startMs": 29170,
+          "endMs": 30090
+        },
+        {
+          "tokenId": "v01-t04",
+          "startMs": 30090,
+          "endMs": 32390
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc02",
+      "verseId": "v02",
+      "section": "verse_1",
+      "srtLineStartMs": 32700,
+      "srtLineEndMs": 40209,
+      "lrcFirstCharMs": 33550,
+      "characters": [
+        {
+          "hanzi": "層",
+          "startMs": 33550,
+          "index": 0
+        },
+        {
+          "hanzi": "層",
+          "startMs": 34280,
+          "index": 1
+        },
+        {
+          "hanzi": "風",
+          "startMs": 35380,
+          "index": 2
+        },
+        {
+          "hanzi": "雨",
+          "startMs": 35840,
+          "index": 3
+        },
+        {
+          "hanzi": "不",
+          "startMs": 36040,
+          "index": 4
+        },
+        {
+          "hanzi": "能",
+          "startMs": 36380,
+          "index": 5
+        },
+        {
+          "hanzi": "阻",
+          "startMs": 36850,
+          "index": 6
+        },
+        {
+          "hanzi": "隔",
+          "startMs": 37880,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v02-t01",
+          "startMs": 33550,
+          "endMs": 35380
+        },
+        {
+          "tokenId": "v02-t02",
+          "startMs": 35380,
+          "endMs": 36040
+        },
+        {
+          "tokenId": "v02-t03",
+          "startMs": 36040,
+          "endMs": 36850
+        },
+        {
+          "tokenId": "v02-t04",
+          "startMs": 36850,
+          "endMs": 40209
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc03",
+      "verseId": "v03",
+      "section": "verse_1",
+      "srtLineStartMs": 40209,
+      "srtLineEndMs": 47415,
+      "lrcFirstCharMs": 40360,
+      "characters": [
+        {
+          "hanzi": "總",
+          "startMs": 40360,
+          "index": 0
+        },
+        {
+          "hanzi": "有",
+          "startMs": 41100,
+          "index": 1
+        },
+        {
+          "hanzi": "雲",
+          "startMs": 42360,
+          "index": 2
+        },
+        {
+          "hanzi": "開",
+          "startMs": 42740,
+          "index": 3
+        },
+        {
+          "hanzi": "日",
+          "startMs": 43960,
+          "index": 4
+        },
+        {
+          "hanzi": "出",
+          "startMs": 44480,
+          "index": 5
+        },
+        {
+          "hanzi": "時",
+          "startMs": 45480,
+          "index": 6
+        },
+        {
+          "hanzi": "候",
+          "startMs": 46140,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v03-t01",
+          "startMs": 40360,
+          "endMs": 42360
+        },
+        {
+          "tokenId": "v03-t02",
+          "startMs": 42360,
+          "endMs": 43960
+        },
+        {
+          "tokenId": "v03-t03",
+          "startMs": 43960,
+          "endMs": 45480
+        },
+        {
+          "tokenId": "v03-t04",
+          "startMs": 45480,
+          "endMs": 47415
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc04",
+      "verseId": "v04",
+      "section": "verse_1",
+      "srtLineStartMs": 47415,
+      "srtLineEndMs": 53475,
+      "lrcFirstCharMs": 47600,
+      "characters": [
+        {
+          "hanzi": "萬",
+          "startMs": 47600,
+          "index": 0
+        },
+        {
+          "hanzi": "丈",
+          "startMs": 48250,
+          "index": 1
+        },
+        {
+          "hanzi": "陽",
+          "startMs": 48700,
+          "index": 2
+        },
+        {
+          "hanzi": "光",
+          "startMs": 49110,
+          "index": 3
+        },
+        {
+          "hanzi": "照",
+          "startMs": 49930,
+          "index": 4
+        },
+        {
+          "hanzi": "耀",
+          "startMs": 50240,
+          "index": 5
+        },
+        {
+          "hanzi": "你",
+          "startMs": 50460,
+          "index": 6
+        },
+        {
+          "hanzi": "我",
+          "startMs": 51100,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v04-t01",
+          "startMs": 47600,
+          "endMs": 48700
+        },
+        {
+          "tokenId": "v04-t02",
+          "startMs": 48700,
+          "endMs": 49930
+        },
+        {
+          "tokenId": "v04-t03",
+          "startMs": 49930,
+          "endMs": 50460
+        },
+        {
+          "tokenId": "v04-t04",
+          "startMs": 50460,
+          "endMs": 53475
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc05",
+      "verseId": "v05",
+      "section": "verse_2",
+      "srtLineStartMs": 53475,
+      "srtLineEndMs": 60435,
+      "lrcFirstCharMs": 53960,
+      "characters": [
+        {
+          "hanzi": "真",
+          "startMs": 53960,
+          "index": 0
+        },
+        {
+          "hanzi": "情",
+          "startMs": 54610,
+          "index": 1
+        },
+        {
+          "hanzi": "像",
+          "startMs": 55780,
+          "index": 2
+        },
+        {
+          "hanzi": "梅",
+          "startMs": 56430,
+          "index": 3
+        },
+        {
+          "hanzi": "花",
+          "startMs": 56790,
+          "index": 4
+        },
+        {
+          "hanzi": "開",
+          "startMs": 57180,
+          "index": 5
+        },
+        {
+          "hanzi": "過",
+          "startMs": 58200,
+          "index": 6
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v05-t01",
+          "startMs": 53960,
+          "endMs": 55780
+        },
+        {
+          "tokenId": "v05-t02",
+          "startMs": 55780,
+          "endMs": 56430
+        },
+        {
+          "tokenId": "v05-t03",
+          "startMs": 56430,
+          "endMs": 57180
+        },
+        {
+          "tokenId": "v05-t04",
+          "startMs": 57180,
+          "endMs": 60435
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc06",
+      "verseId": "v06",
+      "section": "verse_2",
+      "srtLineStartMs": 60435,
+      "srtLineEndMs": 66750,
+      "lrcFirstCharMs": 60840,
+      "characters": [
+        {
+          "hanzi": "冷",
+          "startMs": 60840,
+          "index": 0
+        },
+        {
+          "hanzi": "冷",
+          "startMs": 61530,
+          "index": 1
+        },
+        {
+          "hanzi": "冰",
+          "startMs": 62590,
+          "index": 2
+        },
+        {
+          "hanzi": "雪",
+          "startMs": 63020,
+          "index": 3
+        },
+        {
+          "hanzi": "不",
+          "startMs": 63270,
+          "index": 4
+        },
+        {
+          "hanzi": "能",
+          "startMs": 63610,
+          "index": 5
+        },
+        {
+          "hanzi": "淹",
+          "startMs": 64070,
+          "index": 6
+        },
+        {
+          "hanzi": "沒",
+          "startMs": 65370,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v06-t01",
+          "startMs": 60840,
+          "endMs": 62590
+        },
+        {
+          "tokenId": "v06-t02",
+          "startMs": 62590,
+          "endMs": 63270
+        },
+        {
+          "tokenId": "v06-t03",
+          "startMs": 63270,
+          "endMs": 64070
+        },
+        {
+          "tokenId": "v06-t04",
+          "startMs": 64070,
+          "endMs": 66750
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc07",
+      "verseId": "v07",
+      "section": "verse_2",
+      "srtLineStartMs": 66750,
+      "srtLineEndMs": 74885,
+      "lrcFirstCharMs": 67560,
+      "characters": [
+        {
+          "hanzi": "就",
+          "startMs": 67560,
+          "index": 0
+        },
+        {
+          "hanzi": "在",
+          "startMs": 68320,
+          "index": 1
+        },
+        {
+          "hanzi": "最",
+          "startMs": 69540,
+          "index": 2
+        },
+        {
+          "hanzi": "冷",
+          "startMs": 69990,
+          "index": 3
+        },
+        {
+          "hanzi": "枝",
+          "startMs": 71170,
+          "index": 4
+        },
+        {
+          "hanzi": "頭",
+          "startMs": 71650,
+          "index": 5
+        },
+        {
+          "hanzi": "綻",
+          "startMs": 72720,
+          "index": 6
+        },
+        {
+          "hanzi": "放",
+          "startMs": 73340,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v07-t01",
+          "startMs": 67560,
+          "endMs": 69540
+        },
+        {
+          "tokenId": "v07-t02",
+          "startMs": 69540,
+          "endMs": 71170
+        },
+        {
+          "tokenId": "v07-t03",
+          "startMs": 71170,
+          "endMs": 72720
+        },
+        {
+          "tokenId": "v07-t04",
+          "startMs": 72720,
+          "endMs": 74885
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc08",
+      "verseId": "v08",
+      "section": "verse_2",
+      "srtLineStartMs": 74885,
+      "srtLineEndMs": 81795,
+      "lrcFirstCharMs": 74890,
+      "characters": [
+        {
+          "hanzi": "看",
+          "startMs": 74890,
+          "index": 0
+        },
+        {
+          "hanzi": "見",
+          "startMs": 75460,
+          "index": 1
+        },
+        {
+          "hanzi": "春",
+          "startMs": 75860,
+          "index": 2
+        },
+        {
+          "hanzi": "天",
+          "startMs": 76300,
+          "index": 3
+        },
+        {
+          "hanzi": "走",
+          "startMs": 77080,
+          "index": 4
+        },
+        {
+          "hanzi": "向",
+          "startMs": 77420,
+          "index": 5
+        },
+        {
+          "hanzi": "你",
+          "startMs": 77700,
+          "index": 6
+        },
+        {
+          "hanzi": "我",
+          "startMs": 78310,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v08-t01",
+          "startMs": 74890,
+          "endMs": 75860
+        },
+        {
+          "tokenId": "v08-t02",
+          "startMs": 75860,
+          "endMs": 77080
+        },
+        {
+          "tokenId": "v08-t03",
+          "startMs": 77080,
+          "endMs": 77700
+        },
+        {
+          "tokenId": "v08-t04",
+          "startMs": 77700,
+          "endMs": 81795
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc09",
+      "verseId": "v09",
+      "section": "chorus_1",
+      "srtLineStartMs": 81795,
+      "srtLineEndMs": 88545,
+      "lrcFirstCharMs": 81800,
+      "characters": [
+        {
+          "hanzi": "雪",
+          "startMs": 81800,
+          "index": 0
+        },
+        {
+          "hanzi": "花",
+          "startMs": 82960,
+          "index": 1
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 83590,
+          "index": 2
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 84460,
+          "index": 3
+        },
+        {
+          "hanzi": "北",
+          "startMs": 85280,
+          "index": 4
+        },
+        {
+          "hanzi": "風",
+          "startMs": 85680,
+          "index": 5
+        },
+        {
+          "hanzi": "蕭",
+          "startMs": 86070,
+          "index": 6
+        },
+        {
+          "hanzi": "蕭",
+          "startMs": 86940,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v09-t01",
+          "startMs": 81800,
+          "endMs": 83590
+        },
+        {
+          "tokenId": "v09-t02",
+          "startMs": 83590,
+          "endMs": 85280
+        },
+        {
+          "tokenId": "v09-t03",
+          "startMs": 85280,
+          "endMs": 86070
+        },
+        {
+          "tokenId": "v09-t04",
+          "startMs": 86070,
+          "endMs": 88545
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc10",
+      "verseId": "v10",
+      "section": "chorus_1",
+      "srtLineStartMs": 88545,
+      "srtLineEndMs": 95330,
+      "lrcFirstCharMs": 88550,
+      "characters": [
+        {
+          "hanzi": "天",
+          "startMs": 88550,
+          "index": 0
+        },
+        {
+          "hanzi": "地",
+          "startMs": 89060,
+          "index": 1
+        },
+        {
+          "hanzi": "一",
+          "startMs": 90120,
+          "index": 2
+        },
+        {
+          "hanzi": "片",
+          "startMs": 90680,
+          "index": 3
+        },
+        {
+          "hanzi": "蒼",
+          "startMs": 91560,
+          "index": 4
+        },
+        {
+          "hanzi": "茫",
+          "startMs": 92030,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v10-t01",
+          "startMs": 88550,
+          "endMs": 90120
+        },
+        {
+          "tokenId": "v10-t02",
+          "startMs": 90120,
+          "endMs": 91560
+        },
+        {
+          "tokenId": "v10-t03",
+          "startMs": 91560,
+          "endMs": 95330
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc11",
+      "verseId": "v11",
+      "section": "chorus_1",
+      "srtLineStartMs": 95330,
+      "srtLineEndMs": 102145,
+      "lrcFirstCharMs": 95330,
+      "characters": [
+        {
+          "hanzi": "一",
+          "startMs": 95330,
+          "index": 0
+        },
+        {
+          "hanzi": "翦",
+          "startMs": 96480,
+          "index": 1
+        },
+        {
+          "hanzi": "寒",
+          "startMs": 97160,
+          "index": 2
+        },
+        {
+          "hanzi": "梅",
+          "startMs": 97980,
+          "index": 3
+        },
+        {
+          "hanzi": "傲",
+          "startMs": 98900,
+          "index": 4
+        },
+        {
+          "hanzi": "立",
+          "startMs": 99250,
+          "index": 5
+        },
+        {
+          "hanzi": "雪",
+          "startMs": 99640,
+          "index": 6
+        },
+        {
+          "hanzi": "中",
+          "startMs": 100470,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v11-t01",
+          "startMs": 95330,
+          "endMs": 97160
+        },
+        {
+          "tokenId": "v11-t02",
+          "startMs": 97160,
+          "endMs": 98900
+        },
+        {
+          "tokenId": "v11-t03",
+          "startMs": 98900,
+          "endMs": 99640
+        },
+        {
+          "tokenId": "v11-t04",
+          "startMs": 99640,
+          "endMs": 102145
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc12",
+      "verseId": "v12",
+      "section": "chorus_1",
+      "srtLineStartMs": 102145,
+      "srtLineEndMs": 108880,
+      "lrcFirstCharMs": 102150,
+      "characters": [
+        {
+          "hanzi": "只",
+          "startMs": 102150,
+          "index": 0
+        },
+        {
+          "hanzi": "為",
+          "startMs": 102660,
+          "index": 1
+        },
+        {
+          "hanzi": "伊",
+          "startMs": 103760,
+          "index": 2
+        },
+        {
+          "hanzi": "人",
+          "startMs": 104380,
+          "index": 3
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 105090,
+          "index": 4
+        },
+        {
+          "hanzi": "香",
+          "startMs": 105630,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v12-t01",
+          "startMs": 102150,
+          "endMs": 103760
+        },
+        {
+          "tokenId": "v12-t02",
+          "startMs": 103760,
+          "endMs": 105090
+        },
+        {
+          "tokenId": "v12-t03",
+          "startMs": 105090,
+          "endMs": 108880
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc13",
+      "verseId": "v13",
+      "section": "chorus_1",
+      "srtLineStartMs": 108880,
+      "srtLineEndMs": 115699,
+      "lrcFirstCharMs": 108880,
+      "characters": [
+        {
+          "hanzi": "愛",
+          "startMs": 108880,
+          "index": 0
+        },
+        {
+          "hanzi": "我",
+          "startMs": 110340,
+          "index": 1
+        },
+        {
+          "hanzi": "所",
+          "startMs": 110750,
+          "index": 2
+        },
+        {
+          "hanzi": "愛",
+          "startMs": 111260,
+          "index": 3
+        },
+        {
+          "hanzi": "無",
+          "startMs": 112390,
+          "index": 4
+        },
+        {
+          "hanzi": "怨",
+          "startMs": 112830,
+          "index": 5
+        },
+        {
+          "hanzi": "無",
+          "startMs": 113340,
+          "index": 6
+        },
+        {
+          "hanzi": "悔",
+          "startMs": 114000,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v13-t01",
+          "startMs": 108880,
+          "endMs": 110340
+        },
+        {
+          "tokenId": "v13-t02",
+          "startMs": 110340,
+          "endMs": 110750
+        },
+        {
+          "tokenId": "v13-t03",
+          "startMs": 110750,
+          "endMs": 112390
+        },
+        {
+          "tokenId": "v13-t04",
+          "startMs": 112390,
+          "endMs": 113340
+        },
+        {
+          "tokenId": "v13-t05",
+          "startMs": 113340,
+          "endMs": 115699
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc14",
+      "verseId": "v14",
+      "section": "chorus_1",
+      "srtLineStartMs": 115699,
+      "srtLineEndMs": 130700,
+      "lrcFirstCharMs": 115700,
+      "characters": [
+        {
+          "hanzi": "此",
+          "startMs": 115700,
+          "index": 0
+        },
+        {
+          "hanzi": "情",
+          "startMs": 116200,
+          "index": 1
+        },
+        {
+          "hanzi": "長",
+          "startMs": 118920,
+          "index": 2
+        },
+        {
+          "hanzi": "留",
+          "startMs": 119770,
+          "index": 3
+        },
+        {
+          "hanzi": "心",
+          "startMs": 123700,
+          "index": 4
+        },
+        {
+          "hanzi": "間",
+          "startMs": 126440,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v14-t01",
+          "startMs": 115700,
+          "endMs": 118920
+        },
+        {
+          "tokenId": "v14-t02",
+          "startMs": 118920,
+          "endMs": 123700
+        },
+        {
+          "tokenId": "v14-t03",
+          "startMs": 123700,
+          "endMs": 130700
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc15",
+      "verseId": "v09",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 155450,
+      "srtLineEndMs": 163365,
+      "lrcFirstCharMs": 156300,
+      "characters": [
+        {
+          "hanzi": "雪",
+          "startMs": 156300,
+          "index": 0
+        },
+        {
+          "hanzi": "花",
+          "startMs": 157720,
+          "index": 1
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 158320,
+          "index": 2
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 159220,
+          "index": 3
+        },
+        {
+          "hanzi": "北",
+          "startMs": 160060,
+          "index": 4
+        },
+        {
+          "hanzi": "風",
+          "startMs": 160430,
+          "index": 5
+        },
+        {
+          "hanzi": "蕭",
+          "startMs": 160840,
+          "index": 6
+        },
+        {
+          "hanzi": "蕭",
+          "startMs": 161720,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v09-t01",
+          "startMs": 156300,
+          "endMs": 158320
+        },
+        {
+          "tokenId": "v09-t02",
+          "startMs": 158320,
+          "endMs": 160060
+        },
+        {
+          "tokenId": "v09-t03",
+          "startMs": 160060,
+          "endMs": 160840
+        },
+        {
+          "tokenId": "v09-t04",
+          "startMs": 160840,
+          "endMs": 163365
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc16",
+      "verseId": "v10",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 163365,
+      "srtLineEndMs": 170040,
+      "lrcFirstCharMs": 163370,
+      "characters": [
+        {
+          "hanzi": "天",
+          "startMs": 163370,
+          "index": 0
+        },
+        {
+          "hanzi": "地",
+          "startMs": 163830,
+          "index": 1
+        },
+        {
+          "hanzi": "一",
+          "startMs": 164900,
+          "index": 2
+        },
+        {
+          "hanzi": "片",
+          "startMs": 165480,
+          "index": 3
+        },
+        {
+          "hanzi": "蒼",
+          "startMs": 166330,
+          "index": 4
+        },
+        {
+          "hanzi": "茫",
+          "startMs": 166790,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v10-t01",
+          "startMs": 163370,
+          "endMs": 164900
+        },
+        {
+          "tokenId": "v10-t02",
+          "startMs": 164900,
+          "endMs": 166330
+        },
+        {
+          "tokenId": "v10-t03",
+          "startMs": 166330,
+          "endMs": 170040
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc17",
+      "verseId": "v11",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 170040,
+      "srtLineEndMs": 176890,
+      "lrcFirstCharMs": 170040,
+      "characters": [
+        {
+          "hanzi": "一",
+          "startMs": 170040,
+          "index": 0
+        },
+        {
+          "hanzi": "翦",
+          "startMs": 171220,
+          "index": 1
+        },
+        {
+          "hanzi": "寒",
+          "startMs": 171900,
+          "index": 2
+        },
+        {
+          "hanzi": "梅",
+          "startMs": 172740,
+          "index": 3
+        },
+        {
+          "hanzi": "傲",
+          "startMs": 173560,
+          "index": 4
+        },
+        {
+          "hanzi": "立",
+          "startMs": 174030,
+          "index": 5
+        },
+        {
+          "hanzi": "雪",
+          "startMs": 174420,
+          "index": 6
+        },
+        {
+          "hanzi": "中",
+          "startMs": 175280,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v11-t01",
+          "startMs": 170040,
+          "endMs": 171900
+        },
+        {
+          "tokenId": "v11-t02",
+          "startMs": 171900,
+          "endMs": 173560
+        },
+        {
+          "tokenId": "v11-t03",
+          "startMs": 173560,
+          "endMs": 174420
+        },
+        {
+          "tokenId": "v11-t04",
+          "startMs": 174420,
+          "endMs": 176890
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc18",
+      "verseId": "v12",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 176890,
+      "srtLineEndMs": 183940,
+      "lrcFirstCharMs": 176890,
+      "characters": [
+        {
+          "hanzi": "只",
+          "startMs": 176890,
+          "index": 0
+        },
+        {
+          "hanzi": "為",
+          "startMs": 177420,
+          "index": 1
+        },
+        {
+          "hanzi": "伊",
+          "startMs": 178540,
+          "index": 2
+        },
+        {
+          "hanzi": "人",
+          "startMs": 179140,
+          "index": 3
+        },
+        {
+          "hanzi": "飄",
+          "startMs": 179870,
+          "index": 4
+        },
+        {
+          "hanzi": "香",
+          "startMs": 180400,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v12-t01",
+          "startMs": 176890,
+          "endMs": 178540
+        },
+        {
+          "tokenId": "v12-t02",
+          "startMs": 178540,
+          "endMs": 179870
+        },
+        {
+          "tokenId": "v12-t03",
+          "startMs": 179870,
+          "endMs": 183940
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc19",
+      "verseId": "v13",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 183940,
+      "srtLineEndMs": 190485,
+      "lrcFirstCharMs": 183940,
+      "characters": [
+        {
+          "hanzi": "愛",
+          "startMs": 183940,
+          "index": 0
+        },
+        {
+          "hanzi": "我",
+          "startMs": 185100,
+          "index": 1
+        },
+        {
+          "hanzi": "所",
+          "startMs": 185510,
+          "index": 2
+        },
+        {
+          "hanzi": "愛",
+          "startMs": 186540,
+          "index": 3
+        },
+        {
+          "hanzi": "無",
+          "startMs": 187140,
+          "index": 4
+        },
+        {
+          "hanzi": "怨",
+          "startMs": 187600,
+          "index": 5
+        },
+        {
+          "hanzi": "無",
+          "startMs": 188120,
+          "index": 6
+        },
+        {
+          "hanzi": "悔",
+          "startMs": 188780,
+          "index": 7
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v13-t01",
+          "startMs": 183940,
+          "endMs": 185100
+        },
+        {
+          "tokenId": "v13-t02",
+          "startMs": 185100,
+          "endMs": 185510
+        },
+        {
+          "tokenId": "v13-t03",
+          "startMs": 185510,
+          "endMs": 187140
+        },
+        {
+          "tokenId": "v13-t04",
+          "startMs": 187140,
+          "endMs": 188120
+        },
+        {
+          "tokenId": "v13-t05",
+          "startMs": 188120,
+          "endMs": 190485
+        }
+      ]
+    },
+    {
+      "occurrenceId": "oc20",
+      "verseId": "v14",
+      "section": "chorus_reprise",
+      "srtLineStartMs": 190485,
+      "srtLineEndMs": 202780,
+      "lrcFirstCharMs": 190490,
+      "characters": [
+        {
+          "hanzi": "此",
+          "startMs": 190490,
+          "index": 0
+        },
+        {
+          "hanzi": "情",
+          "startMs": 191020,
+          "index": 1
+        },
+        {
+          "hanzi": "長",
+          "startMs": 193680,
+          "index": 2
+        },
+        {
+          "hanzi": "留",
+          "startMs": 194510,
+          "index": 3
+        },
+        {
+          "hanzi": "心",
+          "startMs": 198480,
+          "index": 4
+        },
+        {
+          "hanzi": "間",
+          "startMs": 201100,
+          "index": 5
+        }
+      ],
+      "tokenTimes": [
+        {
+          "tokenId": "v14-t01",
+          "startMs": 190490,
+          "endMs": 193680
+        },
+        {
+          "tokenId": "v14-t02",
+          "startMs": 193680,
+          "endMs": 198480
+        },
+        {
+          "tokenId": "v14-t03",
+          "startMs": 198480,
+          "endMs": 202780
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "uniqueVerses": 14,
+    "occurrences": 20,
+    "charactersTimed": 146,
+    "status": "linguistic_mapping_draft",
+    "notes": [
+      "Portuguese and Russian translations are newly authored interpretive translations, not supplied/approved text.",
+      "English full-line translations are adapted from user-supplied text.",
+      "Custom phonetic line for 此情 長留 心間 is combined into a single timed LRC line.",
+      "Token semantic glosses may not occur verbatim in literary full-line translations.",
+      "Do not replace Claude-adjusted instrumental break.",
+      "The LRC files differ slightly in timestamps; the chosen primary is a reference only."
+    ]
+  }
+}

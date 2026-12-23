@@ -1,0 +1,270 @@
+{
+  "orientation": [
+    {
+      "pt-BR": "Leia a palavra como brasileira. H solta ar, como numa risada. Os acentos orientam a vogal. Siga a linha acima para o tom.",
+      "en": "Read the respelling as an English speaker. The line above each syllable shows pitch, separate from the vowels.",
+      "zh-CN": "先听普通话。每个音节上方的线表示音高变化，跟拼读提示分开。"
+    },
+    {
+      "pt-BR": "Aproxime o som e compare com a gravação. Nem todo contraste cabe nas letras.",
+      "en": "Copy the recording, then check the spelling aid. It cannot show every contrast.",
+      "zh-CN": "模仿录音，再看辅助拼读。辅助拼读不能表示所有区别。"
+    }
+  ],
+  "tones": [
+    {
+      "pt-BR": "1. Sustente a altura de uma nota confortável na parte alta da voz, sem aumentar o volume.",
+      "en": "1. Hold a comfortable high note without getting louder.",
+      "zh-CN": "一声：在舒适的高音区保持平稳，不要加大音量。"
+    },
+    {
+      "pt-BR": "2. Saia do meio e suba. Imagine que pede confirmação.",
+      "en": "2. Start in the middle and rise, as when asking for confirmation.",
+      "zh-CN": "二声：从中音往上升，像在确认。"
+    },
+    {
+      "pt-BR": "3. Desça e fique embaixo. Isolado ou no fim de uma pausa, o som pode voltar a subir.",
+      "en": "3. Dip low. In isolation or before a pause, pitch can rise again.",
+      "zh-CN": "三声：先降到低处。单念或停顿前可以再升。"
+    },
+    {
+      "pt-BR": "4. Comece alto e desça com decisão. Evite gritar.",
+      "en": "4. Start high and fall decisively. Keep your volume steady.",
+      "zh-CN": "四声：从高处迅速下降，音量保持自然。"
+    },
+    {
+      "pt-BR": "0. O tom neutro é breve e leve. Sua altura depende do som anterior.",
+      "en": "0. Keep the neutral tone short and light. Its pitch depends on the previous syllable.",
+      "zh-CN": "轻声：短而轻，音高受前一个音节影响。"
+    }
+  ],
+  "pairs": [
+    {
+      "pt-BR": "Em 北京, desça em 北 e sustente 京 no alto. Em 南京, suba em 南 e mantenha 京. Compare só a primeira sílaba.",
+      "en": "In 北京 dip on 北 and hold 京 high. In 南京 rise on 南 and hold 京 high. Compare the first syllables.",
+      "zh-CN": "北京的北先降，南京的南上升。两个京都高而平。先比较第一个音节。"
+    },
+    {
+      "pt-BR": "Em 入口, faça 入 cair e comece 口 embaixo. Compare com a abertura alta de 出口.",
+      "en": "In 入口 let 入 fall, then dip on 口. Compare the high opening of 出口.",
+      "zh-CN": "入口的入读四声，口读三声。比较出口开头的高平调。"
+    },
+    {
+      "pt-BR": "梅花 e 雪花 terminam com a mesma nota alta. Ouça a subida de 梅 e o som baixo de 雪.",
+      "en": "Both words end on a high 花. Hear 梅 rise and 雪 dip.",
+      "zh-CN": "梅花和雪花都以一声结尾。听梅的上升和雪的低音。"
+    }
+  ],
+  "connected": [
+    {
+      "pt-BR": "Em 你好, os tons de dicionário são 3 e 3. Na fala ligada, o primeiro costuma subir como 2. Em sequências maiores, primeiro identifique os grupos de sentido.",
+      "en": "你好 has two lexical third tones. In connected speech the first usually rises like tone 2. Group longer runs by meaning first.",
+      "zh-CN": "你好本调是三声加三声，连读时前一个通常变成二声。多个三声要先分组。"
+    },
+    {
+      "pt-BR": "Antes de 1, 2 ou 4, o terceiro costuma ficar baixo. Treine 北京 sem forçar uma subida antes de 京.",
+      "en": "Before tones 1, 2 or 4, tone 3 usually stays low. Practise 北京 without forcing a rise before 京.",
+      "zh-CN": "三声在一、二、四声前通常读半三声。读北京时，北不用强行上扬。"
+    },
+    {
+      "pt-BR": "不 geralmente cai. Antes de outro quarto tom, sobe. Compare 不能 e 不要. Entre partes de certas expressões pode ficar neutro.",
+      "en": "不 usually falls. Before another fourth tone it rises. Compare 不能 and 不要. Some unstressed uses are neutral.",
+      "zh-CN": "不一般读四声，在四声前变二声。比较不能和不要。有些结构中可读轻声。"
+    },
+    {
+      "pt-BR": "一 isolado, em números ditados e em ordinais mantém 1. Antes de 4 costuma virar 2. Antes de 1, 2 ou 3 costuma virar 4. Compare 第一, 一位 e 一张票.",
+      "en": "一 stays high alone, in digit strings and ordinals. It usually rises before 4 and falls before 1, 2 or 3. Compare 第一, 一位 and 一张票.",
+      "zh-CN": "一单念、逐位读数或表示序数时读一声。四声前常变二声，一、二、三声前常变四声。比较第一、一位和一张票。"
+    },
+    {
+      "pt-BR": "Entre verbos repetidos, 一 pode ficar leve. Pausas, nomes e números pedem escuta contextual.",
+      "en": "Between repeated verbs 一 may be neutral. Listen for boundaries, names and numbers.",
+      "zh-CN": "动词重叠时，中间的一可以读轻声。注意停顿、专名和数字。"
+    },
+    {
+      "pt-BR": "Em 哪儿, o final se funde à sílaba. Use uma única curva de voz.",
+      "en": "In 哪儿 the ending merges with the syllable. Use one pitch curve.",
+      "zh-CN": "哪儿是儿化音，用一条声调曲线。"
+    }
+  ],
+  "practice": [
+    {
+      "pt-BR": "Ouça sem ler. Acompanhe com o dedo. Repita no ritmo natural. Revele a escrita e escolha a palavra que ouviu.",
+      "en": "Listen without reading. Trace the pitch with a finger. Repeat at normal speed. Reveal the text and pick the word you heard.",
+      "zh-CN": "先不看字听录音，用手指画声调，按正常语速跟读。再看字，选出听到的词。"
+    },
+    {
+      "pt-BR": "Cante o trecho de 一剪梅 e depois ouça as palavras faladas. A melodia pode mudar a altura que você esperava.",
+      "en": "Sing the excerpt from 一剪梅, then listen to the spoken words. Melody can alter the expected pitch.",
+      "zh-CN": "唱一段一剪梅，再听朗读。旋律可能改变预期的音高。"
+    },
+    {
+      "pt-BR": "Se confundir 2 e 3, comece com a sílaba baixa. Se confundir 1 e 4, sustente uma nota e depois deixe a outra cair.",
+      "en": "For 2 versus 3, start with the low syllable. For 1 versus 4, hold one note and let the other fall.",
+      "zh-CN": "区分二声和三声时先找低音。区分一声和四声时，一个保持高平，一个往下降。"
+    },
+    {
+      "pt-BR": "A mesma sílaba em quatro alturas. Ouça cada palavra antes de olhar o desenho.",
+      "en": "One syllable with four contours. Listen before looking at the shape.",
+      "zh-CN": "同一个音节，四种声调。先听再看。"
+    }
+  ],
+  "sounds": [
+    {
+      "pt-BR": "TS começa com um toque de T e solta ar. DZ é mais contido. Compare 次 e 字.",
+      "en": "TS releases a puff of air. DZ uses less air. Compare 次 and 字.",
+      "zh-CN": "次的声母送气，字的声母不送气。可用手掌感受气流。"
+    },
+    {
+      "pt-BR": "TCH em 出 tem a língua mais recuada do que em 七. Em 七, mantenha a ponta perto dos dentes inferiores.",
+      "en": "CH in 出 is farther back than in 七. For 七 keep your tongue tip near the lower teeth.",
+      "zh-CN": "出的声母舌尖翘起，七的声母舌尖靠近下齿。"
+    },
+    {
+      "pt-BR": "DJ em 京 começa sem o sopro de TCH. SH em 雪 se forma mais à frente do que em 山.",
+      "en": "J in 京 has less air than CH. SH in 雪 is farther forward than in 山.",
+      "zh-CN": "京的声母不送气。雪的声母比山更靠前。"
+    },
+    {
+      "pt-BR": "Em 花 o H é uma fricção no fundo da boca. Em 人 usamos H como lembrete pessoal. O som real é mais recuado na língua e pode ter voz. Compare os áudios.",
+      "en": "H in 花 is made at the back of the mouth. R in 人 uses a raised tongue tip. Compare the recordings.",
+      "zh-CN": "花的声母靠近舌根，人的声母舌尖翘起。对比听两个字。"
+    },
+    {
+      "pt-BR": "Para Ü, diga i mantendo os lábios de u. Em NG termine pelo nariz, sem acrescentar uma vogal.",
+      "en": "For Ü, say ee with rounded lips. Finish NG as in sing, without a separate g.",
+      "zh-CN": "发ü时保持发i的舌位，嘴唇撮圆。发后鼻音时不要再加元音。"
+    },
+    {
+      "pt-BR": "Nos pares aspirados, segure uma folha diante dos lábios. Compare 八 e 怕. A segunda solta mais ar.",
+      "en": "Hold a sheet of paper near your lips. Compare 八 and 怕. The second releases more air.",
+      "zh-CN": "把纸放在嘴前，对比八和怕。怕的气流较强。"
+    }
+  ],
+  "pitchLevels": {
+    "1": [
+      5,
+      5
+    ],
+    "2": [
+      3,
+      5
+    ],
+    "3": [
+      2,
+      1,
+      4
+    ],
+    "half3": [
+      2,
+      1
+    ],
+    "4": [
+      5,
+      1
+    ],
+    "0": []
+  },
+  "minimalSet": [
+    {
+      "text": {
+        "pt-BR": "mãe",
+        "en": "mum",
+        "zh-CN": "妈"
+      },
+      "guide": {
+        "pt-BR": "má",
+        "en": "mah"
+      },
+      "tone": [
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ma1"
+        ]
+      }
+    },
+    {
+      "text": {
+        "pt-BR": "cânhamo",
+        "en": "hemp",
+        "zh-CN": "麻"
+      },
+      "guide": {
+        "pt-BR": "má",
+        "en": "mah"
+      },
+      "tone": [
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ma2"
+        ]
+      }
+    },
+    {
+      "text": {
+        "pt-BR": "cavalo",
+        "en": "horse",
+        "zh-CN": "马"
+      },
+      "guide": {
+        "pt-BR": "má",
+        "en": "mah"
+      },
+      "tone": [
+        3
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ma3"
+        ]
+      }
+    },
+    {
+      "text": {
+        "pt-BR": "repreender",
+        "en": "scold",
+        "zh-CN": "骂"
+      },
+      "guide": {
+        "pt-BR": "má",
+        "en": "mah"
+      },
+      "tone": [
+        4
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ma4"
+        ]
+      }
+    },
+    {
+      "text": {
+        "pt-BR": "partícula de pergunta",
+        "en": "question particle",
+        "zh-CN": "吗"
+      },
+      "guide": {
+        "pt-BR": "má",
+        "en": "mah"
+      },
+      "tone": [
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ma5"
+        ]
+      }
+    }
+  ]
+}

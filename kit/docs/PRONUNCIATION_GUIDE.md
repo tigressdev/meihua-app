@@ -1,0 +1,9 @@
+# Leitura Meihua
+
+Decisão D1 interpretada pela instrução verbal posterior. Mostrar somente o guia adaptado. Nenhum toggle de pinyin visível. D2 inclui adaptação independente ao inglês. Não use a leitura inglesa para reconstruir a brasileira. Trate ambas como aproximações por palavra. A forma falada é a referência.
+
+A frase de calibração da Helen é “Shiüê huá piáu piáu · Bêi fâng shiáu shiáu”. Outras âncoras incluem hân, huêi, tchá e djing. H é o lembrete da risada. Não usar R vibrante. TS indica o ataque com ar. TCH explicita a africada em leitura brasileira. SH e DJ são pistas diferentes. Ü reutiliza a vogal francesa. Não transformar todas as consoantes parecidas na mesma sequência. O timbre de â, ê, á e í não codifica tom. Em inglês, ü é descrito como ee com lábios arredondados. As pistas para consoantes retroflexas e palatais podem coincidir, por isso o exemplo de áudio e a nota articulatória são essenciais.
+
+O arquivo tones.json contém o curso trilingue completo de iniciação. Exiba em ordem de arquivo. Comece por 妈 麻 马 骂 吗. Curvas normalizadas de 1 baixo a 5 alto são ilustrações relativas. Não são medições de áudio. Não use pitch absoluto nem avalie o microfone. Mostre tom lexical, depois fala contextual. Use 0 para o neutro. Para uma curta sequência de dois terceiros tons dentro de uma palavra, trace 2 + 3, preservando os originais. Em cadeias longas, aguarde revisão de fronteiras. Separe pausas. Para 哪儿 unir o final ao bloco anterior. Uma linha musical tem curva cantada distinta da fala.
+
+Campos guide.pt-BR e guide.en prevalecem sobre qualquer regra automática. internal.pinyin numérico usa 5 para neutro, v em algumas vogais arredondadas. As listas tone usam 0. sandhiHints contém [índice de base zero, tom sugerido, motivo]. São hipóteses locais. Não exibir ajustes automaticamente antes de revisão. Confirme as leituras de topônimos, palavras polifônicas e nomes da música. Não ler o radical raro isolado como instrução de fala cotidiana.

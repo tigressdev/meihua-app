@@ -1,0 +1,1779 @@
+﻿ID,中文,PT,EN,Som PT,Sound EN,Tons lexicais,Topic
+C0001,一,um,one,í,ee,1,core
+C0002,二,dois,two,âr,ur,4,core
+C0003,三,três,three,sán,sahn,1,core
+C0004,四,quatro,four,sâ,suh,4,core
+C0005,五,cinco,five,u,oo,3,core
+C0006,六,seis,six,liôu,lyoh,4,core
+C0007,七,sete,seven,tchi,chee,1,core
+C0008,八,oito,eight,bá,bah,1,core
+C0009,九,nove,nine,djiôu,jyoh,3,core
+C0010,十,dez,ten,shâ,shuh,2,core
+C0011,零,zero,zero,ling,ling,2,core
+C0012,百,cem,hundred,bái,beye,3,core
+C0013,千,mil,thousand,tchiên,chyen,1,core
+C0014,万,dez mil,ten thousand,uân,wahn,4,core
+C0015,两,dois antes de medida,two before a measure,liâng,lyahng,3,core
+C0016,第,ordem,ordinal marker,di,dee,4,core
+C0017,半,metade,half,bán,bahn,4,core
+C0018,多,muito,many,duô,dwoh,1,core
+C0019,少,pouco,few,sháu,show,3,core
+C0020,个,unidade geral,general unit,gâ,guh,4,core
+C0021,人,pessoa,person,hân,run,2,core
+C0022,口,boca,mouth,kôu,koh,3,core
+C0023,目,olho,eye,mu,moo,4,core
+C0024,田,campo,field,tiên,tyen,2,core
+C0025,木,árvore,tree,mu,moo,4,core
+C0026,林,bosque,grove,lin,leen,2,core
+C0027,森,floresta densa,dense forest,sân,sun,1,core
+C0028,日,sol ou dia,sun or day,hi,ruh,4,core
+C0029,月,lua ou mês,moon or month,üê,üeh,4,core
+C0030,明,luminoso,bright,ming,ming,2,core
+C0031,晶,brilho,sparkle,djing,jing,1,core
+C0032,心,coração,heart,shin,sheen,1,core
+C0033,爱,amar,love,ái,eye,4,core
+C0034,情,sentimento,feeling,tchíng,ching,2,core
+C0035,水,água,water,shuêi,shway,3,core
+C0036,雨,chuva,rain,ü,ü,3,core
+C0037,雪,neve,snow,shiüê,shüeh,3,core
+C0038,冰,gelo,ice,bing,bing,1,core
+C0039,风,vento,wind,fâng,fung,1,core
+C0040,花,flor,flower,huá,hwah,1,core
+C0041,梅,ameixeira,plum tree,mêi,may,2,core
+C0042,每,cada,every,mêi,may,3,core
+C0043,海,mar,sea,hái,heye,3,core
+C0044,北,norte,north,bêi,bay,3,core
+C0045,南,sul,south,nán,nahn,2,core
+C0046,东,leste,east,dong,doong,1,core
+C0047,西,oeste,west,shi,shee,1,core
+C0048,京,capital,capital,djing,jing,1,core
+C0049,中,centro,centre,djong,joong,1,core
+C0050,国,país,country,guô,gwoh,2,core
+C0051,华,esplendor,splendour,huá,hwah,2,core
+C0052,民,povo,people,min,meen,2,core
+C0053,共,comum,shared,gong,goong,4,core
+C0054,和,e,and,hâ,huh,2,core
+C0055,上,acima,up,sháng,shahng,4,core
+C0056,下,abaixo,down,shiá,shyah,4,core
+C0057,左,esquerda,left,dzuô,dzwoh,3,core
+C0058,右,direita,right,iôu,yoh,4,core
+C0059,前,frente,front,tchiên,chyen,2,core
+C0060,后,atrás,back,hôu,hoh,4,core
+C0061,入,entrar,enter,hu,roo,4,core
+C0062,出,sair,exit,tchu,choo,1,core
+C0063,门,porta,door,mân,mun,2,core
+C0064,问,perguntar,ask,un,woon,4,core
+C0065,间,espaço,space,djiên,jyen,1,core
+C0066,安,paz,peace,án,ahn,1,core
+C0067,家,casa,home,djiá,jyah,1,core
+C0068,休,descansar,rest,shiôu,shyoh,1,core
+C0069,女,mulher,woman,nü,nü,3,core
+C0070,男,homem,man,nán,nahn,2,core
+C0071,子,criança,child,dzâ,dzuh,0,core
+C0072,好,bom,good,háu,how,3,core
+C0073,大,grande,big,dá,dah,4,core
+C0074,小,pequeno,small,shiáu,shyow,3,core
+C0075,高,alto,high,gáu,gow,1,core
+C0076,低,baixo,low,di,dee,1,core
+C0077,长,comprido,long,tcháng,chahng,2,core
+C0078,短,curto,short,duân,dwahn,3,core
+C0079,新,novo,new,shin,sheen,1,core
+C0080,老,velho,old,láu,low,3,core
+C0081,山,montanha,mountain,shán,shahn,1,core
+C0082,川,rio,river,tchuân,chwahn,1,core
+C0083,河,rio,river,hâ,huh,2,core
+C0084,江,rio grande,river,djiâng,jyahng,1,core
+C0085,湖,lago,lake,hu,hoo,2,core
+C0086,泉,nascente,spring,tchüên,chüen,2,core
+C0087,石,pedra,stone,shâ,shuh,2,core
+C0088,土,terra,earth,tu,too,3,core
+C0089,火,fogo,fire,huô,hwoh,3,core
+C0090,光,luz,light,guâng,gwahng,1,core
+C0091,气,ar,air,tchi,chee,4,core
+C0092,天,céu,sky,tiên,tyen,1,core
+C0093,空,vazio,empty,kong,koong,1,core
+C0094,云,nuvem,cloud,ün,ün,2,core
+C0095,阳,sol,sun,iâng,yahng,2,core
+C0096,阴,sombra,shade,in,een,1,core
+C0097,星,estrela,star,shing,shing,1,core
+C0098,春,primavera,spring,tchun,chwoon,1,core
+C0099,夏,verão,summer,shiá,shyah,4,core
+C0100,秋,outono,autumn,tchiôu,chyoh,1,core
+C0101,冬,inverno,winter,dong,doong,1,core
+C0102,年,ano,year,niên,nyen,2,core
+C0103,夜,noite,night,iê,yeh,4,core
+C0104,早,cedo,early,dzáu,dzow,3,core
+C0105,晚,tarde,late,uân,wahn,3,core
+C0106,午,meio-dia,noon,u,oo,3,core
+C0107,时,hora,hour,shâ,shuh,2,core
+C0108,分,minuto,minute,fân,fun,1,core
+C0109,秒,segundo,second,miáu,myow,3,core
+C0110,今,hoje,today,djin,jeen,1,core
+C0111,昨,ontem,yesterday,dzuô,dzwoh,2,core
+C0112,先,primeiro,first,shiên,shyen,1,core
+C0113,现,presente,present,shiên,shyen,4,core
+C0114,再,de novo,again,dzái,dzeye,4,core
+C0115,久,longo tempo,long time,djiôu,jyoh,3,core
+C0116,次,vez,time,tsâ,tsuh,4,core
+C0117,期,período,period,tchi,chee,1,core
+C0118,号,número,number,háu,how,4,core
+C0119,岁,anos de idade,years of age,suêi,sway,4,core
+C0120,点,ponto,dot,diên,dyen,3,core
+C0121,车,veículo,vehicle,tchâ,chuh,1,core
+C0122,站,estação,station,dján,jahn,4,core
+C0123,路,via,road,lu,loo,4,core
+C0124,街,rua,street,djiê,jyeh,1,core
+C0125,桥,ponte,bridge,tchiáu,chyow,2,core
+C0126,铁,ferro,iron,tiê,tyeh,3,core
+C0127,地,chão,ground,di,dee,4,core
+C0128,线,linha,line,shiên,shyen,4,core
+C0129,票,bilhete,ticket,piáu,pyow,4,core
+C0130,座,assento,seat,dzuô,dzwoh,4,core
+C0131,位,lugar,place,uêi,way,4,core
+C0132,行,andar,walk,shing,shing,2,core
+C0133,到,chegar,arrive,dáu,dow,4,core
+C0134,达,alcançar,reach,dá,dah,2,core
+C0135,飞,voar,fly,fêi,fay,1,core
+C0136,机,máquina,machine,dji,jee,1,core
+C0137,场,espaço aberto,field,tcháng,chahng,3,core
+C0138,航,navegar,navigate,háng,hahng,2,core
+C0139,船,barco,boat,tchuân,chwahn,2,core
+C0140,港,porto,port,gáng,gahng,3,core
+C0141,走,andar,walk,dzôu,dzoh,3,core
+C0142,跑,correr,run,páu,pow,3,core
+C0143,来,vir,come,lái,leye,2,core
+C0144,去,ir,go,tchü,chü,4,core
+C0145,回,voltar,return,huêi,hway,2,core
+C0146,过,passar,pass,guô,gwoh,4,core
+C0147,进,avançar,enter,djin,jeen,4,core
+C0148,开,abrir,open,kái,keye,1,core
+C0149,关,fechar,close,guân,gwahn,1,core
+C0150,转,virar,turn,djuân,jwahn,3,core
+C0151,停,parar,stop,ting,ting,2,core
+C0152,等,esperar,wait,dâng,dung,3,core
+C0153,换,trocar,change,huân,hwahn,4,core
+C0154,找,procurar,look for,djáu,jow,3,core
+C0155,看,olhar,look,kán,kahn,4,core
+C0156,见,ver,see,djiên,jyen,4,core
+C0157,听,escutar,listen,ting,ting,1,core
+C0158,说,falar,speak,shuô,shwoh,1,core
+C0159,读,ler,read,du,doo,2,core
+C0160,写,escrever,write,shiê,shyeh,3,core
+C0161,我,eu,I,uô,woh,3,core
+C0162,你,você,you,ni,nee,3,core
+C0163,您,senhor ou senhora,you politely,nin,neen,2,core
+C0164,他,ele,he,tá,tah,1,core
+C0165,她,ela,she,tá,tah,1,core
+C0166,它,ele ou ela para coisas,it,tá,tah,1,core
+C0167,们,plural,plural marker,mân,mun,0,core
+C0168,谁,quem,who,shêi,shay,2,core
+C0169,哪,qual,which,ná,nah,3,core
+C0170,这,este,this,djâ,juh,4,core
+C0171,那,aquele,that,ná,nah,4,core
+C0172,是,ser,be,shâ,shuh,4,core
+C0173,有,ter,have,iôu,yoh,3,core
+C0174,没,não ter,not have,mêi,may,2,core
+C0175,不,não,not,bu,boo,4,core
+C0176,也,também,also,iê,yeh,3,core
+C0177,都,todos,all,dôu,doh,1,core
+C0178,很,muito,very,hân,hun,3,core
+C0179,太,demais,too,tái,teye,4,core
+C0180,最,mais,most,dzuêi,dzway,4,core
+C0181,想,querer ou pensar,want or think,shiâng,shyahng,3,core
+C0182,要,querer,want,iáu,yow,4,core
+C0183,能,conseguir,can,nâng,nung,2,core
+C0184,会,saber fazer,know how,huêi,hway,4,core
+C0185,可,poder,may,kâ,kuh,3,core
+C0186,以,por meio de,by means of,í,ee,3,core
+C0187,请,por favor,please,tchíng,ching,3,core
+C0188,谢,agradecer,thank,shiê,shyeh,4,core
+C0189,对,correto,right,duêi,dway,4,core
+C0190,错,errado,wrong,tsuô,tswoh,4,core
+C0191,给,dar,give,guêi,gay,3,core
+C0192,用,usar,use,iong,yoong,4,core
+C0193,帮,ajudar,help,báng,bahng,1,core
+C0194,让,deixar,let,háng,rahng,4,core
+C0195,带,levar,take along,dái,deye,4,core
+C0196,拿,pegar,take,ná,nah,2,core
+C0197,放,colocar,put,fáng,fahng,4,core
+C0198,做,fazer,do,dzuô,dzwoh,4,core
+C0199,买,comprar,buy,mái,meye,3,core
+C0200,卖,vender,sell,mái,meye,4,core
+C0201,钱,dinheiro,money,tchiên,chyen,2,core
+C0202,元,unidade monetária,yuan,iuên,üen,2,core
+C0203,块,pedaço ou yuan,piece or yuan,kuái,kwhy,4,core
+C0204,贵,caro,expensive,guêi,gway,4,core
+C0205,价,preço,price,djiá,jyah,4,core
+C0206,卡,cartão,card,ká,kah,3,core
+C0207,付,pagar,pay,fu,foo,4,core
+C0208,包,bolsa,bag,báu,bow,1,core
+C0209,箱,caixa,box,shiâng,shyahng,1,core
+C0210,店,loja,shop,diên,dyen,4,core
+C0211,酒,bebida alcoólica,alcoholic drink,djiôu,jyoh,3,core
+C0212,房,quarto,room,fáng,fahng,2,core
+C0213,楼,prédio,building,lôu,loh,2,core
+C0214,床,cama,bed,tchuâng,chwahng,2,core
+C0215,窗,janela,window,tchuâng,chwahng,1,core
+C0216,电,eletricidade,electricity,diên,dyen,4,core
+C0217,梯,escada,ladder,ti,tee,1,core
+C0218,灯,luz de lâmpada,lamp,dâng,dung,1,core
+C0219,茶,chá,tea,tchá,chah,2,core
+C0220,饭,refeição,meal,fán,fahn,4,core
+C0221,米,arroz cru,uncooked rice,mi,mee,3,core
+C0222,面,macarrão ou face,noodles or face,miên,myen,4,core
+C0223,菜,prato ou verdura,dish or vegetable,tsái,tseye,4,core
+C0224,汤,sopa,soup,táng,tahng,1,core
+C0225,肉,carne,meat,hôu,roh,4,core
+C0226,牛,boi,ox,niôu,nyoh,2,core
+C0227,猪,porco,pig,dju,joo,1,core
+C0228,鸡,galinha,chicken,dji,jee,1,core
+C0229,鸭,pato,duck,iá,yah,1,core
+C0230,鱼,peixe,fish,ü,ü,2,core
+C0231,虾,camarão,shrimp,shiá,shyah,1,core
+C0232,羊,ovelha,sheep,iâng,yahng,2,core
+C0233,蛋,ovo,egg,dán,dahn,4,core
+C0234,奶,leite,milk,nái,neye,3,core
+C0235,糖,açúcar,sugar,táng,tahng,2,core
+C0236,盐,sal,salt,iên,yen,2,core
+C0237,油,óleo,oil,iôu,yoh,2,core
+C0238,醋,vinagre,vinegar,tsu,tsoo,4,core
+C0239,辣,picante,spicy,lá,lah,4,core
+C0240,甜,doce,sweet,tiên,tyen,2,core
+C0241,酸,azedo,sour,suân,swahn,1,core
+C0242,苦,amargo,bitter,ku,koo,3,core
+C0243,咸,salgado,salty,shiên,shyen,2,core
+C0244,香,cheiroso,fragrant,shiâng,shyahng,1,core
+C0245,吃,comer,eat,tchâ,chuh,1,core
+C0246,喝,beber,drink,hâ,huh,1,core
+C0247,热,quente,hot,hâ,ruh,4,core
+C0248,冷,frio,cold,lâng,lung,3,core
+C0249,温,morno,warm,un,woon,1,core
+C0250,饱,saciado,full,báu,bow,3,core
+C0251,饿,com fome,hungry,â,uh,4,core
+C0252,渴,com sede,thirsty,kâ,kuh,3,core
+C0253,杯,copo,cup,bêi,bay,1,core
+C0254,碗,tigela,bowl,uân,wahn,3,core
+C0255,瓶,garrafa,bottle,ping,ping,2,core
+C0256,份,porção,portion,fân,fun,4,core
+C0257,斤,meio quilo na China continental,half a kilo in mainland China,djin,jeen,1,core
+C0258,果,fruto,fruit,guô,gwoh,3,core
+C0259,豆,feijão,bean,dôu,doh,4,core
+C0260,饼,bolo achatado,flat cake,bing,bing,3,core
+C0261,色,cor,colour,sâ,suh,4,core
+C0262,白,branco,white,bái,beye,2,core
+C0263,黑,preto,black,hêi,hay,1,core
+C0264,红,vermelho,red,hong,hoong,2,core
+C0265,蓝,azul,blue,lán,lahn,2,core
+C0266,绿,verde,green,lü,lü,4,core
+C0267,黄,amarelo,yellow,huâng,hwahng,2,core
+C0268,金,ouro,gold,djin,jeen,1,core
+C0269,银,prata,silver,in,een,2,core
+C0270,玉,jade,jade,ü,ü,4,core
+C0271,竹,bambu,bamboo,dju,joo,2,core
+C0272,草,grama,grass,tsáu,tsow,3,core
+C0273,树,árvore,tree,shu,shoo,4,core
+C0274,枝,galho,branch,djâ,juh,1,core
+C0275,叶,folha,leaf,iê,yeh,4,core
+C0276,桂,osmanthus,osmanthus,guêi,gway,4,core
+C0277,桃,pêssego,peach,táu,tow,2,core
+C0278,兰,orquídea,orchid,lán,lahn,2,core
+C0279,鸟,pássaro,bird,niáu,nyow,3,core
+C0280,马,cavalo,horse,má,mah,3,core
+C0281,龙,dragão,dragon,long,loong,2,core
+C0282,凤,fênix,phoenix,fâng,fung,4,core
+C0283,猫,gato,cat,máu,mow,1,core
+C0284,狗,cão,dog,gôu,goh,3,core
+C0285,虫,inseto,insect,tchong,choong,2,core
+C0286,手,mão,hand,shôu,shoh,3,core
+C0287,足,pé,foot,dzu,dzoo,2,core
+C0288,头,cabeça,head,tôu,toh,2,core
+C0289,耳,orelha,ear,âr,ur,3,core
+C0290,眼,olho,eye,iên,yen,3,core
+C0291,身,corpo,body,shân,shun,1,core
+C0292,生,nascer,be born,shâng,shung,1,core
+C0293,病,doença,illness,bing,bing,4,core
+C0294,药,remédio,medicine,iáu,yow,4,core
+C0295,医,medicina,medicine,í,ee,1,core
+C0296,院,pátio,courtyard,iuên,üen,4,core
+C0297,洗,lavar,wash,shi,shee,3,core
+C0298,浴,banho,bath,ü,ü,4,core
+C0299,痛,dor,pain,tong,toong,4,core
+C0300,累,cansado,tired,lêi,lay,4,core
+C0301,字,caractere,character,dzâ,dzuh,4,core
+C0302,文,escrita,writing,un,woon,2,core
+C0303,书,livro,book,shu,shoo,1,core
+C0304,画,pintar,paint,huá,hwah,4,core
+C0305,笔,pincel ou caneta,brush or pen,bi,bee,3,core
+C0306,墨,tinta,ink,mô,maw,4,core
+C0307,纸,papel,paper,djâ,juh,3,core
+C0308,诗,poema,poem,shâ,shuh,1,core
+C0309,歌,canção,song,gâ,guh,1,core
+C0310,唱,cantar,sing,tcháng,chahng,4,core
+C0311,声,som,sound,shâng,shung,1,core
+C0312,音,som musical,sound,in,een,1,core
+C0313,乐,música,music,üê,üeh,4,core
+C0314,学,aprender,learn,shiüê,shüeh,2,core
+C0315,习,praticar,practise,shi,shee,2,core
+C0316,师,mestre,teacher,shâ,shuh,1,core
+C0317,语,língua,language,ü,ü,3,core
+C0318,言,fala,speech,iên,yen,2,core
+C0319,名,nome,name,ming,ming,2,core
+C0320,记,lembrar,remember,dji,jee,4,core
+C0321,古,antigo,ancient,gu,goo,3,core
+C0322,城,cidade,city,tchâng,chung,2,core
+C0323,市,cidade ou mercado,city or market,shâ,shuh,4,core
+C0324,区,distrito,district,tchü,chü,1,core
+C0325,村,vila,village,tsun,tswoon,1,core
+C0326,镇,cidade pequena,town,djân,jun,4,core
+C0327,园,jardim,garden,iuên,üen,2,core
+C0328,宫,palácio,palace,gong,goong,1,core
+C0329,寺,templo,temple,sâ,suh,4,core
+C0330,塔,torre,tower,tá,tah,3,core
+C0331,汉,han,Han,hán,hahn,4,core
+C0332,广,amplo,broad,guâng,gwahng,3,core
+C0333,州,região,prefecture,djôu,joh,1,core
+C0334,深,profundo,deep,shân,shun,1,core
+C0335,平,plano,flat,ping,ping,2,core
+C0336,方,direção,direction,fáng,fahng,1,core
+C0337,外,fora,outside,uái,why,4,core
+C0338,内,dentro,inside,nêi,nay,4,core
+C0339,里,dentro,inside,li,lee,3,core
+C0340,旁,lado,side,páng,pahng,2,core
+C0341,近,perto,near,djin,jeen,4,core
+C0342,远,longe,far,iuên,üen,3,core
+C0343,直,reto,straight,djâ,juh,2,core
+C0344,快,rápido,fast,kuái,kwhy,4,core
+C0345,慢,devagar,slow,mán,mahn,4,core
+C0346,正,correto,correct,djâng,jung,4,core
+C0347,真,verdadeiro,true,djân,jun,1,core
+C0348,美,belo,beautiful,mêi,may,3,core
+C0349,清,límpido,clear,tchíng,ching,1,core
+C0350,静,quieto,quiet,djing,jing,4,core
+W0001,北京,Pequim,Beijing,bêi djing,bay jing,3 1,location
+W0002,南京,Nanjing,Nanjing,nán djing,nahn jing,2 1,location
+W0003,上海,Xangai,Shanghai,sháng hái,shahng heye,4 3,location
+W0004,张家界,Zhangjiajie,Zhangjiajie,djáng djiá djiê,jahng jyah jyeh,1 1 4,location
+W0005,芙蓉镇,Furong,Furong Town,fu hong djân,foo roong jun,2 2 4,location
+W0006,凤凰,"Fenghuang, fênix","Fenghuang, phoenix",fâng huâng,fung hwahng,4 2,location
+W0007,桂林,Guilin,Guilin,guêi lin,gway leen,4 2,location
+W0008,阳朔,Yangshuo,Yangshuo,iâng shuô,yahng shwoh,2 4,location
+W0009,广州,Guangzhou,Guangzhou,guâng djôu,gwahng joh,3 1,location
+W0010,从化,Conghua,Conghua,tsong huá,tsoong hwah,2 4,location
+W0011,深圳,Shenzhen,Shenzhen,shân djân,shun jun,1 4,location
+W0012,中国,China,China,djong guô,joong gwoh,1 2,location
+W0013,中华,China cultural,Chinese civilisation,djong huá,joong hwah,1 2,location
+W0014,人民,povo,people,hân min,run meen,2 2,location
+W0015,共和国,república,republic,gong hâ guô,goong huh gwoh,4 2 2,location
+W0016,中华人民共和国,República Popular da China,People’s Republic of China,djong huá hân min gong hâ guô,joong hwah run meen goong huh gwoh,1 2 2 2 4 2 2,location
+W0017,中文,chinês,Chinese,djong un,joong woon,1 2,location
+W0018,汉语,língua chinesa,Chinese language,hán ü,hahn ü,4 3,location
+W0019,普通话,mandarim padrão,standard Mandarin,pu tong huá,poo toong hwah,3 1 4,location
+W0020,汉字,caractere chinês,Chinese character,hán dzâ,hahn dzuh,4 4,location
+W0021,中国人,pessoa chinesa,Chinese person,djong guô hân,joong gwoh run,1 2 2,location
+W0022,巴西,Brasil,Brazil,bá shi,bah shee,1 1,location
+W0023,巴西人,pessoa brasileira,Brazilian,bá shi hân,bah shee run,1 1 2,location
+W0024,葡萄牙语,português,Portuguese,pu táu iá ü,poo tow yah ü,2 2 2 3,location
+W0025,英语,inglês,English,ing ü,ing ü,1 3,location
+W0026,法语,francês,French,fá ü,fah ü,3 3,location
+W0027,西班牙语,espanhol,Spanish,shi bán iá ü,shee bahn yah ü,1 1 2 3,location
+W0028,俄语,russo,Russian,â ü,uh ü,2 3,location
+W0029,外国,país estrangeiro,foreign country,uái guô,why gwoh,4 2,location
+W0030,外国人,estrangeiro,foreigner,uái guô hân,why gwoh run,4 2 2,location
+W0031,国家,país,country,guô djiá,gwoh jyah,2 1,location
+W0032,首都,capital,capital,shôu du,shoh doo,3 1,location
+W0033,城市,cidade,city,tchâng shâ,chung shuh,2 4,location
+W0034,中心,centro,centre,djong shin,joong sheen,1 1,location
+W0035,市中心,centro da cidade,city centre,shâ djong shin,shuh joong sheen,4 1 1,location
+W0036,人口,população,population,hân kôu,run koh,2 3,location
+W0037,北方,região norte,north,bêi fáng,bay fahng,3 1,location
+W0038,南方,região sul,south,nán fáng,nahn fahng,2 1,location
+W0039,东方,leste,east,dong fáng,doong fahng,1 1,location
+W0040,西方,oeste,west,shi fáng,shee fahng,1 1,location
+W0041,东北,nordeste,northeast,dong bêi,doong bay,1 3,location
+W0042,西北,noroeste,northwest,shi bêi,shee bay,1 3,location
+W0043,东南,sudeste,southeast,dong nán,doong nahn,1 2,location
+W0044,西南,sudoeste,southwest,shi nán,shee nahn,1 2,location
+W0045,东京,Tóquio,Tokyo,dong djing,doong jing,1 1,location
+W0046,香港,Hong Kong,Hong Kong,shiâng gáng,shyahng gahng,1 3,location
+W0047,澳门,Macau,Macao,áu mân,ow mun,4 2,location
+W0048,四川,Sichuan,Sichuan,sâ tchuân,suh chwahn,4 1,location
+W0049,江苏,Jiangsu,Jiangsu,djiâng su,jyahng soo,1 1,location
+W0050,广东,Guangdong,Guangdong,guâng dong,gwahng doong,3 1,location
+W0051,湖南,Hunan,Hunan,hu nán,hoo nahn,2 2,location
+W0052,广西,Guangxi,Guangxi,guâng shi,gwahng shee,3 1,location
+W0053,故宫,Cidade Proibida,Forbidden City,gu gong,goo goong,4 1,heritage
+W0054,天安门,Tiananmen,Tiananmen,tiên án mân,tyen ahn mun,1 1 2,heritage
+W0055,天坛,Templo do Céu,Temple of Heaven,tiên tán,tyen tahn,1 2,heritage
+W0056,长城,Grande Muralha,Great Wall,tcháng tchâng,chahng chung,2 2,heritage
+W0057,颐和园,Palácio de Verão,Summer Palace,í hâ iuên,ee huh üen,2 2 2,heritage
+W0058,胡同,beco tradicional de Pequim,Beijing alley,hu tong,hoo toong,2 4,heritage
+W0059,夫子庙,Templo de Confúcio,Confucius Temple,fu dzâ miáu,foo dzuh myow,1 3 4,heritage
+W0060,秦淮河,rio Qinhuai,Qinhuai River,tchin huái hâ,cheen hwhy huh,2 2 2,heritage
+W0061,老门东,Laomendong,Laomendong,láu mân dong,low mun doong,3 2 1,heritage
+W0062,天门山,montanha Tianmen,Tianmen Mountain,tiên mân shán,tyen mun shahn,1 2 1,heritage
+W0063,武陵源,Wulingyuan,Wulingyuan,u ling iuên,oo ling üen,3 2 2,heritage
+W0064,凤凰古城,cidade antiga de Fenghuang,Fenghuang Ancient Town,fâng huâng gu tchâng,fung hwahng goo chung,4 2 3 2,heritage
+W0065,漓江,rio Li,Li River,li djiâng,lee jyahng,2 1,heritage
+W0066,遇龙河,rio Yulong,Yulong River,ü long hâ,ü loong huh,4 2 2,heritage
+W0067,象鼻山,colina da Tromba de Elefante,Elephant Trunk Hill,shiâng bi shán,shyahng bee shahn,4 2 1,heritage
+W0068,西街,Rua Oeste,West Street,shi djiê,shee jyeh,1 1,heritage
+W0069,广州塔,Torre de Cantão,Canton Tower,guâng djôu tá,gwahng joh tah,3 1 3,heritage
+W0070,珠江,rio das Pérolas,Pearl River,dju djiâng,joo jyahng,1 1,heritage
+W0071,外滩,Bund,The Bund,uái tán,why tahn,4 1,heritage
+W0072,浦东,Pudong,Pudong,pu dong,poo doong,3 1,heritage
+W0073,陆家嘴,Lujiazui,Lujiazui,lu djiá dzuêi,loo jyah dzway,4 1 3,heritage
+W0074,东方明珠,Pérola Oriental,Oriental Pearl,dong fáng ming dju,doong fahng ming joo,1 1 2 1,heritage
+W0075,黄浦江,rio Huangpu,Huangpu River,huâng pu djiâng,hwahng poo jyahng,2 3 1,heritage
+W0076,人民广场,Praça do Povo,People’s Square,hân min guâng tcháng,run meen gwahng chahng,2 2 3 3,heritage
+W0077,南京路,rua Nanjing,Nanjing Road,nán djing lu,nahn jing loo,2 1 4,heritage
+W0078,豫园,Jardim Yu,Yu Garden,ü iuên,ü üen,4 2,heritage
+W0079,上海中心大厦,Torre de Xangai,Shanghai Tower,sháng hái djong shin dá shá,shahng heye joong sheen dah shah,4 3 1 1 4 4,heritage
+W0080,虹桥,Hongqiao,Hongqiao,hong tchiáu,hoong chyow,2 2,heritage
+W0081,古城,cidade antiga,ancient town,gu tchâng,goo chung,3 2,heritage
+W0082,古镇,vila histórica,historic town,gu djân,goo jun,3 4,heritage
+W0083,古代,antiguidade,ancient times,gu dái,goo deye,3 4,heritage
+W0084,历史,história,history,li shâ,lee shuh,4 3,heritage
+W0085,皇帝,imperador,emperor,huâng di,hwahng dee,2 4,heritage
+W0086,皇宫,palácio imperial,imperial palace,huâng gong,hwahng goong,2 1,heritage
+W0087,朝代,dinastia,dynasty,tcháu dái,chow deye,2 4,heritage
+W0088,唐朝,dinastia Tang,Tang dynasty,táng tcháu,tahng chow,2 2,heritage
+W0089,宋朝,dinastia Song,Song dynasty,song tcháu,soong chow,4 2,heritage
+W0090,明朝,dinastia Ming,Ming dynasty,ming tcháu,ming chow,2 2,heritage
+W0091,清朝,dinastia Qing,Qing dynasty,tchíng tcháu,ching chow,1 2,heritage
+W0092,文化,cultura,culture,un huá,woon hwah,2 4,heritage
+W0093,传统,tradição,tradition,tchuân tong,chwahn toong,2 3,heritage
+W0094,建筑,arquitetura,architecture,djiên dju,jyen joo,4 4,heritage
+W0095,寺庙,templo,temple,sâ miáu,suh myow,4 4,heritage
+W0096,庭院,pátio,courtyard,ting iuên,ting üen,2 4,heritage
+W0097,园林,jardim paisagístico,landscaped garden,iuên lin,üen leen,2 2,heritage
+W0098,城墙,muralha,city wall,tchâng tchiâng,chung chyahng,2 2,heritage
+W0099,石桥,ponte de pedra,stone bridge,shâ tchiáu,shuh chyow,2 2,heritage
+W0100,屋顶,telhado,roof,u ding,oo ding,1 3,heritage
+W0101,雕塑,escultura,sculpture,diáu su,dyow soo,1 4,heritage
+W0102,文物,relíquia cultural,cultural relic,un u,woon oo,2 4,heritage
+W0103,丝绸,seda,silk,sâ tchôu,suh choh,1 2,heritage
+W0104,瓷器,porcelana,porcelain,tsâ tchi,tsuh chee,2 4,heritage
+W0105,一剪梅,Um ramo de ameixeira (canção),A sprig of plum blossom (song),í djiên mêi,ee jyen may,1 3 2,music
+W0106,梅花,flor de ameixeira,plum blossom,mêi huá,may hwah,2 1,music
+W0107,雪花,floco de neve,snowflake,shiüê huá,shüeh hwah,3 1,music
+W0108,北风,vento norte,north wind,bêi fâng,bay fung,3 1,music
+W0109,飘飘,flutuando,drifting,piáu piáu,pyow pyow,1 1,music
+W0110,萧萧,sibilo do vento,whistling wind,shiáu shiáu,shyow shyow,1 1,music
+W0111,真情,afeto sincero,true feelings,djân tchíng,jun ching,1 2,music
+W0112,草原,pradaria,grassland,tsáu iuên,tsow üen,3 2,music
+W0113,广阔,vasto,vast,guâng kuô,gwahng kwoh,3 4,music
+W0114,层层,camada após camada,layer upon layer,tsâng tsâng,tsung tsung,2 2,music
+W0115,风雨,vento e chuva,wind and rain,fâng ü,fung ü,1 3,music
+W0116,不能,não poder,cannot,bu nâng,boo nung,4 2,music
+W0117,阻隔,separar,separate,dzu gâ,dzoo guh,3 2,music
+W0118,总有,sempre há,there is always,dzong iôu,dzoong yoh,3 3,music
+W0119,云开,nuvens se abrem,clouds part,ün kái,ün keye,2 1,music
+W0120,日出,nascer do sol,sunrise,hi tchu,ruh choo,4 1,music
+W0121,时候,momento,time,shâ hôu,shuh hoh,2 4,music
+W0122,万丈,imensurável,towering,uân djáng,wahn jahng,4 4,music
+W0123,阳光,luz solar,sunshine,iâng guâng,yahng gwahng,2 1,music
+W0124,照耀,iluminar,shine on,djáu iáu,jow yow,4 4,music
+W0125,你我,eu e você,you and I,ni uô,nee woh,3 3,music
+W0126,冷冷,gélido,icy cold,lâng lâng,lung lung,3 3,music
+W0127,冰雪,gelo e neve,ice and snow,bing shiüê,bing shüeh,1 3,music
+W0128,淹没,submergir,submerge,iên mô,yen maw,1 4,music
+W0129,枝头,ponta do galho,tip of a branch,djâ tôu,juh toh,1 2,music
+W0130,绽放,desabrochar,bloom,dján fáng,jahn fahng,4 4,music
+W0131,看见,avistar,see,kán djiên,kahn jyen,4 4,music
+W0132,春天,primavera,spring,tchun tiên,chwoon tyen,1 1,music
+W0133,走向,caminhar em direção a,walk towards,dzôu shiâng,dzoh shyahng,3 4,music
+W0134,天地,céu e terra,heaven and earth,tiên di,tyen dee,1 4,music
+W0135,一片,uma extensão,a stretch,í piên,ee pyen,1 4,music
+W0136,苍茫,vasto e indistinto,vast and hazy,tsâng máng,tsahng mahng,1 2,music
+W0137,寒梅,ameixeira de inverno,winter plum,hán mêi,hahn may,2 2,music
+W0138,傲立,erguer-se altivo,stand proud,áu li,ow lee,4 4,music
+W0139,雪中,na neve,in the snow,shiüê djong,shüeh joong,3 1,music
+W0140,只为,apenas por,only for,djâ uêi,juh way,3 4,music
+W0141,伊人,pessoa amada,beloved,í hân,ee run,1 2,music
+W0142,飘香,exalar perfume,give off fragrance,piáu shiâng,pyow shyahng,1 1,music
+W0143,无怨,sem ressentimento,without resentment,u iuên,oo üen,2 4,music
+W0144,无悔,sem arrependimentos,without regret,u huêi,oo hway,2 3,music
+W0145,此情,este sentimento,this feeling,tsâ tchíng,tsuh ching,3 2,music
+W0146,长留,permanecer por muito tempo,linger on,tcháng liôu,chahng lyoh,2 2,music
+W0147,心间,no coração,in the heart,shin djiên,sheen jyen,1 1,music
+W0148,爱情,amor romântico,romantic love,ái tchíng,eye ching,4 2,music
+W0149,爱心,carinho,caring heart,ái shin,eye sheen,4 1,music
+W0150,音乐,música,music,in üê,een üeh,1 4,music
+W0151,歌曲,canção,song,gâ tchü,guh chü,1 3,music
+W0152,歌词,letra de música,lyrics,gâ tsâ,guh tsuh,1 2,music
+W0153,歌手,cantor ou cantora,singer,gâ shôu,guh shoh,1 3,music
+W0154,唱歌,cantar,sing,tcháng gâ,chahng guh,4 1,music
+W0155,听歌,ouvir música,listen to music,ting gâ,ting guh,1 1,music
+W0156,声音,som,sound,shâng in,shung een,1 1,music
+W0157,旋律,melodia,melody,shüên lü,shüen lü,2 4,music
+W0158,节奏,ritmo,rhythm,djiê dzôu,jyeh dzoh,2 4,music
+W0159,乐器,instrumento musical,musical instrument,üê tchi,üeh chee,4 4,music
+W0160,古筝,cítara chinesa,Chinese zither,gu djâng,goo jung,3 1,music
+W0161,二胡,violino chinês de duas cordas,two-string fiddle,âr hu,ur hoo,4 2,music
+W0162,琵琶,alaúde chinês,Chinese lute,pi pá,pee pah,2 2,music
+W0163,山水,paisagem de montanhas e águas,landscape,shán shuêi,shahn shway,1 3,nature
+W0164,树林,bosque,grove,shu lin,shoo leen,4 2,nature
+W0165,森林,floresta,forest,sân lin,sun leen,1 2,nature
+W0166,树木,árvores,trees,shu mu,shoo moo,4 4,nature
+W0167,树枝,galho,branch,shu djâ,shoo juh,4 1,nature
+W0168,树叶,folha,leaf,shu iê,shoo yeh,4 4,nature
+W0169,花园,jardim,garden,huá iuên,hwah üen,1 2,nature
+W0170,花朵,flor,blossom,huá duô,hwah dwoh,1 3,nature
+W0171,花瓣,pétala,petal,huá bán,hwah bahn,1 4,nature
+W0172,花香,perfume floral,floral scent,huá shiâng,hwah shyahng,1 1,nature
+W0173,桂花,flor de osmanthus,osmanthus blossom,guêi huá,gway hwah,4 1,nature
+W0174,桃花,flor de pessegueiro,peach blossom,táu huá,tow hwah,2 1,nature
+W0175,樱花,flor de cerejeira,cherry blossom,ing huá,ing hwah,1 1,nature
+W0176,荷花,flor de lótus,lotus flower,hâ huá,huh hwah,2 1,nature
+W0177,兰花,orquídea,orchid,lán huá,lahn hwah,2 1,nature
+W0178,竹子,bambu,bamboo,dju dzâ,joo dzuh,2 0,nature
+W0179,竹林,bambuzal,bamboo grove,dju lin,joo leen,2 2,nature
+W0180,松树,pinheiro,pine tree,song shu,soong shoo,1 4,nature
+W0181,茶树,planta do chá,tea plant,tchá shu,chah shoo,2 4,nature
+W0182,红梅,ameixeira vermelha,red plum,hong mêi,hoong may,2 2,nature
+W0183,白梅,ameixeira branca,white plum,bái mêi,beye may,2 2,nature
+W0184,梅树,ameixeira,plum tree,mêi shu,may shoo,2 4,nature
+W0185,山峰,pico,peak,shán fâng,shahn fung,1 1,nature
+W0186,山顶,topo da montanha,summit,shán ding,shahn ding,1 3,nature
+W0187,山脚,sopé,foot of a mountain,shán djiáu,shahn jyow,1 3,nature
+W0188,山谷,vale,valley,shán gu,shahn goo,1 3,nature
+W0189,瀑布,cachoeira,waterfall,pu bu,poo boo,4 4,nature
+W0190,河流,rio,river,hâ liôu,huh lyoh,2 2,nature
+W0191,河边,margem do rio,riverbank,hâ biên,huh byen,2 1,nature
+W0192,湖水,água do lago,lake water,hu shuêi,hoo shway,2 3,nature
+W0193,湖边,beira do lago,lakeside,hu biên,hoo byen,2 1,nature
+W0194,海边,litoral,seaside,hái biên,heye byen,3 1,nature
+W0195,大海,mar aberto,open sea,dá hái,dah heye,4 3,nature
+W0196,海岛,ilha marítima,island,hái dáu,heye dow,3 3,nature
+W0197,沙滩,praia de areia,sandy beach,shá tán,shah tahn,1 1,nature
+W0198,天空,céu,sky,tiên kong,tyen koong,1 1,nature
+W0199,太阳,sol,sun,tái iâng,teye yahng,4 2,nature
+W0200,月亮,lua,moon,üê liâng,üeh lyahng,4 0,nature
+W0201,星星,estrela,star,shing shing,shing shing,1 1,nature
+W0202,星空,céu estrelado,starry sky,shing kong,shing koong,1 1,nature
+W0203,日落,pôr do sol,sunset,hi luô,ruh lwoh,4 4,nature
+W0204,月光,luar,moonlight,üê guâng,üeh gwahng,4 1,nature
+W0205,夜景,vista noturna,night view,iê djing,yeh jing,4 3,nature
+W0206,风景,paisagem,scenery,fâng djing,fung jing,1 3,nature
+W0207,空气,ar,air,kong tchi,koong chee,1 4,nature
+W0208,自然,natureza,nature,dzâ hán,dzuh rahn,4 2,nature
+W0209,环境,ambiente,environment,huân djing,hwahn jing,2 4,nature
+W0210,动物,animal,animal,dong u,doong oo,4 4,nature
+W0211,熊猫,panda,panda,shiong máu,shyoong mow,2 1,nature
+W0212,蝴蝶,borboleta,butterfly,hu diê,hoo dyeh,2 2,nature
+W0213,小鸟,passarinho,little bird,shiáu niáu,shyow nyow,3 3,nature
+W0214,喜鹊,pega,magpie,shi tchüê,shee chüeh,3 4,nature
+W0215,仙鹤,grou,crane,shiên hâ,shyen huh,1 4,nature
+W0216,龙舟,barco-dragão,dragon boat,long djôu,loong joh,2 1,nature
+W0217,神话,mitologia,mythology,shân huá,shun hwah,2 4,nature
+W0218,天气,tempo,weather,tiên tchi,tyen chee,1 4,weather
+W0219,气温,temperatura do ar,air temperature,tchi un,chee woon,4 1,weather
+W0220,温度,temperatura,temperature,un du,woon doo,1 4,weather
+W0221,晴天,dia ensolarado,sunny day,tchíng tiên,ching tyen,2 1,weather
+W0222,阴天,dia nublado,overcast day,in tiên,een tyen,1 1,weather
+W0223,多云,parcialmente nublado,partly cloudy,duô ün,dwoh ün,1 2,weather
+W0224,下雨,chover,rain,shiá ü,shyah ü,4 3,weather
+W0225,下雪,nevar,snow,shiá shiüê,shyah shüeh,4 3,weather
+W0226,下冰雹,cair granizo,hail,shiá bing báu,shyah bing bow,4 1 2,weather
+W0227,大雨,chuva forte,heavy rain,dá ü,dah ü,4 3,weather
+W0228,小雨,chuva leve,light rain,shiáu ü,shyow ü,3 3,weather
+W0229,大雪,neve forte,heavy snow,dá shiüê,dah shüeh,4 3,weather
+W0230,小雪,neve leve,light snow,shiáu shiüê,shyow shüeh,3 3,weather
+W0231,刮风,ventar,be windy,guá fâng,gwah fung,1 1,weather
+W0232,大风,vento forte,strong wind,dá fâng,dah fung,4 1,weather
+W0233,台风,tufão,typhoon,tái fâng,teye fung,2 1,weather
+W0234,雷雨,tempestade com trovões,thunderstorm,lêi ü,lay ü,2 3,weather
+W0235,闪电,relâmpago,lightning,shán diên,shahn dyen,3 4,weather
+W0236,彩虹,arco-íris,rainbow,tsái hong,tseye hoong,3 2,weather
+W0237,大雾,nevoeiro denso,thick fog,dá u,dah oo,4 4,weather
+W0238,云海,mar de nuvens,sea of clouds,ün hái,ün heye,2 3,weather
+W0239,湿度,umidade,humidity,shâ du,shuh doo,1 4,weather
+W0240,暖和,agradável e quente,warm,nuân huô,nwahn hwoh,3 0,weather
+W0241,凉快,fresco,cool,liâng kuái,lyahng kwhy,2 4,weather
+W0242,寒冷,frio intenso,freezing cold,hán lâng,hahn lung,2 3,weather
+W0243,炎热,calor intenso,scorching hot,iên hâ,yen ruh,2 4,weather
+W0244,干燥,seco,dry,gán dzáu,gahn dzow,1 4,weather
+W0245,潮湿,úmido,damp,tcháu shâ,chow shuh,2 1,weather
+W0246,夏天,verão,summer,shiá tiên,shyah tyen,4 1,weather
+W0247,秋天,outono,autumn,tchiôu tiên,chyoh tyen,1 1,weather
+W0248,冬天,inverno,winter,dong tiên,doong tyen,1 1,weather
+W0249,季节,estação do ano,season,dji djiê,jee jyeh,4 2,weather
+W0250,雨伞,guarda-chuva,umbrella,ü sán,ü sahn,3 3,weather
+W0251,雨衣,capa de chuva,raincoat,ü í,ü ee,3 1,weather
+W0252,防晒,protetor solar ou proteção solar,sun protection,fáng shái,fahng sheye,2 4,weather
+W0253,机场,aeroporto,airport,dji tcháng,jee chahng,1 3,airport
+W0254,国际机场,aeroporto internacional,international airport,guô dji dji tcháng,gwoh jee jee chahng,2 4 1 3,airport
+W0255,首都国际机场,Aeroporto Internacional da Capital,Capital International Airport,shôu du guô dji dji tcháng,shoh doo gwoh jee jee chahng,3 1 2 4 1 3,airport
+W0256,大兴国际机场,Aeroporto Internacional de Daxing,Daxing International Airport,dá shing guô dji dji tcháng,dah shing gwoh jee jee chahng,4 1 2 4 1 3,airport
+W0257,航站楼,terminal aéreo,airport terminal,háng dján lôu,hahng jahn loh,2 4 2,airport
+W0258,飞机,avião,plane,fêi dji,fay jee,1 1,airport
+W0259,航班,voo,flight,háng bán,hahng bahn,2 1,airport
+W0260,航空公司,companhia aérea,airline,háng kong gong sâ,hahng koong goong suh,2 1 1 1,airport
+W0261,中国国际航空,Air China,Air China,djong guô guô dji háng kong,joong gwoh gwoh jee hahng koong,1 2 2 4 2 1,airport
+W0262,机票,passagem aérea,plane ticket,dji piáu,jee pyow,1 4,airport
+W0263,登机,embarque aéreo,boarding,dâng dji,dung jee,1 1,airport
+W0264,登机口,portão de embarque,boarding gate,dâng dji kôu,dung jee koh,1 1 3,airport
+W0265,登机牌,cartão de embarque,boarding pass,dâng dji pái,dung jee peye,1 1 2,airport
+W0266,值机,check-in aéreo,check-in,djâ dji,juh jee,2 1,airport
+W0267,柜台,balcão,counter,guêi tái,gway teye,4 2,airport
+W0268,护照,passaporte,passport,hu djáu,hoo jow,4 4,airport
+W0269,签证,visto,visa,tchiên djâng,chyen jung,1 4,airport
+W0270,入境,entrada no país,entry into a country,hu djing,roo jing,4 4,airport
+W0271,出境,saída do país,departure from a country,tchu djing,choo jing,1 4,airport
+W0272,海关,alfândega,customs,hái guân,heye gwahn,3 1,airport
+W0273,边检,controle de fronteira,border control,biên djiên,byen jyen,1 3,airport
+W0274,安检,controle de segurança,security screening,án djiên,ahn jyen,1 3,airport
+W0275,行李,bagagem,luggage,shing li,shing lee,2 0,airport
+W0276,行李箱,mala,suitcase,shing li shiâng,shing lee shyahng,2 0 1,airport
+W0277,行李车,carrinho de bagagem,luggage trolley,shing li tchâ,shing lee chuh,2 0 1,airport
+W0278,托运,despachar bagagem,check luggage,tuô ün,twoh ün,1 4,airport
+W0279,托运行李,bagagem despachada,checked baggage,tuô ün shing li,twoh ün shing lee,1 4 2 0,airport
+W0280,随身行李,bagagem de mão,cabin baggage,suêi shân shing li,sway shun shing lee,2 1 2 0,airport
+W0281,行李提取,retirada de bagagem,baggage claim,shing li ti tchü,shing lee tee chü,2 0 2 3,airport
+W0282,转盘,esteira de bagagem,carousel,djuân pán,jwahn pahn,4 2,airport
+W0283,超重,excesso de peso,overweight,tcháu djong,chow joong,1 4,airport
+W0284,公斤,quilograma,kilogram,gong djin,goong jeen,1 1,airport
+W0285,重量,peso,weight,djong liâng,joong lyahng,4 4,airport
+W0286,出发,partida,departure,tchu fá,choo fah,1 1,airport
+W0287,到达,chegada,arrival,dáu dá,dow dah,4 2,airport
+W0288,起飞,decolar,take off,tchi fêi,chee fay,3 1,airport
+W0289,降落,pousar,land,djiâng luô,jyahng lwoh,4 4,airport
+W0290,转机,conexão aérea,flight connection,djuân dji,jwahn jee,3 1,airport
+W0291,直飞,voo direto,fly direct,djâ fêi,juh fay,2 1,airport
+W0292,延误,atraso,delay,iên u,yen oo,2 4,airport
+W0293,取消,cancelar,cancel,tchü shiáu,chü shyow,3 1,airport
+W0294,改签,remarcar passagem,change a ticket,gái tchiên,geye chyen,3 1,airport
+W0295,退票,devolver passagem,refund a ticket,tuêi piáu,tway pyow,4 4,airport
+W0296,座位,assento,seat,dzuô uêi,dzwoh way,4 4,airport
+W0297,靠窗,junto à janela,window side,káu tchuâng,kow chwahng,4 1,airport
+W0298,过道,corredor,aisle,guô dáu,gwoh dow,4 4,airport
+W0299,经济舱,classe econômica,economy class,djing dji tsâng,jing jee tsahng,1 4 1,airport
+W0300,商务舱,classe executiva,business class,sháng u tsâng,shahng oo tsahng,1 4 1,airport
+W0301,贵宾室,sala VIP,lounge,guêi bin shâ,gway been shuh,4 1 4,airport
+W0302,国内,doméstico,domestic,guô nêi,gwoh nay,2 4,airport
+W0303,国际,internacional,international,guô dji,gwoh jee,2 4,airport
+W0304,出口,saída,exit,tchu kôu,choo koh,1 3,airport
+W0305,入口,entrada,entrance,hu kôu,roo koh,4 3,airport
+W0306,出入口,entrada e saída,entrance and exit,tchu hu kôu,choo roo koh,1 4 3,airport
+W0307,安全出口,saída de emergência,emergency exit,án tchüên tchu kôu,ahn chüen choo koh,1 2 1 3,airport
+W0308,紧急出口,saída de emergência,emergency exit,djin dji tchu kôu,jeen jee choo koh,3 2 1 3,airport
+W0309,失物招领,achados e perdidos,lost and found,shâ u djáu ling,shuh oo jow ling,1 4 1 3,airport
+W0310,服务台,balcão de atendimento,service desk,fu u tái,foo oo teye,2 4 2,airport
+W0311,问讯处,informações,information desk,un shün tchu,woon shün choo,4 4 4,airport
+W0312,车站,estação,station,tchâ dján,chuh jahn,1 4,rail
+W0313,火车,trem,train,huô tchâ,hwoh chuh,3 1,rail
+W0314,火车站,estação ferroviária,railway station,huô tchâ dján,hwoh chuh jahn,3 1 4,rail
+W0315,高铁,trem de alta velocidade,high-speed rail,gáu tiê,gow tyeh,1 3,rail
+W0316,动车,trem de unidade múltipla,multiple-unit train,dong tchâ,doong chuh,4 1,rail
+W0317,列车,trem em serviço,train,liê tchâ,lyeh chuh,4 1,rail
+W0318,地铁,metrô,metro,di tiê,dee tyeh,4 3,rail
+W0319,地铁站,estação de metrô,metro station,di tiê dján,dee tyeh jahn,4 3 4,rail
+W0320,北京南站,estação Sul de Pequim,Beijing South Station,bêi djing nán dján,bay jing nahn jahn,3 1 2 4,rail
+W0321,南京南站,estação Sul de Nanjing,Nanjing South Station,nán djing nán dján,nahn jing nahn jahn,2 1 2 4,rail
+W0322,上海虹桥站,estação Hongqiao de Xangai,Shanghai Hongqiao Station,sháng hái hong tchiáu dján,shahng heye hoong chyow jahn,4 3 2 2 4,rail
+W0323,广州南站,estação Sul de Guangzhou,Guangzhou South Station,guâng djôu nán dján,gwahng joh nahn jahn,3 1 2 4,rail
+W0324,深圳北站,estação Norte de Shenzhen,Shenzhen North Station,shân djân bêi dján,shun jun bay jahn,1 4 3 4,rail
+W0325,张家界西站,estação Oeste de Zhangjiajie,Zhangjiajie West Station,djáng djiá djiê shi dján,jahng jyah jyeh shee jahn,1 1 4 1 4,rail
+W0326,桂林北站,estação Norte de Guilin,Guilin North Station,guêi lin bêi dján,gway leen bay jahn,4 2 3 4,rail
+W0327,候车室,sala de espera,waiting room,hôu tchâ shâ,hoh chuh shuh,4 1 4,rail
+W0328,候车厅,salão de espera,waiting hall,hôu tchâ ting,hoh chuh ting,4 1 1,rail
+W0329,检票,conferir bilhete,check tickets,djiên piáu,jyen pyow,3 4,rail
+W0330,检票口,acesso de verificação,ticket gate,djiên piáu kôu,jyen pyow koh,3 4 3,rail
+W0331,进站口,entrada da estação,station entrance,djin dján kôu,jeen jahn koh,4 4 3,rail
+W0332,出站口,saída da estação,station exit,tchu dján kôu,choo jahn koh,1 4 3,rail
+W0333,站台,plataforma,platform,dján tái,jahn teye,4 2,rail
+W0334,车厢,vagão,carriage,tchâ shiâng,chuh shyahng,1 1,rail
+W0335,车次,número do trem,train number,tchâ tsâ,chuh tsuh,1 4,rail
+W0336,车票,bilhete,ticket,tchâ piáu,chuh pyow,1 4,rail
+W0337,票价,tarifa,fare,piáu djiá,pyow jyah,4 4,rail
+W0338,售票处,bilheteria,ticket office,shôu piáu tchu,shoh pyow choo,4 4 4,rail
+W0339,自动售票机,máquina de bilhetes,ticket machine,dzâ dong shôu piáu dji,dzuh doong shoh pyow jee,4 4 4 4 1,rail
+W0340,取票,retirar bilhete,collect a ticket,tchü piáu,chü pyow,3 4,rail
+W0341,买票,comprar passagem,buy a ticket,mái piáu,meye pyow,3 4,rail
+W0342,换乘,baldeação,transfer,huân tchâng,hwahn chung,4 2,rail
+W0343,换车,trocar de veículo,change vehicles,huân tchâ,hwahn chuh,4 1,rail
+W0344,上车,embarcar,get on,sháng tchâ,shahng chuh,4 1,rail
+W0345,下车,desembarcar,get off,shiá tchâ,shyah chuh,4 1,rail
+W0346,开车,dirigir ou partir,drive or depart,kái tchâ,keye chuh,1 1,rail
+W0347,发车,partida do veículo,departure,fá tchâ,fah chuh,1 1,rail
+W0348,末班车,último serviço,last service,mô bán tchâ,maw bahn chuh,4 1 1,rail
+W0349,首班车,primeiro serviço,first service,shôu bán tchâ,shoh bahn chuh,3 1 1,rail
+W0350,下一站,próxima parada,next stop,shiá í dján,shyah ee jahn,4 1 4,rail
+W0351,终点站,ponto final,terminus,djong diên dján,joong dyen jahn,1 3 4,rail
+W0352,起点站,estação inicial,first stop,tchi diên dján,chee dyen jahn,3 3 4,rail
+W0353,线路,linha,line,shiên lu,shyen loo,4 4,rail
+W0354,一号线,linha 1,line one,í háu shiên,ee how shyen,1 4 4,rail
+W0355,二号线,linha 2,line two,âr háu shiên,ur how shyen,4 4 4,rail
+W0356,一等座,primeira classe,first class,í dâng dzuô,ee dung dzwoh,1 3 4,rail
+W0357,二等座,segunda classe,second class,âr dâng dzuô,ur dung dzwoh,4 3 4,rail
+W0358,商务座,classe executiva,business seat,sháng u dzuô,shahng oo dzwoh,1 4 4,rail
+W0359,无座,sem assento,standing ticket,u dzuô,oo dzwoh,2 4,rail
+W0360,晚点,atrasado,delayed,uân diên,wahn dyen,3 3,rail
+W0361,准点,pontual,on time,djun diên,jwoon dyen,3 3,rail
+W0362,时刻表,tabela de horários,timetable,shâ kâ biáu,shuh kuh byow,2 4 3,rail
+W0363,往返,ida e volta,round trip,uâng fán,wahng fahn,3 3,rail
+W0364,单程,só ida,one way,dán tchâng,dahn chung,1 2,rail
+W0365,方向,direção,direction,fáng shiâng,fahng shyahng,1 4,rail
+W0366,直达,direto,direct,djâ dá,juh dah,2 2,rail
+W0367,出租车,táxi,taxi,tchu dzu tchâ,choo dzoo chuh,1 1 1,street
+W0368,网约车,carro por aplicativo,ride-hailing car,uâng üê tchâ,wahng üeh chuh,3 1 1,street
+W0369,司机,motorista,driver,sâ dji,suh jee,1 1,street
+W0370,乘客,passageiro,passenger,tchâng kâ,chung kuh,2 4,street
+W0371,公交车,ônibus urbano,city bus,gong djiáu tchâ,goong jyow chuh,1 1 1,street
+W0372,公交站,parada de ônibus,bus stop,gong djiáu dján,goong jyow jahn,1 1 4,street
+W0373,长途汽车,ônibus intermunicipal,coach,tcháng tu tchi tchâ,chahng too chee chuh,2 2 4 1,street
+W0374,汽车,automóvel,car,tchi tchâ,chee chuh,4 1,street
+W0375,自行车,bicicleta,bicycle,dzâ shing tchâ,dzuh shing chuh,4 2 1,street
+W0376,共享单车,bicicleta compartilhada,shared bicycle,gong shiâng dán tchâ,goong shyahng dahn chuh,4 3 1 1,street
+W0377,摩托车,motocicleta,motorcycle,mô tuô tchâ,maw twoh chuh,2 1 1,street
+W0378,停车场,estacionamento,car park,ting tchâ tcháng,ting chuh chahng,2 1 3,street
+W0379,停车,estacionar,park,ting tchâ,ting chuh,2 1,street
+W0380,堵车,congestionamento,traffic jam,du tchâ,doo chuh,3 1,street
+W0381,目的地,destino,destination,mu di di,moo dee dee,4 4 4,street
+W0382,地址,endereço,address,di djâ,dee juh,4 3,street
+W0383,定位,localização,location,ding uêi,ding way,4 4,street
+W0384,地图,mapa,map,di tu,dee too,4 2,street
+W0385,导航,navegação,navigation,dáu háng,dow hahng,3 2,street
+W0386,路线,trajeto,route,lu shiên,loo shyen,4 4,street
+W0387,距离,distância,distance,djü li,jü lee,4 2,street
+W0388,公里,quilômetro,kilometre,gong li,goong lee,1 3,street
+W0389,附近,perto daqui,nearby,fu djin,foo jeen,4 4,street
+W0390,这里,aqui,here,djâ li,juh lee,4 3,street
+W0391,那里,ali,there,ná li,nah lee,4 3,street
+W0392,哪里,onde,where,ná li,nah lee,3 3,street
+W0393,前面,à frente,in front,tchiên miên,chyen myen,2 4,street
+W0394,后面,atrás,behind,hôu miên,hoh myen,4 4,street
+W0395,里面,dentro,inside,li miên,lee myen,3 4,street
+W0396,外面,fora,outside,uái miên,why myen,4 4,street
+W0397,旁边,ao lado,beside,páng biên,pahng byen,2 1,street
+W0398,对面,em frente,opposite,duêi miên,dway myen,4 4,street
+W0399,左边,lado esquerdo,left side,dzuô biên,dzwoh byen,3 1,street
+W0400,右边,lado direito,right side,iôu biên,yoh byen,4 1,street
+W0401,上面,acima,above,sháng miên,shahng myen,4 4,street
+W0402,下面,abaixo,below,shiá miên,shyah myen,4 4,street
+W0403,中间,no meio,middle,djong djiên,joong jyen,1 1,street
+W0404,直走,seguir reto,go straight,djâ dzôu,juh dzoh,2 3,street
+W0405,左转,virar à esquerda,turn left,dzuô djuân,dzwoh jwahn,3 3,street
+W0406,右转,virar à direita,turn right,iôu djuân,yoh jwahn,4 3,street
+W0407,路口,cruzamento,intersection,lu kôu,loo koh,4 3,street
+W0408,十字路口,cruzamento de quatro vias,crossroads,shâ dzâ lu kôu,shuh dzuh loo koh,2 4 4 3,street
+W0409,马路,rua,road,má lu,mah loo,3 4,street
+W0410,街道,rua,street,djiê dáu,jyeh dow,1 4,street
+W0411,人行道,calçada,pavement,hân shing dáu,run shing dow,2 2 4,street
+W0412,斑马线,faixa de pedestres,zebra crossing,bán má shiên,bahn mah shyen,1 3 4,street
+W0413,红绿灯,semáforo,traffic lights,hong lü dâng,hoong lü dung,2 4 1,street
+W0414,天桥,passarela,footbridge,tiên tchiáu,tyen chyow,1 2,street
+W0415,地下通道,passagem subterrânea,underpass,di shiá tong dáu,dee shyah toong dow,4 4 1 4,street
+W0416,步行,caminhar,walk,bu shing,boo shing,4 2,street
+W0417,步行街,rua de pedestres,pedestrian street,bu shing djiê,boo shing jyeh,4 2 1,street
+W0418,门口,à porta,doorway,mân kôu,mun koh,2 3,street
+W0419,大门,portão principal,main gate,dá mân,dah mun,4 2,street
+W0420,东门,portão leste,east gate,dong mân,doong mun,1 2,street
+W0421,南门,portão sul,south gate,nán mân,nahn mun,2 2,street
+W0422,西门,portão oeste,west gate,shi mân,shee mun,1 2,street
+W0423,北门,portão norte,north gate,bêi mân,bay mun,3 2,street
+W0424,窗口,guichê,service window,tchuâng kôu,chwahng koh,1 3,street
+W0425,通道,passagem,passage,tong dáu,toong dow,1 4,street
+W0426,楼梯,escada,stairs,lôu ti,loh tee,2 1,street
+W0427,扶梯,escada rolante,escalator,fu ti,foo tee,2 1,street
+W0428,电梯,elevador,lift,diên ti,dyen tee,4 1,street
+W0429,洗手间,banheiro,restroom,shi shôu djiên,shee shoh jyen,3 3 1,street
+W0430,卫生间,banheiro,toilet,uêi shâng djiên,way shung jyen,4 1 1,street
+W0431,公厕,banheiro público,public toilet,gong tsâ,goong tsuh,1 4,street
+W0432,男厕,banheiro masculino,men’s toilet,nán tsâ,nahn tsuh,2 4,street
+W0433,女厕,banheiro feminino,women’s toilet,nü tsâ,nü tsuh,3 4,street
+W0434,禁止,proibir,forbid,djin djâ,jeen juh,4 3,street
+W0435,禁止吸烟,proibido fumar,no smoking,djin djâ shi iên,jeen juh shee yen,4 3 1 1,street
+W0436,小心,cuidado,caution,shiáu shin,shyow sheen,3 1,street
+W0437,危险,perigo,danger,uêi shiên,way shyen,1 3,street
+W0438,免费,grátis,free of charge,miên fêi,myen fay,3 4,street
+W0439,收费,cobrado,fee applies,shôu fêi,shoh fay,1 4,street
+W0440,酒店,hotel,hotel,djiôu diên,jyoh dyen,3 4,hotel
+W0441,宾馆,hotel ou hospedaria,guesthouse,bin guân,been gwahn,1 3,hotel
+W0442,民宿,hospedagem local,homestay,min su,meen soo,2 4,hotel
+W0443,青年旅舍,albergue,youth hostel,tchíng niên lü shâ,ching nyen lü shuh,1 2 3 4,hotel
+W0444,安家酒店,Hotel Anjia,Anjia Hotel,án djiá djiôu diên,ahn jyah jyoh dyen,1 1 3 4,hotel
+W0445,前台,recepção,reception,tchiên tái,chyen teye,2 2,hotel
+W0446,大堂,saguão,lobby,dá táng,dah tahng,4 2,hotel
+W0447,预订,reservar,book,ü ding,ü ding,4 4,hotel
+W0448,订单,pedido ou reserva,order or booking,ding dán,ding dahn,4 1,hotel
+W0449,确认,confirmar,confirm,tchüê hân,chüeh run,4 4,hotel
+W0450,入住,fazer check-in,check in,hu dju,roo joo,4 4,hotel
+W0451,退房,fazer check-out,check out,tuêi fáng,tway fahng,4 2,hotel
+W0452,押金,caução,deposit,iá djin,yah jeen,1 1,hotel
+W0453,房间,quarto,room,fáng djiên,fahng jyen,2 1,hotel
+W0454,房号,número do quarto,room number,fáng háu,fahng how,2 4,hotel
+W0455,房卡,cartão do quarto,key card,fáng ká,fahng kah,2 3,hotel
+W0456,钥匙,chave,key,iáu shâ,yow shuh,4 0,hotel
+W0457,房费,diária ou valor do quarto,room charge,fáng fêi,fahng fay,2 4,hotel
+W0458,单人间,quarto individual,single room,dán hân djiên,dahn run jyen,1 2 1,hotel
+W0459,双人间,quarto duplo,double room,shuâng hân djiên,shwahng run jyen,1 2 1,hotel
+W0460,大床房,quarto com cama de casal,double-bed room,dá tchuâng fáng,dah chwahng fahng,4 2 2,hotel
+W0461,双床房,quarto com duas camas,twin room,shuâng tchuâng fáng,shwahng chwahng fahng,1 2 2,hotel
+W0462,套房,suíte,suite,táu fáng,tow fahng,4 2,hotel
+W0463,景观房,quarto com vista,room with a view,djing guân fáng,jing gwahn fahng,3 1 2,hotel
+W0464,江景房,quarto com vista para o rio,river-view room,djiâng djing fáng,jyahng jing fahng,1 3 2,hotel
+W0465,无烟房,quarto para não fumantes,non-smoking room,u iên fáng,oo yen fahng,2 1 2,hotel
+W0466,无窗,sem janela,windowless,u tchuâng,oo chwahng,2 1,hotel
+W0467,窗户,janela,window,tchuâng hu,chwahng hoo,1 0,hotel
+W0468,窗帘,cortina,curtain,tchuâng liên,chwahng lyen,1 2,hotel
+W0469,阳台,varanda,balcony,iâng tái,yahng teye,2 2,hotel
+W0470,楼层,andar,floor,lôu tsâng,loh tsung,2 2,hotel
+W0471,一楼,térreo,ground floor,í lôu,ee loh,1 2,hotel
+W0472,高层,andar alto,high floor,gáu tsâng,gow tsung,1 2,hotel
+W0473,安静,silencioso,quiet,án djing,ahn jing,1 4,hotel
+W0474,干净,limpo,clean,gán djing,gahn jing,1 4,hotel
+W0475,空调,ar-condicionado,air conditioning,kong tiáu,koong tyow,1 2,hotel
+W0476,暖气,aquecimento,heating,nuân tchi,nwahn chee,3 4,hotel
+W0477,热水,água quente,hot water,hâ shuêi,ruh shway,4 3,hotel
+W0478,冷水,água fria,cold water,lâng shuêi,lung shway,3 3,hotel
+W0479,淋浴,chuveiro,shower,lin ü,leen ü,2 4,hotel
+W0480,浴缸,banheira,bathtub,ü gáng,ü gahng,4 1,hotel
+W0481,浴室,banheiro com chuveiro,bathroom,ü shâ,ü shuh,4 4,hotel
+W0482,毛巾,toalha,towel,máu djin,mow jeen,2 1,hotel
+W0483,浴巾,toalha de banho,bath towel,ü djin,ü jeen,4 1,hotel
+W0484,牙刷,escova de dentes,toothbrush,iá shuá,yah shwah,2 1,hotel
+W0485,牙膏,pasta de dentes,toothpaste,iá gáu,yah gow,2 1,hotel
+W0486,洗发水,xampu,shampoo,shi fá shuêi,shee fah shway,3 4 3,hotel
+W0487,吹风机,secador de cabelo,hair dryer,tchuêi fâng dji,chway fung jee,1 1 1,hotel
+W0488,拖鞋,chinelos,slippers,tuô shiê,twoh shyeh,1 2,hotel
+W0489,枕头,travesseiro,pillow,djân tôu,jun toh,3 0,hotel
+W0490,被子,cobertor,quilt,bêi dzâ,bay dzuh,4 0,hotel
+W0491,床单,lençol,bed sheet,tchuâng dán,chwahng dahn,2 1,hotel
+W0492,冰箱,geladeira,fridge,bing shiâng,bing shyahng,1 1,hotel
+W0493,保险箱,cofre,safe,báu shiên shiâng,bow shyen shyahng,3 3 1,hotel
+W0494,插座,tomada,power socket,tchá dzuô,chah dzwoh,1 4,hotel
+W0495,洗衣房,lavanderia,laundry room,shi í fáng,shee ee fahng,3 1 2,hotel
+W0496,洗衣机,máquina de lavar,washing machine,shi í dji,shee ee jee,3 1 1,hotel
+W0497,行李寄存,guarda-volumes,luggage storage,shing li dji tsun,shing lee jee tswoon,2 0 4 2,hotel
+W0498,打扫,limpar,clean,dá sáu,dah sow,3 3,hotel
+W0499,打扰,incomodar,disturb,dá háu,dah row,3 3,hotel
+W0500,请勿打扰,não perturbe,do not disturb,tchíng u dá háu,ching oo dah row,3 4 3 3,hotel
+W0501,叫醒服务,serviço de despertar,wake-up call,djiáu shing fu u,jyow shing foo oo,4 3 2 4,hotel
+W0502,早餐券,vale-café da manhã,breakfast voucher,dzáu tsán tchüên,dzow tsahn chüen,3 1 4,hotel
+W0503,续住,prolongar a estadia,extend a stay,shü dju,shü joo,4 4,hotel
+W0504,早餐,café da manhã,breakfast,dzáu tsán,dzow tsahn,3 1,food
+W0505,午餐,almoço,lunch,u tsán,oo tsahn,3 1,food
+W0506,晚餐,jantar,dinner,uân tsán,wahn tsahn,3 1,food
+W0507,夜宵,lanche noturno,late-night snack,iê shiáu,yeh shyow,4 1,food
+W0508,餐厅,restaurante,restaurant,tsán ting,tsahn ting,1 1,food
+W0509,饭店,restaurante ou hotel,restaurant or hotel,fán diên,fahn dyen,4 4,food
+W0510,菜单,cardápio,menu,tsái dán,tseye dahn,4 1,food
+W0511,点菜,pedir pratos,order food,diên tsái,dyen tseye,3 4,food
+W0512,服务员,atendente,server,fu u iuên,foo oo üen,2 4 2,food
+W0513,筷子,hashis,chopsticks,kuái dzâ,kwhy dzuh,4 0,food
+W0514,勺子,colher,spoon,sháu dzâ,show dzuh,2 0,food
+W0515,叉子,garfo,fork,tchá dzâ,chah dzuh,1 0,food
+W0516,盘子,prato,plate,pán dzâ,pahn dzuh,2 0,food
+W0517,杯子,copo,cup,bêi dzâ,bay dzuh,1 0,food
+W0518,餐巾纸,guardanapo,napkin,tsán djin djâ,tsahn jeen juh,1 1 3,food
+W0519,打包,embalar para viagem,pack to go,dá báu,dah bow,3 1,food
+W0520,外卖,comida por entrega,food delivery,uái mái,why meye,4 4,food
+W0521,买单,pagar a conta,pay the bill,mái dán,meye dahn,3 1,food
+W0522,好吃,gostoso,tasty,háu tchâ,how chuh,3 1,food
+W0523,好喝,saboroso para beber,tasty drink,háu hâ,how huh,3 1,food
+W0524,味道,sabor,flavour,uêi dáu,way dow,4 4,food
+W0525,新鲜,fresco,fresh,shin shiên,sheen shyen,1 1,food
+W0526,清淡,leve e suave,lightly seasoned,tchíng dán,ching dahn,1 4,food
+W0527,麻辣,picante e anestesiante,hot and numbing,má lá,mah lah,2 4,food
+W0528,辣椒,pimenta,chilli,lá djiáu,lah jyow,4 1,food
+W0529,花椒,pimenta-de-sichuan,Sichuan pepper,huá djiáu,hwah jyow,1 1,food
+W0530,香菜,coentro,coriander,shiâng tsái,shyahng tseye,1 4,food
+W0531,大蒜,alho,garlic,dá suân,dah swahn,4 4,food
+W0532,生姜,gengibre,ginger,shâng djiâng,shung jyahng,1 1,food
+W0533,洋葱,cebola,onion,iâng tsong,yahng tsoong,2 1,food
+W0534,酱油,molho de soja,soy sauce,djiâng iôu,jyahng yoh,4 2,food
+W0535,香油,óleo de gergelim,sesame oil,shiâng iôu,shyahng yoh,1 2,food
+W0536,花生,amendoim,peanut,huá shâng,hwah shung,1 1,food
+W0537,芝麻,gergelim,sesame,djâ má,juh mah,1 2,food
+W0538,过敏,alergia,allergy,guô min,gwoh meen,4 3,food
+W0539,素食,comida vegetariana,vegetarian food,su shâ,soo shuh,4 2,food
+W0540,蔬菜,vegetais,vegetables,shu tsái,shoo tseye,1 4,food
+W0541,水果,fruta,fruit,shuêi guô,shway gwoh,3 3,food
+W0542,苹果,maçã,apple,ping guô,ping gwoh,2 3,food
+W0543,香蕉,banana,banana,shiâng djiáu,shyahng jyow,1 1,food
+W0544,橙子,laranja,orange,tchâng dzâ,chung dzuh,2 0,food
+W0545,草莓,morango,strawberry,tsáu mêi,tsow may,3 2,food
+W0546,葡萄,uva,grape,pu táu,poo tow,2 2,food
+W0547,西瓜,melancia,watermelon,shi guá,shee gwah,1 1,food
+W0548,芒果,manga,mango,máng guô,mahng gwoh,2 3,food
+W0549,荔枝,lichia,lychee,li djâ,lee juh,4 1,food
+W0550,柠檬,limão-siciliano,lemon,ning mâng,ning mung,2 2,food
+W0551,桃子,pêssego,peach,táu dzâ,tow dzuh,2 0,food
+W0552,黄瓜,pepino,cucumber,huâng guá,hwahng gwah,2 1,food
+W0553,西红柿,tomate,tomato,shi hong shâ,shee hoong shuh,1 2 4,food
+W0554,土豆,batata,potato,tu dôu,too doh,3 4,food
+W0555,白菜,couve chinesa,Chinese cabbage,bái tsái,beye tseye,2 4,food
+W0556,青菜,verdura,leafy greens,tchíng tsái,ching tseye,1 4,food
+W0557,蘑菇,cogumelo,mushroom,mô gu,maw goo,2 1,food
+W0558,豆腐,tofu,tofu,dôu fu,doh foo,4 3,food
+W0559,豆浆,leite de soja,soya milk,dôu djiâng,doh jyahng,4 1,food
+W0560,牛奶,leite,milk,niôu nái,nyoh neye,2 3,food
+W0561,鸡蛋,ovo de galinha,egg,dji dán,jee dahn,1 4,food
+W0562,牛肉,carne bovina,beef,niôu hôu,nyoh roh,2 4,food
+W0563,猪肉,carne suína,pork,dju hôu,joo roh,1 4,food
+W0564,鸡肉,frango,chicken,dji hôu,jee roh,1 4,food
+W0565,鸭肉,carne de pato,duck,iá hôu,yah roh,1 4,food
+W0566,羊肉,carne ovina ou caprina,lamb or goat,iâng hôu,yahng roh,2 4,food
+W0567,鱼肉,carne de peixe,fish,ü hôu,ü roh,2 4,food
+W0568,海鲜,frutos do mar,seafood,hái shiên,heye shyen,3 1,food
+W0569,螃蟹,caranguejo,crab,páng shiê,pahng shyeh,2 4,food
+W0570,虾仁,camarão descascado,peeled shrimp,shiá hân,shyah run,1 2,food
+W0571,米饭,arroz cozido,cooked rice,mi fán,mee fahn,3 4,food
+W0572,炒饭,arroz frito,fried rice,tcháu fán,chow fahn,3 4,food
+W0573,面条,macarrão,noodles,miên tiáu,myen tyow,4 2,food
+W0574,米粉,macarrão de arroz,rice noodles,mi fân,mee fun,3 3,food
+W0575,炒面,macarrão frito,fried noodles,tcháu miên,chow myen,3 4,food
+W0576,包子,pão recheado no vapor,steamed bun,báu dzâ,bow dzuh,1 0,food
+W0577,馒头,pão no vapor,steamed bread,mán tôu,mahn toh,2 0,food
+W0578,饺子,bolinho recheado,dumpling,djiáu dzâ,jyow dzuh,3 0,food
+W0579,小笼包,bolinho de caldo,soup dumpling,shiáu long báu,shyow loong bow,3 2 1,food
+W0580,馄饨,wonton,wonton,hun tun,hwoon twoon,2 2,food
+W0581,豆花,tofu cremoso,tofu pudding,dôu huá,doh hwah,4 1,food
+W0582,火锅,panela quente,hot pot,huô guô,hwoh gwoh,3 1,food
+W0583,烤鸭,pato assado,roast duck,káu iá,kow yah,3 1,food
+W0584,北京烤鸭,pato à Pequim,Peking duck,bêi djing káu iá,bay jing kow yah,3 1 3 1,food
+W0585,桂林米粉,macarrão de arroz de Guilin,Guilin rice noodles,guêi lin mi fân,gway leen mee fun,4 2 3 3,food
+W0586,盐水鸭,pato salgado,salted duck,iên shuêi iá,yen shway yah,2 3 1,food
+W0587,早茶,chá matinal cantonês,Cantonese morning tea,dzáu tchá,dzow chah,3 2,food
+W0588,点心,dim sum ou lanche,dim sum or snack,diên shin,dyen sheen,3 0,food
+W0589,虾饺,bolinho de camarão,shrimp dumpling,shiá djiáu,shyah jyow,1 3,food
+W0590,烧卖,shumai,shumai,sháu mái,show meye,1 4,food
+W0591,肠粉,rolinho de arroz,rice noodle roll,tcháng fân,chahng fun,2 3,food
+W0592,叉烧,porco assado cantonês,barbecued pork,tchá sháu,chah show,1 1,food
+W0593,甜点,sobremesa,dessert,tiên diên,tyen dyen,2 3,food
+W0594,蛋糕,bolo,cake,dán gáu,dahn gow,4 1,food
+W0595,面包,pão,bread,miên báu,myen bow,4 1,food
+W0596,冰淇淋,sorvete,ice cream,bing tchi lin,bing chee leen,1 2 2,food
+W0597,巧克力,chocolate,chocolate,tchiáu kâ li,chyow kuh lee,3 4 4,food
+W0598,饮料,bebida,beverage,in liáu,een lyow,3 4,food
+W0599,矿泉水,água mineral,mineral water,kuâng tchüên shuêi,kwahng chüen shway,4 2 3,food
+W0600,开水,água fervida,boiled water,kái shuêi,keye shway,1 3,food
+W0601,温水,água morna,warm water,un shuêi,woon shway,1 3,food
+W0602,冰水,água gelada,iced water,bing shuêi,bing shway,1 3,food
+W0603,冰块,gelo em cubos,ice cubes,bing kuái,bing kwhy,1 4,food
+W0604,果汁,suco,juice,guô djâ,gwoh juh,3 1,food
+W0605,咖啡,café,coffee,ká fêi,kah fay,1 1,food
+W0606,拿铁,café com leite,latte,ná tiê,nah tyeh,2 3,food
+W0607,奶茶,chá com leite,milk tea,nái tchá,neye chah,3 2,food
+W0608,茶馆,casa de chá,tea house,tchá guân,chah gwahn,2 3,food
+W0609,茶叶,folhas de chá,tea leaves,tchá iê,chah yeh,2 4,food
+W0610,绿茶,chá verde,green tea,lü tchá,lü chah,4 2,food
+W0611,红茶,chá preto,black tea,hong tchá,hoong chah,2 2,food
+W0612,白茶,chá branco,white tea,bái tchá,beye chah,2 2,food
+W0613,乌龙茶,chá oolong,oolong tea,u long tchá,oo loong chah,1 2 2,food
+W0614,茉莉花茶,chá de jasmim,jasmine tea,mô li huá tchá,maw lee hwah chah,4 4 1 2,food
+W0615,普洱茶,chá pu’er,pu’er tea,pu âr tchá,poo ur chah,3 3 2,food
+W0616,啤酒,cerveja,beer,pi djiôu,pee jyoh,2 3,food
+W0617,葡萄酒,vinho de uva,wine,pu táu djiôu,poo tow jyoh,2 2 3,food
+W0618,无糖,sem açúcar,sugar-free,u táng,oo tahng,2 2,food
+W0619,少糖,pouco açúcar,less sugar,sháu táng,show tahng,3 2,food
+W0620,去冰,sem gelo,no ice,tchü bing,chü bing,4 1,food
+W0621,商店,loja,shop,sháng diên,shahng dyen,1 4,shops
+W0622,商场,shopping,shopping centre,sháng tcháng,shahng chahng,1 3,shops
+W0623,超市,supermercado,supermarket,tcháu shâ,chow shuh,1 4,shops
+W0624,市场,mercado,market,shâ tcháng,shuh chahng,4 3,shops
+W0625,便利店,loja de conveniência,convenience store,biên li diên,byen lee dyen,4 4 4,shops
+W0626,书店,livraria,bookshop,shu diên,shoo dyen,1 4,shops
+W0627,药店,farmácia,pharmacy,iáu diên,yow dyen,4 4,shops
+W0628,花店,floricultura,flower shop,huá diên,hwah dyen,1 4,shops
+W0629,礼物,presente,gift,li u,lee oo,3 4,shops
+W0630,纪念品,lembrança,souvenir,dji niên pin,jee nyen peen,4 4 3,shops
+W0631,明信片,cartão-postal,postcard,ming shin piên,ming sheen pyen,2 4 4,shops
+W0632,邮票,selo postal,postage stamp,iôu piáu,yoh pyow,2 4,shops
+W0633,价格,preço,price,djiá gâ,jyah guh,4 2,shops
+W0634,多少钱,quanto custa,how much,duô sháu tchiên,dwoh show chyen,1 0 2,shops
+W0635,便宜,barato,cheap,piên í,pyen ee,2 0,shops
+W0636,打折,dar desconto,offer a discount,dá djâ,dah juh,3 2,shops
+W0637,优惠,oferta especial,special offer,iôu huêi,yoh hway,1 4,shops
+W0638,会员,membro,member,huêi iuên,hway üen,4 2,shops
+W0639,质量,qualidade,quality,djâ liâng,juh lyahng,4 4,shops
+W0640,颜色,cor,colour,iên sâ,yen suh,2 4,shops
+W0641,红色,vermelho,red,hong sâ,hoong suh,2 4,shops
+W0642,白色,branco,white,bái sâ,beye suh,2 4,shops
+W0643,黑色,preto,black,hêi sâ,hay suh,1 4,shops
+W0644,蓝色,azul,blue,lán sâ,lahn suh,2 4,shops
+W0645,绿色,verde,green,lü sâ,lü suh,4 4,shops
+W0646,黄色,amarelo,yellow,huâng sâ,hwahng suh,2 4,shops
+W0647,粉色,rosa,pink,fân sâ,fun suh,3 4,shops
+W0648,紫色,roxo,purple,dzâ sâ,dzuh suh,3 4,shops
+W0649,金色,dourado,golden,djin sâ,jeen suh,1 4,shops
+W0650,银色,prateado,silver,in sâ,een suh,2 4,shops
+W0651,灰色,cinza,grey,huêi sâ,hway suh,1 4,shops
+W0652,尺寸,tamanho,size,tchâ tsun,chuh tswoon,3 4,shops
+W0653,尺码,numeração,clothing size,tchâ má,chuh mah,3 3,shops
+W0654,试衣间,provador,fitting room,shâ í djiên,shuh ee jyen,4 1 1,shops
+W0655,衣服,roupa,clothes,í fu,ee foo,1 0,shops
+W0656,外套,casaco,coat,uái táu,why tow,4 4,shops
+W0657,羽绒服,casaco de plumas,down jacket,ü hong fu,ü roong foo,3 2 2,shops
+W0658,毛衣,suéter,jumper,máu í,mow ee,2 1,shops
+W0659,衬衫,camisa,shirt,tchân shán,chun shahn,4 1,shops
+W0660,裙子,saia,skirt,tchün dzâ,chün dzuh,2 0,shops
+W0661,连衣裙,vestido,dress,liên í tchün,lyen ee chün,2 1 2,shops
+W0662,裤子,calça,trousers,ku dzâ,koo dzuh,4 0,shops
+W0663,鞋子,sapatos,shoes,shiê dzâ,shyeh dzuh,2 0,shops
+W0664,袜子,meias,socks,uá dzâ,wah dzuh,4 0,shops
+W0665,围巾,cachecol,scarf,uêi djin,way jeen,2 1,shops
+W0666,帽子,chapéu,hat,máu dzâ,mow dzuh,4 0,shops
+W0667,手套,luvas,gloves,shôu táu,shoh tow,3 4,shops
+W0668,眼镜,óculos,glasses,iên djing,yen jing,3 4,shops
+W0669,太阳镜,óculos de sol,sunglasses,tái iâng djing,teye yahng jing,4 2 4,shops
+W0670,背包,mochila,backpack,bêi báu,bay bow,1 1,shops
+W0671,袋子,sacola,bag,dái dzâ,deye dzuh,4 0,shops
+W0672,退货,devolver produto,return goods,tuêi huô,tway hwoh,4 4,shops
+W0673,换货,trocar produto,exchange goods,huân huô,hwahn hwoh,4 4,shops
+W0674,收银台,caixa,checkout,shôu in tái,shoh een teye,1 2 2,shops
+W0675,现金,dinheiro em espécie,cash,shiên djin,shyen jeen,4 1,shops
+W0676,零钱,trocado,small change,ling tchiên,ling chyen,2 2,shops
+W0677,找钱,dar troco,give change,djáu tchiên,jow chyen,3 2,shops
+W0678,人民币,renminbi,renminbi,hân min bi,run meen bee,2 2 4,shops
+W0679,银行,banco,bank,in háng,een hahng,2 2,shops
+W0680,中国银行,Banco da China,Bank of China,djong guô in háng,joong gwoh een hahng,1 2 2 2,shops
+W0681,银行卡,cartão bancário,bank card,in háng ká,een hahng kah,2 2 3,shops
+W0682,信用卡,cartão de crédito,credit card,shin iong ká,sheen yoong kah,4 4 3,shops
+W0683,取款机,caixa eletrônico,cash machine,tchü kuân dji,chü kwahn jee,3 3 1,shops
+W0684,汇率,taxa de câmbio,exchange rate,huêi lü,hway lü,4 4,shops
+W0685,付款,pagar,pay,fu kuân,foo kwahn,4 3,shops
+W0686,支付,pagamento,payment,djâ fu,juh foo,1 4,shops
+W0687,支付宝,Alipay,Alipay,djâ fu báu,juh foo bow,1 4 3,shops
+W0688,微信,WeChat,WeChat,uêi shin,way sheen,1 4,shops
+W0689,微信支付,WeChat Pay,WeChat Pay,uêi shin djâ fu,way sheen juh foo,1 4 1 4,shops
+W0690,二维码,código QR,QR code,âr uêi má,ur way mah,4 2 3,shops
+W0691,扫码,escanear código,scan code,sáu má,sow mah,3 3,shops
+W0692,付款码,código de pagamento,payment code,fu kuân má,foo kwahn mah,4 3 3,shops
+W0693,收据,recibo,receipt,shôu djü,shoh jü,1 4,shops
+W0694,发票,nota fiscal,invoice,fá piáu,fah pyow,1 4,shops
+W0695,退款,reembolso,refund,tuêi kuân,tway kwahn,4 3,shops
+W0696,余额,saldo,balance,ü â,ü uh,2 2,shops
+W0697,总共,no total,in total,dzong gong,dzoong goong,3 4,shops
+W0698,成功,sucesso,success,tchâng gong,chung goong,2 1,shops
+W0699,失败,falha,failure,shâ bái,shuh beye,1 4,shops
+W0700,手机,celular,mobile phone,shôu dji,shoh jee,3 1,tech
+W0701,电话,telefone,telephone,diên huá,dyen hwah,4 4,tech
+W0702,电话号码,número de telefone,phone number,diên huá háu má,dyen hwah how mah,4 4 4 3,tech
+W0703,手机卡,chip de celular,SIM card,shôu dji ká,shoh jee kah,3 1 3,tech
+W0704,充电,carregar bateria,charge,tchong diên,choong dyen,1 4,tech
+W0705,充电器,carregador,charger,tchong diên tchi,choong dyen chee,1 4 4,tech
+W0706,充电宝,bateria portátil,power bank,tchong diên báu,choong dyen bow,1 4 3,tech
+W0707,电池,bateria,battery,diên tchâ,dyen chuh,4 2,tech
+W0708,电量,carga da bateria,battery level,diên liâng,dyen lyahng,4 4,tech
+W0709,电脑,computador,computer,diên náu,dyen now,4 3,tech
+W0710,笔记本电脑,notebook,laptop,bi dji bân diên náu,bee jee bun dyen now,3 4 3 4 3,tech
+W0711,屏幕,tela,screen,ping mu,ping moo,2 4,tech
+W0712,相机,câmera,camera,shiâng dji,shyahng jee,4 1,tech
+W0713,照片,foto,photo,djáu piên,jow pyen,4 4,tech
+W0714,拍照,fotografar,take a photo,pái djáu,peye jow,1 4,tech
+W0715,视频,vídeo,video,shâ pin,shuh peen,4 2,tech
+W0716,录音,gravação de áudio,audio recording,lu in,loo een,4 1,tech
+W0717,耳机,fones de ouvido,headphones,âr dji,ur jee,3 1,tech
+W0718,网络,rede,network,uâng luô,wahng lwoh,3 4,tech
+W0719,无线网,rede sem fio,Wi-Fi,u shiên uâng,oo shyen wahng,2 4 3,tech
+W0720,上网,acessar a internet,go online,sháng uâng,shahng wahng,4 3,tech
+W0721,密码,senha,password,mi má,mee mah,4 3,tech
+W0722,验证码,código de verificação,verification code,iên djâng má,yen jung mah,4 4 3,tech
+W0723,信号,sinal,signal,shin háu,sheen how,4 4,tech
+W0724,流量,dados móveis,mobile data,liôu liâng,lyoh lyahng,2 4,tech
+W0725,连接,conectar,connect,liên djiê,lyen jyeh,2 1,tech
+W0726,下载,baixar,download,shiá dzái,shyah dzeye,4 4,tech
+W0727,上传,enviar arquivo,upload,sháng tchuân,shahng chwahn,4 2,tech
+W0728,登录,iniciar sessão,log in,dâng lu,dung loo,1 4,tech
+W0729,注册,cadastrar-se,register,dju tsâ,joo tsuh,4 4,tech
+W0730,设置,configurações,settings,shâ djâ,shuh juh,4 4,tech
+W0731,语言,idioma,language,ü iên,ü yen,3 2,tech
+W0732,翻译,tradução,translation,fán í,fahn ee,1 4,tech
+W0733,搜索,pesquisar,search,sôu suô,soh swoh,1 3,tech
+W0734,输入,inserir,enter,shu hu,shoo roo,1 4,tech
+W0735,选择,escolher,select,shüên dzâ,shüen dzuh,3 2,tech
+W0736,返回,voltar,go back,fán huêi,fahn hway,3 2,tech
+W0737,打开,abrir,open,dá kái,dah keye,3 1,tech
+W0738,关闭,fechar,close,guân bi,gwahn bee,1 4,tech
+W0739,保存,salvar,save,báu tsun,bow tswoon,3 2,tech
+W0740,删除,excluir,delete,shán tchu,shahn choo,1 2,tech
+W0741,开始,começar,start,kái shâ,keye shuh,1 3,tech
+W0742,结束,terminar,end,djiê shu,jyeh shoo,2 4,tech
+W0743,继续,continuar,continue,dji shü,jee shü,4 4,tech
+W0744,暂停,pausar,pause,dzán ting,dzahn ting,4 2,tech
+W0745,播放,reproduzir,play,bô fáng,baw fahng,1 4,tech
+W0746,重试,tentar novamente,retry,tchong shâ,choong shuh,2 4,tech
+W0747,刷新,atualizar página,refresh,shuá shin,shwah sheen,1 1,tech
+W0748,消息,mensagem,message,shiáu shi,shyow shee,1 1,tech
+W0749,电子邮件,e-mail,email,diên dzâ iôu djiên,dyen dzuh yoh jyen,4 3 2 4,tech
+W0750,邮箱,caixa de e-mail,mailbox,iôu shiâng,yoh shyahng,2 1,tech
+W0751,账号,conta,account,djáng háu,jahng how,4 4,tech
+W0752,数据,dados,data,shu djü,shoo jü,4 4,tech
+W0753,科技,tecnologia,technology,kâ dji,kuh jee,1 4,tech
+W0754,人工智能,inteligência artificial,artificial intelligence,hân gong djâ nâng,run goong juh nung,2 1 4 2,tech
+W0755,机器人,robô,robot,dji tchi hân,jee chee run,1 4 2,tech
+W0756,软件,software,software,huân djiên,rwahn jyen,3 4,tech
+W0757,硬件,hardware,hardware,ing djiên,ing jyen,4 4,tech
+W0758,医院,hospital,hospital,í iuên,ee üen,1 4,health
+W0759,医生,médico,doctor,í shâng,ee shung,1 1,health
+W0760,护士,profissional de enfermagem,nurse,hu shâ,hoo shuh,4 4,health
+W0761,急诊,emergência hospitalar,emergency department,dji djân,jee jun,2 3,health
+W0762,救护车,ambulância,ambulance,djiôu hu tchâ,jyoh hoo chuh,4 4 1,health
+W0763,警察,policial,police officer,djing tchá,jing chah,3 2,health
+W0764,派出所,delegacia,police station,pái tchu suô,peye choo swoh,4 1 3,health
+W0765,帮助,ajuda,help,báng dju,bahng joo,1 4,health
+W0766,安全,segurança,safety,án tchüên,ahn chüen,1 2,health
+W0767,紧急,urgente,urgent,djin dji,jeen jee,3 2,health
+W0768,身体,corpo,body,shân ti,shun tee,1 3,health
+W0769,健康,saúde,health,djiên káng,jyen kahng,4 1,health
+W0770,不舒服,indisposto,unwell,bu shu fu,boo shoo foo,4 1 0,health
+W0771,生病,adoecer,fall ill,shâng bing,shung bing,1 4,health
+W0772,发烧,febre,fever,fá sháu,fah show,1 1,health
+W0773,咳嗽,tosse,cough,kâ sôu,kuh soh,2 4,health
+W0774,感冒,resfriado,cold,gán máu,gahn mow,3 4,health
+W0775,头疼,dor de cabeça,headache,tôu tâng,toh tung,2 2,health
+W0776,肚子,barriga,belly,du dzâ,doo dzuh,4 0,health
+W0777,肚子疼,dor de barriga,stomach ache,du dzâ tâng,doo dzuh tung,4 0 2,health
+W0778,恶心,enjoo,nausea,â shin,uh sheen,3 1,health
+W0779,头晕,tontura,dizziness,tôu ün,toh ün,2 1,health
+W0780,受伤,machucar-se,get injured,shôu sháng,shoh shahng,4 1,health
+W0781,疼痛,dor,pain,tâng tong,tung toong,2 4,health
+W0782,眼睛,olhos,eyes,iên djing,yen jing,3 0,health
+W0783,鼻子,nariz,nose,bi dzâ,bee dzuh,2 0,health
+W0784,嘴巴,boca,mouth,dzuêi bá,dzway bah,3 0,health
+W0785,耳朵,orelha,ear,âr duô,ur dwoh,3 3,health
+W0786,牙齿,dentes,teeth,iá tchâ,yah chuh,2 3,health
+W0787,手指,dedo da mão,finger,shôu djâ,shoh juh,3 3,health
+W0788,脚踝,tornozelo,ankle,djiáu huái,jyow hwhy,3 2,health
+W0789,皮肤,pele,skin,pi fu,pee foo,2 1,health
+W0790,药品,medicamento,medicine,iáu pin,yow peen,4 3,health
+W0791,处方,receita médica,prescription,tchu fáng,choo fahng,3 1,health
+W0792,保险,seguro,insurance,báu shiên,bow shyen,3 3,health
+W0793,温泉,águas termais,hot spring,un tchüên,woon chüen,1 2,health
+W0794,泡温泉,tomar banho termal,soak in a hot spring,páu un tchüên,pow woon chüen,4 1 2,health
+W0795,按摩,massagem,massage,án mô,ahn maw,4 2,health
+W0796,游泳,nadar,swim,iôu iong,yoh yoong,2 3,health
+W0797,泳衣,traje de banho,swimsuit,iong í,yoong ee,3 1,health
+W0798,游泳池,piscina,swimming pool,iôu iong tchâ,yoh yoong chuh,2 3 2,health
+W0799,更衣室,vestiário,changing room,gâng í shâ,gung ee shuh,1 1 4,health
+W0800,储物柜,armário de guarda-volumes,locker,tchu u guêi,choo oo gway,3 4 4,health
+W0801,休息,descansar,rest,shiôu shi,shyoh shee,1 0,health
+W0802,睡觉,dormir,sleep,shuêi djiáu,shway jyow,4 4,health
+W0803,起床,levantar-se,get up,tchi tchuâng,chee chwahng,3 2,health
+W0804,洗澡,tomar banho,bathe,shi dzáu,shee dzow,3 3,health
+W0805,今天,hoje,today,djin tiên,jeen tyen,1 1,calendar
+W0806,明天,amanhã,tomorrow,ming tiên,ming tyen,2 1,calendar
+W0807,昨天,ontem,yesterday,dzuô tiên,dzwoh tyen,2 1,calendar
+W0808,后天,depois de amanhã,day after tomorrow,hôu tiên,hoh tyen,4 1,calendar
+W0809,前天,anteontem,day before yesterday,tchiên tiên,chyen tyen,2 1,calendar
+W0810,现在,agora,now,shiên dzái,shyen dzeye,4 4,calendar
+W0811,刚才,há pouco,just now,gáng tsái,gahng tseye,1 2,calendar
+W0812,马上,logo em seguida,right away,má sháng,mah shahng,3 4,calendar
+W0813,已经,já,already,í djing,ee jing,3 1,calendar
+W0814,以后,depois,later,í hôu,ee hoh,3 4,calendar
+W0815,以前,antes,before,í tchiên,ee chyen,3 2,calendar
+W0816,早上,manhã,morning,dzáu sháng,dzow shahng,3 0,calendar
+W0817,上午,antes do meio-dia,morning,sháng u,shahng oo,4 3,calendar
+W0818,中午,meio-dia,noon,djong u,joong oo,1 3,calendar
+W0819,下午,tarde,afternoon,shiá u,shyah oo,4 3,calendar
+W0820,晚上,noite,evening,uân sháng,wahn shahng,3 0,calendar
+W0821,夜里,durante a noite,at night,iê li,yeh lee,4 3,calendar
+W0822,半夜,meio da noite,middle of the night,bán iê,bahn yeh,4 4,calendar
+W0823,时间,tempo,time,shâ djiên,shuh jyen,2 1,calendar
+W0824,小时,hora,hour,shiáu shâ,shyow shuh,3 2,calendar
+W0825,分钟,minuto,minute,fân djong,fun joong,1 1,calendar
+W0826,星期,semana,week,shing tchi,shing chee,1 1,calendar
+W0827,星期一,segunda-feira,Monday,shing tchi í,shing chee ee,1 1 1,calendar
+W0828,星期二,terça-feira,Tuesday,shing tchi âr,shing chee ur,1 1 4,calendar
+W0829,星期三,quarta-feira,Wednesday,shing tchi sán,shing chee sahn,1 1 1,calendar
+W0830,星期四,quinta-feira,Thursday,shing tchi sâ,shing chee suh,1 1 4,calendar
+W0831,星期五,sexta-feira,Friday,shing tchi u,shing chee oo,1 1 3,calendar
+W0832,星期六,sábado,Saturday,shing tchi liôu,shing chee lyoh,1 1 4,calendar
+W0833,星期日,domingo,Sunday,shing tchi hi,shing chee ruh,1 1 4,calendar
+W0834,周末,fim de semana,weekend,djôu mô,joh maw,1 4,calendar
+W0835,日期,data,date,hi tchi,ruh chee,4 1,calendar
+W0836,生日,aniversário,birthday,shâng hi,shung ruh,1 4,calendar
+W0837,去年,ano passado,last year,tchü niên,chü nyen,4 2,calendar
+W0838,今年,este ano,this year,djin niên,jeen nyen,1 2,calendar
+W0839,明年,ano que vem,next year,ming niên,ming nyen,2 2,calendar
+W0840,每天,diariamente,every day,mêi tiên,may tyen,3 1,calendar
+W0841,一月,janeiro,January,í üê,ee üeh,1 4,calendar
+W0842,二月,fevereiro,February,âr üê,ur üeh,4 4,calendar
+W0843,三月,março,March,sán üê,sahn üeh,1 4,calendar
+W0844,四月,abril,April,sâ üê,suh üeh,4 4,calendar
+W0845,五月,maio,May,u üê,oo üeh,3 4,calendar
+W0846,六月,junho,June,liôu üê,lyoh üeh,4 4,calendar
+W0847,七月,julho,July,tchi üê,chee üeh,1 4,calendar
+W0848,八月,agosto,August,bá üê,bah üeh,1 4,calendar
+W0849,九月,setembro,September,djiôu üê,jyoh üeh,3 4,calendar
+W0850,十月,outubro,October,shâ üê,shuh üeh,2 4,calendar
+W0851,十一月,novembro,November,shâ í üê,shuh ee üeh,2 1 4,calendar
+W0852,十二月,dezembro,December,shâ âr üê,shuh ur üeh,2 4 4,calendar
+W0853,新年,ano-novo,new year,shin niên,sheen nyen,1 2,calendar
+W0854,春节,Festival da Primavera,Spring Festival,tchun djiê,chwoon jyeh,1 2,calendar
+W0855,元宵节,Festival das Lanternas,Lantern Festival,iuên shiáu djiê,üen shyow jyeh,2 1 2,calendar
+W0856,中秋节,Festival do Meio do Outono,Mid-Autumn Festival,djong tchiôu djiê,joong chyoh jyeh,1 1 2,calendar
+W0857,端午节,Festival do Barco-Dragão,Dragon Boat Festival,duân u djiê,dwahn oo jyeh,1 3 2,calendar
+W0858,除夕,véspera do Ano-Novo Lunar,Lunar New Year’s Eve,tchu shi,choo shee,2 1,calendar
+W0859,灯笼,lanterna,lantern,dâng long,dung loong,1 2,calendar
+W0860,花灯,lanterna decorativa,festive lantern,huá dâng,hwah dung,1 1,calendar
+W0861,灯会,exposição de lanternas,lantern fair,dâng huêi,dung hway,1 4,calendar
+W0862,月饼,bolo da lua,mooncake,üê bing,üeh bing,4 3,calendar
+W0863,汤圆,bolinha de arroz glutinoso,glutinous rice ball,táng iuên,tahng üen,1 2,calendar
+W0864,红包,envelope vermelho,red envelope,hong báu,hoong bow,2 1,calendar
+W0865,节日,festividade,festival,djiê hi,jyeh ruh,2 4,calendar
+W0866,假期,férias,holiday,djiá tchi,jyah chee,4 1,calendar
+W0867,旅行,viagem,travel,lü shing,lü shing,3 2,calendar
+W0868,旅游,turismo,tourism,lü iôu,lü yoh,3 2,calendar
+W0869,游客,turista,tourist,iôu kâ,yoh kuh,2 4,calendar
+W0870,导游,guia turístico,tour guide,dáu iôu,dow yoh,3 2,calendar
+W0871,景点,atração turística,attraction,djing diên,jing dyen,3 3,calendar
+W0872,门票,ingresso,admission ticket,mân piáu,mun pyow,2 4,calendar
+W0873,预约,agendamento,appointment,ü üê,ü üeh,4 1,calendar
+W0874,开放,aberto ao público,open to the public,kái fáng,keye fahng,1 4,calendar
+W0875,闭馆,fechar ao público,close to visitors,bi guân,bee gwahn,4 3,calendar
+W0876,博物馆,museu,museum,bô u guân,baw oo gwahn,2 4 3,calendar
+W0877,美术馆,museu de arte,art museum,mêi shu guân,may shoo gwahn,3 4 3,calendar
+W0878,公园,parque,park,gong iuên,goong üen,1 2,calendar
+W0879,动物园,zoológico,zoo,dong u iuên,doong oo üen,4 4 2,calendar
+W0880,植物园,jardim botânico,botanical garden,djâ u iuên,juh oo üen,2 4 2,calendar
+W0881,电影院,cinema,cinema,diên ing iuên,dyen ing üen,4 3 4,calendar
+W0882,剧院,teatro,theatre,djü iuên,jü üen,4 4,calendar
+W0883,音乐会,concerto,concert,in üê huêi,een üeh hway,1 4 4,calendar
+W0884,演出,apresentação,performance,iên tchu,yen choo,3 1,calendar
+W0885,展览,exposição,exhibition,dján lán,jahn lahn,3 3,calendar
+W0886,工笔,pintura minuciosa,gongbi painting,gong bi,goong bee,1 3,art
+W0887,写意,pintura expressiva,freehand painting,shiê í,shyeh ee,3 4,art
+W0888,墨梅,ameixeira em tinta,ink plum,mô mêi,maw may,4 2,art
+W0889,水墨画,pintura a tinta e água,ink wash painting,shuêi mô huá,shway maw hwah,3 4 4,art
+W0890,山水画,pintura de paisagem,landscape painting,shán shuêi huá,shahn shway hwah,1 3 4,art
+W0891,花鸟画,pintura de flores e pássaros,bird-and-flower painting,huá niáu huá,hwah nyow hwah,1 3 4,art
+W0892,书法,caligrafia,calligraphy,shu fá,shoo fah,1 3,art
+W0893,画家,pintor,painter,huá djiá,hwah jyah,4 1,art
+W0894,毛笔,pincel de caligrafia,ink brush,máu bi,mow bee,2 3,art
+W0895,宣纸,papel Xuan,Xuan paper,shüên djâ,shüen juh,1 3,art
+W0896,墨水,tinta,ink,mô shuêi,maw shway,4 3,art
+W0897,印章,selo gravado,seal,in djáng,een jahng,4 1,art
+W0898,作品,obra,work of art,dzuô pin,dzwoh peen,4 3,art
+W0899,艺术,arte,art,í shu,ee shoo,4 4,art
+W0900,文学,literatura,literature,un shiüê,woon shüeh,2 2,art
+W0901,诗人,poeta,poet,shâ hân,shuh run,1 2,art
+W0902,古诗,poema clássico,classical poem,gu shâ,goo shuh,3 1,art
+W0903,故事,história narrada,story,gu shâ,goo shuh,4 4,art
+W0904,传说,lenda,legend,tchuân shuô,chwahn shwoh,2 1,art
+W0905,名字,nome,name,ming dzâ,ming dzuh,2 0,art
+W0906,意思,significado,meaning,í sâ,ee suh,4 0,art
+W0907,部首,radical de dicionário,dictionary radical,bu shôu,boo shoh,4 3,art
+W0908,笔画,traço,stroke,bi huá,bee hwah,3 4,art
+W0909,笔顺,ordem dos traços,stroke order,bi shun,bee shwoon,3 4,art
+W0910,简体字,caractere simplificado,simplified character,djiên ti dzâ,jyen tee dzuh,3 3 4,art
+W0911,繁体字,caractere tradicional,traditional character,fán ti dzâ,fahn tee dzuh,2 3 4,art
+W0912,发音,pronúncia,pronunciation,fá in,fah een,1 1,art
+W0913,声调,tom lexical,lexical tone,shâng diáu,shung dyow,1 4,art
+W0914,词语,palavra ou expressão,word or expression,tsâ ü,tsuh ü,2 3,art
+W0915,词典,dicionário,dictionary,tsâ diên,tsuh dyen,2 3,art
+W0916,学习,estudar,study,shiüê shi,shüeh shee,2 2,art
+W0917,练习,praticar,practise,liên shi,lyen shee,4 2,art
+W0918,复习,revisar,review,fu shi,foo shee,4 2,art
+W0919,认识,reconhecer,recognise,hân shâ,run shuh,4 0,art
+W0920,记住,memorizar,remember,dji dju,jee joo,4 4,art
+W0921,理解,compreender,understand,li djiê,lee jyeh,3 3,art
+W0922,知道,saber,know,djâ dáu,juh dow,1 0,art
+W0923,明白,entender,understand,ming bái,ming beye,2 0,art
+W0924,问题,pergunta ou problema,question or problem,un ti,woon tee,4 2,art
+W0925,答案,resposta,answer,dá án,dah ahn,2 4,art
+W0926,学生,estudante,student,shiüê shâng,shüeh shung,2 1,art
+W0927,老师,professor,teacher,láu shâ,low shuh,3 1,art
+W0928,学校,escola,school,shiüê shiáu,shüeh shyow,2 4,art
+W0929,大学,universidade,university,dá shiüê,dah shüeh,4 2,art
+W0930,北京大学,Universidade de Pequim,Peking University,bêi djing dá shiüê,bay jing dah shüeh,3 1 4 2,art
+W0931,南京大学,Universidade de Nanjing,Nanjing University,nán djing dá shiüê,nahn jing dah shüeh,2 1 4 2,art
+W0932,图书馆,biblioteca,library,tu shu guân,too shoo gwahn,2 1 3,art
+W0933,汉服,vestimenta han,hanfu,hán fu,hahn foo,4 2,art
+W0934,旗袍,vestido qipao,qipao,tchi páu,chee pow,2 2,art
+W0935,扇子,leque,fan,shán dzâ,shahn dzuh,4 0,art
+W0936,服装,vestuário,clothing,fu djuâng,foo jwahng,2 1,art
+W0937,你好,olá,hello,ni háu,nee how,3 3,social
+W0938,您好,olá formal,"hello, politely",nin háu,neen how,2 3,social
+W0939,谢谢,obrigado,thank you,shiê shiê,shyeh shyeh,4 0,social
+W0940,再见,até logo,goodbye,dzái djiên,dzeye jyen,4 4,social
+W0941,对不起,desculpe,sorry,duêi bu tchi,dway boo chee,4 4 3,social
+W0942,没关系,tudo bem,no problem,mêi guân shi,may gwahn shee,2 1 0,social
+W0943,不客气,de nada,you’re welcome,bu kâ tchi,boo kuh chee,4 4 4,social
+W0944,请问,com licença para perguntar,excuse me,tchíng un,ching woon,3 4,social
+W0945,朋友,amigo,friend,pâng iôu,pung yoh,2 0,social
+W0946,家人,família,family,djiá hân,jyah run,1 2,social
+W0947,妈妈,mãe,mum,má má,mah mah,1 0,social
+W0948,爸爸,pai,dad,bá bá,bah bah,4 0,social
+W0949,哥哥,irmão mais velho,older brother,gâ gâ,guh guh,1 0,social
+W0950,姐姐,irmã mais velha,older sister,djiê djiê,jyeh jyeh,3 0,social
+W0951,弟弟,irmão mais novo,younger brother,di di,dee dee,4 0,social
+W0952,妹妹,irmã mais nova,younger sister,mêi mêi,may may,4 0,social
+W0953,孩子,criança,child,hái dzâ,heye dzuh,2 0,social
+W0954,先生,senhor,Mr,shiên shâng,shyen shung,1 0,social
+W0955,女士,senhora,Ms,nü shâ,nü shuh,3 4,social
+W0956,自己,si mesmo,oneself,dzâ dji,dzuh jee,4 3,social
+W0957,我们,nós,we,uô mân,woh mun,3 0,social
+W0958,你们,vocês,you all,ni mân,nee mun,3 0,social
+W0959,他们,eles,they,tá mân,tah mun,1 0,social
+W0960,大家,todos,everyone,dá djiá,dah jyah,4 1,social
+W0961,什么,o quê,what,shân mâ,shun muh,2 0,social
+W0962,为什么,por quê,why,uêi shân mâ,way shun muh,4 2 0,social
+W0963,怎么,como,how,dzân mâ,dzun muh,3 0,social
+W0964,多少,quanto,how much,duô sháu,dwoh show,1 0,social
+W0965,几个,quantos,how many,dji gâ,jee guh,3 4,social
+W0966,可以,poder,may,kâ í,kuh ee,3 3,social
+W0967,需要,precisar de,need,shü iáu,shü yow,1 4,social
+W0968,想要,querer,want,shiâng iáu,shyahng yow,3 4,social
+W0969,喜欢,gostar de,like,shi huân,shee hwahn,3 1,social
+W0970,希望,esperar,hope,shi uâng,shee wahng,1 4,social
+W0971,觉得,achar,feel,djüê dâ,jüeh duh,2 0,social
+W0972,非常,muito,very,fêi tcháng,fay chahng,1 2,social
+W0973,一起,juntos,together,í tchi,ee chee,1 3,social
+W0974,比较,relativamente,relatively,bi djiáu,bee jyow,3 4,social
+W0975,真的,de verdade,really,djân dâ,jun duh,1 0,social
+W0976,漂亮,bonito,pretty,piáu liâng,pyow lyahng,4 4,social
+W0977,美丽,belo,beautiful,mêi li,may lee,3 4,social
+W0978,高兴,contente,glad,gáu shing,gow shing,1 4,social
+W0979,开心,feliz,happy,kái shin,keye sheen,1 1,social
+W0980,快乐,alegre,joyful,kuái lâ,kwhy luh,4 4,social
+W0981,紧张,nervoso,nervous,djin djáng,jeen jahng,3 1,social
+W0982,担心,preocupar-se,worry,dán shin,dahn sheen,1 1,social
+W0983,害怕,sentir medo,be afraid,hái pá,heye pah,4 4,social
+W0984,难过,triste,sad,nán guô,nahn gwoh,2 4,social
+W0985,有趣,interessante,interesting,iôu tchü,yoh chü,3 4,social
+W0986,容易,fácil,easy,hong í,roong ee,2 4,social
+W0987,简单,simples,simple,djiên dán,jyen dahn,3 1,social
+W0988,复杂,complexo,complex,fu dzá,foo dzah,4 2,social
+W0989,方便,conveniente,convenient,fáng biên,fahng byen,1 4,social
+W0990,重要,importante,important,djong iáu,joong yow,4 4,social
+W0991,清楚,claro,clear,tchíng tchu,ching choo,1 3,social
+W0992,特别,especial,special,tâ biê,tuh byeh,4 2,social
+W0993,不同,diferente,different,bu tong,boo toong,4 2,social
+W0994,一样,igual,same,í iâng,ee yahng,1 4,social
+W0995,第一,primeiro,first,di í,dee ee,4 1,social
+W0996,第二,segundo,second,di âr,dee ur,4 4,social
+W0997,一次,uma vez,once,í tsâ,ee tsuh,1 4,social
+W0998,一点,um pouco,a little,í diên,ee dyen,1 3,social
+W0999,一下,brevemente,briefly,í shiá,ee shyah,1 4,social
+W1000,东西,coisa,thing,dong shi,doong shee,1 0,social
+W1001,走路,caminhar,walk,dzôu lu,dzoh loo,3 4,social
+W1002,回家,voltar para casa,go home,huêi djiá,hway jyah,2 1,social
+W1003,排队,fazer fila,queue,pái duêi,peye dway,2 4,social
+W1004,等待,aguardar,wait,dâng dái,dung deye,3 4,social
+W1005,出发地,origem da viagem,point of departure,tchu fá di,choo fah dee,1 1 4,social
+W1006,旅行社,agência de viagens,travel agency,lü shing shâ,lü shing shuh,3 2 4,social
+W1007,计划,plano,plan,dji huá,jee hwah,4 4,social
+W1008,活动,atividade,activity,huô dong,hwoh doong,2 4,social
+W1009,体验,experiência,experience,ti iên,tee yen,3 4,social
+W1010,发现,descobrir,discover,fá shiên,fah shyen,1 4,social
+W1011,世界,mundo,world,shâ djiê,shuh jyeh,4 4,social
+W1012,生活,vida cotidiana,daily life,shâng huô,shung hwoh,1 2,social
+W1013,工作,trabalho,work,gong dzuô,goong dzwoh,1 4,social
+W1014,公司,empresa,company,gong sâ,goong suh,1 1,social
+E0001,你好！,Olá!,Hello!,ni háu,nee how,3 3,social
+E0002,早上好！,Bom dia!,Good morning!,dzáu sháng háu,dzow shahng how,3 0 3,social
+E0003,下午好！,Boa tarde!,Good afternoon!,shiá u háu,shyah oo how,4 3 3,social
+E0004,晚上好！,Boa noite! (ao chegar),Good evening!,uân sháng háu,wahn shahng how,3 0 3,social
+E0005,晚安！,Boa noite! (ao dormir),Good night!,uân án,wahn ahn,3 1,social
+E0006,谢谢你！,Agradeço!,Thank you!,shiê shiê ni,shyeh shyeh nee,4 0 3,social
+E0007,不用谢。,De nada.,You’re welcome.,bu iong shiê,boo yoong shyeh,4 4 4,social
+E0008,不好意思。,Com licença.,Excuse me.,bu háu í sâ,boo how ee suh,4 3 4 0,social
+E0009,对不起。,Desculpe.,I’m sorry.,duêi bu tchi,dway boo chee,4 4 3,social
+E0010,没关系。,Tudo bem.,It’s all right.,mêi guân shi,may gwahn shee,2 1 0,social
+E0011,请等一下。,Espere um instante.,Please wait a moment.,tchíng dâng í shiá,ching dung ee shyah,3 3 1 4,social
+E0012,我叫海伦。,Meu nome é Helen.,My name is Helen.,uô djiáu hái lun,woh jyow heye lwoon,3 4 3 2,social
+E0013,我来自巴西。,Venho do Brasil.,I’m from Brazil.,uô lái dzâ bá shi,woh leye dzuh bah shee,3 2 4 1 1,social
+E0014,我说葡萄牙语。,Falo português.,I speak Portuguese.,uô shuô pu táu iá ü,woh shwoh poo tow yah ü,3 1 2 2 2 3,social
+E0015,你会说英语吗？,Você fala inglês?,Do you speak English?,ni huêi shuô ing ü má,nee hway shwoh ing ü mah,3 4 1 1 3 0,social
+E0016,我只会说一点中文。,Só falo um pouco de chinês.,I speak only a little Chinese.,uô djâ huêi shuô í diên djong un,woh juh hway shwoh ee dyen joong woon,3 3 4 1 1 3 1 2,social
+E0017,我听不懂。,Não consigo entender o que ouço.,I don’t understand what I hear.,uô ting bu dong,woh ting boo doong,3 1 4 3,social
+E0018,请再说一遍。,"Repita, por favor.",Please say it again.,tchíng dzái shuô í biên,ching dzeye shwoh ee byen,3 4 1 1 4,social
+E0019,请写下来。,"Escreva, por favor.",Please write it down.,tchíng shiê shiá lái,ching shyeh shyah leye,3 3 4 2,social
+E0020,这个怎么读？,Como se lê isto?,How do you read this?,djâ gâ dzân mâ du,juh guh dzun muh doo,4 0 3 0 2,social
+E0021,请问，出口在哪里？,Onde fica a saída?,Where is the exit?,tchíng un tchu kôu dzái ná li,ching woon choo koh dzeye nah lee,3 4 1 3 4 3 3,airport
+E0022,入口在那边。,A entrada é ali.,The entrance is over there.,hu kôu dzái ná biên,roo koh dzeye nah byen,4 3 4 4 1,airport
+E0023,我来旅游。,Vim a turismo.,I’m here on holiday.,uô lái lü iôu,woh leye lü yoh,3 2 3 2,airport
+E0024,这是我的护照。,Este é meu passaporte.,Here is my passport.,djâ shâ uô dâ hu djáu,juh shuh woh duh hoo jow,4 4 3 0 4 4,airport
+E0025,这是我的回程机票。,Esta é minha passagem de volta.,Here is my return ticket.,djâ shâ uô dâ huêi tchâng dji piáu,juh shuh woh duh hway chung jee pyow,4 4 3 0 2 2 1 4,airport
+E0026,我住在北京。,Estou hospedada em Pequim.,I’m staying in Beijing.,uô dju dzái bêi djing,woh joo dzeye bay jing,3 4 4 3 1,airport
+E0027,我有两个行李箱。,Tenho duas malas.,I have two suitcases.,uô iôu liâng gâ shing li shiâng,woh yoh lyahng guh shing lee shyahng,3 3 3 4 2 0 1,airport
+E0028,这件行李可以托运吗？,Posso despachar esta bagagem?,Can I check this bag?,djâ djiên shing li kâ í tuô ün má,juh jyen shing lee kuh ee twoh ün mah,4 4 2 0 3 3 1 4 0,airport
+E0029,行李超重了吗？,A bagagem passou do peso?,Is my luggage overweight?,shing li tcháu djong lâ má,shing lee chow joong luh mah,2 0 1 4 0 0,airport
+E0030,在哪里取行李？,Onde retiro a bagagem?,Where do I collect my luggage?,dzái ná li tchü shing li,dzeye nah lee chü shing lee,4 3 3 3 2 0,airport
+E0031,我的行李没到。,Minha bagagem não chegou.,My luggage hasn’t arrived.,uô dâ shing li mêi dáu,woh duh shing lee may dow,3 0 2 0 2 4,airport
+E0032,我的行李箱坏了。,Minha mala foi danificada.,My suitcase is damaged.,uô dâ shing li shiâng huái lâ,woh duh shing lee shyahng hwhy luh,3 0 2 0 1 4 0,airport
+E0033,我要转机。,Tenho uma conexão.,I need to change planes.,uô iáu djuân dji,woh yow jwahn jee,3 4 3 1,airport
+E0034,在哪里办理值机？,Onde faço o check-in?,Where do I check in?,dzái ná li bán li djâ dji,dzeye nah lee bahn lee juh jee,4 3 3 4 3 2 1,airport
+E0035,我想坐靠窗的座位。,Quero um assento na janela.,I’d like a window seat.,uô shiâng dzuô káu tchuâng dâ dzuô uêi,woh shyahng dzwoh kow chwahng duh dzwoh way,3 3 4 4 1 0 4 4,airport
+E0036,航班延误了吗？,O voo atrasou?,Is the flight delayed?,háng bán iên u lâ má,hahng bahn yen oo luh mah,2 1 2 4 0 0,airport
+E0037,几号登机口？,Qual é o portão de embarque?,Which gate is it?,dji háu dâng dji kôu,jee how dung jee koh,3 4 1 1 3,airport
+E0038,什么时候登机？,A que horas começa o embarque?,When does boarding start?,shân mâ shâ hôu dâng dji,shun muh shuh hoh dung jee,2 0 2 4 1 1,airport
+E0039,机场快线在哪里？,Onde pego o expresso do aeroporto?,Where is the airport express?,dji tcháng kuái shiên dzái ná li,jee chahng kwhy shyen dzeye nah lee,1 3 4 4 4 3 3,airport
+E0040,我要去市中心。,Quero ir ao centro.,I want to go to the city centre.,uô iáu tchü shâ djong shin,woh yow chü shuh joong sheen,3 4 4 4 1 1,airport
+E0041,我要去北京南站。,Quero ir à estação Sul de Pequim.,I want to go to Beijing South Station.,uô iáu tchü bêi djing nán dján,woh yow chü bay jing nahn jahn,3 4 4 3 1 2 4,rail
+E0042,这是去南京的车吗？,Este trem vai para Nanjing?,Is this the train to Nanjing?,djâ shâ tchü nán djing dâ tchâ má,juh shuh chü nahn jing duh chuh mah,4 4 4 2 1 0 1 0,rail
+E0043,我要买一张票。,Quero comprar uma passagem.,I’d like one ticket.,uô iáu mái í djáng piáu,woh yow meye ee jahng pyow,3 4 3 1 1 4,rail
+E0044,有今天的票吗？,Tem passagem para hoje?,Are there tickets for today?,iôu djin tiên dâ piáu má,yoh jeen tyen duh pyow mah,3 1 1 0 4 0,rail
+E0045,还有二等座吗？,Ainda tem segunda classe?,Are there any second-class seats left?,hái iôu âr dâng dzuô má,heye yoh ur dung dzwoh mah,2 3 4 3 4 0,rail
+E0046,一等座多少钱？,Quanto custa a primeira classe?,How much is first class?,í dâng dzuô duô sháu tchiên,ee dung dzwoh dwoh show chyen,1 3 4 1 0 2,rail
+E0047,可以改签吗？,Posso remarcar?,Can I change my ticket?,kâ í gái tchiên má,kuh ee geye chyen mah,3 3 3 1 0,rail
+E0048,在哪儿检票？,Onde verificam os bilhetes?,Where is the ticket check?,dzái nár djiên piáu,dzeye nahr jyen pyow,4 3 0 3 4,rail
+E0049,在几号站台？,Em qual plataforma?,Which platform is it on?,dzái dji háu dján tái,dzeye jee how jahn teye,4 3 4 4 2,rail
+E0050,这是几号车厢？,Qual é o número deste vagão?,Which carriage is this?,djâ shâ dji háu tchâ shiâng,juh shuh jee how chuh shyahng,4 4 3 4 1 1,rail
+E0051,这是我的座位吗？,Este é meu lugar?,Is this my seat?,djâ shâ uô dâ dzuô uêi má,juh shuh woh duh dzwoh way mah,4 4 3 0 4 4 0,rail
+E0052,几点发车？,A que horas sai?,What time does it leave?,dji diên fá tchâ,jee dyen fah chuh,3 3 1 1,rail
+E0053,几点到上海？,A que horas chega a Xangai?,What time does it reach Shanghai?,dji diên dáu sháng hái,jee dyen dow shahng heye,3 3 4 4 3,rail
+E0054,下一站是哪儿？,Qual é a próxima estação?,What’s the next stop?,shiá í dján shâ nár,shyah ee jahn shuh nahr,4 1 4 4 3 0,rail
+E0055,我要在这里下车吗？,Devo descer aqui?,Should I get off here?,uô iáu dzái djâ li shiá tchâ má,woh yow dzeye juh lee shyah chuh mah,3 4 4 4 3 4 1 0,rail
+E0056,在哪儿换乘？,Onde faço a baldeação?,Where do I change?,dzái nár huân tchâng,dzeye nahr hwahn chung,4 3 0 4 2,rail
+E0057,我坐过站了。,Passei da minha estação.,I missed my stop.,uô dzuô guô dján lâ,woh dzwoh gwoh jahn luh,3 4 4 4 0,rail
+E0058,地铁站在哪儿？,Onde fica o metrô?,Where is the metro station?,di tiê dján dzái nár,dee tyeh jahn dzeye nahr,4 3 4 4 3 0,rail
+E0059,末班车几点开？,Quando sai o último trem?,When does the last train leave?,mô bán tchâ dji diên kái,maw bahn chuh jee dyen keye,4 1 1 3 3 1,rail
+E0060,能用护照进站吗？,Posso entrar na estação com o passaporte?,Can I enter the station with my passport?,nâng iong hu djáu djin dján má,nung yoong hoo jow jeen jahn mah,2 4 4 4 4 4 0,rail
+E0061,请带我去这个地址。,Leve-me a este endereço.,Please take me to this address.,tchíng dái uô tchü djâ gâ di djâ,ching deye woh chü juh guh dee juh,3 4 3 4 4 0 4 3,street
+E0062,请在这里停车。,"Pare aqui, por favor.",Please stop here.,tchíng dzái djâ li ting tchâ,ching dzeye juh lee ting chuh,3 4 4 3 2 1,street
+E0063,还有多远？,Quanto falta?,How much further is it?,hái iôu duô iuên,heye yoh dwoh üen,2 3 1 3,street
+E0064,要多长时间？,Quanto tempo leva?,How long does it take?,iáu duô tcháng shâ djiên,yow dwoh chahng shuh jyen,4 1 2 2 1,street
+E0065,可以走路去吗？,Dá para ir a pé?,Can I walk there?,kâ í dzôu lu tchü má,kuh ee dzoh loo chü mah,3 3 3 4 4 0,street
+E0066,往左走。,Vá para a esquerda.,Go left.,uâng dzuô dzôu,wahng dzwoh dzoh,3 3 3,street
+E0067,往右走。,Vá para a direita.,Go right.,uâng iôu dzôu,wahng yoh dzoh,3 4 3,street
+E0068,一直往前走。,Siga em frente.,Go straight ahead.,í djâ uâng tchiên dzôu,ee juh wahng chyen dzoh,1 2 3 2 3,street
+E0069,过马路。,Atravesse a rua.,Cross the road.,guô má lu,gwoh mah loo,4 3 4,street
+E0070,在银行旁边。,Fica ao lado do banco.,It’s next to the bank.,dzái in háng páng biên,dzeye een hahng pahng byen,4 2 2 2 1,street
+E0071,在酒店对面。,Fica em frente ao hotel.,It’s opposite the hotel.,dzái djiôu diên duêi miên,dzeye jyoh dyen dway myen,4 3 4 4 4,street
+E0072,我迷路了。,Estou perdida.,I’m lost.,uô mi lu lâ,woh mee loo luh,3 2 4 0,street
+E0073,能帮我看一下地图吗？,Pode conferir o mapa comigo?,Could you look at the map with me?,nâng báng uô kán í shiá di tu má,nung bahng woh kahn ee shyah dee too mah,2 1 3 4 1 4 4 2 0,street
+E0074,洗手间在哪儿？,Onde fica o banheiro?,Where is the toilet?,shi shôu djiên dzái nár,shee shoh jyen dzeye nahr,3 3 1 4 3 0,street
+E0075,有电梯吗？,Tem elevador?,Is there a lift?,iôu diên ti má,yoh dyen tee mah,3 4 1 0,street
+E0076,从哪个出口出去？,Por qual saída devo sair?,Which exit should I take?,tsong ná gâ tchu kôu tchu tchü,tsoong nah guh choo koh choo chü,2 3 0 1 3 1 4,street
+E0077,我在北门。,Estou no portão norte.,I’m at the north gate.,uô dzái bêi mân,woh dzeye bay mun,3 4 3 2,street
+E0078,请在南门等我。,Espere por mim no portão sul.,Please wait for me at the south gate.,tchíng dzái nán mân dâng uô,ching dzeye nahn mun dung woh,3 4 2 2 3 3,street
+E0079,这里可以打车吗？,Dá para chamar um táxi aqui?,Can I get a taxi here?,djâ li kâ í dá tchâ má,juh lee kuh ee dah chuh mah,4 3 3 3 3 1 0,street
+E0080,能帮我叫车吗？,Pode chamar um carro para mim?,Can you call a car for me?,nâng báng uô djiáu tchâ má,nung bahng woh jyow chuh mah,2 1 3 4 1 0,street
+E0081,我有预订。,Tenho uma reserva.,I have a booking.,uô iôu ü ding,woh yoh ü ding,3 3 4 4,hotel
+E0082,这是我的订单。,Aqui está minha reserva.,Here’s my booking.,djâ shâ uô dâ ding dán,juh shuh woh duh ding dahn,4 4 3 0 4 1,hotel
+E0083,我想办理入住。,Quero fazer o check-in.,I’d like to check in.,uô shiâng bán li hu dju,woh shyahng bahn lee roo joo,3 3 4 3 4 4,hotel
+E0084,可以提前入住吗？,Posso entrar mais cedo?,Can I check in early?,kâ í ti tchiên hu dju má,kuh ee tee chyen roo joo mah,3 3 2 2 4 4 0,hotel
+E0085,几点退房？,Até que horas é o check-out?,What time is check-out?,dji diên tuêi fáng,jee dyen tway fahng,3 3 4 2,hotel
+E0086,可以延迟退房吗？,Posso sair mais tarde?,Can I check out late?,kâ í iên tchâ tuêi fáng má,kuh ee yen chuh tway fahng mah,3 3 2 2 4 2 0,hotel
+E0087,我需要一间有窗户的房间。,Preciso de um quarto com janela.,I need a room with a window.,uô shü iáu í djiên iôu tchuâng hu dâ fáng djiên,woh shü yow ee jyen yoh chwahng hoo duh fahng jyen,3 1 4 1 1 3 1 0 0 2 1,hotel
+E0088,窗户能打开吗？,A janela abre?,Does the window open?,tchuâng hu nâng dá kái má,chwahng hoo nung dah keye mah,1 0 2 3 1 0,hotel
+E0089,有江景房吗？,Tem quarto com vista para o rio?,Is there a room with a river view?,iôu djiâng djing fáng má,yoh jyahng jing fahng mah,3 1 3 2 0,hotel
+E0090,我想住高一点的楼层。,Queria um andar mais alto.,I’d like a higher floor.,uô shiâng dju gáu í diên dâ lôu tsâng,woh shyahng joo gow ee dyen duh loh tsung,3 3 4 1 1 3 0 2 2,hotel
+E0091,我想要安静的房间。,Queria um quarto silencioso.,I’d like a quiet room.,uô shiâng iáu án djing dâ fáng djiên,woh shyahng yow ahn jing duh fahng jyen,3 3 4 1 4 0 2 1,hotel
+E0092,能换房间吗？,Posso trocar de quarto?,Can I change rooms?,nâng huân fáng djiên má,nung hwahn fahng jyen mah,2 4 2 1 0,hotel
+E0093,电梯在哪儿？,Onde fica o elevador?,Where is the lift?,diên ti dzái nár,dyen tee dzeye nahr,4 1 4 3 0,hotel
+E0094,房卡打不开门。,O cartão não abre a porta.,The key card won’t open the door.,fáng ká dá bu kái mân,fahng kah dah boo keye mun,2 3 3 4 1 2,hotel
+E0095,没有热水。,Não tem água quente.,There’s no hot water.,mêi iôu hâ shuêi,may yoh ruh shway,2 3 4 3,hotel
+E0096,空调坏了。,O ar-condicionado quebrou.,The air conditioning is broken.,kong tiáu huái lâ,koong tyow hwhy luh,1 2 4 0,hotel
+E0097,房费含早餐吗？,O café está incluído na diária?,Is breakfast included?,fáng fêi hán dzáu tsán má,fahng fay hahn dzow tsahn mah,2 4 2 3 1 0,hotel
+E0098,早餐几点开始？,Quando começa o café da manhã?,When does breakfast start?,dzáu tsán dji diên kái shâ,dzow tsahn jee dyen keye shuh,3 1 3 3 1 3,hotel
+E0099,可以寄存行李吗？,Posso deixar a bagagem aqui?,Can I leave my luggage here?,kâ í dji tsun shing li má,kuh ee jee tswoon shing lee mah,3 3 4 2 2 0 0,hotel
+E0100,我要退房。,Quero fazer o check-out.,I’d like to check out.,uô iáu tuêi fáng,woh yow tway fahng,3 4 4 2,hotel
+E0101,一位。,Uma pessoa.,Table for one.,í uêi,ee way,1 4,food
+E0102,两位。,Duas pessoas.,Table for two.,liâng uêi,lyahng way,3 4,food
+E0103,请给我菜单。,Pode trazer o cardápio?,Could I have the menu?,tchíng guêi uô tsái dán,ching gay woh tseye dahn,3 3 3 4 1,food
+E0104,有英文菜单吗？,Tem cardápio em inglês?,Is there an English menu?,iôu ing un tsái dán má,yoh ing woon tseye dahn mah,3 1 2 4 1 0,food
+E0105,我想点菜。,Quero fazer o pedido.,I’d like to order.,uô shiâng diên tsái,woh shyahng dyen tseye,3 3 3 4,food
+E0106,有什么推荐？,O que recomenda?,What do you recommend?,iôu shân mâ tuêi djiên,yoh shun muh tway jyen,3 2 0 1 4,food
+E0107,我要这个。,Quero isto.,I’ll have this.,uô iáu djâ gâ,woh yow juh guh,3 4 4 0,food
+E0108,这个辣吗？,Isto é picante?,Is this spicy?,djâ gâ lá má,juh guh lah mah,4 0 4 0,food
+E0109,请不要放辣椒。,"Sem pimenta, por favor.","No chilli, please.",tchíng bu iáu fáng lá djiáu,ching boo yow fahng lah jyow,3 4 4 4 4 1,food
+E0110,少放一点盐。,Use um pouco menos de sal.,"A little less salt, please.",sháu fáng í diên iên,show fahng ee dyen yen,3 4 1 3 2,food
+E0111,不要香菜。,Sem coentro.,No coriander.,bu iáu shiâng tsái,boo yow shyahng tseye,4 4 1 4,food
+E0112,这里面有花生吗？,Isto leva amendoim?,Does this contain peanuts?,djâ li miên iôu huá shâng má,juh lee myen yoh hwah shung mah,4 3 4 3 1 1 0,food
+E0113,这是什么肉？,Que carne é esta?,What kind of meat is this?,djâ shâ shân mâ hôu,juh shuh shun muh roh,4 4 2 0 4,food
+E0114,请给我一碗米饭。,"Uma tigela de arroz, por favor.","A bowl of rice, please.",tchíng guêi uô í uân mi fán,ching gay woh ee wahn mee fahn,3 3 3 1 3 3 4,food
+E0115,我要一杯热茶。,Quero uma xícara de chá quente.,I’d like a cup of hot tea.,uô iáu í bêi hâ tchá,woh yow ee bay ruh chah,3 4 1 1 4 2,food
+E0116,请给我一瓶水。,"Uma garrafa de água, por favor.","A bottle of water, please.",tchíng guêi uô í ping shuêi,ching gay woh ee ping shway,3 3 3 1 2 3,food
+E0117,不要冰块。,Sem gelo.,No ice.,bu iáu bing kuái,boo yow bing kwhy,4 4 1 4,food
+E0118,很好吃！,Muito gostoso!,Delicious!,hân háu tchâ,hun how chuh,3 3 1,food
+E0119,可以打包吗？,Pode embalar para levar?,Can I get this to go?,kâ í dá báu má,kuh ee dah bow mah,3 3 3 1 0,food
+E0120,请买单。,"A conta, por favor.","The bill, please.",tchíng mái dán,ching meye dahn,3 3 1,food
+E0121,这个多少钱？,Quanto custa isto?,How much is this?,djâ gâ duô sháu tchiên,juh guh dwoh show chyen,4 0 1 0 2,shops
+E0122,太贵了。,É caro demais.,It’s too expensive.,tái guêi lâ,teye gway luh,4 4 0,shops
+E0123,可以便宜一点吗？,Pode fazer um preço melhor?,Could you lower the price a little?,kâ í piên í í diên má,kuh ee pyen ee ee dyen mah,3 3 2 0 1 3 0,shops
+E0124,有别的颜色吗？,Tem outra cor?,Does it come in another colour?,iôu biê dâ iên sâ má,yoh byeh duh yen suh mah,3 2 0 2 4 0,shops
+E0125,有大一点的吗？,Tem um maior?,Do you have a larger one?,iôu dá í diên dâ má,yoh dah ee dyen duh mah,3 4 1 3 0 0,shops
+E0126,有小一点的吗？,Tem um menor?,Do you have a smaller one?,iôu shiáu í diên dâ má,yoh shyow ee dyen duh mah,3 3 1 3 0 0,shops
+E0127,我可以试试吗？,Posso experimentar?,May I try it?,uô kâ í shâ shâ má,woh kuh ee shuh shuh mah,3 3 3 4 0 0,shops
+E0128,试衣间在哪里？,Onde fica o provador?,Where is the fitting room?,shâ í djiên dzái ná li,shuh ee jyen dzeye nah lee,4 1 1 4 3 3,shops
+E0129,我只是看看。,Estou só olhando.,I’m just browsing.,uô djâ shâ kán kán,woh juh shuh kahn kahn,3 3 4 4 0,shops
+E0130,我要买这个。,Quero comprar isto.,I’d like to buy this.,uô iáu mái djâ gâ,woh yow meye juh guh,3 4 3 4 0,shops
+E0131,一共多少钱？,Quanto ficou no total?,How much is it altogether?,í gong duô sháu tchiên,ee goong dwoh show chyen,1 4 1 0 2,shops
+E0132,可以刷卡吗？,Posso pagar com cartão?,Can I pay by card?,kâ í shuá ká má,kuh ee shwah kah mah,3 3 1 3 0,shops
+E0133,可以用国际信用卡吗？,Aceitam cartão de crédito internacional?,Do you accept international credit cards?,kâ í iong guô dji shin iong ká má,kuh ee yoong gwoh jee sheen yoong kah mah,3 3 4 2 4 4 4 3 0,shops
+E0134,可以付现金吗？,Posso pagar em dinheiro?,Can I pay in cash?,kâ í fu shiên djin má,kuh ee foo shyen jeen mah,3 3 4 4 1 0,shops
+E0135,我用支付宝。,Vou usar Alipay.,I’ll use Alipay.,uô iong djâ fu báu,woh yoong juh foo bow,3 4 1 4 3,shops
+E0136,我扫你还是你扫我？,Eu escaneio ou você escaneia?,Do I scan your code or do you scan mine?,uô sáu ni hái shâ ni sáu uô,woh sow nee heye shuh nee sow woh,3 3 3 2 4 3 3 3,shops
+E0137,支付成功了吗？,O pagamento passou?,Did the payment go through?,djâ fu tchâng gong lâ má,juh foo chung goong luh mah,1 4 2 1 0 0,shops
+E0138,我已经付过了。,Já paguei.,I’ve already paid.,uô í djing fu guô lâ,woh ee jing foo gwoh luh,3 3 1 4 0 0,shops
+E0139,请给我收据。,"Quero o recibo, por favor.","A receipt, please.",tchíng guêi uô shôu djü,ching gay woh shoh jü,3 3 3 1 4,shops
+E0140,可以退款吗？,Posso receber um reembolso?,Can I get a refund?,kâ í tuêi kuân má,kuh ee tway kwahn mah,3 3 4 3 0,shops
+E0141,请帮帮我！,"Ajude-me, por favor!",Please help me!,tchíng báng báng uô,ching bahng bahng woh,3 1 1 3,help
+E0142,我需要帮助。,Preciso de ajuda.,I need help.,uô shü iáu báng dju,woh shü yow bahng joo,3 1 4 1 4,help
+E0143,我不舒服。,Não estou me sentindo bem.,I feel unwell.,uô bu shu fu,woh boo shoo foo,3 4 1 0,help
+E0144,我需要看医生。,Preciso consultar um médico.,I need to see a doctor.,uô shü iáu kán í shâng,woh shü yow kahn ee shung,3 1 4 4 1 1,help
+E0145,最近的医院在哪里？,Onde fica o hospital mais próximo?,Where is the nearest hospital?,dzuêi djin dâ í iuên dzái ná li,dzway jeen duh ee üen dzeye nah lee,4 4 0 1 4 4 3 3,help
+E0146,请叫救护车！,Chame uma ambulância!,Please call an ambulance!,tchíng djiáu djiôu hu tchâ,ching jyow jyoh hoo chuh,3 4 4 4 1,help
+E0147,附近有药店吗？,Tem farmácia por perto?,Is there a pharmacy nearby?,fu djin iôu iáu diên má,foo jeen yoh yow dyen mah,4 4 3 4 4 0,help
+E0148,我肚子疼。,Estou com dor de barriga.,My stomach hurts.,uô du dzâ tâng,woh doo dzuh tung,3 4 0 2,help
+E0149,我头疼。,Estou com dor de cabeça.,I have a headache.,uô tôu tâng,woh toh tung,3 2 2,help
+E0150,我对花生过敏。,Tenho alergia a amendoim.,I’m allergic to peanuts.,uô duêi huá shâng guô min,woh dway hwah shung gwoh meen,3 4 1 1 4 3,help
+E0151,请帮我报警。,Ajude-me a chamar a polícia.,Please help me call the police.,tchíng báng uô báu djing,ching bahng woh bow jing,3 1 3 4 3,help
+E0152,我的护照丢了。,Perdi meu passaporte.,I’ve lost my passport.,uô dâ hu djáu diôu lâ,woh duh hoo jow dyoh luh,3 0 4 4 1 0,help
+E0153,我的手机丢了。,Perdi meu celular.,I’ve lost my phone.,uô dâ shôu dji diôu lâ,woh duh shoh jee dyoh luh,3 0 3 1 1 0,help
+E0154,有无线网吗？,Tem Wi-Fi?,Is there Wi-Fi?,iôu u shiên uâng má,yoh oo shyen wahng mah,3 2 4 3 0,help
+E0155,无线网密码是多少？,Qual é a senha do Wi-Fi?,What’s the Wi-Fi password?,u shiên uâng mi má shâ duô sháu,oo shyen wahng mee mah shuh dwoh show,2 4 3 4 3 4 1 0,help
+E0156,手机没电了。,Acabou a bateria do celular.,My phone is out of battery.,shôu dji mêi diên lâ,shoh jee may dyen luh,3 1 2 4 0,help
+E0157,在哪里充电？,Onde posso carregar o celular?,Where can I charge my phone?,dzái ná li tchong diên,dzeye nah lee choong dyen,4 3 3 1 4,help
+E0158,这里没有信号。,Aqui não tem sinal.,There’s no signal here.,djâ li mêi iôu shin háu,juh lee may yoh sheen how,4 3 2 3 4 4,help
+E0159,请发给我地址。,Envie o endereço para mim.,Please send me the address.,tchíng fá guêi uô di djâ,ching fah gay woh dee juh,3 1 3 3 4 3,help
+E0160,请用翻译软件。,Use o aplicativo de tradução.,Please use a translation app.,tchíng iong fán í huân djiên,ching yoong fahn ee rwahn jyen,3 4 1 4 3 4,help
+E0161,今天开放吗？,Está aberto hoje?,Is it open today?,djin tiên kái fáng má,jeen tyen keye fahng mah,1 1 1 4 0,culture
+E0162,几点关门？,A que horas fecha?,When does it close?,dji diên guân mân,jee dyen gwahn mun,3 3 1 2,culture
+E0163,需要预约吗？,Precisa reservar?,Do I need a reservation?,shü iáu ü üê má,shü yow ü üeh mah,1 4 4 1 0,culture
+E0164,在哪里买门票？,Onde compro o ingresso?,Where do I buy an admission ticket?,dzái ná li mái mân piáu,dzeye nah lee meye mun pyow,4 3 3 3 2 4,culture
+E0165,可以拍照吗？,Posso fotografar?,May I take photos?,kâ í pái djáu má,kuh ee peye jow mah,3 3 1 4 0,culture
+E0166,能帮我拍张照吗？,Pode tirar uma foto minha?,Could you take a photo of me?,nâng báng uô pái djáng djáu má,nung bahng woh peye jahng jow mah,2 1 3 1 1 4 0,culture
+E0167,这里真美！,Que lugar lindo!,It’s beautiful here!,djâ li djân mêi,juh lee jun may,4 3 1 3,culture
+E0168,梅花开了。,A ameixeira floresceu.,The plum blossoms are out.,mêi huá kái lâ,may hwah keye luh,2 1 1 0,culture
+E0169,这是梅花吗？,Isto é flor de ameixeira?,Is this a plum blossom?,djâ shâ mêi huá má,juh shuh may hwah mah,4 4 2 1 0,culture
+E0170,这幅画是谁画的？,Quem pintou este quadro?,Who painted this picture?,djâ fu huá shâ shêi huá dâ,juh foo hwah shuh shay hwah duh,4 2 4 4 2 4 0,culture
+E0171,这个字是什么意思？,O que significa este caractere?,What does this character mean?,djâ gâ dzâ shâ shân mâ í sâ,juh guh dzuh shuh shun muh ee suh,4 0 4 4 2 0 4 0,culture
+E0172,我喜欢这首歌。,Gosto desta música.,I like this song.,uô shi huân djâ shôu gâ,woh shee hwahn juh shoh guh,3 3 1 4 3 1,culture
+E0173,这首歌叫什么名字？,Qual é o nome desta música?,What is this song called?,djâ shôu gâ djiáu shân mâ ming dzâ,juh shoh guh jyow shun muh ming dzuh,4 3 1 4 2 0 2 0,culture
+E0174,我在学中文。,Estou aprendendo chinês.,I’m learning Chinese.,uô dzái shiüê djong un,woh dzeye shüeh joong woon,3 4 2 1 2,culture
+E0175,我喜欢中国画。,Gosto de pintura chinesa.,I like Chinese painting.,uô shi huân djong guô huá,woh shee hwahn joong gwoh hwah,3 3 1 1 2 4,culture
+E0176,我想去看灯会。,Quero ver o festival de lanternas.,I want to see the lantern festival.,uô shiâng tchü kán dâng huêi,woh shyahng chü kahn dung hway,3 3 4 4 1 4,culture
+E0177,哪里可以泡温泉？,Onde posso tomar um banho termal?,Where can I soak in a hot spring?,ná li kâ í páu un tchüên,nah lee kuh ee pow woon chüen,3 3 3 3 4 1 2,culture
+E0178,需要穿泳衣吗？,Preciso usar roupa de banho?,Do I need to wear a swimsuit?,shü iáu tchuân iong í má,shü yow chwahn yoong ee mah,1 4 1 3 1 0,culture
+E0179,更衣室在哪里？,Onde fica o vestiário?,Where is the changing room?,gâng í shâ dzái ná li,gung ee shuh dzeye nah lee,1 1 4 4 3 3,culture
+E0180,有储物柜吗？,Tem armário para guardar as coisas?,Are there lockers?,iôu tchu u guêi má,yoh choo oo gway mah,3 3 4 4 0,culture
+E0181,我到了。,Cheguei.,I’m here.,uô dáu lâ,woh dow luh,3 4 0,journey
+E0182,我明天去南京。,Amanhã vou a Nanjing.,I’m going to Nanjing tomorrow.,uô ming tiên tchü nán djing,woh ming tyen chü nahn jing,3 2 1 4 2 1,journey
+E0183,我从北京来。,Venho de Pequim.,I’ve come from Beijing.,uô tsong bêi djing lái,woh tsoong bay jing leye,3 2 3 1 2,journey
+E0184,我想看长城。,Quero ver a Grande Muralha.,I want to see the Great Wall.,uô shiâng kán tcháng tchâng,woh shyahng kahn chahng chung,3 3 4 2 2,journey
+E0185,我想去故宫。,Quero ir à Cidade Proibida.,I’d like to visit the Forbidden City.,uô shiâng tchü gu gong,woh shyahng chü goo goong,3 3 4 4 1,journey
+E0186,今晚有灯会吗？,Tem festival de lanternas hoje à noite?,Is there a lantern festival tonight?,djin uân iôu dâng huêi má,jeen wahn yoh dung hway mah,1 3 3 1 4 0,journey
+E0187,明天会下雨吗？,Vai chover amanhã?,Will it rain tomorrow?,ming tiên huêi shiá ü má,ming tyen hway shyah ü mah,2 1 4 4 3 0,journey
+E0188,今天很冷。,Hoje está muito frio.,It’s cold today.,djin tiên hân lâng,jeen tyen hun lung,1 1 3 3,journey
+E0189,下雪了！,Começou a nevar!,It’s snowing!,shiá shiüê lâ,shyah shüeh luh,4 3 0,journey
+E0190,山上有雾吗？,Tem neblina na montanha?,Is it foggy on the mountain?,shán sháng iôu u má,shahn shahng yoh oo mah,1 4 3 4 0,journey
+E0191,我想坐船。,Quero passear de barco.,I’d like to take a boat ride.,uô shiâng dzuô tchuân,woh shyahng dzwoh chwahn,3 3 4 2,journey
+E0192,船票多少钱？,Quanto custa a passagem de barco?,How much is the boat ticket?,tchuân piáu duô sháu tchiên,chwahn pyow dwoh show chyen,2 4 1 0 2,journey
+E0193,我想去喝早茶。,Quero tomar chá matinal cantonês.,I want to go for Cantonese morning tea.,uô shiâng tchü hâ dzáu tchá,woh shyahng chü huh dzow chah,3 3 4 1 3 2,journey
+E0194,我想去外滩。,Quero ir ao Bund.,I’d like to go to the Bund.,uô shiâng tchü uái tán,woh shyahng chü why tahn,3 3 4 4 1,journey
+E0195,从这里能看到东方明珠吗？,Dá para ver a Pérola Oriental daqui?,Can you see the Oriental Pearl from here?,tsong djâ li nâng kán dáu dong fáng ming dju má,tsoong juh lee nung kahn dow doong fahng ming joo mah,2 4 3 2 4 4 1 1 2 1 0,journey
+E0196,今天是我的生日。,Hoje é meu aniversário.,It’s my birthday today.,djin tiên shâ uô dâ shâng hi,jeen tyen shuh woh duh shung ruh,1 1 4 3 0 1 4,journey
+E0197,我的生日是三月十四号。,Meu aniversário é em 14 de março.,My birthday is on 14 March.,uô dâ shâng hi shâ sán üê shâ sâ háu,woh duh shung ruh shuh sahn üeh shuh suh how,3 0 1 4 4 1 4 2 4 4,journey
+E0198,生日快乐！,Feliz aniversário!,Happy birthday!,shâng hi kuái lâ,shung ruh kwhy luh,1 4 4 4,journey
+E0199,旅途愉快！,Boa viagem!,Have a good trip!,lü tu ü kuái,lü too ü kwhy,3 2 2 4,journey
+E0200,下次见！,Até a próxima!,See you next time!,shiá tsâ djiên,shyah tsuh jyen,4 4 4,journey
+R001,一,um,one,í,ee,1,radicals
+R002,丨,vertical,vertical line,gun,gwoon,3,radicals
+R003,丶,ponto,dot,dju,joo,3,radicals
+R004,丿,traço à esquerda,left sweep,piê,pyeh,3,radicals
+R005,乙,segundo,second,í,ee,3,radicals
+R006,亅,gancho,hook,djüê,jüeh,2,radicals
+R007,二,dois,two,âr,ur,4,radicals
+R008,亠,tampa,lid,tôu,toh,2,radicals
+R009,人,pessoa,person,hân,run,2,radicals
+R010,儿,pernas,legs,âr,ur,2,radicals
+R011,入,entrar,enter,hu,roo,4,radicals
+R012,八,oito,eight,bá,bah,1,radicals
+R013,冂,moldura aberta,open frame,djiong,jyoong,1,radicals
+R014,冖,cobertura,cover,mi,mee,4,radicals
+R015,冫,gelo,ice,bing,bing,1,radicals
+R016,几,mesinha,table,dji,jee,1,radicals
+R017,凵,recipiente aberto,open box,tchiên,chyen,3,radicals
+R018,刀,faca,knife,dáu,dow,1,radicals
+R019,力,força,strength,li,lee,4,radicals
+R020,勹,embrulhar,wrap,báu,bow,1,radicals
+R021,匕,colher,spoon,bi,bee,3,radicals
+R022,匚,caixa lateral,side box,fáng,fahng,1,radicals
+R023,匸,esconderijo,hiding place,shi,shee,4,radicals
+R024,十,dez,ten,shâ,shuh,2,radicals
+R025,卜,adivinhação,divination,bu,boo,3,radicals
+R026,卩,selo,seal,djiê,jyeh,2,radicals
+R027,厂,penhasco,cliff,hán,hahn,4,radicals
+R028,厶,privado,private,sâ,suh,1,radicals
+R029,又,de novo,again,iôu,yoh,4,radicals
+R030,口,boca,mouth,kôu,koh,3,radicals
+R031,囗,recinto,enclosure,uêi,way,2,radicals
+R032,土,terra,earth,tu,too,3,radicals
+R033,士,erudito,scholar,shâ,shuh,4,radicals
+R034,夂,ir adiante,go,djâ,juh,3,radicals
+R035,夊,passo lento,slow step,suêi,sway,1,radicals
+R036,夕,entardecer,evening,shi,shee,1,radicals
+R037,大,grande,big,dá,dah,4,radicals
+R038,女,mulher,woman,nü,nü,3,radicals
+R039,子,criança,child,dzâ,dzuh,0,radicals
+R040,宀,telhado,roof,miên,myen,2,radicals
+R041,寸,polegada chinesa,Chinese inch,tsun,tswoon,4,radicals
+R042,小,pequeno,small,shiáu,shyow,3,radicals
+R043,尢,perna curvada,bent leg,iôu,yoh,2,radicals
+R044,尸,corpo sem vida,corpse,shâ,shuh,1,radicals
+R045,屮,broto,sprout,tchâ,chuh,4,radicals
+R046,山,montanha,mountain,shán,shahn,1,radicals
+R047,巛,rio,river,tchuân,chwahn,1,radicals
+R048,工,trabalho,work,gong,goong,1,radicals
+R049,己,si mesmo,self,dji,jee,3,radicals
+R050,巾,tecido,cloth,djin,jeen,1,radicals
+R051,干,escudo,shield,gán,gahn,1,radicals
+R052,幺,fio curto,short thread,iáu,yow,1,radicals
+R053,广,abrigo,shelter,iên,yen,3,radicals
+R054,廴,passada longa,long stride,in,een,3,radicals
+R055,廾,duas mãos,two hands,gong,goong,3,radicals
+R056,弋,atirar com dardo,shoot,í,ee,4,radicals
+R057,弓,arco,bow,gong,goong,1,radicals
+R058,彐,focinho,snout,dji,jee,4,radicals
+R059,彡,pelagem,bristles,shán,shahn,1,radicals
+R060,彳,passo curto,short step,tchâ,chuh,4,radicals
+R061,心,coração,heart,shin,sheen,1,radicals
+R062,戈,alabarda,halberd,gâ,guh,1,radicals
+R063,戶,porta simples,door,hu,hoo,4,radicals
+R064,手,mão,hand,shôu,shoh,3,radicals
+R065,支,ramo,branch,djâ,juh,1,radicals
+R066,攴,bater,strike,pu,poo,1,radicals
+R067,文,escrita,writing,un,woon,2,radicals
+R068,斗,concha de medida,dipper,dôu,doh,3,radicals
+R069,斤,machado,axe,djin,jeen,1,radicals
+R070,方,direção,direction,fáng,fahng,1,radicals
+R071,无,sem,without,u,oo,2,radicals
+R072,日,sol,sun,hi,ruh,4,radicals
+R073,曰,dizer,say,üê,üeh,1,radicals
+R074,月,lua,moon,üê,üeh,4,radicals
+R075,木,árvore,tree,mu,moo,4,radicals
+R076,欠,dever,owe,tchiên,chyen,4,radicals
+R077,止,parar,stop,djâ,juh,3,radicals
+R078,歹,morte,death,dái,deye,3,radicals
+R079,殳,arma,weapon,shu,shoo,1,radicals
+R080,毋,proibição,do not,u,oo,2,radicals
+R081,比,comparar,compare,bi,bee,3,radicals
+R082,毛,pelo,hair,máu,mow,2,radicals
+R083,氏,clã,clan,shâ,shuh,4,radicals
+R084,气,vapor,steam,tchi,chee,4,radicals
+R085,水,água,water,shuêi,shway,3,radicals
+R086,火,fogo,fire,huô,hwoh,3,radicals
+R087,爪,garra,claw,djáu,jow,3,radicals
+R088,父,pai,father,fu,foo,4,radicals
+R089,爻,linhas cruzadas,crossed lines,iáu,yow,2,radicals
+R090,爿,madeira partida,split wood,pán,pahn,2,radicals
+R091,片,fatia,slice,piên,pyen,4,radicals
+R092,牙,presa,fang,iá,yah,2,radicals
+R093,牛,boi,ox,niôu,nyoh,2,radicals
+R094,犬,cão,dog,tchüên,chüen,3,radicals
+R095,玄,mistério,profound,shüên,shüen,2,radicals
+R096,玉,jade,jade,ü,ü,4,radicals
+R097,瓜,melão,melon,guá,gwah,1,radicals
+R098,瓦,telha,tile,uá,wah,3,radicals
+R099,甘,doce,sweet,gán,gahn,1,radicals
+R100,生,nascer,birth,shâng,shung,1,radicals
+R101,用,usar,use,iong,yoong,4,radicals
+R102,田,campo,field,tiên,tyen,2,radicals
+R103,疋,peça de tecido,bolt of cloth,pi,pee,3,radicals
+R104,疒,doença,illness,nâ,nuh,4,radicals
+R105,癶,passos divergentes,outspread feet,bô,baw,1,radicals
+R106,白,branco,white,bái,beye,2,radicals
+R107,皮,pele,skin,pi,pee,2,radicals
+R108,皿,vasilha,dish,min,meen,3,radicals
+R109,目,olho,eye,mu,moo,4,radicals
+R110,矛,lança,spear,máu,mow,2,radicals
+R111,矢,flecha,arrow,shâ,shuh,3,radicals
+R112,石,pedra,stone,shâ,shuh,2,radicals
+R113,示,mostrar,show,shâ,shuh,4,radicals
+R114,禸,pegada,track,hôu,roh,2,radicals
+R115,禾,cereal,grain,hâ,huh,2,radicals
+R116,穴,caverna,cave,shiüê,shüeh,2,radicals
+R117,立,ficar de pé,stand,li,lee,4,radicals
+R118,竹,bambu,bamboo,dju,joo,2,radicals
+R119,米,arroz,rice,mi,mee,3,radicals
+R120,糸,seda,silk,mi,mee,4,radicals
+R121,缶,jarro,jar,fôu,foh,3,radicals
+R122,网,rede,net,uâng,wahng,3,radicals
+R123,羊,ovelha,sheep,iâng,yahng,2,radicals
+R124,羽,pena,feather,ü,ü,3,radicals
+R125,老,velho,old,láu,low,3,radicals
+R126,而,e,and,âr,ur,2,radicals
+R127,耒,arado,plough,lêi,lay,3,radicals
+R128,耳,orelha,ear,âr,ur,3,radicals
+R129,聿,pincel,brush,ü,ü,4,radicals
+R130,肉,carne,meat,hôu,roh,4,radicals
+R131,臣,ministro,minister,tchân,chun,2,radicals
+R132,自,si mesmo,self,dzâ,dzuh,4,radicals
+R133,至,chegar,arrive,djâ,juh,4,radicals
+R134,臼,pilão,mortar,djiôu,jyoh,4,radicals
+R135,舌,língua,tongue,shâ,shuh,2,radicals
+R136,舛,oposição,opposition,tchuân,chwahn,3,radicals
+R137,舟,barco,boat,djôu,joh,1,radicals
+R138,艮,limite,boundary,gân,gun,3,radicals
+R139,色,cor,colour,sâ,suh,4,radicals
+R140,艸,erva,grass,tsáu,tsow,3,radicals
+R141,虍,listras de tigre,tiger stripes,hu,hoo,1,radicals
+R142,虫,inseto,insect,tchong,choong,2,radicals
+R143,血,sangue,blood,shiüê,shüeh,4,radicals
+R144,行,andar,walk,shing,shing,2,radicals
+R145,衣,roupa,clothing,í,ee,1,radicals
+R146,襾,cobrir,cover,iá,yah,4,radicals
+R147,見,ver,see,djiên,jyen,4,radicals
+R148,角,chifre,horn,djiáu,jyow,3,radicals
+R149,言,fala,speech,iên,yen,2,radicals
+R150,谷,vale,valley,gu,goo,3,radicals
+R151,豆,feijão,bean,dôu,doh,4,radicals
+R152,豕,porco,pig,shâ,shuh,3,radicals
+R153,豸,animal selvagem,wild beast,djâ,juh,4,radicals
+R154,貝,concha,shell,bêi,bay,4,radicals
+R155,赤,vermelho,red,tchâ,chuh,4,radicals
+R156,走,caminhar,walk,dzôu,dzoh,3,radicals
+R157,足,pé,foot,dzu,dzoo,2,radicals
+R158,身,corpo,body,shân,shun,1,radicals
+R159,車,veículo,vehicle,tchâ,chuh,1,radicals
+R160,辛,amargo,bitter,shin,sheen,1,radicals
+R161,辰,tempo,time,tchân,chun,2,radicals
+R162,辵,caminho,walk,tchuô,chwoh,4,radicals
+R163,邑,cidade,city,í,ee,4,radicals
+R164,酉,vinho,wine,iôu,yoh,3,radicals
+R165,釆,distinguir,distinguish,biên,byen,4,radicals
+R166,里,aldeia,village,li,lee,3,radicals
+R167,金,metal,metal,djin,jeen,1,radicals
+R168,長,longo,long,tcháng,chahng,2,radicals
+R169,門,portão,gate,mân,mun,2,radicals
+R170,阜,colina,mound,fu,foo,4,radicals
+R171,隶,capturar,capture,li,lee,4,radicals
+R172,隹,ave de cauda curta,short-tailed bird,djuêi,jway,1,radicals
+R173,雨,chuva,rain,ü,ü,3,radicals
+R174,靑,azul-esverdeado,blue-green,tchíng,ching,1,radicals
+R175,非,negação,negative,fêi,fay,1,radicals
+R176,面,rosto,face,miên,myen,4,radicals
+R177,革,couro,leather,gâ,guh,2,radicals
+R178,韋,couro curtido,tanned leather,uêi,way,2,radicals
+R179,韭,cebolinha chinesa,Chinese chives,djiôu,jyoh,3,radicals
+R180,音,som,sound,in,een,1,radicals
+R181,頁,cabeça,head,iê,yeh,4,radicals
+R182,風,vento,wind,fâng,fung,1,radicals
+R183,飛,voar,fly,fêi,fay,1,radicals
+R184,食,comer,eat,shâ,shuh,2,radicals
+R185,首,cabeça,head,shôu,shoh,3,radicals
+R186,香,fragrância,fragrance,shiâng,shyahng,1,radicals
+R187,馬,cavalo,horse,má,mah,3,radicals
+R188,骨,osso,bone,gu,goo,3,radicals
+R189,高,alto,tall,gáu,gow,1,radicals
+R190,髟,cabelo comprido,long hair,biáu,byow,1,radicals
+R191,鬥,lutar,fight,dôu,doh,4,radicals
+R192,鬯,vinho ritual,ritual wine,tcháng,chahng,4,radicals
+R193,鬲,caldeirão,cauldron,li,lee,4,radicals
+R194,鬼,fantasma,ghost,guêi,gway,3,radicals
+R195,魚,peixe,fish,ü,ü,2,radicals
+R196,鳥,pássaro,bird,niáu,nyow,3,radicals
+R197,鹵,sal,salt,lu,loo,3,radicals
+R198,鹿,cervo,deer,lu,loo,4,radicals
+R199,麥,trigo,wheat,mái,meye,4,radicals
+R200,麻,cânhamo,hemp,má,mah,2,radicals
+R201,黃,amarelo,yellow,huâng,hwahng,2,radicals
+R202,黍,milheto,millet,shu,shoo,3,radicals
+R203,黑,preto,black,hêi,hay,1,radicals
+R204,黹,bordado,embroidery,djâ,juh,3,radicals
+R205,黽,anfíbio,frog,min,meen,3,radicals
+R206,鼎,vaso ritual,tripod vessel,ding,ding,3,radicals
+R207,鼓,tambor,drum,gu,goo,3,radicals
+R208,鼠,rato,mouse,shu,shoo,3,radicals
+R209,鼻,nariz,nose,bi,bee,2,radicals
+R210,齊,uniforme,even,tchi,chee,2,radicals
+R211,齒,dente,tooth,tchâ,chuh,3,radicals
+R212,龍,dragão,dragon,long,loong,2,radicals
+R213,龜,tartaruga,turtle,guêi,gway,1,radicals
+R214,龠,flauta,flute,üê,üeh,4,radicals

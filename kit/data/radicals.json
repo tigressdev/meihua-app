@@ -1,0 +1,5259 @@
+[
+  {
+    "id": "R001",
+    "n": 1,
+    "text": {
+      "pt-BR": "um",
+      "en": "one",
+      "zh-CN": "一"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "í",
+      "en": "ee"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yi1"
+      ]
+    }
+  },
+  {
+    "id": "R002",
+    "n": 2,
+    "text": {
+      "pt-BR": "vertical",
+      "en": "vertical line",
+      "zh-CN": "丨"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "gun",
+      "en": "gwoon"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gun3"
+      ]
+    }
+  },
+  {
+    "id": "R003",
+    "n": 3,
+    "text": {
+      "pt-BR": "ponto",
+      "en": "dot",
+      "zh-CN": "丶"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "dju",
+      "en": "joo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhu3"
+      ]
+    }
+  },
+  {
+    "id": "R004",
+    "n": 4,
+    "text": {
+      "pt-BR": "traço à esquerda",
+      "en": "left sweep",
+      "zh-CN": "丿"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "piê",
+      "en": "pyeh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pie3"
+      ]
+    }
+  },
+  {
+    "id": "R005",
+    "n": 5,
+    "text": {
+      "pt-BR": "segundo",
+      "en": "second",
+      "zh-CN": "乙"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "í",
+      "en": "ee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yi3"
+      ]
+    }
+  },
+  {
+    "id": "R006",
+    "n": 6,
+    "text": {
+      "pt-BR": "gancho",
+      "en": "hook",
+      "zh-CN": "亅"
+    },
+    "forms": [],
+    "strokes": 1,
+    "guide": {
+      "pt-BR": "djüê",
+      "en": "jüeh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jue2"
+      ]
+    }
+  },
+  {
+    "id": "R007",
+    "n": 7,
+    "text": {
+      "pt-BR": "dois",
+      "en": "two",
+      "zh-CN": "二"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "âr",
+      "en": "ur"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "er4"
+      ]
+    }
+  },
+  {
+    "id": "R008",
+    "n": 8,
+    "text": {
+      "pt-BR": "tampa",
+      "en": "lid",
+      "zh-CN": "亠"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "tôu",
+      "en": "toh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "tou2"
+      ]
+    }
+  },
+  {
+    "id": "R009",
+    "n": 9,
+    "text": {
+      "pt-BR": "pessoa",
+      "en": "person",
+      "zh-CN": "人"
+    },
+    "forms": [
+      "亻"
+    ],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "hân",
+      "en": "run"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ren2"
+      ]
+    }
+  },
+  {
+    "id": "R010",
+    "n": 10,
+    "text": {
+      "pt-BR": "pernas",
+      "en": "legs",
+      "zh-CN": "儿"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "âr",
+      "en": "ur"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "er2"
+      ]
+    }
+  },
+  {
+    "id": "R011",
+    "n": 11,
+    "text": {
+      "pt-BR": "entrar",
+      "en": "enter",
+      "zh-CN": "入"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "hu",
+      "en": "roo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ru4"
+      ]
+    }
+  },
+  {
+    "id": "R012",
+    "n": 12,
+    "text": {
+      "pt-BR": "oito",
+      "en": "eight",
+      "zh-CN": "八"
+    },
+    "forms": [
+      "丷"
+    ],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "bá",
+      "en": "bah"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ba1"
+      ]
+    }
+  },
+  {
+    "id": "R013",
+    "n": 13,
+    "text": {
+      "pt-BR": "moldura aberta",
+      "en": "open frame",
+      "zh-CN": "冂"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "djiong",
+      "en": "jyoong"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jiong1"
+      ]
+    }
+  },
+  {
+    "id": "R014",
+    "n": 14,
+    "text": {
+      "pt-BR": "cobertura",
+      "en": "cover",
+      "zh-CN": "冖"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "mi",
+      "en": "mee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mi4"
+      ]
+    }
+  },
+  {
+    "id": "R015",
+    "n": 15,
+    "text": {
+      "pt-BR": "gelo",
+      "en": "ice",
+      "zh-CN": "冫"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "bing",
+      "en": "bing"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bing1"
+      ]
+    }
+  },
+  {
+    "id": "R016",
+    "n": 16,
+    "text": {
+      "pt-BR": "mesinha",
+      "en": "table",
+      "zh-CN": "几"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "dji",
+      "en": "jee"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ji1"
+      ]
+    }
+  },
+  {
+    "id": "R017",
+    "n": 17,
+    "text": {
+      "pt-BR": "recipiente aberto",
+      "en": "open box",
+      "zh-CN": "凵"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "tchiên",
+      "en": "chyen"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "qian3"
+      ]
+    }
+  },
+  {
+    "id": "R018",
+    "n": 18,
+    "text": {
+      "pt-BR": "faca",
+      "en": "knife",
+      "zh-CN": "刀"
+    },
+    "forms": [
+      "刂"
+    ],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "dáu",
+      "en": "dow"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "dao1"
+      ]
+    }
+  },
+  {
+    "id": "R019",
+    "n": 19,
+    "text": {
+      "pt-BR": "força",
+      "en": "strength",
+      "zh-CN": "力"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "li",
+      "en": "lee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "li4"
+      ]
+    }
+  },
+  {
+    "id": "R020",
+    "n": 20,
+    "text": {
+      "pt-BR": "embrulhar",
+      "en": "wrap",
+      "zh-CN": "勹"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "báu",
+      "en": "bow"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bao1"
+      ]
+    }
+  },
+  {
+    "id": "R021",
+    "n": 21,
+    "text": {
+      "pt-BR": "colher",
+      "en": "spoon",
+      "zh-CN": "匕"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "bi",
+      "en": "bee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bi3"
+      ]
+    }
+  },
+  {
+    "id": "R022",
+    "n": 22,
+    "text": {
+      "pt-BR": "caixa lateral",
+      "en": "side box",
+      "zh-CN": "匚"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "fáng",
+      "en": "fahng"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fang1"
+      ]
+    }
+  },
+  {
+    "id": "R023",
+    "n": 23,
+    "text": {
+      "pt-BR": "esconderijo",
+      "en": "hiding place",
+      "zh-CN": "匸"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "shi",
+      "en": "shee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xi4"
+      ]
+    }
+  },
+  {
+    "id": "R024",
+    "n": 24,
+    "text": {
+      "pt-BR": "dez",
+      "en": "ten",
+      "zh-CN": "十"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi2"
+      ]
+    }
+  },
+  {
+    "id": "R025",
+    "n": 25,
+    "text": {
+      "pt-BR": "adivinhação",
+      "en": "divination",
+      "zh-CN": "卜"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "bu",
+      "en": "boo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bu3"
+      ]
+    }
+  },
+  {
+    "id": "R026",
+    "n": 26,
+    "text": {
+      "pt-BR": "selo",
+      "en": "seal",
+      "zh-CN": "卩"
+    },
+    "forms": [
+      "㔾"
+    ],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "djiê",
+      "en": "jyeh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jie2"
+      ]
+    }
+  },
+  {
+    "id": "R027",
+    "n": 27,
+    "text": {
+      "pt-BR": "penhasco",
+      "en": "cliff",
+      "zh-CN": "厂"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "hán",
+      "en": "hahn"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "han4"
+      ]
+    }
+  },
+  {
+    "id": "R028",
+    "n": 28,
+    "text": {
+      "pt-BR": "privado",
+      "en": "private",
+      "zh-CN": "厶"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "sâ",
+      "en": "suh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "si1"
+      ]
+    }
+  },
+  {
+    "id": "R029",
+    "n": 29,
+    "text": {
+      "pt-BR": "de novo",
+      "en": "again",
+      "zh-CN": "又"
+    },
+    "forms": [],
+    "strokes": 2,
+    "guide": {
+      "pt-BR": "iôu",
+      "en": "yoh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "you4"
+      ]
+    }
+  },
+  {
+    "id": "R030",
+    "n": 30,
+    "text": {
+      "pt-BR": "boca",
+      "en": "mouth",
+      "zh-CN": "口"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "kôu",
+      "en": "koh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "kou3"
+      ]
+    }
+  },
+  {
+    "id": "R031",
+    "n": 31,
+    "text": {
+      "pt-BR": "recinto",
+      "en": "enclosure",
+      "zh-CN": "囗"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "uêi",
+      "en": "way"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wei2"
+      ]
+    }
+  },
+  {
+    "id": "R032",
+    "n": 32,
+    "text": {
+      "pt-BR": "terra",
+      "en": "earth",
+      "zh-CN": "土"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "tu",
+      "en": "too"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "tu3"
+      ]
+    }
+  },
+  {
+    "id": "R033",
+    "n": 33,
+    "text": {
+      "pt-BR": "erudito",
+      "en": "scholar",
+      "zh-CN": "士"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi4"
+      ]
+    }
+  },
+  {
+    "id": "R034",
+    "n": 34,
+    "text": {
+      "pt-BR": "ir adiante",
+      "en": "go",
+      "zh-CN": "夂"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi3"
+      ]
+    }
+  },
+  {
+    "id": "R035",
+    "n": 35,
+    "text": {
+      "pt-BR": "passo lento",
+      "en": "slow step",
+      "zh-CN": "夊"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "suêi",
+      "en": "sway"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "sui1"
+      ]
+    }
+  },
+  {
+    "id": "R036",
+    "n": 36,
+    "text": {
+      "pt-BR": "entardecer",
+      "en": "evening",
+      "zh-CN": "夕"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shi",
+      "en": "shee"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xi1"
+      ]
+    }
+  },
+  {
+    "id": "R037",
+    "n": 37,
+    "text": {
+      "pt-BR": "grande",
+      "en": "big",
+      "zh-CN": "大"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "dá",
+      "en": "dah"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "da4"
+      ]
+    }
+  },
+  {
+    "id": "R038",
+    "n": 38,
+    "text": {
+      "pt-BR": "mulher",
+      "en": "woman",
+      "zh-CN": "女"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "nü",
+      "en": "nü"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "nv3"
+      ]
+    }
+  },
+  {
+    "id": "R039",
+    "n": 39,
+    "text": {
+      "pt-BR": "criança",
+      "en": "child",
+      "zh-CN": "子"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "dzâ",
+      "en": "dzuh"
+    },
+    "tone": [
+      0
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zi5"
+      ]
+    }
+  },
+  {
+    "id": "R040",
+    "n": 40,
+    "text": {
+      "pt-BR": "telhado",
+      "en": "roof",
+      "zh-CN": "宀"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "miên",
+      "en": "myen"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mian2"
+      ]
+    }
+  },
+  {
+    "id": "R041",
+    "n": 41,
+    "text": {
+      "pt-BR": "polegada chinesa",
+      "en": "Chinese inch",
+      "zh-CN": "寸"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "tsun",
+      "en": "tswoon"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "cun4"
+      ]
+    }
+  },
+  {
+    "id": "R042",
+    "n": 42,
+    "text": {
+      "pt-BR": "pequeno",
+      "en": "small",
+      "zh-CN": "小"
+    },
+    "forms": [
+      "乚"
+    ],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shiáu",
+      "en": "shyow"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xiao3"
+      ]
+    }
+  },
+  {
+    "id": "R043",
+    "n": 43,
+    "text": {
+      "pt-BR": "perna curvada",
+      "en": "bent leg",
+      "zh-CN": "尢"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "iôu",
+      "en": "yoh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "you2"
+      ]
+    }
+  },
+  {
+    "id": "R044",
+    "n": 44,
+    "text": {
+      "pt-BR": "corpo sem vida",
+      "en": "corpse",
+      "zh-CN": "尸"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi1"
+      ]
+    }
+  },
+  {
+    "id": "R045",
+    "n": 45,
+    "text": {
+      "pt-BR": "broto",
+      "en": "sprout",
+      "zh-CN": "屮"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "tchâ",
+      "en": "chuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "che4"
+      ]
+    }
+  },
+  {
+    "id": "R046",
+    "n": 46,
+    "text": {
+      "pt-BR": "montanha",
+      "en": "mountain",
+      "zh-CN": "山"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shán",
+      "en": "shahn"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shan1"
+      ]
+    }
+  },
+  {
+    "id": "R047",
+    "n": 47,
+    "text": {
+      "pt-BR": "rio",
+      "en": "river",
+      "zh-CN": "巛"
+    },
+    "forms": [
+      "川"
+    ],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "tchuân",
+      "en": "chwahn"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chuan1"
+      ]
+    }
+  },
+  {
+    "id": "R048",
+    "n": 48,
+    "text": {
+      "pt-BR": "trabalho",
+      "en": "work",
+      "zh-CN": "工"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "gong",
+      "en": "goong"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gong1"
+      ]
+    }
+  },
+  {
+    "id": "R049",
+    "n": 49,
+    "text": {
+      "pt-BR": "si mesmo",
+      "en": "self",
+      "zh-CN": "己"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "dji",
+      "en": "jee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ji3"
+      ]
+    }
+  },
+  {
+    "id": "R050",
+    "n": 50,
+    "text": {
+      "pt-BR": "tecido",
+      "en": "cloth",
+      "zh-CN": "巾"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "djin",
+      "en": "jeen"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jin1"
+      ]
+    }
+  },
+  {
+    "id": "R051",
+    "n": 51,
+    "text": {
+      "pt-BR": "escudo",
+      "en": "shield",
+      "zh-CN": "干"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "gán",
+      "en": "gahn"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gan1"
+      ]
+    }
+  },
+  {
+    "id": "R052",
+    "n": 52,
+    "text": {
+      "pt-BR": "fio curto",
+      "en": "short thread",
+      "zh-CN": "幺"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "iáu",
+      "en": "yow"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yao1"
+      ]
+    }
+  },
+  {
+    "id": "R053",
+    "n": 53,
+    "text": {
+      "pt-BR": "abrigo",
+      "en": "shelter",
+      "zh-CN": "广"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "iên",
+      "en": "yen"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yan3"
+      ]
+    }
+  },
+  {
+    "id": "R054",
+    "n": 54,
+    "text": {
+      "pt-BR": "passada longa",
+      "en": "long stride",
+      "zh-CN": "廴"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "in",
+      "en": "een"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yin3"
+      ]
+    }
+  },
+  {
+    "id": "R055",
+    "n": 55,
+    "text": {
+      "pt-BR": "duas mãos",
+      "en": "two hands",
+      "zh-CN": "廾"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "gong",
+      "en": "goong"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gong3"
+      ]
+    }
+  },
+  {
+    "id": "R056",
+    "n": 56,
+    "text": {
+      "pt-BR": "atirar com dardo",
+      "en": "shoot",
+      "zh-CN": "弋"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "í",
+      "en": "ee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yi4"
+      ]
+    }
+  },
+  {
+    "id": "R057",
+    "n": 57,
+    "text": {
+      "pt-BR": "arco",
+      "en": "bow",
+      "zh-CN": "弓"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "gong",
+      "en": "goong"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gong1"
+      ]
+    }
+  },
+  {
+    "id": "R058",
+    "n": 58,
+    "text": {
+      "pt-BR": "focinho",
+      "en": "snout",
+      "zh-CN": "彐"
+    },
+    "forms": [
+      "彑"
+    ],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "dji",
+      "en": "jee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ji4"
+      ]
+    }
+  },
+  {
+    "id": "R059",
+    "n": 59,
+    "text": {
+      "pt-BR": "pelagem",
+      "en": "bristles",
+      "zh-CN": "彡"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "shán",
+      "en": "shahn"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shan1"
+      ]
+    }
+  },
+  {
+    "id": "R060",
+    "n": 60,
+    "text": {
+      "pt-BR": "passo curto",
+      "en": "short step",
+      "zh-CN": "彳"
+    },
+    "forms": [],
+    "strokes": 3,
+    "guide": {
+      "pt-BR": "tchâ",
+      "en": "chuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chi4"
+      ]
+    }
+  },
+  {
+    "id": "R061",
+    "n": 61,
+    "text": {
+      "pt-BR": "coração",
+      "en": "heart",
+      "zh-CN": "心"
+    },
+    "forms": [
+      "忄",
+      "⺗"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "shin",
+      "en": "sheen"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xin1"
+      ]
+    }
+  },
+  {
+    "id": "R062",
+    "n": 62,
+    "text": {
+      "pt-BR": "alabarda",
+      "en": "halberd",
+      "zh-CN": "戈"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "gâ",
+      "en": "guh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ge1"
+      ]
+    }
+  },
+  {
+    "id": "R063",
+    "n": 63,
+    "text": {
+      "pt-BR": "porta simples",
+      "en": "door",
+      "zh-CN": "戶"
+    },
+    "forms": [
+      "户"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "hu",
+      "en": "hoo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "hu4"
+      ]
+    }
+  },
+  {
+    "id": "R064",
+    "n": 64,
+    "text": {
+      "pt-BR": "mão",
+      "en": "hand",
+      "zh-CN": "手"
+    },
+    "forms": [
+      "扌"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "shôu",
+      "en": "shoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shou3"
+      ]
+    }
+  },
+  {
+    "id": "R065",
+    "n": 65,
+    "text": {
+      "pt-BR": "ramo",
+      "en": "branch",
+      "zh-CN": "支"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi1"
+      ]
+    }
+  },
+  {
+    "id": "R066",
+    "n": 66,
+    "text": {
+      "pt-BR": "bater",
+      "en": "strike",
+      "zh-CN": "攴"
+    },
+    "forms": [
+      "攵"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "pu",
+      "en": "poo"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pu1"
+      ]
+    }
+  },
+  {
+    "id": "R067",
+    "n": 67,
+    "text": {
+      "pt-BR": "escrita",
+      "en": "writing",
+      "zh-CN": "文"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "un",
+      "en": "woon"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wen2"
+      ]
+    }
+  },
+  {
+    "id": "R068",
+    "n": 68,
+    "text": {
+      "pt-BR": "concha de medida",
+      "en": "dipper",
+      "zh-CN": "斗"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "dôu",
+      "en": "doh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "dou3"
+      ]
+    }
+  },
+  {
+    "id": "R069",
+    "n": 69,
+    "text": {
+      "pt-BR": "machado",
+      "en": "axe",
+      "zh-CN": "斤"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "djin",
+      "en": "jeen"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jin1"
+      ]
+    }
+  },
+  {
+    "id": "R070",
+    "n": 70,
+    "text": {
+      "pt-BR": "direção",
+      "en": "direction",
+      "zh-CN": "方"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "fáng",
+      "en": "fahng"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fang1"
+      ]
+    }
+  },
+  {
+    "id": "R071",
+    "n": 71,
+    "text": {
+      "pt-BR": "sem",
+      "en": "without",
+      "zh-CN": "无"
+    },
+    "forms": [
+      "旡"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "u",
+      "en": "oo"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wu2"
+      ]
+    }
+  },
+  {
+    "id": "R072",
+    "n": 72,
+    "text": {
+      "pt-BR": "sol",
+      "en": "sun",
+      "zh-CN": "日"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "hi",
+      "en": "ruh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ri4"
+      ]
+    }
+  },
+  {
+    "id": "R073",
+    "n": 73,
+    "text": {
+      "pt-BR": "dizer",
+      "en": "say",
+      "zh-CN": "曰"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "üê",
+      "en": "üeh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yue1"
+      ]
+    }
+  },
+  {
+    "id": "R074",
+    "n": 74,
+    "text": {
+      "pt-BR": "lua",
+      "en": "moon",
+      "zh-CN": "月"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "üê",
+      "en": "üeh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yue4"
+      ]
+    }
+  },
+  {
+    "id": "R075",
+    "n": 75,
+    "text": {
+      "pt-BR": "árvore",
+      "en": "tree",
+      "zh-CN": "木"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "mu",
+      "en": "moo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mu4"
+      ]
+    }
+  },
+  {
+    "id": "R076",
+    "n": 76,
+    "text": {
+      "pt-BR": "dever",
+      "en": "owe",
+      "zh-CN": "欠"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "tchiên",
+      "en": "chyen"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "qian4"
+      ]
+    }
+  },
+  {
+    "id": "R077",
+    "n": 77,
+    "text": {
+      "pt-BR": "parar",
+      "en": "stop",
+      "zh-CN": "止"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi3"
+      ]
+    }
+  },
+  {
+    "id": "R078",
+    "n": 78,
+    "text": {
+      "pt-BR": "morte",
+      "en": "death",
+      "zh-CN": "歹"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "dái",
+      "en": "deye"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "dai3"
+      ]
+    }
+  },
+  {
+    "id": "R079",
+    "n": 79,
+    "text": {
+      "pt-BR": "arma",
+      "en": "weapon",
+      "zh-CN": "殳"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "shu",
+      "en": "shoo"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shu1"
+      ]
+    }
+  },
+  {
+    "id": "R080",
+    "n": 80,
+    "text": {
+      "pt-BR": "proibição",
+      "en": "do not",
+      "zh-CN": "毋"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "u",
+      "en": "oo"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wu2"
+      ]
+    }
+  },
+  {
+    "id": "R081",
+    "n": 81,
+    "text": {
+      "pt-BR": "comparar",
+      "en": "compare",
+      "zh-CN": "比"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "bi",
+      "en": "bee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bi3"
+      ]
+    }
+  },
+  {
+    "id": "R082",
+    "n": 82,
+    "text": {
+      "pt-BR": "pelo",
+      "en": "hair",
+      "zh-CN": "毛"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "máu",
+      "en": "mow"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mao2"
+      ]
+    }
+  },
+  {
+    "id": "R083",
+    "n": 83,
+    "text": {
+      "pt-BR": "clã",
+      "en": "clan",
+      "zh-CN": "氏"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi4"
+      ]
+    }
+  },
+  {
+    "id": "R084",
+    "n": 84,
+    "text": {
+      "pt-BR": "vapor",
+      "en": "steam",
+      "zh-CN": "气"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "tchi",
+      "en": "chee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "qi4"
+      ]
+    }
+  },
+  {
+    "id": "R085",
+    "n": 85,
+    "text": {
+      "pt-BR": "água",
+      "en": "water",
+      "zh-CN": "水"
+    },
+    "forms": [
+      "氵",
+      "氺"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "shuêi",
+      "en": "shway"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shui3"
+      ]
+    }
+  },
+  {
+    "id": "R086",
+    "n": 86,
+    "text": {
+      "pt-BR": "fogo",
+      "en": "fire",
+      "zh-CN": "火"
+    },
+    "forms": [
+      "灬"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "huô",
+      "en": "hwoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "huo3"
+      ]
+    }
+  },
+  {
+    "id": "R087",
+    "n": 87,
+    "text": {
+      "pt-BR": "garra",
+      "en": "claw",
+      "zh-CN": "爪"
+    },
+    "forms": [
+      "爫"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "djáu",
+      "en": "jow"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhao3"
+      ]
+    }
+  },
+  {
+    "id": "R088",
+    "n": 88,
+    "text": {
+      "pt-BR": "pai",
+      "en": "father",
+      "zh-CN": "父"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "fu",
+      "en": "foo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fu4"
+      ]
+    }
+  },
+  {
+    "id": "R089",
+    "n": 89,
+    "text": {
+      "pt-BR": "linhas cruzadas",
+      "en": "crossed lines",
+      "zh-CN": "爻"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "iáu",
+      "en": "yow"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yao2"
+      ]
+    }
+  },
+  {
+    "id": "R090",
+    "n": 90,
+    "text": {
+      "pt-BR": "madeira partida",
+      "en": "split wood",
+      "zh-CN": "爿"
+    },
+    "forms": [
+      "丬"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "pán",
+      "en": "pahn"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pan2"
+      ]
+    }
+  },
+  {
+    "id": "R091",
+    "n": 91,
+    "text": {
+      "pt-BR": "fatia",
+      "en": "slice",
+      "zh-CN": "片"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "piên",
+      "en": "pyen"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pian4"
+      ]
+    }
+  },
+  {
+    "id": "R092",
+    "n": 92,
+    "text": {
+      "pt-BR": "presa",
+      "en": "fang",
+      "zh-CN": "牙"
+    },
+    "forms": [],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "iá",
+      "en": "yah"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ya2"
+      ]
+    }
+  },
+  {
+    "id": "R093",
+    "n": 93,
+    "text": {
+      "pt-BR": "boi",
+      "en": "ox",
+      "zh-CN": "牛"
+    },
+    "forms": [
+      "牜"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "niôu",
+      "en": "nyoh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "niu2"
+      ]
+    }
+  },
+  {
+    "id": "R094",
+    "n": 94,
+    "text": {
+      "pt-BR": "cão",
+      "en": "dog",
+      "zh-CN": "犬"
+    },
+    "forms": [
+      "犭"
+    ],
+    "strokes": 4,
+    "guide": {
+      "pt-BR": "tchüên",
+      "en": "chüen"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "quan3"
+      ]
+    }
+  },
+  {
+    "id": "R095",
+    "n": 95,
+    "text": {
+      "pt-BR": "mistério",
+      "en": "profound",
+      "zh-CN": "玄"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shüên",
+      "en": "shüen"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xuan2"
+      ]
+    }
+  },
+  {
+    "id": "R096",
+    "n": 96,
+    "text": {
+      "pt-BR": "jade",
+      "en": "jade",
+      "zh-CN": "玉"
+    },
+    "forms": [
+      "王"
+    ],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yu4"
+      ]
+    }
+  },
+  {
+    "id": "R097",
+    "n": 97,
+    "text": {
+      "pt-BR": "melão",
+      "en": "melon",
+      "zh-CN": "瓜"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "guá",
+      "en": "gwah"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gua1"
+      ]
+    }
+  },
+  {
+    "id": "R098",
+    "n": 98,
+    "text": {
+      "pt-BR": "telha",
+      "en": "tile",
+      "zh-CN": "瓦"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "uá",
+      "en": "wah"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wa3"
+      ]
+    }
+  },
+  {
+    "id": "R099",
+    "n": 99,
+    "text": {
+      "pt-BR": "doce",
+      "en": "sweet",
+      "zh-CN": "甘"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "gán",
+      "en": "gahn"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gan1"
+      ]
+    }
+  },
+  {
+    "id": "R100",
+    "n": 100,
+    "text": {
+      "pt-BR": "nascer",
+      "en": "birth",
+      "zh-CN": "生"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shâng",
+      "en": "shung"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "sheng1"
+      ]
+    }
+  },
+  {
+    "id": "R101",
+    "n": 101,
+    "text": {
+      "pt-BR": "usar",
+      "en": "use",
+      "zh-CN": "用"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "iong",
+      "en": "yoong"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yong4"
+      ]
+    }
+  },
+  {
+    "id": "R102",
+    "n": 102,
+    "text": {
+      "pt-BR": "campo",
+      "en": "field",
+      "zh-CN": "田"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "tiên",
+      "en": "tyen"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "tian2"
+      ]
+    }
+  },
+  {
+    "id": "R103",
+    "n": 103,
+    "text": {
+      "pt-BR": "peça de tecido",
+      "en": "bolt of cloth",
+      "zh-CN": "疋"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "pi",
+      "en": "pee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pi3"
+      ]
+    }
+  },
+  {
+    "id": "R104",
+    "n": 104,
+    "text": {
+      "pt-BR": "doença",
+      "en": "illness",
+      "zh-CN": "疒"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "nâ",
+      "en": "nuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ne4"
+      ]
+    }
+  },
+  {
+    "id": "R105",
+    "n": 105,
+    "text": {
+      "pt-BR": "passos divergentes",
+      "en": "outspread feet",
+      "zh-CN": "癶"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "bô",
+      "en": "baw"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bo1"
+      ]
+    }
+  },
+  {
+    "id": "R106",
+    "n": 106,
+    "text": {
+      "pt-BR": "branco",
+      "en": "white",
+      "zh-CN": "白"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "bái",
+      "en": "beye"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bai2"
+      ]
+    }
+  },
+  {
+    "id": "R107",
+    "n": 107,
+    "text": {
+      "pt-BR": "pele",
+      "en": "skin",
+      "zh-CN": "皮"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "pi",
+      "en": "pee"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "pi2"
+      ]
+    }
+  },
+  {
+    "id": "R108",
+    "n": 108,
+    "text": {
+      "pt-BR": "vasilha",
+      "en": "dish",
+      "zh-CN": "皿"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "min",
+      "en": "meen"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "min3"
+      ]
+    }
+  },
+  {
+    "id": "R109",
+    "n": 109,
+    "text": {
+      "pt-BR": "olho",
+      "en": "eye",
+      "zh-CN": "目"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "mu",
+      "en": "moo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mu4"
+      ]
+    }
+  },
+  {
+    "id": "R110",
+    "n": 110,
+    "text": {
+      "pt-BR": "lança",
+      "en": "spear",
+      "zh-CN": "矛"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "máu",
+      "en": "mow"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mao2"
+      ]
+    }
+  },
+  {
+    "id": "R111",
+    "n": 111,
+    "text": {
+      "pt-BR": "flecha",
+      "en": "arrow",
+      "zh-CN": "矢"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi3"
+      ]
+    }
+  },
+  {
+    "id": "R112",
+    "n": 112,
+    "text": {
+      "pt-BR": "pedra",
+      "en": "stone",
+      "zh-CN": "石"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi2"
+      ]
+    }
+  },
+  {
+    "id": "R113",
+    "n": 113,
+    "text": {
+      "pt-BR": "mostrar",
+      "en": "show",
+      "zh-CN": "示"
+    },
+    "forms": [
+      "礻"
+    ],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi4"
+      ]
+    }
+  },
+  {
+    "id": "R114",
+    "n": 114,
+    "text": {
+      "pt-BR": "pegada",
+      "en": "track",
+      "zh-CN": "禸"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "hôu",
+      "en": "roh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "rou2"
+      ]
+    }
+  },
+  {
+    "id": "R115",
+    "n": 115,
+    "text": {
+      "pt-BR": "cereal",
+      "en": "grain",
+      "zh-CN": "禾"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "hâ",
+      "en": "huh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "he2"
+      ]
+    }
+  },
+  {
+    "id": "R116",
+    "n": 116,
+    "text": {
+      "pt-BR": "caverna",
+      "en": "cave",
+      "zh-CN": "穴"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "shiüê",
+      "en": "shüeh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xue2"
+      ]
+    }
+  },
+  {
+    "id": "R117",
+    "n": 117,
+    "text": {
+      "pt-BR": "ficar de pé",
+      "en": "stand",
+      "zh-CN": "立"
+    },
+    "forms": [],
+    "strokes": 5,
+    "guide": {
+      "pt-BR": "li",
+      "en": "lee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "li4"
+      ]
+    }
+  },
+  {
+    "id": "R118",
+    "n": 118,
+    "text": {
+      "pt-BR": "bambu",
+      "en": "bamboo",
+      "zh-CN": "竹"
+    },
+    "forms": [
+      "⺮"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "dju",
+      "en": "joo"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhu2"
+      ]
+    }
+  },
+  {
+    "id": "R119",
+    "n": 119,
+    "text": {
+      "pt-BR": "arroz",
+      "en": "rice",
+      "zh-CN": "米"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "mi",
+      "en": "mee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mi3"
+      ]
+    }
+  },
+  {
+    "id": "R120",
+    "n": 120,
+    "text": {
+      "pt-BR": "seda",
+      "en": "silk",
+      "zh-CN": "糸"
+    },
+    "forms": [
+      "纟",
+      "糹"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "mi",
+      "en": "mee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mi4"
+      ]
+    }
+  },
+  {
+    "id": "R121",
+    "n": 121,
+    "text": {
+      "pt-BR": "jarro",
+      "en": "jar",
+      "zh-CN": "缶"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "fôu",
+      "en": "foh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fou3"
+      ]
+    }
+  },
+  {
+    "id": "R122",
+    "n": 122,
+    "text": {
+      "pt-BR": "rede",
+      "en": "net",
+      "zh-CN": "网"
+    },
+    "forms": [
+      "罒"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "uâng",
+      "en": "wahng"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wang3"
+      ]
+    }
+  },
+  {
+    "id": "R123",
+    "n": 123,
+    "text": {
+      "pt-BR": "ovelha",
+      "en": "sheep",
+      "zh-CN": "羊"
+    },
+    "forms": [
+      "⺶"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "iâng",
+      "en": "yahng"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yang2"
+      ]
+    }
+  },
+  {
+    "id": "R124",
+    "n": 124,
+    "text": {
+      "pt-BR": "pena",
+      "en": "feather",
+      "zh-CN": "羽"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yu3"
+      ]
+    }
+  },
+  {
+    "id": "R125",
+    "n": 125,
+    "text": {
+      "pt-BR": "velho",
+      "en": "old",
+      "zh-CN": "老"
+    },
+    "forms": [
+      "耂"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "láu",
+      "en": "low"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "lao3"
+      ]
+    }
+  },
+  {
+    "id": "R126",
+    "n": 126,
+    "text": {
+      "pt-BR": "e",
+      "en": "and",
+      "zh-CN": "而"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "âr",
+      "en": "ur"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "er2"
+      ]
+    }
+  },
+  {
+    "id": "R127",
+    "n": 127,
+    "text": {
+      "pt-BR": "arado",
+      "en": "plough",
+      "zh-CN": "耒"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "lêi",
+      "en": "lay"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "lei3"
+      ]
+    }
+  },
+  {
+    "id": "R128",
+    "n": 128,
+    "text": {
+      "pt-BR": "orelha",
+      "en": "ear",
+      "zh-CN": "耳"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "âr",
+      "en": "ur"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "er3"
+      ]
+    }
+  },
+  {
+    "id": "R129",
+    "n": 129,
+    "text": {
+      "pt-BR": "pincel",
+      "en": "brush",
+      "zh-CN": "聿"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yu4"
+      ]
+    }
+  },
+  {
+    "id": "R130",
+    "n": 130,
+    "text": {
+      "pt-BR": "carne",
+      "en": "meat",
+      "zh-CN": "肉"
+    },
+    "forms": [
+      "月"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "hôu",
+      "en": "roh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "rou4"
+      ]
+    }
+  },
+  {
+    "id": "R131",
+    "n": 131,
+    "text": {
+      "pt-BR": "ministro",
+      "en": "minister",
+      "zh-CN": "臣"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "tchân",
+      "en": "chun"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chen2"
+      ]
+    }
+  },
+  {
+    "id": "R132",
+    "n": 132,
+    "text": {
+      "pt-BR": "si mesmo",
+      "en": "self",
+      "zh-CN": "自"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "dzâ",
+      "en": "dzuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zi4"
+      ]
+    }
+  },
+  {
+    "id": "R133",
+    "n": 133,
+    "text": {
+      "pt-BR": "chegar",
+      "en": "arrive",
+      "zh-CN": "至"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi4"
+      ]
+    }
+  },
+  {
+    "id": "R134",
+    "n": 134,
+    "text": {
+      "pt-BR": "pilão",
+      "en": "mortar",
+      "zh-CN": "臼"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "djiôu",
+      "en": "jyoh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jiu4"
+      ]
+    }
+  },
+  {
+    "id": "R135",
+    "n": 135,
+    "text": {
+      "pt-BR": "língua",
+      "en": "tongue",
+      "zh-CN": "舌"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "she2"
+      ]
+    }
+  },
+  {
+    "id": "R136",
+    "n": 136,
+    "text": {
+      "pt-BR": "oposição",
+      "en": "opposition",
+      "zh-CN": "舛"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "tchuân",
+      "en": "chwahn"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chuan3"
+      ]
+    }
+  },
+  {
+    "id": "R137",
+    "n": 137,
+    "text": {
+      "pt-BR": "barco",
+      "en": "boat",
+      "zh-CN": "舟"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "djôu",
+      "en": "joh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhou1"
+      ]
+    }
+  },
+  {
+    "id": "R138",
+    "n": 138,
+    "text": {
+      "pt-BR": "limite",
+      "en": "boundary",
+      "zh-CN": "艮"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "gân",
+      "en": "gun"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gen3"
+      ]
+    }
+  },
+  {
+    "id": "R139",
+    "n": 139,
+    "text": {
+      "pt-BR": "cor",
+      "en": "colour",
+      "zh-CN": "色"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "sâ",
+      "en": "suh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "se4"
+      ]
+    }
+  },
+  {
+    "id": "R140",
+    "n": 140,
+    "text": {
+      "pt-BR": "erva",
+      "en": "grass",
+      "zh-CN": "艸"
+    },
+    "forms": [
+      "艹"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "tsáu",
+      "en": "tsow"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "cao3"
+      ]
+    }
+  },
+  {
+    "id": "R141",
+    "n": 141,
+    "text": {
+      "pt-BR": "listras de tigre",
+      "en": "tiger stripes",
+      "zh-CN": "虍"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "hu",
+      "en": "hoo"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "hu1"
+      ]
+    }
+  },
+  {
+    "id": "R142",
+    "n": 142,
+    "text": {
+      "pt-BR": "inseto",
+      "en": "insect",
+      "zh-CN": "虫"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "tchong",
+      "en": "choong"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chong2"
+      ]
+    }
+  },
+  {
+    "id": "R143",
+    "n": 143,
+    "text": {
+      "pt-BR": "sangue",
+      "en": "blood",
+      "zh-CN": "血"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "shiüê",
+      "en": "shüeh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xue4"
+      ]
+    }
+  },
+  {
+    "id": "R144",
+    "n": 144,
+    "text": {
+      "pt-BR": "andar",
+      "en": "walk",
+      "zh-CN": "行"
+    },
+    "forms": [],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "shing",
+      "en": "shing"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xing2"
+      ]
+    }
+  },
+  {
+    "id": "R145",
+    "n": 145,
+    "text": {
+      "pt-BR": "roupa",
+      "en": "clothing",
+      "zh-CN": "衣"
+    },
+    "forms": [
+      "衤"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "í",
+      "en": "ee"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yi1"
+      ]
+    }
+  },
+  {
+    "id": "R146",
+    "n": 146,
+    "text": {
+      "pt-BR": "cobrir",
+      "en": "cover",
+      "zh-CN": "襾"
+    },
+    "forms": [
+      "覀"
+    ],
+    "strokes": 6,
+    "guide": {
+      "pt-BR": "iá",
+      "en": "yah"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ya4"
+      ]
+    }
+  },
+  {
+    "id": "R147",
+    "n": 147,
+    "text": {
+      "pt-BR": "ver",
+      "en": "see",
+      "zh-CN": "見"
+    },
+    "forms": [
+      "见"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "djiên",
+      "en": "jyen"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jian4"
+      ]
+    }
+  },
+  {
+    "id": "R148",
+    "n": 148,
+    "text": {
+      "pt-BR": "chifre",
+      "en": "horn",
+      "zh-CN": "角"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "djiáu",
+      "en": "jyow"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jiao3"
+      ]
+    }
+  },
+  {
+    "id": "R149",
+    "n": 149,
+    "text": {
+      "pt-BR": "fala",
+      "en": "speech",
+      "zh-CN": "言"
+    },
+    "forms": [
+      "讠"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "iên",
+      "en": "yen"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yan2"
+      ]
+    }
+  },
+  {
+    "id": "R150",
+    "n": 150,
+    "text": {
+      "pt-BR": "vale",
+      "en": "valley",
+      "zh-CN": "谷"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "gu",
+      "en": "goo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gu3"
+      ]
+    }
+  },
+  {
+    "id": "R151",
+    "n": 151,
+    "text": {
+      "pt-BR": "feijão",
+      "en": "bean",
+      "zh-CN": "豆"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "dôu",
+      "en": "doh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "dou4"
+      ]
+    }
+  },
+  {
+    "id": "R152",
+    "n": 152,
+    "text": {
+      "pt-BR": "porco",
+      "en": "pig",
+      "zh-CN": "豕"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi3"
+      ]
+    }
+  },
+  {
+    "id": "R153",
+    "n": 153,
+    "text": {
+      "pt-BR": "animal selvagem",
+      "en": "wild beast",
+      "zh-CN": "豸"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi4"
+      ]
+    }
+  },
+  {
+    "id": "R154",
+    "n": 154,
+    "text": {
+      "pt-BR": "concha",
+      "en": "shell",
+      "zh-CN": "貝"
+    },
+    "forms": [
+      "贝"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "bêi",
+      "en": "bay"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bei4"
+      ]
+    }
+  },
+  {
+    "id": "R155",
+    "n": 155,
+    "text": {
+      "pt-BR": "vermelho",
+      "en": "red",
+      "zh-CN": "赤"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "tchâ",
+      "en": "chuh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chi4"
+      ]
+    }
+  },
+  {
+    "id": "R156",
+    "n": 156,
+    "text": {
+      "pt-BR": "caminhar",
+      "en": "walk",
+      "zh-CN": "走"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "dzôu",
+      "en": "dzoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zou3"
+      ]
+    }
+  },
+  {
+    "id": "R157",
+    "n": 157,
+    "text": {
+      "pt-BR": "pé",
+      "en": "foot",
+      "zh-CN": "足"
+    },
+    "forms": [
+      "⻊"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "dzu",
+      "en": "dzoo"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zu2"
+      ]
+    }
+  },
+  {
+    "id": "R158",
+    "n": 158,
+    "text": {
+      "pt-BR": "corpo",
+      "en": "body",
+      "zh-CN": "身"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "shân",
+      "en": "shun"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shen1"
+      ]
+    }
+  },
+  {
+    "id": "R159",
+    "n": 159,
+    "text": {
+      "pt-BR": "veículo",
+      "en": "vehicle",
+      "zh-CN": "車"
+    },
+    "forms": [
+      "车"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "tchâ",
+      "en": "chuh"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "che1"
+      ]
+    }
+  },
+  {
+    "id": "R160",
+    "n": 160,
+    "text": {
+      "pt-BR": "amargo",
+      "en": "bitter",
+      "zh-CN": "辛"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "shin",
+      "en": "sheen"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xin1"
+      ]
+    }
+  },
+  {
+    "id": "R161",
+    "n": 161,
+    "text": {
+      "pt-BR": "tempo",
+      "en": "time",
+      "zh-CN": "辰"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "tchân",
+      "en": "chun"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chen2"
+      ]
+    }
+  },
+  {
+    "id": "R162",
+    "n": 162,
+    "text": {
+      "pt-BR": "caminho",
+      "en": "walk",
+      "zh-CN": "辵"
+    },
+    "forms": [
+      "辶"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "tchuô",
+      "en": "chwoh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chuo4"
+      ]
+    }
+  },
+  {
+    "id": "R163",
+    "n": 163,
+    "text": {
+      "pt-BR": "cidade",
+      "en": "city",
+      "zh-CN": "邑"
+    },
+    "forms": [
+      "阝"
+    ],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "í",
+      "en": "ee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yi4"
+      ]
+    }
+  },
+  {
+    "id": "R164",
+    "n": 164,
+    "text": {
+      "pt-BR": "vinho",
+      "en": "wine",
+      "zh-CN": "酉"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "iôu",
+      "en": "yoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "you3"
+      ]
+    }
+  },
+  {
+    "id": "R165",
+    "n": 165,
+    "text": {
+      "pt-BR": "distinguir",
+      "en": "distinguish",
+      "zh-CN": "釆"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "biên",
+      "en": "byen"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bian4"
+      ]
+    }
+  },
+  {
+    "id": "R166",
+    "n": 166,
+    "text": {
+      "pt-BR": "aldeia",
+      "en": "village",
+      "zh-CN": "里"
+    },
+    "forms": [],
+    "strokes": 7,
+    "guide": {
+      "pt-BR": "li",
+      "en": "lee"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "li3"
+      ]
+    }
+  },
+  {
+    "id": "R167",
+    "n": 167,
+    "text": {
+      "pt-BR": "metal",
+      "en": "metal",
+      "zh-CN": "金"
+    },
+    "forms": [
+      "钅",
+      "釒"
+    ],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "djin",
+      "en": "jeen"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jin1"
+      ]
+    }
+  },
+  {
+    "id": "R168",
+    "n": 168,
+    "text": {
+      "pt-BR": "longo",
+      "en": "long",
+      "zh-CN": "長"
+    },
+    "forms": [
+      "长"
+    ],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "tcháng",
+      "en": "chahng"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chang2"
+      ]
+    }
+  },
+  {
+    "id": "R169",
+    "n": 169,
+    "text": {
+      "pt-BR": "portão",
+      "en": "gate",
+      "zh-CN": "門"
+    },
+    "forms": [
+      "门"
+    ],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "mân",
+      "en": "mun"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "men2"
+      ]
+    }
+  },
+  {
+    "id": "R170",
+    "n": 170,
+    "text": {
+      "pt-BR": "colina",
+      "en": "mound",
+      "zh-CN": "阜"
+    },
+    "forms": [
+      "阝"
+    ],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "fu",
+      "en": "foo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fu4"
+      ]
+    }
+  },
+  {
+    "id": "R171",
+    "n": 171,
+    "text": {
+      "pt-BR": "capturar",
+      "en": "capture",
+      "zh-CN": "隶"
+    },
+    "forms": [],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "li",
+      "en": "lee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "li4"
+      ]
+    }
+  },
+  {
+    "id": "R172",
+    "n": 172,
+    "text": {
+      "pt-BR": "ave de cauda curta",
+      "en": "short-tailed bird",
+      "zh-CN": "隹"
+    },
+    "forms": [],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "djuêi",
+      "en": "jway"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhui1"
+      ]
+    }
+  },
+  {
+    "id": "R173",
+    "n": 173,
+    "text": {
+      "pt-BR": "chuva",
+      "en": "rain",
+      "zh-CN": "雨"
+    },
+    "forms": [],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yu3"
+      ]
+    }
+  },
+  {
+    "id": "R174",
+    "n": 174,
+    "text": {
+      "pt-BR": "azul-esverdeado",
+      "en": "blue-green",
+      "zh-CN": "靑"
+    },
+    "forms": [
+      "青"
+    ],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "tchíng",
+      "en": "ching"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "qing1"
+      ]
+    }
+  },
+  {
+    "id": "R175",
+    "n": 175,
+    "text": {
+      "pt-BR": "negação",
+      "en": "negative",
+      "zh-CN": "非"
+    },
+    "forms": [],
+    "strokes": 8,
+    "guide": {
+      "pt-BR": "fêi",
+      "en": "fay"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fei1"
+      ]
+    }
+  },
+  {
+    "id": "R176",
+    "n": 176,
+    "text": {
+      "pt-BR": "rosto",
+      "en": "face",
+      "zh-CN": "面"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "miên",
+      "en": "myen"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mian4"
+      ]
+    }
+  },
+  {
+    "id": "R177",
+    "n": 177,
+    "text": {
+      "pt-BR": "couro",
+      "en": "leather",
+      "zh-CN": "革"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "gâ",
+      "en": "guh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ge2"
+      ]
+    }
+  },
+  {
+    "id": "R178",
+    "n": 178,
+    "text": {
+      "pt-BR": "couro curtido",
+      "en": "tanned leather",
+      "zh-CN": "韋"
+    },
+    "forms": [
+      "韦"
+    ],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "uêi",
+      "en": "way"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "wei2"
+      ]
+    }
+  },
+  {
+    "id": "R179",
+    "n": 179,
+    "text": {
+      "pt-BR": "cebolinha chinesa",
+      "en": "Chinese chives",
+      "zh-CN": "韭"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "djiôu",
+      "en": "jyoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "jiu3"
+      ]
+    }
+  },
+  {
+    "id": "R180",
+    "n": 180,
+    "text": {
+      "pt-BR": "som",
+      "en": "sound",
+      "zh-CN": "音"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "in",
+      "en": "een"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yin1"
+      ]
+    }
+  },
+  {
+    "id": "R181",
+    "n": 181,
+    "text": {
+      "pt-BR": "cabeça",
+      "en": "head",
+      "zh-CN": "頁"
+    },
+    "forms": [
+      "页"
+    ],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "iê",
+      "en": "yeh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ye4"
+      ]
+    }
+  },
+  {
+    "id": "R182",
+    "n": 182,
+    "text": {
+      "pt-BR": "vento",
+      "en": "wind",
+      "zh-CN": "風"
+    },
+    "forms": [
+      "风"
+    ],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "fâng",
+      "en": "fung"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "feng1"
+      ]
+    }
+  },
+  {
+    "id": "R183",
+    "n": 183,
+    "text": {
+      "pt-BR": "voar",
+      "en": "fly",
+      "zh-CN": "飛"
+    },
+    "forms": [
+      "飞"
+    ],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "fêi",
+      "en": "fay"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "fei1"
+      ]
+    }
+  },
+  {
+    "id": "R184",
+    "n": 184,
+    "text": {
+      "pt-BR": "comer",
+      "en": "eat",
+      "zh-CN": "食"
+    },
+    "forms": [
+      "饣",
+      "飠"
+    ],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "shâ",
+      "en": "shuh"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shi2"
+      ]
+    }
+  },
+  {
+    "id": "R185",
+    "n": 185,
+    "text": {
+      "pt-BR": "cabeça",
+      "en": "head",
+      "zh-CN": "首"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "shôu",
+      "en": "shoh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shou3"
+      ]
+    }
+  },
+  {
+    "id": "R186",
+    "n": 186,
+    "text": {
+      "pt-BR": "fragrância",
+      "en": "fragrance",
+      "zh-CN": "香"
+    },
+    "forms": [],
+    "strokes": 9,
+    "guide": {
+      "pt-BR": "shiâng",
+      "en": "shyahng"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "xiang1"
+      ]
+    }
+  },
+  {
+    "id": "R187",
+    "n": 187,
+    "text": {
+      "pt-BR": "cavalo",
+      "en": "horse",
+      "zh-CN": "馬"
+    },
+    "forms": [
+      "马"
+    ],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "má",
+      "en": "mah"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ma3"
+      ]
+    }
+  },
+  {
+    "id": "R188",
+    "n": 188,
+    "text": {
+      "pt-BR": "osso",
+      "en": "bone",
+      "zh-CN": "骨"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "gu",
+      "en": "goo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gu3"
+      ]
+    }
+  },
+  {
+    "id": "R189",
+    "n": 189,
+    "text": {
+      "pt-BR": "alto",
+      "en": "tall",
+      "zh-CN": "高"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "gáu",
+      "en": "gow"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gao1"
+      ]
+    }
+  },
+  {
+    "id": "R190",
+    "n": 190,
+    "text": {
+      "pt-BR": "cabelo comprido",
+      "en": "long hair",
+      "zh-CN": "髟"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "biáu",
+      "en": "byow"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "biao1"
+      ]
+    }
+  },
+  {
+    "id": "R191",
+    "n": 191,
+    "text": {
+      "pt-BR": "lutar",
+      "en": "fight",
+      "zh-CN": "鬥"
+    },
+    "forms": [
+      "斗"
+    ],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "dôu",
+      "en": "doh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "dou4"
+      ]
+    }
+  },
+  {
+    "id": "R192",
+    "n": 192,
+    "text": {
+      "pt-BR": "vinho ritual",
+      "en": "ritual wine",
+      "zh-CN": "鬯"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "tcháng",
+      "en": "chahng"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chang4"
+      ]
+    }
+  },
+  {
+    "id": "R193",
+    "n": 193,
+    "text": {
+      "pt-BR": "caldeirão",
+      "en": "cauldron",
+      "zh-CN": "鬲"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "li",
+      "en": "lee"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "li4"
+      ]
+    }
+  },
+  {
+    "id": "R194",
+    "n": 194,
+    "text": {
+      "pt-BR": "fantasma",
+      "en": "ghost",
+      "zh-CN": "鬼"
+    },
+    "forms": [],
+    "strokes": 10,
+    "guide": {
+      "pt-BR": "guêi",
+      "en": "gway"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gui3"
+      ]
+    }
+  },
+  {
+    "id": "R195",
+    "n": 195,
+    "text": {
+      "pt-BR": "peixe",
+      "en": "fish",
+      "zh-CN": "魚"
+    },
+    "forms": [
+      "鱼"
+    ],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yu2"
+      ]
+    }
+  },
+  {
+    "id": "R196",
+    "n": 196,
+    "text": {
+      "pt-BR": "pássaro",
+      "en": "bird",
+      "zh-CN": "鳥"
+    },
+    "forms": [
+      "鸟"
+    ],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "niáu",
+      "en": "nyow"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "niao3"
+      ]
+    }
+  },
+  {
+    "id": "R197",
+    "n": 197,
+    "text": {
+      "pt-BR": "sal",
+      "en": "salt",
+      "zh-CN": "鹵"
+    },
+    "forms": [
+      "卤"
+    ],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "lu",
+      "en": "loo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "lu3"
+      ]
+    }
+  },
+  {
+    "id": "R198",
+    "n": 198,
+    "text": {
+      "pt-BR": "cervo",
+      "en": "deer",
+      "zh-CN": "鹿"
+    },
+    "forms": [],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "lu",
+      "en": "loo"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "lu4"
+      ]
+    }
+  },
+  {
+    "id": "R199",
+    "n": 199,
+    "text": {
+      "pt-BR": "trigo",
+      "en": "wheat",
+      "zh-CN": "麥"
+    },
+    "forms": [
+      "麦"
+    ],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "mái",
+      "en": "meye"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "mai4"
+      ]
+    }
+  },
+  {
+    "id": "R200",
+    "n": 200,
+    "text": {
+      "pt-BR": "cânhamo",
+      "en": "hemp",
+      "zh-CN": "麻"
+    },
+    "forms": [],
+    "strokes": 11,
+    "guide": {
+      "pt-BR": "má",
+      "en": "mah"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ma2"
+      ]
+    }
+  },
+  {
+    "id": "R201",
+    "n": 201,
+    "text": {
+      "pt-BR": "amarelo",
+      "en": "yellow",
+      "zh-CN": "黃"
+    },
+    "forms": [
+      "黄"
+    ],
+    "strokes": 12,
+    "guide": {
+      "pt-BR": "huâng",
+      "en": "hwahng"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "huang2"
+      ]
+    }
+  },
+  {
+    "id": "R202",
+    "n": 202,
+    "text": {
+      "pt-BR": "milheto",
+      "en": "millet",
+      "zh-CN": "黍"
+    },
+    "forms": [],
+    "strokes": 12,
+    "guide": {
+      "pt-BR": "shu",
+      "en": "shoo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shu3"
+      ]
+    }
+  },
+  {
+    "id": "R203",
+    "n": 203,
+    "text": {
+      "pt-BR": "preto",
+      "en": "black",
+      "zh-CN": "黑"
+    },
+    "forms": [],
+    "strokes": 12,
+    "guide": {
+      "pt-BR": "hêi",
+      "en": "hay"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "hei1"
+      ]
+    }
+  },
+  {
+    "id": "R204",
+    "n": 204,
+    "text": {
+      "pt-BR": "bordado",
+      "en": "embroidery",
+      "zh-CN": "黹"
+    },
+    "forms": [],
+    "strokes": 12,
+    "guide": {
+      "pt-BR": "djâ",
+      "en": "juh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "zhi3"
+      ]
+    }
+  },
+  {
+    "id": "R205",
+    "n": 205,
+    "text": {
+      "pt-BR": "anfíbio",
+      "en": "frog",
+      "zh-CN": "黽"
+    },
+    "forms": [
+      "黾"
+    ],
+    "strokes": 13,
+    "guide": {
+      "pt-BR": "min",
+      "en": "meen"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "min3"
+      ]
+    }
+  },
+  {
+    "id": "R206",
+    "n": 206,
+    "text": {
+      "pt-BR": "vaso ritual",
+      "en": "tripod vessel",
+      "zh-CN": "鼎"
+    },
+    "forms": [],
+    "strokes": 13,
+    "guide": {
+      "pt-BR": "ding",
+      "en": "ding"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "ding3"
+      ]
+    }
+  },
+  {
+    "id": "R207",
+    "n": 207,
+    "text": {
+      "pt-BR": "tambor",
+      "en": "drum",
+      "zh-CN": "鼓"
+    },
+    "forms": [],
+    "strokes": 13,
+    "guide": {
+      "pt-BR": "gu",
+      "en": "goo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gu3"
+      ]
+    }
+  },
+  {
+    "id": "R208",
+    "n": 208,
+    "text": {
+      "pt-BR": "rato",
+      "en": "mouse",
+      "zh-CN": "鼠"
+    },
+    "forms": [],
+    "strokes": 13,
+    "guide": {
+      "pt-BR": "shu",
+      "en": "shoo"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "shu3"
+      ]
+    }
+  },
+  {
+    "id": "R209",
+    "n": 209,
+    "text": {
+      "pt-BR": "nariz",
+      "en": "nose",
+      "zh-CN": "鼻"
+    },
+    "forms": [],
+    "strokes": 14,
+    "guide": {
+      "pt-BR": "bi",
+      "en": "bee"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "bi2"
+      ]
+    }
+  },
+  {
+    "id": "R210",
+    "n": 210,
+    "text": {
+      "pt-BR": "uniforme",
+      "en": "even",
+      "zh-CN": "齊"
+    },
+    "forms": [
+      "齐"
+    ],
+    "strokes": 14,
+    "guide": {
+      "pt-BR": "tchi",
+      "en": "chee"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "qi2"
+      ]
+    }
+  },
+  {
+    "id": "R211",
+    "n": 211,
+    "text": {
+      "pt-BR": "dente",
+      "en": "tooth",
+      "zh-CN": "齒"
+    },
+    "forms": [
+      "齿"
+    ],
+    "strokes": 15,
+    "guide": {
+      "pt-BR": "tchâ",
+      "en": "chuh"
+    },
+    "tone": [
+      3
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "chi3"
+      ]
+    }
+  },
+  {
+    "id": "R212",
+    "n": 212,
+    "text": {
+      "pt-BR": "dragão",
+      "en": "dragon",
+      "zh-CN": "龍"
+    },
+    "forms": [
+      "龙"
+    ],
+    "strokes": 16,
+    "guide": {
+      "pt-BR": "long",
+      "en": "loong"
+    },
+    "tone": [
+      2
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "long2"
+      ]
+    }
+  },
+  {
+    "id": "R213",
+    "n": 213,
+    "text": {
+      "pt-BR": "tartaruga",
+      "en": "turtle",
+      "zh-CN": "龜"
+    },
+    "forms": [
+      "龟"
+    ],
+    "strokes": 16,
+    "guide": {
+      "pt-BR": "guêi",
+      "en": "gway"
+    },
+    "tone": [
+      1
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "gui1"
+      ]
+    }
+  },
+  {
+    "id": "R214",
+    "n": 214,
+    "text": {
+      "pt-BR": "flauta",
+      "en": "flute",
+      "zh-CN": "龠"
+    },
+    "forms": [],
+    "strokes": 17,
+    "guide": {
+      "pt-BR": "üê",
+      "en": "üeh"
+    },
+    "tone": [
+      4
+    ],
+    "sandhiHints": [],
+    "internal": {
+      "pinyin": [
+        "yue4"
+      ]
+    }
+  }
+]

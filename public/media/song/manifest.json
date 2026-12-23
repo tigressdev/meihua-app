@@ -1,0 +1,10 @@
+{
+  "audio": "song.mp3",
+  "words": "words.lrc",
+  "kit": "kit.lrc",
+  "pinyin": "pinyin.json",
+  "sections": "kit.lrc",
+  "credit": "費玉清 · 一剪梅 (2026 Remaster)",
+  "use": "Helen: personal, non-commercial use; commercial recording, rights needed before any public release",
+  "mapping": "mapping.json"
+}

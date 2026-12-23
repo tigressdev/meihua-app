@@ -1,0 +1,177 @@
+{
+  "navCharacters": {
+    "pt-BR": "Caracteres",
+    "en": "Characters",
+    "zh-CN": "汉字"
+  },
+  "navConnections": {
+    "pt-BR": "Conexões",
+    "en": "Connections",
+    "zh-CN": "词义关联"
+  },
+  "navItinerary": {
+    "pt-BR": "Roteiro",
+    "en": "Itinerary",
+    "zh-CN": "行程"
+  },
+  "navLearnerReview": {
+    "pt-BR": "Revisão de aprendizagem",
+    "en": "Learning review",
+    "zh-CN": "学习复习"
+  },
+  "navEditorialReview": {
+    "pt-BR": "Conferência editorial",
+    "en": "Editorial review",
+    "zh-CN": "内容校对"
+  },
+  "tripOpenPassport": {
+    "pt-BR": "Abrir meu passaporte",
+    "en": "Open my passport",
+    "zh-CN": "打开旅行护照"
+  },
+  "tripStamp": {
+    "pt-BR": "Carimbar visita",
+    "en": "Stamp visit",
+    "zh-CN": "盖章纪念到访"
+  },
+  "tripStamped": {
+    "pt-BR": "Visita registrada",
+    "en": "Visit recorded",
+    "zh-CN": "到访已记录"
+  },
+  "tripUnstamp": {
+    "pt-BR": "Desfazer carimbo",
+    "en": "Undo stamp",
+    "zh-CN": "撤销盖章"
+  },
+  "tripNotVisited": {
+    "pt-BR": "Visita não registrada",
+    "en": "Visit not recorded",
+    "zh-CN": "尚未记录到访"
+  },
+  "tripNext": {
+    "pt-BR": "Próxima parada",
+    "en": "Next stop",
+    "zh-CN": "下一站"
+  },
+  "cityHighlights": {
+    "pt-BR": "História e lugares",
+    "en": "History and places",
+    "zh-CN": "历史与景点"
+  },
+  "cityWords": {
+    "pt-BR": "Palavras para reconhecer",
+    "en": "Words to recognise",
+    "zh-CN": "需要辨认的词语"
+  },
+  "cityUseful": {
+    "pt-BR": "Use durante a visita",
+    "en": "Use during your visit",
+    "zh-CN": "游览时使用"
+  },
+  "cultureExplore": {
+    "pt-BR": "Explorar por tema",
+    "en": "Explore by theme",
+    "zh-CN": "按主题探索"
+  },
+  "cultureObserve": {
+    "pt-BR": "O que observar",
+    "en": "What to notice",
+    "zh-CN": "观察要点"
+  },
+  "cultureSources": {
+    "pt-BR": "Referências",
+    "en": "Sources",
+    "zh-CN": "参考资料"
+  },
+  "cultureImageCredit": {
+    "pt-BR": "Crédito e licença da imagem",
+    "en": "Image credit and licence",
+    "zh-CN": "图片署名与许可"
+  },
+  "travelCards": {
+    "pt-BR": "Frases para mostrar",
+    "en": "Phrases to show",
+    "zh-CN": "可出示的短句"
+  },
+  "travelSpeak": {
+    "pt-BR": "Toque para ouvir",
+    "en": "Tap to listen",
+    "zh-CN": "点击收听"
+  },
+  "travelNoAudio": {
+    "pt-BR": "Áudio ainda não disponível",
+    "en": "Audio not available yet",
+    "zh-CN": "音频暂不可用"
+  },
+  "travelStaff": {
+    "pt-BR": "O que você pode ouvir",
+    "en": "What you might hear",
+    "zh-CN": "你可能听到的话"
+  },
+  "travelTraveller": {
+    "pt-BR": "O que você pode dizer",
+    "en": "What you can say",
+    "zh-CN": "你可以说的话"
+  },
+  "travelChoose": {
+    "pt-BR": "Selecione apenas o que se aplica",
+    "en": "Choose only what applies",
+    "zh-CN": "仅选择符合实际情况的表达"
+  },
+  "travelSigns": {
+    "pt-BR": "Reconheça os sinais",
+    "en": "Recognise the signs",
+    "zh-CN": "辨认标志"
+  },
+  "travelStar": {
+    "pt-BR": "Salvar frase",
+    "en": "Save phrase",
+    "zh-CN": "收藏短句"
+  },
+  "travelUnstar": {
+    "pt-BR": "Remover frase salva",
+    "en": "Remove saved phrase",
+    "zh-CN": "取消收藏"
+  },
+  "writingPaused": {
+    "pt-BR": "Prática de traços temporariamente indisponível",
+    "en": "Stroke practice temporarily unavailable",
+    "zh-CN": "笔画练习暂不可用"
+  },
+  "contentLoading": {
+    "pt-BR": "Carregando conteúdo",
+    "en": "Loading content",
+    "zh-CN": "正在加载内容"
+  },
+  "contentRetry": {
+    "pt-BR": "Tentar novamente",
+    "en": "Try again",
+    "zh-CN": "重试"
+  },
+  "mediaLocalOnly": {
+    "pt-BR": "Seu áudio permanece neste dispositivo",
+    "en": "Your audio stays on this device",
+    "zh-CN": "你的音频保留在此设备上"
+  },
+  "mediaIllustration": {
+    "pt-BR": "Ilustração Meihua",
+    "en": "Meihua illustration",
+    "zh-CN": "Meihua插画"
+  },
+  "mediaDocumentary": {
+    "pt-BR": "Referência visual",
+    "en": "Visual reference",
+    "zh-CN": "图像参考"
+  },
+  "learningSaved": {
+    "pt-BR": "Salvos para aprender",
+    "en": "Saved for study",
+    "zh-CN": "学习收藏"
+  },
+  "learningNotAssessment": {
+    "pt-BR": "Exposição não é avaliação",
+    "en": "Exposure is not assessment",
+    "zh-CN": "接触内容不等同于掌握评估"
+  }
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "key": "history",
+    "order": 1,
+    "title": {
+      "pt-BR": "História imperial",
+      "en": "Imperial history",
+      "zh-CN": "帝王与历史"
+    },
+    "body": {
+      "pt-BR": "Por que dois nomes de cidade terminam em 京? Em 北京 e 南京, o primeiro caractere aponta a direção e 京 evoca o papel de capital.",
+      "en": "Why do two city names end in 京? The first character in 北京 and 南京 gives the direction, and 京 recalls a capital.",
+      "zh-CN": "北京和南京为什么都带京？第一个字表示方位，京让人想到都城。"
+    },
+    "links": [
+      "W0053",
+      "W0056",
+      "W0002"
+    ]
+  },
+  {
+    "key": "painting",
+    "order": 2,
+    "title": {
+      "pt-BR": "Pintura",
+      "en": "Painting",
+      "zh-CN": "绘画"
+    },
+    "body": {
+      "pt-BR": "Procure primeiro o galho escuro em 墨梅. Depois acompanhe o contorno de uma pétala em uma obra 工笔. Um termo nomeia o motivo em tinta e o outro descreve uma técnica.",
+      "en": "Find the dark branch in 墨梅. Then follow a petal outline in a 工笔 work. One term names an ink subject, the other a technique.",
+      "zh-CN": "先找墨梅的深色枝干，再看工笔画里的花瓣轮廓。一个词指水墨题材，一个词指技法。"
+    },
+    "links": [
+      "W0888",
+      "W0886",
+      "W0891"
+    ]
+  },
+  {
+    "key": "poetry",
+    "order": 3,
+    "title": {
+      "pt-BR": "Poesia",
+      "en": "Poetry",
+      "zh-CN": "诗歌"
+    },
+    "body": {
+      "pt-BR": "Leia 月光 como uma imagem. Em vez de listar duas palavras, imagine a luz de uma lua sobre o telhado do palácio.",
+      "en": "Read 月光 as an image. Picture moonlight on the palace roof.",
+      "zh-CN": "把月光想成一幅画。想象月光落在宫殿屋顶上。"
+    },
+    "links": [
+      "W0204",
+      "W0053",
+      "W0902"
+    ]
+  },
+  {
+    "key": "food",
+    "order": 4,
+    "title": {
+      "pt-BR": "Gastronomia",
+      "en": "Food",
+      "zh-CN": "饮食"
+    },
+    "body": {
+      "pt-BR": "Em Guangzhou, 早茶 pode ser uma refeição inteira. Ao ouvir 茶, procure também 虾饺 no cardápio.",
+      "en": "In Guangzhou 早茶 can be a whole meal. When you hear 茶 look for 虾饺 on the menu too.",
+      "zh-CN": "在广州，早茶可以是一顿饭。听到茶，也在菜单上找找虾饺。"
+    },
+    "links": [
+      "W0587",
+      "W0588",
+      "W0589"
+    ]
+  },
+  {
+    "key": "festivals",
+    "order": 5,
+    "title": {
+      "pt-BR": "Festivais",
+      "en": "Festivals",
+      "zh-CN": "节日"
+    },
+    "body": {
+      "pt-BR": "Imagine a margem do Qinhuai iluminada em Nanjing. 花灯 é a lanterna decorada. 灯会 é o evento onde se veem muitas delas.",
+      "en": "Picture the illuminated banks of the Qinhuai in Nanjing. 花灯 is a festive lantern. 灯会 is the gathering where you see many.",
+      "zh-CN": "想象南京秦淮河畔的灯光。花灯是一盏装饰的灯，灯会是赏灯的活动。"
+    },
+    "links": [
+      "W0855",
+      "W0860",
+      "W0861"
+    ]
+  },
+  {
+    "key": "music",
+    "order": 6,
+    "title": {
+      "pt-BR": "Música",
+      "en": "Music",
+      "zh-CN": "音乐"
+    },
+    "body": {
+      "pt-BR": "Ouça o vento norte. Procure o mesmo 北 na placa da estação Sul de Pequim.",
+      "en": "Listen for the north wind. Find the same 北 on the Beijing South sign.",
+      "zh-CN": "听北风，再在北京南站的站牌上找北。"
+    },
+    "links": [
+      "W0108",
+      "W0001",
+      "W0320"
+    ]
+  },
+  {
+    "key": "architecture",
+    "order": 7,
+    "title": {
+      "pt-BR": "Arquitetura",
+      "en": "Architecture",
+      "zh-CN": "建筑"
+    },
+    "body": {
+      "pt-BR": "Da rua para o jardim, atravesse o portão e o pátio. Qual palavra marca o primeiro limite?",
+      "en": "From the street to the garden, cross the gate and courtyard. Which word marks the first boundary?",
+      "zh-CN": "从街道到园林，经过大门和庭院。先到哪里？"
+    },
+    "links": [
+      "W0096",
+      "W0419",
+      "W0097"
+    ]
+  },
+  {
+    "key": "myths",
+    "order": 8,
+    "title": {
+      "pt-BR": "Mitologia",
+      "en": "Mythology",
+      "zh-CN": "神话"
+    },
+    "body": {
+      "pt-BR": "凤凰 pode nomear uma criatura mítica ou a cidade. 古城 ajuda a identificar o destino.",
+      "en": "凤凰 can name a mythical creature or a town. 古城 helps you spot the destination.",
+      "zh-CN": "凤凰可以是神鸟，也可以是地名。古城提示这里说的是地点。"
+    },
+    "links": [
+      "W0006",
+      "W0064",
+      "W0216"
+    ]
+  },
+  {
+    "key": "technology",
+    "order": 9,
+    "title": {
+      "pt-BR": "Tecnologia",
+      "en": "Technology",
+      "zh-CN": "科技"
+    },
+    "body": {
+      "pt-BR": "Procure 机 no celular e no robô. Em 机器人 encontre também 人.",
+      "en": "Spot 机 in the phone and the robot. Find 人 in 机器人 too.",
+      "zh-CN": "在手机和机器人中找机，再在机器人中找人。"
+    },
+    "links": [
+      "W0011",
+      "W0700",
+      "W0755"
+    ]
+  },
+  {
+    "key": "clothing",
+    "order": 10,
+    "title": {
+      "pt-BR": "Vestimentas",
+      "en": "Clothing",
+      "zh-CN": "服饰"
+    },
+    "body": {
+      "pt-BR": "汉服 e 旗袍 nomeiam vestimentas. 丝绸 nomeia o material. Procure a diferença numa etiqueta.",
+      "en": "汉服 and 旗袍 name clothing. 丝绸 names the material. Find the distinction on a label.",
+      "zh-CN": "汉服和旗袍是服饰名称，丝绸是面料。看看标签上的区别。"
+    },
+    "links": [
+      "W0933",
+      "W0934",
+      "W0103"
+    ]
+  },
+  {
+    "key": "geography",
+    "order": 11,
+    "title": {
+      "pt-BR": "Geografia",
+      "en": "Geography",
+      "zh-CN": "地理"
+    },
+    "body": {
+      "pt-BR": "A paisagem de Guilin reúne montanhas e água. Reencontre esses dois caracteres na palavra para pintura de paisagem.",
+      "en": "Guilin brings together mountains and water. Spot both in the word for landscape painting.",
+      "zh-CN": "桂林有山有水。在山水画里再找这两个字。"
+    },
+    "links": [
+      "W0007",
+      "W0065",
+      "W0163"
+    ]
+  },
+  {
+    "key": "script",
+    "order": 12,
+    "title": {
+      "pt-BR": "História da escrita",
+      "en": "History of writing",
+      "zh-CN": "文字史"
+    },
+    "body": {
+      "pt-BR": "Compare 愛 e 爱. A presença de 心 na forma tradicional cria uma pista para a memória, sem mudar o significado de amor.",
+      "en": "Compare 愛 and 爱. The heart in the traditional form is a memory cue. Both mean love.",
+      "zh-CN": "比较愛和爱。繁体字里的心可以帮助记忆，两种写法都表示爱。"
+    },
+    "links": [
+      "W0020",
+      "W0910",
+      "W0911"
+    ]
+  }
+]

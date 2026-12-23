@@ -1,0 +1,79 @@
+[
+  {
+    "id": "scene-airport",
+    "filename": "Checkpoint Aeroporto em Tinta Chinesa.png",
+    "libraryId": "libfile_1747dbe79d3881919ed4f3f85975f468",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_1747dbe79d3881919ed4f3f85975f468&account_id=personal",
+    "expectedRatio": "4:3",
+    "expectedPath": "public/art/scene-airport.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": false,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "xiaomei",
+    "filename": "Dama Chinesa com Hanfu e Flores de Ameixeira.png",
+    "libraryId": "libfile_ce298faf56408191837e0b053842290b",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_ce298faf56408191837e0b053842290b&account_id=personal",
+    "expectedRatio": "1:1",
+    "expectedPath": "public/art/xiaomei.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": true,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "bird",
+    "filename": "Pardal no Ramo de Ameixeira em Nanquim.png",
+    "libraryId": "libfile_a53ce61f46648191a1acceea4f0c0e89",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_a53ce61f46648191a1acceea4f0c0e89&account_id=personal",
+    "expectedRatio": "1:1",
+    "expectedPath": "public/art/bird.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": true,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "hero",
+    "filename": "Ramo de Ameixeira com Pássaro em Tinta Chinesa.png",
+    "libraryId": "libfile_f905b47267e08191a90d4def4e5662ea",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_f905b47267e08191a90d4def4e5662ea&account_id=personal",
+    "expectedRatio": "21:9",
+    "expectedPath": "public/art/hero.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": false,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "music",
+    "filename": "Plum Blossoms na Neve Invernal.png",
+    "libraryId": "libfile_92beec790d708191adbd7272454ec0f9",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_92beec790d708191adbd7272454ec0f9&account_id=personal",
+    "expectedRatio": "21:9",
+    "expectedPath": "public/art/music.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": false,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "paper",
+    "filename": "Textura sutil de papel marfim artesanal.png",
+    "libraryId": "libfile_2fefaa29c1fc819197ac94e605f47bb1",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_2fefaa29c1fc819197ac94e605f47bb1&account_id=personal",
+    "expectedRatio": "4:3",
+    "expectedPath": "public/art/paper.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": false,
+    "notes": "Do not mark approved merely because generated"
+  },
+  {
+    "id": "flower",
+    "filename": "Ilustração Botânica de Flor de Ameixeira.webp",
+    "libraryId": "libfile_525e2bcb4384819189d9d7f960fe1715",
+    "libraryUrl": "https://chatgpt.com/library?file_id=libfile_525e2bcb4384819189d9d7f960fe1715&account_id=personal",
+    "expectedRatio": "1:1",
+    "expectedPath": "public/art/flower.webp",
+    "status": "candidate; Helen approval & actual dimensions/alpha check required",
+    "alphaRequired": true,
+    "notes": "Earlier botanical aesthetic; verify fit with V3 or regenerate manually"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "train",
+    "sceneId": "scene-rail",
+    "title": {
+      "pt-BR": "Confirmar trem e plataforma",
+      "en": "Confirm train and platform",
+      "zh-CN": "确认列车和站台"
+    },
+    "turns": [
+      {
+        "ref": "E0042",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0225",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0049",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0226",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "sceneId": "scene-hotel",
+    "title": {
+      "pt-BR": "Quarto com janela e elevador",
+      "en": "Room with window and lift",
+      "zh-CN": "有窗户的房间与电梯"
+    },
+    "turns": [
+      {
+        "ref": "E0087",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0227",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0093",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0228",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      }
+    ]
+  },
+  {
+    "id": "raft",
+    "sceneId": "scene-tour",
+    "title": {
+      "pt-BR": "Embarque e duração do passeio",
+      "en": "Boarding and tour duration",
+      "zh-CN": "上船与游览时长"
+    },
+    "turns": [
+      {
+        "ref": "E0216",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0229",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0217",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0230",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      }
+    ]
+  },
+  {
+    "id": "qr",
+    "sceneId": "scene-pay",
+    "title": {
+      "pt-BR": "Escanear e confirmar",
+      "en": "Scan and confirm",
+      "zh-CN": "扫码与确认"
+    },
+    "turns": [
+      {
+        "ref": "E0136",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0231",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0137",
+        "role": "traveller",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "showCardAllowed": false
+      },
+      {
+        "ref": "E0232",
+        "role": "staff",
+        "voice": "zh-CN-YunxiNeural",
+        "showCardAllowed": false
+      }
+    ]
+  }
+]

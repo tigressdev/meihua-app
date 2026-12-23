@@ -1,0 +1,22 @@
+{
+  "_comment": "Configuração do pipeline de pronúncias (tools/tts_batch.py). Ferramenta de desenvolvimento: nada aqui vai para o bundle público.",
+  "engine": "edge-tts",
+  "outputFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "defaultVoice": "zh-CN-XiaoxiaoNeural",
+  "staffVoice": "zh-CN-YunxiNeural",
+  "comparisonVoice": "zh-CN-XiaoyiNeural",
+  "normalRate": "+0%",
+  "slowRate": "-25%",
+  "generation": 1,
+  "concurrency": 2,
+  "delaySeconds": 0.2,
+  "maxRetries": 5,
+  "maxConsecutiveFailures": 6,
+  "requestTimeoutSeconds": 60,
+  "unapprovedRunLimit": 25,
+  "massGenerationApproved": true,
+  "referencePaidPriceUsdPer1MChars": 16.0,
+  "referencePaidPriceNote": "Referência para comparação apenas: preço histórico do Azure Neural TTS por 1 milhão de caracteres. A página oficial não exibiu o valor atual na consulta de 20/12/2026; conferir em azure.microsoft.com/pricing/details/speech antes de qualquer migração. O edge-tts usado hoje não cobra por caractere.",
+  "outDir": "public/audio",
+  "workDir": "tts-work"
+}

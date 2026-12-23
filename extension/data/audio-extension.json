@@ -1,0 +1,497 @@
+{
+  "688962b4f8b6881b": {
+    "refs": [
+      "W1015"
+    ],
+    "source": "沱江",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/688962b4f8b6881b.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "61a1c403c19bc9e4": {
+    "refs": [
+      "W1016"
+    ],
+    "source": "明城墙",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/61a1c403c19bc9e4.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "62d0ab51957cc3a5": {
+    "refs": [
+      "W1017"
+    ],
+    "source": "灯谜",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/62d0ab51957cc3a5.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "69af5483ceb0306c": {
+    "refs": [
+      "W1018"
+    ],
+    "source": "吊脚楼",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/69af5483ceb0306c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "6b21ac7a2a2dbdba": {
+    "refs": [
+      "W1019"
+    ],
+    "source": "竹筏",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/6b21ac7a2a2dbdba.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "3ff9dd47d82eb624": {
+    "refs": [
+      "W1020"
+    ],
+    "source": "砂岩峰柱",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/3ff9dd47d82eb624.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "b99aca2a8adc913f": {
+    "refs": [
+      "W1021"
+    ],
+    "source": "喀斯特",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/b99aca2a8adc913f.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "ae14e9c9b6f789f6": {
+    "refs": [
+      "W1022"
+    ],
+    "source": "古琴",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/ae14e9c9b6f789f6.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "717ad19543ed8898": {
+    "refs": [
+      "W1023"
+    ],
+    "source": "甲骨文",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/717ad19543ed8898.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "dee310b9777d3731": {
+    "refs": [
+      "W1024"
+    ],
+    "source": "留白",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/dee310b9777d3731.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "3fead6548adde0ce": {
+    "refs": [
+      "W1025"
+    ],
+    "source": "岁寒三友",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/3fead6548adde0ce.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "f757fb9f43967664": {
+    "refs": [
+      "W1026"
+    ],
+    "source": "观景台",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/f757fb9f43967664.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "c86e23c3c7c960c9": {
+    "refs": [
+      "W1027"
+    ],
+    "source": "经济特区",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/c86e23c3c7c960c9.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "8764a287eb42d275": {
+    "refs": [
+      "E0201"
+    ],
+    "source": "是这趟车吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/8764a287eb42d275.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "bfb736870b75a249": {
+    "refs": [
+      "E0202"
+    ],
+    "source": "车站入口在哪里？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/bfb736870b75a249.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "daba2589570f28da": {
+    "refs": [
+      "E0203"
+    ],
+    "source": "上车点在哪里？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/daba2589570f28da.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "df1504a1cdd868cd": {
+    "refs": [
+      "E0204"
+    ],
+    "source": "我在北出口。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/df1504a1cdd868cd.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "46ec150c081db7b9": {
+    "refs": [
+      "E0205"
+    ],
+    "source": "请确认有没有电梯。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/46ec150c081db7b9.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "26f7d8489d32e9e3": {
+    "refs": [
+      "E0206"
+    ],
+    "source": "房间有景观吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/26f7d8489d32e9e3.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "f85d31d45f148fb6": {
+    "refs": [
+      "E0207"
+    ],
+    "source": "辣椒可以分开放吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/f85d31d45f148fb6.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "0f7dc657ba83d1d6": {
+    "refs": [
+      "E0208"
+    ],
+    "source": "我想尝尝白茶。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/0f7dc657ba83d1d6.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "a4aba137da8cfb3b": {
+    "refs": [
+      "E0209"
+    ],
+    "source": "我想尝尝乌龙茶。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/a4aba137da8cfb3b.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "c4bf76b38eb29afe": {
+    "refs": [
+      "E0210"
+    ],
+    "source": "可以加热水吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/c4bf76b38eb29afe.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "41d0f121f10068cc": {
+    "refs": [
+      "E0211"
+    ],
+    "source": "这是单价吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/41d0f121f10068cc.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "e5ea5d2e197588b5": {
+    "refs": [
+      "E0212"
+    ],
+    "source": "请核对一下金额。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/e5ea5d2e197588b5.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "e7fadd3e77ba818c": {
+    "refs": [
+      "E0213"
+    ],
+    "source": "支付失败了。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/e7fadd3e77ba818c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "88f608ec62cd788c": {
+    "refs": [
+      "E0214"
+    ],
+    "source": "请用中文写下这个地名。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/88f608ec62cd788c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "e65816a51c1f15d2": {
+    "refs": [
+      "E0215"
+    ],
+    "source": "景区入口在哪里？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/e65816a51c1f15d2.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "e4dcad19ee193fb4": {
+    "refs": [
+      "E0216"
+    ],
+    "source": "在哪里上竹筏？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/e4dcad19ee193fb4.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "634694119862f977": {
+    "refs": [
+      "E0217"
+    ],
+    "source": "游览需要多长时间？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/634694119862f977.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "1c562ecf38330af6": {
+    "refs": [
+      "E0218"
+    ],
+    "source": "景区出口在哪里？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/1c562ecf38330af6.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "9f8ab619247c95ad": {
+    "refs": [
+      "E0219"
+    ],
+    "source": "提供毛巾吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/9f8ab619247c95ad.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "6d3e2c1a29831738": {
+    "refs": [
+      "E0220"
+    ],
+    "source": "需要自带毛巾吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/6d3e2c1a29831738.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "9c77dcbf1353390f": {
+    "refs": [
+      "E0221"
+    ],
+    "source": "在哪里托运行李？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/9c77dcbf1353390f.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "faa0194d6783956a": {
+    "refs": [
+      "E0222"
+    ],
+    "source": "我想确认总重量。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/faa0194d6783956a.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "eed944f08d4f600a": {
+    "refs": [
+      "E0223"
+    ],
+    "source": "请问观景台在哪里？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/eed944f08d4f600a.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "1fc2c5f7609a057c": {
+    "refs": [
+      "E0224"
+    ],
+    "source": "可以晚点来取行李吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "path": "public/audio/1fc2c5f7609a057c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "e0a803af80819257": {
+    "refs": [
+      "E0225"
+    ],
+    "source": "对，这趟车去南京。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/e0a803af80819257.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "5164d8d2eae0344c": {
+    "refs": [
+      "E0226"
+    ],
+    "source": "请在二号站台等候。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/5164d8d2eae0344c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "93bc9d7c76160e22": {
+    "refs": [
+      "E0227"
+    ],
+    "source": "有，我们有带窗户的房间。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/93bc9d7c76160e22.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "c1ec4365759bc86f": {
+    "refs": [
+      "E0228"
+    ],
+    "source": "电梯在右边。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/c1ec4365759bc86f.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "129c31ac24d850dd": {
+    "refs": [
+      "E0229"
+    ],
+    "source": "请在前面上船。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/129c31ac24d850dd.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "b22ec127cc6dc69c": {
+    "refs": [
+      "E0230"
+    ],
+    "source": "大约需要一个小时。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/b22ec127cc6dc69c.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "052d7fd8d1f190f5": {
+    "refs": [
+      "E0231"
+    ],
+    "source": "您扫这个二维码。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/052d7fd8d1f190f5.mp3",
+    "check": "context",
+    "status": "planned"
+  },
+  "f3cee5d92fa941d0": {
+    "refs": [
+      "E0232"
+    ],
+    "source": "支付成功了。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+0%",
+    "path": "public/audio/f3cee5d92fa941d0.mp3",
+    "check": "context",
+    "status": "planned"
+  }
+}

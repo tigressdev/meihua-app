@@ -1,0 +1,269 @@
+{
+  "initials": {
+    "b": {
+      "pt-BR": "b",
+      "en": "b"
+    },
+    "p": {
+      "pt-BR": "p",
+      "en": "p"
+    },
+    "m": {
+      "pt-BR": "m",
+      "en": "m"
+    },
+    "f": {
+      "pt-BR": "f",
+      "en": "f"
+    },
+    "d": {
+      "pt-BR": "d",
+      "en": "d"
+    },
+    "t": {
+      "pt-BR": "t",
+      "en": "t"
+    },
+    "n": {
+      "pt-BR": "n",
+      "en": "n"
+    },
+    "l": {
+      "pt-BR": "l",
+      "en": "l"
+    },
+    "g": {
+      "pt-BR": "g",
+      "en": "g"
+    },
+    "k": {
+      "pt-BR": "k",
+      "en": "k"
+    },
+    "h": {
+      "pt-BR": "h",
+      "en": "h"
+    },
+    "j": {
+      "pt-BR": "dj",
+      "en": "j"
+    },
+    "q": {
+      "pt-BR": "tch",
+      "en": "ch"
+    },
+    "x": {
+      "pt-BR": "sh",
+      "en": "sh"
+    },
+    "zh": {
+      "pt-BR": "dj",
+      "en": "j"
+    },
+    "ch": {
+      "pt-BR": "tch",
+      "en": "ch"
+    },
+    "sh": {
+      "pt-BR": "sh",
+      "en": "sh"
+    },
+    "r": {
+      "pt-BR": "h",
+      "en": "r"
+    },
+    "z": {
+      "pt-BR": "dz",
+      "en": "dz"
+    },
+    "c": {
+      "pt-BR": "ts",
+      "en": "ts"
+    },
+    "s": {
+      "pt-BR": "s",
+      "en": "s"
+    }
+  },
+  "finals": {
+    "a": {
+      "pt-BR": "á",
+      "en": "ah"
+    },
+    "o": {
+      "pt-BR": "ô",
+      "en": "aw"
+    },
+    "e": {
+      "pt-BR": "â",
+      "en": "uh"
+    },
+    "ai": {
+      "pt-BR": "ái",
+      "en": "eye"
+    },
+    "ei": {
+      "pt-BR": "êi",
+      "en": "ay"
+    },
+    "ao": {
+      "pt-BR": "áu",
+      "en": "ow"
+    },
+    "ou": {
+      "pt-BR": "ôu",
+      "en": "oh"
+    },
+    "an": {
+      "pt-BR": "án",
+      "en": "ahn"
+    },
+    "en": {
+      "pt-BR": "ân",
+      "en": "un"
+    },
+    "ang": {
+      "pt-BR": "áng",
+      "en": "ahng"
+    },
+    "eng": {
+      "pt-BR": "âng",
+      "en": "ung"
+    },
+    "ong": {
+      "pt-BR": "ong",
+      "en": "oong"
+    },
+    "er": {
+      "pt-BR": "âr",
+      "en": "ur"
+    },
+    "i": {
+      "pt-BR": "i",
+      "en": "ee"
+    },
+    "ia": {
+      "pt-BR": "iá",
+      "en": "yah"
+    },
+    "ie": {
+      "pt-BR": "iê",
+      "en": "yeh"
+    },
+    "iao": {
+      "pt-BR": "iáu",
+      "en": "yow"
+    },
+    "iu": {
+      "pt-BR": "iôu",
+      "en": "yoh"
+    },
+    "ian": {
+      "pt-BR": "iên",
+      "en": "yen"
+    },
+    "in": {
+      "pt-BR": "in",
+      "en": "een"
+    },
+    "iang": {
+      "pt-BR": "iâng",
+      "en": "yahng"
+    },
+    "ing": {
+      "pt-BR": "ing",
+      "en": "ing"
+    },
+    "iong": {
+      "pt-BR": "iong",
+      "en": "yoong"
+    },
+    "u": {
+      "pt-BR": "u",
+      "en": "oo"
+    },
+    "ua": {
+      "pt-BR": "uá",
+      "en": "wah"
+    },
+    "uo": {
+      "pt-BR": "uô",
+      "en": "woh"
+    },
+    "uai": {
+      "pt-BR": "uái",
+      "en": "why"
+    },
+    "ui": {
+      "pt-BR": "uêi",
+      "en": "way"
+    },
+    "uan": {
+      "pt-BR": "uân",
+      "en": "wahn"
+    },
+    "un": {
+      "pt-BR": "un",
+      "en": "woon"
+    },
+    "uang": {
+      "pt-BR": "uâng",
+      "en": "wahng"
+    },
+    "ueng": {
+      "pt-BR": "uâng",
+      "en": "wung"
+    },
+    "v": {
+      "pt-BR": "ü",
+      "en": "ü"
+    },
+    "ve": {
+      "pt-BR": "üê",
+      "en": "üeh"
+    },
+    "van": {
+      "pt-BR": "üên",
+      "en": "üen"
+    },
+    "vn": {
+      "pt-BR": "ün",
+      "en": "ün"
+    }
+  },
+  "wholeSyllablePT": {
+    "hua": "huá",
+    "xue": "shiüê",
+    "feng": "fâng",
+    "xiao": "shiáu",
+    "bei": "bêi",
+    "piao": "piáu",
+    "mei": "mêi",
+    "ren": "hân",
+    "yi": "í",
+    "wei": "uêi",
+    "ji": "dji",
+    "zhong": "djong",
+    "chong": "tchong",
+    "jian": "djiên",
+    "jing": "djing",
+    "nan": "nán",
+    "han": "hán",
+    "xin": "shin",
+    "ri": "hi",
+    "hui": "huêi",
+    "xiang": "shiâng",
+    "jiang": "djiâng",
+    "yuan": "iuên",
+    "zhen": "djân",
+    "qing": "tchíng",
+    "cang": "tsâng",
+    "cheng": "tchâng",
+    "chang": "tcháng"
+  },
+  "reference": {
+    "pt-BR": "Shiüê huá piáu piáu · Bêi fâng shiáu shiáu",
+    "en": "Shüeh hwah pyow pyow · Bay fung shyow shyow",
+    "zh-CN": "雪花飘飘 · 北风萧萧"
+  }
+}

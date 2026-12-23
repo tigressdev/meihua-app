@@ -1,0 +1,833 @@
+[
+  {
+    "topicKey": "history",
+    "id": "north-south",
+    "title": {
+      "pt-BR": "Duas capitais, uma direção",
+      "en": "Two capitals, two directions",
+      "zh-CN": "南北两京"
+    },
+    "body": {
+      "pt-BR": "北京 e 南京 compartilham 京, capital. Nanjing permite observar o começo da dinastia Ming na sua muralha; a Cidade Proibida de Pequim registra a transferência do centro imperial para o norte no reinado Yongle.",
+      "en": "北京 and 南京 share 京, capital. Nanjing’s wall recalls the early Ming; Beijing’s Forbidden City records the move of imperial power north under Yongle.",
+      "zh-CN": "北京与南京共有京字。南京城墙让人想起明初历史，故宫则见证了永乐时期帝国政治中心北移。"
+    },
+    "observe": {
+      "pt-BR": "Associe 北 ao norte e 南 ao sul; localize as duas cidades.",
+      "en": "Associate 北 with north and 南 with south; locate both cities.",
+      "zh-CN": "把北与北方、南与南方联系起来，在地图上找到两座城市。"
+    },
+    "sourceIds": [
+      "palace",
+      "nanjing-wall"
+    ],
+    "entryIds": [
+      "W0001",
+      "W0002",
+      "W0053"
+    ],
+    "cityIds": [
+      "W0001",
+      "W0002"
+    ],
+    "mediaIds": [
+      "photo-beijing"
+    ]
+  },
+  {
+    "topicKey": "history",
+    "id": "court-ritual",
+    "title": {
+      "pt-BR": "Poder e ritual",
+      "en": "Power and ritual",
+      "zh-CN": "权力与礼仪"
+    },
+    "body": {
+      "pt-BR": "Portões, pátios e recintos imperiais permitem perceber a hierarquia espacial. A função de governo do palácio e a função ritual do Templo do Céu eram distintas.",
+      "en": "Gates, courts and imperial enclosures reveal spatial hierarchy. The palace’s governmental function differed from the ritual role of the Temple of Heaven.",
+      "zh-CN": "宫门、院落和不同区域体现了空间等级。皇宫承担政治功能，天坛则承担祭祀礼仪功能。"
+    },
+    "observe": {
+      "pt-BR": "Compare os dois monumentos em Pequim.",
+      "en": "Compare the two monuments in Beijing.",
+      "zh-CN": "比较北京的这两处古迹。"
+    },
+    "sourceIds": [
+      "palace",
+      "temple"
+    ],
+    "entryIds": [
+      "W0053",
+      "W0055"
+    ],
+    "cityIds": [
+      "W0001"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "painting",
+    "id": "plum-winter",
+    "title": {
+      "pt-BR": "A flor que atravessa o inverno",
+      "en": "The flower that survives winter",
+      "zh-CN": "凌寒之梅"
+    },
+    "body": {
+      "pt-BR": "Em Ameixeira invernal, Ni Jing mostra brotos em galhos aparentemente secos. A ameixeira, o bambu e o pinheiro são conhecidos como os Três Amigos do Inverno; a imagem da flor resiste ao frio e inspira a identidade Meihua.",
+      "en": "In Wintry Plum, Ni Jing shows buds on seemingly dry branches. Plum, bamboo and pine are known as the Three Friends of Winter; the cold-resistant blossom inspires Meihua’s identity.",
+      "zh-CN": "倪敬的《寒梅》描绘了看似枯枝上萌发的花蕾。梅、竹、松被称为岁寒三友；耐寒的梅花启发了Meihua的视觉身份。"
+    },
+    "observe": {
+      "pt-BR": "Observe o ritmo dos galhos escuros e as flores discretas; compare com a arte do hero.",
+      "en": "Observe the rhythm of dark branches and subtle flowers; compare with the hero artwork.",
+      "zh-CN": "观察墨枝的节奏与淡雅花朵，再与首页画面比较。"
+    },
+    "sourceIds": [
+      "nijing"
+    ],
+    "entryIds": [
+      "E0168",
+      "E0169",
+      "W1025"
+    ],
+    "cityIds": [
+      "W0002"
+    ],
+    "mediaIds": [
+      "met-plum-winter"
+    ]
+  },
+  {
+    "topicKey": "painting",
+    "id": "brush-space",
+    "title": {
+      "pt-BR": "Pincel, tinta e espaço vazio",
+      "en": "Brush, ink and empty space",
+      "zh-CN": "笔墨与留白"
+    },
+    "body": {
+      "pt-BR": "A pintura chinesa pode combinar contornos minuciosos e pinceladas expressivas. Gongbi valoriza a precisão; xieyi enfatiza a expressão. Não são estilos mutuamente exclusivos. Em Ma Yuan, a composição assimétrica faz o vazio participar da cena.",
+      "en": "Chinese painting can combine meticulous contours and expressive strokes. Gongbi values precision; xieyi emphasises expression. They are not mutually exclusive styles. In Ma Yuan, asymmetry makes empty space part of the scene.",
+      "zh-CN": "中国画可以兼用精细勾勒与富于表现力的笔触。工笔重细致，写意重意趣，两者并非绝对对立。马远的非对称构图让留白成为画面的一部分。"
+    },
+    "observe": {
+      "pt-BR": "Compare o espaço em torno da lua com o espaço reservado para títulos no Meihua.",
+      "en": "Compare the empty space around the moon with the space reserved for Meihua’s titles.",
+      "zh-CN": "比较月亮周围的留白与Meihua标题区域的留白。"
+    },
+    "sourceIds": [
+      "painting",
+      "mayuan"
+    ],
+    "entryIds": [
+      "W0890",
+      "E0175",
+      "W1024",
+      "W0891"
+    ],
+    "cityIds": [
+      "W0004"
+    ],
+    "mediaIds": [
+      "met-plum-moon"
+    ]
+  },
+  {
+    "topicKey": "poetry",
+    "id": "three-arts",
+    "title": {
+      "pt-BR": "Poesia que se transforma em imagem",
+      "en": "Poetry made into an image",
+      "zh-CN": "诗意入画"
+    },
+    "body": {
+      "pt-BR": "Em 1323, Tang Di pintou uma paisagem inspirada por um poema de Wang Wei. Nas artes dos letrados, poesia, caligrafia e pintura frequentemente se encontram; uma imagem pode ser interpretada como algo que se lê.",
+      "en": "In 1323, Tang Di painted a landscape inspired by a poem by Wang Wei. In scholar painting, poetry, calligraphy and painting often meet; an image can be approached as something to read.",
+      "zh-CN": "1323年，唐棣根据王维的诗意创作山水画。文人艺术常将诗、书、画结合，使画面如同可以阅读的文本。"
+    },
+    "observe": {
+      "pt-BR": "Leia os elementos da paisagem sem precisar conhecer o poema completo.",
+      "en": "Read the landscape elements without needing the complete poem.",
+      "zh-CN": "不必读完整首诗，也可以品读画面中的山水元素。"
+    },
+    "sourceIds": [
+      "tangdi",
+      "painting"
+    ],
+    "entryIds": [
+      "W0890",
+      "W0892"
+    ],
+    "cityIds": [
+      "W0007",
+      "W0008"
+    ],
+    "mediaIds": [
+      "met-landscape"
+    ]
+  },
+  {
+    "topicKey": "poetry",
+    "id": "winter-motif",
+    "title": {
+      "pt-BR": "A estação como metáfora",
+      "en": "Season as metaphor",
+      "zh-CN": "季节的意象"
+    },
+    "body": {
+      "pt-BR": "Neve, vento e ameixeira podem sugerir esforço, resistência e renovação. No Meihua, essas associações servem como memória para os caracteres da música e da paisagem; não constituem uma interpretação única de toda poesia chinesa.",
+      "en": "Snow, wind and plum can suggest hardship, endurance and renewal. In Meihua these associations aid memory for song and landscape characters; they are not a universal interpretation of Chinese poetry.",
+      "zh-CN": "雪、风和梅花可以唤起艰难、坚韧与新生等意象。在Meihua中，这些联想帮助记忆歌曲和山水中的汉字，并非对所有中国诗歌的唯一解释。"
+    },
+    "observe": {
+      "pt-BR": "Passe da flor invernal para a seção Música e encontre as palavras associadas.",
+      "en": "Move from the wintry flower to Music and find its associated words.",
+      "zh-CN": "从寒梅进入音乐专题，找出相关词语。"
+    },
+    "sourceIds": [
+      "nijing",
+      "mayuan"
+    ],
+    "entryIds": [
+      "E0168",
+      "E0188",
+      "E0189"
+    ],
+    "cityIds": [],
+    "mediaIds": [
+      "met-plum-winter"
+    ]
+  },
+  {
+    "topicKey": "food",
+    "id": "dim-sum",
+    "title": {
+      "pt-BR": "O chá como encontro",
+      "en": "Tea as a social gathering",
+      "zh-CN": "饮茶相聚"
+    },
+    "body": {
+      "pt-BR": "Em Guangzhou, o chá matinal é também uma refeição social. As pequenas porções de dim sum permitem compartilhar diferentes sabores. O hábito é especialmente associado à tradição cantonesa.",
+      "en": "In Guangzhou, morning tea is also a social meal. Small portions of dim sum make it possible to share different tastes. The custom is particularly associated with Cantonese culture.",
+      "zh-CN": "在广州，早茶也是一种社交餐饮活动。小份点心便于分享不同口味，这一习惯与广府饮食文化密切相关。"
+    },
+    "observe": {
+      "pt-BR": "Treine o pedido e o pagamento no modo restaurante.",
+      "en": "Practise ordering and paying in restaurant mode.",
+      "zh-CN": "在餐厅模式中练习点餐和付款。"
+    },
+    "sourceIds": [
+      "dim-sum"
+    ],
+    "entryIds": [
+      "W0587",
+      "E0193",
+      "E0120"
+    ],
+    "cityIds": [
+      "W0009"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "food",
+    "id": "six-teas",
+    "title": {
+      "pt-BR": "Seis famílias de chá",
+      "en": "Six tea families",
+      "zh-CN": "六大茶类"
+    },
+    "body": {
+      "pt-BR": "Chá verde, amarelo, escuro, branco, oolong e preto são seis categorias tradicionais de processamento. Em chinês, 红茶 significa o que se chama black tea em inglês; 黑茶 é outra categoria. A UNESCO reconheceu as técnicas e práticas sociais em 2022.",
+      "en": "Green, yellow, dark, white, oolong and black are six traditional processing categories. Chinese 红茶 corresponds to black tea in English, while 黑茶 is a different category. UNESCO recognised these techniques and social practices in 2022.",
+      "zh-CN": "绿茶、黄茶、黑茶、白茶、乌龙茶和红茶是六大传统茶类。红茶在英语中称black tea，黑茶则是另一类。相关制茶技艺及社会实践于2022年列入联合国教科文组织名录。"
+    },
+    "observe": {
+      "pt-BR": "Compare os caracteres das diferentes variedades na casa de chá.",
+      "en": "Compare the characters for different varieties in the tea-house scene.",
+      "zh-CN": "在茶馆场景中比较不同茶类的汉字。"
+    },
+    "sourceIds": [
+      "tea"
+    ],
+    "entryIds": [
+      "W0612",
+      "W0613",
+      "E0115"
+    ],
+    "cityIds": [
+      "W0009"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "festivals",
+    "id": "lantern-festival",
+    "title": {
+      "pt-BR": "O décimo quinto dia lunar",
+      "en": "The fifteenth lunar day",
+      "zh-CN": "正月十五"
+    },
+    "body": {
+      "pt-BR": "O Festival das Lanternas ocorre no décimo quinto dia do primeiro mês lunar, quando se encerra o ciclo tradicional de celebrações do Ano Novo. Exposições de lanternas e adivinhas são tradições antigas; em Nanjing, Qinhuai é um cenário particularmente significativo.",
+      "en": "The Lantern Festival falls on the fifteenth day of the first lunar month, bringing the traditional New Year festivities to a close. Lantern displays and riddles are longstanding traditions; Qinhuai in Nanjing is a notable setting.",
+      "zh-CN": "元宵节在农历正月十五，是传统春节庆祝活动的尾声。赏灯、猜灯谜历史悠久，南京秦淮灯会尤具代表性。"
+    },
+    "observe": {
+      "pt-BR": "Aprenda o nome do festival e pergunte se haverá lanternas à noite; verifique o calendário do ano.",
+      "en": "Learn the festival name and ask whether lanterns are on display at night; check that year’s calendar.",
+      "zh-CN": "学会元宵节的名称，询问晚上是否有灯会，并核对当年日历。"
+    },
+    "sourceIds": [
+      "lantern",
+      "nanjing-fest"
+    ],
+    "entryIds": [
+      "W0855",
+      "E0176",
+      "E0186",
+      "W1017"
+    ],
+    "cityIds": [
+      "W0002"
+    ],
+    "mediaIds": [
+      "photo-nanjing"
+    ],
+    "calendarNote": {
+      "date": "2027-02-20",
+      "title": {
+        "pt-BR": "Festival das Lanternas em 2027",
+        "en": "Lantern Festival in 2027",
+        "zh-CN": "2027年元宵节"
+      },
+      "body": {
+        "pt-BR": "O calendário lunar indica 20 de fevereiro de 2027. A programação específica de Qinhuai precisa ser consultada separadamente.",
+        "en": "The lunar calendar places it on 20 February 2027. Check Qinhuai’s event programme separately.",
+        "zh-CN": "2027年元宵节对应公历2月20日。秦淮灯会的具体活动安排需另行查询。"
+      },
+      "sourceIds": [
+        "calendar-2027",
+        "lantern"
+      ]
+    }
+  },
+  {
+    "topicKey": "festivals",
+    "id": "spring-festival",
+    "title": {
+      "pt-BR": "A passagem do ano",
+      "en": "Crossing into a new year",
+      "zh-CN": "过年"
+    },
+    "body": {
+      "pt-BR": "O Festival da Primavera marca o primeiro dia do calendário tradicional chinês. Limpeza da casa, refeições e reencontros familiares integram o conjunto de práticas reconhecido pela UNESCO em 2024.",
+      "en": "The Spring Festival marks the first day of the traditional Chinese calendar. Cleaning, meals and family gatherings form part of the practices recognised by UNESCO in 2024.",
+      "zh-CN": "春节标志着农历新年的开始。打扫房屋、准备饮食和家庭团聚等习俗于2024年列入联合国教科文组织相关名录。"
+    },
+    "observe": {
+      "pt-BR": "Distinga o nome do Ano Novo do Festival das Lanternas.",
+      "en": "Distinguish the name of the New Year from the Lantern Festival.",
+      "zh-CN": "区分春节与元宵节的名称。"
+    },
+    "sourceIds": [
+      "spring",
+      "lantern"
+    ],
+    "entryIds": [
+      "W0854",
+      "W0855"
+    ],
+    "cityIds": [
+      "W0002"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "festivals",
+    "id": "dragon-boat",
+    "title": {
+      "pt-BR": "Dragões na água",
+      "en": "Dragons on the water",
+      "zh-CN": "端午龙舟"
+    },
+    "body": {
+      "pt-BR": "O quinto dia do quinto mês lunar celebra o Festival do Barco-Dragão. As práticas variam por região, incluindo competições de barcos, comidas de arroz e homenagens a figuras locais; Qu Yuan é associado à celebração em Hunan e Hubei.",
+      "en": "The fifth day of the fifth lunar month is the Dragon Boat Festival. Regional practices include boat races, rice foods and commemorations of local figures; Qu Yuan is associated with celebrations in Hunan and Hubei.",
+      "zh-CN": "农历五月初五是端午节。各地习俗不同，包括赛龙舟、食用米制食品和纪念地方人物；湖南、湖北的端午传统常与屈原相关。"
+    },
+    "observe": {
+      "pt-BR": "Associe 龙舟 ao barco-dragão e ao nome do rio Yulong.",
+      "en": "Associate 龙舟 with dragon boats and the name of the Yulong River.",
+      "zh-CN": "将龙舟的龙字与遇龙河的龙字联系起来。"
+    },
+    "sourceIds": [
+      "dragonboat"
+    ],
+    "entryIds": [
+      "W0216",
+      "W0066"
+    ],
+    "cityIds": [
+      "W0004",
+      "W0008"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "music",
+    "id": "guqin",
+    "title": {
+      "pt-BR": "Guqin e o silêncio",
+      "en": "Guqin and silence",
+      "zh-CN": "古琴与静听"
+    },
+    "body": {
+      "pt-BR": "Com mais de três milênios de tradição, o guqin se associa historicamente à cultura dos letrados. O instrumento de cordas fazia parte das artes cultivadas junto à pintura e à caligrafia.",
+      "en": "With a tradition spanning over three millennia, the guqin is historically associated with scholar culture. This stringed instrument belonged to the arts cultivated alongside painting and calligraphy.",
+      "zh-CN": "古琴有三千多年的历史，与中国文人文化密切相关。它与绘画、书法等一道成为文人修习的艺术。"
+    },
+    "observe": {
+      "pt-BR": "Observe a posição das mãos na obra histórica e compare timbre com a música cantada, sem confundir os gêneros.",
+      "en": "Observe the player’s hands in the historical work; compare its imagined sound with sung music without conflating genres.",
+      "zh-CN": "观察古画中琴人的手势，区分古琴音乐与歌曲的艺术形式。"
+    },
+    "sourceIds": [
+      "guqin",
+      "met-guqin"
+    ],
+    "entryIds": [
+      "E0172",
+      "E0173",
+      "W1022"
+    ],
+    "cityIds": [],
+    "mediaIds": [
+      "met-guqin"
+    ]
+  },
+  {
+    "topicKey": "music",
+    "id": "song-motifs",
+    "title": {
+      "pt-BR": "Do ouvido ao caractere",
+      "en": "From ear to character",
+      "zh-CN": "从听觉到汉字"
+    },
+    "body": {
+      "pt-BR": "A música do Meihua é a porta para vocabulário de natureza e afetos. Ouvir, reconhecer a forma e visitar o percurso semântico são atividades complementares; uma melodia não substitui os tons do mandarim falado.",
+      "en": "Meihua’s song is a doorway into vocabulary of nature and emotion. Listening, recognising forms and following semantic paths complement each other; melody does not replace spoken Mandarin tones.",
+      "zh-CN": "Meihua以歌曲串联自然与情感词汇。听歌、辨形与语义路径相辅相成；旋律不能替代普通话口语声调。"
+    },
+    "observe": {
+      "pt-BR": "Entre em Música, explore as conexões e depois ouça a palavra isolada quando o áudio estiver disponível.",
+      "en": "Open Music, explore connections, then listen to isolated words when audio is available.",
+      "zh-CN": "进入音乐专题，探索词义关联，待音频可用后再听单词的标准发音。"
+    },
+    "sourceIds": [
+      "guqin",
+      "nijing"
+    ],
+    "entryIds": [
+      "E0172",
+      "E0174"
+    ],
+    "cityIds": [],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "architecture",
+    "id": "gates",
+    "title": {
+      "pt-BR": "Ler a arquitetura",
+      "en": "Reading architecture",
+      "zh-CN": "读懂建筑"
+    },
+    "body": {
+      "pt-BR": "As entradas e os eixos de um palácio histórico têm organização diferente de uma estação contemporânea. A Cidade Proibida ajuda a observar a sequência de recintos e o vocabulário de orientação espacial.",
+      "en": "Entrances and axes in a historic palace are organised differently from a modern station. The Forbidden City makes the sequence of enclosures and spatial vocabulary tangible.",
+      "zh-CN": "古代宫殿的入口与轴线不同于现代车站。故宫让人看到层层院落的布局，也有助于学习方位词。"
+    },
+    "observe": {
+      "pt-BR": "Procure os caracteres que distinguem entrada e saída.",
+      "en": "Look for the characters distinguishing entrance from exit.",
+      "zh-CN": "辨认区分入口与出口的汉字。"
+    },
+    "sourceIds": [
+      "palace"
+    ],
+    "entryIds": [
+      "W0304",
+      "W0305",
+      "E0021",
+      "E0022"
+    ],
+    "cityIds": [
+      "W0001"
+    ],
+    "mediaIds": [
+      "photo-beijing"
+    ]
+  },
+  {
+    "topicKey": "architecture",
+    "id": "stilt",
+    "title": {
+      "pt-BR": "Construir junto à água",
+      "en": "Building beside water",
+      "zh-CN": "依水而建"
+    },
+    "body": {
+      "pt-BR": "As casas tradicionais de madeira junto aos rios de Fenghuang e Furong mostram soluções adaptadas ao desnível e ao terreno. O roteiro permite compará-las com os pátios imperiais e as torres modernas.",
+      "en": "Traditional timber houses by the rivers of Fenghuang and Furong show adaptations to terrain and height. The itinerary allows comparison with imperial courtyards and modern towers.",
+      "zh-CN": "凤凰与芙蓉镇的滨水木构建筑体现了对地形和高差的适应。行程中可以将其与宫廷院落和现代高楼比较。"
+    },
+    "observe": {
+      "pt-BR": "Compare material, altura e relação com a água.",
+      "en": "Compare materials, height and relationships with water.",
+      "zh-CN": "比较建筑材料、高度与水的关系。"
+    },
+    "sourceIds": [
+      "fenghuang",
+      "furong"
+    ],
+    "entryIds": [
+      "W0005",
+      "W0006",
+      "W1018"
+    ],
+    "cityIds": [
+      "W0005",
+      "W0006"
+    ],
+    "mediaIds": [
+      "photo-feng"
+    ]
+  },
+  {
+    "topicKey": "myths",
+    "id": "phoenix-dragon",
+    "title": {
+      "pt-BR": "Dragão e fênix",
+      "en": "Dragon and fenghuang",
+      "zh-CN": "龙与凤凰"
+    },
+    "body": {
+      "pt-BR": "Um prato Ming com motivos de dragão e fenghuang ilustra como esses seres míticos aparecem na arte de corte. O dragão de cinco garras simbolizava o imperador; a ave era frequentemente associada à imperatriz nesse contexto.",
+      "en": "A Ming dish showing dragon and fenghuang illustrates their place in court art. The five-clawed dragon symbolised the emperor; the bird was often associated with the empress in this context.",
+      "zh-CN": "一件明代龙凤纹瓷盘展示了两种神兽在宫廷艺术中的运用。五爪龙象征皇帝，凤凰在这一语境中常与皇后相关。"
+    },
+    "observe": {
+      "pt-BR": "Reconheça as duas criaturas no prato e o nome da cidade Fenghuang.",
+      "en": "Find the two creatures on the dish and recognise the town name Fenghuang.",
+      "zh-CN": "在瓷盘上辨认龙凤，并认出凤凰古城的名称。"
+    },
+    "sourceIds": [
+      "phoenix"
+    ],
+    "entryIds": [
+      "W0006",
+      "W0216"
+    ],
+    "cityIds": [
+      "W0006"
+    ],
+    "mediaIds": [
+      "met-phoenix"
+    ]
+  },
+  {
+    "topicKey": "myths",
+    "id": "dragon-water",
+    "title": {
+      "pt-BR": "Dragão, rio e tradição",
+      "en": "Dragon, river and tradition",
+      "zh-CN": "龙、河流与传统"
+    },
+    "body": {
+      "pt-BR": "A presença de 龙 no nome 遇龙河 e em 龙舟 oferece uma ponte linguística entre paisagem e festivais. O vínculo é uma associação para memorizar, não uma explicação etimológica definitiva do rio.",
+      "en": "The presence of 龙 in 遇龙河 and 龙舟 links landscape and festivals linguistically. This is a memory association, not a definitive etymology of the river name.",
+      "zh-CN": "遇龙河与龙舟共有龙字，可以把山水与节日词汇联系起来。这是记忆联想，并非对河名来历的确定考证。"
+    },
+    "observe": {
+      "pt-BR": "Siga o mesmo caractere de uma palavra para outra.",
+      "en": "Follow the same character from one word to another.",
+      "zh-CN": "从一个词中找到同一个汉字，再联系另一个词。"
+    },
+    "sourceIds": [
+      "yulong",
+      "dragonboat"
+    ],
+    "entryIds": [
+      "W0066",
+      "W0216"
+    ],
+    "cityIds": [
+      "W0008"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "technology",
+    "id": "shenzhen-sez",
+    "title": {
+      "pt-BR": "Uma metrópole em transformação",
+      "en": "A metropolis in transformation",
+      "zh-CN": "转型中的都市"
+    },
+    "body": {
+      "pt-BR": "A criação da zona econômica especial em 1980 foi um marco na transformação de Shenzhen. O perfil urbano muda continuamente; fotografias históricas registram um momento, não a aparência atual garantida.",
+      "en": "The creation of the special economic zone in 1980 marked Shenzhen’s transformation. Its skyline keeps changing; historical photographs capture a moment, not a guaranteed current view.",
+      "zh-CN": "1980年设立经济特区是深圳转型的重要节点。城市面貌持续变化，历史照片记录的是某个时刻，而非如今的全貌。"
+    },
+    "observe": {
+      "pt-BR": "Compare a imagem de 2015 com a ilustração do roteiro.",
+      "en": "Compare the 2015 photograph with the itinerary illustration.",
+      "zh-CN": "比较2015年的照片与行程插画。"
+    },
+    "sourceIds": [
+      "shenzhen"
+    ],
+    "entryIds": [
+      "W0011",
+      "W0755",
+      "W1027"
+    ],
+    "cityIds": [
+      "W0011"
+    ],
+    "mediaIds": [
+      "photo-shenzhen"
+    ]
+  },
+  {
+    "topicKey": "technology",
+    "id": "qr-reading",
+    "title": {
+      "pt-BR": "Ler antes de pagar",
+      "en": "Read before paying",
+      "zh-CN": "付款前先核对"
+    },
+    "body": {
+      "pt-BR": "Para praticar leitura digital, distinga a palavra pagamento, o código QR e a confirmação de uma compra. A interface do Meihua ensina vocabulário e não executa pagamentos nem garante aceitação de serviços.",
+      "en": "To practise digital reading, distinguish payment, QR code and purchase confirmation. Meihua teaches vocabulary; it does not perform payments or guarantee service acceptance.",
+      "zh-CN": "练习数字阅读时，区分支付、二维码与交易确认。Meihua教授相关词汇，不执行付款，也不保证任何服务的可用性。"
+    },
+    "observe": {
+      "pt-BR": "Use os cartões do modo pagamento e confira o valor antes de confirmar uma compra real.",
+      "en": "Use payment-mode cards and check the amount before confirming a real purchase.",
+      "zh-CN": "使用支付场景卡片，实际付款前核对金额。"
+    },
+    "sourceIds": [
+      "shenzhen"
+    ],
+    "entryIds": [
+      "W0690",
+      "E0136",
+      "E0137"
+    ],
+    "cityIds": [
+      "W0011"
+    ],
+    "mediaIds": []
+  },
+  {
+    "topicKey": "clothing",
+    "id": "court-dress",
+    "title": {
+      "pt-BR": "Roupas como linguagem de corte",
+      "en": "Clothing as court language",
+      "zh-CN": "宫廷服饰的语言"
+    },
+    "body": {
+      "pt-BR": "Um traje com dragão da era Yongzheng (1723–1735) preservado no Met usa seda e fios metálicos. Tecidos, motivos e a ocasião de uso podiam comunicar posição social; esse traje Qing não representa toda a roupa histórica chinesa.",
+      "en": "A Yongzheng-era (1723–1735) dragon robe at the Met uses silk and metallic thread. Fabrics, motifs and occasions could convey social position; this Qing garment does not represent all historical Chinese dress.",
+      "zh-CN": "大都会艺术博物馆收藏的一件雍正时期（1723—1735年）龙袍使用丝织物和金属线。材质、纹样和穿着场合可以体现身份，这件清代服装不能代表所有中国历史服饰。"
+    },
+    "observe": {
+      "pt-BR": "Observe o desenho do traje e compare com a personagem original Xiaomei sem confundir períodos.",
+      "en": "Observe the robe and compare it with the original guide Xiaomei without conflating periods.",
+      "zh-CN": "观察龙袍纹样，与原创向导小梅比较，注意历史时期的差异。"
+    },
+    "sourceIds": [
+      "robe"
+    ],
+    "entryIds": [
+      "W0933"
+    ],
+    "cityIds": [
+      "W0001"
+    ],
+    "mediaIds": [
+      "met-robe"
+    ]
+  },
+  {
+    "topicKey": "clothing",
+    "id": "hanfu-context",
+    "title": {
+      "pt-BR": "A roupa da guia",
+      "en": "The guide’s clothing",
+      "zh-CN": "向导的服饰"
+    },
+    "body": {
+      "pt-BR": "Xiaomei usa uma criação inspirada em hanfu. É uma escolha artística do Meihua, não uma reconstrução de uma dinastia específica. Vestuários históricos precisam ser identificados por época, corte e contexto.",
+      "en": "Xiaomei wears an original hanfu-inspired design. It is Meihua’s artistic choice, not a reconstruction of a specific dynasty. Historical clothing should be identified by period, cut and context.",
+      "zh-CN": "小梅穿着以汉服为灵感的原创服装，这是Meihua的艺术选择，并非对某个朝代服饰的精确复原。历史服饰应结合时代、形制与使用场合辨认。"
+    },
+    "observe": {
+      "pt-BR": "Compare a silhueta da guia com um objeto de museu datado e identificado.",
+      "en": "Compare the guide’s silhouette with a dated museum object.",
+      "zh-CN": "将小梅的服装轮廓与有明确年代的博物馆藏品比较。"
+    },
+    "sourceIds": [
+      "robe"
+    ],
+    "entryIds": [
+      "W0933"
+    ],
+    "cityIds": [],
+    "mediaIds": [
+      "met-robe"
+    ]
+  },
+  {
+    "topicKey": "geography",
+    "id": "different-rocks",
+    "title": {
+      "pt-BR": "Duas paisagens, duas rochas",
+      "en": "Two landscapes, two rock types",
+      "zh-CN": "两种山景，两类岩石"
+    },
+    "body": {
+      "pt-BR": "Wulingyuan tem seus célebres pilares de arenito. Em Guilin, os picos e colinas de carste calcário têm outra formação geológica. Ambos podem evocar pinturas em tinta, mas as rochas e os processos não são iguais.",
+      "en": "Wulingyuan is known for sandstone pillars. Guilin’s limestone karst peaks and hills have a different geological origin. Both can evoke ink painting, but their rocks and processes differ.",
+      "zh-CN": "武陵源以砂岩峰柱闻名，桂林的石灰岩喀斯特峰林则具有不同的地质成因。两地都令人联想到水墨画，但岩石与形成过程不同。"
+    },
+    "observe": {
+      "pt-BR": "Compare a forma dos picos nas duas fotografias.",
+      "en": "Compare the peak shapes in the two photographs.",
+      "zh-CN": "比较两张照片中山峰的形态。"
+    },
+    "sourceIds": [
+      "wulingyuan",
+      "karst"
+    ],
+    "entryIds": [
+      "W0004",
+      "W0007",
+      "W1020",
+      "W1021"
+    ],
+    "cityIds": [
+      "W0004",
+      "W0007"
+    ],
+    "mediaIds": [
+      "photo-zhang",
+      "photo-guilin"
+    ]
+  },
+  {
+    "topicKey": "geography",
+    "id": "three-rivers",
+    "title": {
+      "pt-BR": "A China através dos rios",
+      "en": "China through rivers",
+      "zh-CN": "沿河认识中国"
+    },
+    "body": {
+      "pt-BR": "O Qinhuai em Nanjing, o Yulong em Yangshuo e o Huangpu em Xangai compõem experiências fluviais distintas: celebração histórica, paisagem rural e contraste urbano entre margens.",
+      "en": "The Qinhuai in Nanjing, Yulong in Yangshuo and Huangpu in Shanghai offer distinct river experiences: historical festivities, rural scenery and contrasting urban banks.",
+      "zh-CN": "南京秦淮河、阳朔遇龙河和上海黄浦江展现了不同的滨水体验：传统节庆、乡村山水与两岸都市景观。"
+    },
+    "observe": {
+      "pt-BR": "Reconheça 河 e 江 nos nomes sem tratá-los como sinônimos perfeitos.",
+      "en": "Recognise 河 and 江 in the names without treating them as exact synonyms.",
+      "zh-CN": "辨认河字与江字，不把它们视为完全相同的词。"
+    },
+    "sourceIds": [
+      "nanjing-fest",
+      "yulong",
+      "bund"
+    ],
+    "entryIds": [
+      "W0060",
+      "W0066",
+      "W0075"
+    ],
+    "cityIds": [
+      "W0002",
+      "W0008",
+      "W0003"
+    ],
+    "mediaIds": [
+      "photo-nanjing",
+      "photo-yulong"
+    ]
+  },
+  {
+    "topicKey": "script",
+    "id": "oracle-bone",
+    "title": {
+      "pt-BR": "Escrita antes do papel",
+      "en": "Writing before paper",
+      "zh-CN": "纸张之前的文字"
+    },
+    "body": {
+      "pt-BR": "O osso oracular inscrito da dinastia Shang no Met é testemunho de uma forma antiga de escrita chinesa. A comparação com caracteres atuais pede atenção às formas e aos usos: um desenho parecido não comprova sozinho uma origem.",
+      "en": "The Met’s inscribed Shang oracle bone bears witness to an early form of Chinese writing. Comparisons with current characters require care about form and use: visual similarity alone does not establish an origin.",
+      "zh-CN": "大都会艺术博物馆的商代刻辞甲骨见证了早期汉字。与现代汉字比较时应注意字形和用途，不能仅凭相似外形推断字源。"
+    },
+    "observe": {
+      "pt-BR": "Observe a superfície óssea e compare com a tipografia regular do dicionário.",
+      "en": "Examine the bone surface and compare with the dictionary’s regular type.",
+      "zh-CN": "观察甲骨表面，再与词典中的规范字体比较。"
+    },
+    "sourceIds": [
+      "oracle",
+      "calligraphy"
+    ],
+    "entryIds": [
+      "W0892",
+      "W1023"
+    ],
+    "cityIds": [
+      "W0001"
+    ],
+    "mediaIds": [
+      "met-oracle"
+    ]
+  },
+  {
+    "topicKey": "script",
+    "id": "five-scripts",
+    "title": {
+      "pt-BR": "Cinco tradições caligráficas",
+      "en": "Five calligraphic script traditions",
+      "zh-CN": "书法五体"
+    },
+    "body": {
+      "pt-BR": "A caligrafia chinesa inclui as tradições do selo, oficial, cursiva, corrente e regular, reconhecidas como parte de uma arte transmitida até hoje. Para aprender a identificar placas, o Meihua prioriza a forma regular e legível.",
+      "en": "Chinese calligraphy encompasses seal, clerical, cursive, running and regular script traditions. They remain a transmitted art. For recognising signs, Meihua prioritises legible regular forms.",
+      "zh-CN": "中国书法包括篆书、隶书、草书、行书和楷书等书体，作为艺术传承至今。为帮助识别标志，Meihua优先使用清晰规范的字形。"
+    },
+    "observe": {
+      "pt-BR": "Compare a forma regular com obras históricas; a prática de traços fica desativada nesta fase.",
+      "en": "Compare regular forms with historical works; stroke practice remains disabled in this phase.",
+      "zh-CN": "比较规范字形与古代书法作品；本阶段暂不开启笔画练习。"
+    },
+    "sourceIds": [
+      "calligraphy",
+      "painting"
+    ],
+    "entryIds": [
+      "W0892"
+    ],
+    "cityIds": [
+      "W0001"
+    ],
+    "mediaIds": []
+  }
+]

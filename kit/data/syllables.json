@@ -1,0 +1,2813 @@
+{
+  "yi": {
+    "pt-BR": "í",
+    "en": "ee",
+    "examples": [
+      "C0001",
+      "C0186",
+      "C0295"
+    ]
+  },
+  "er": {
+    "pt-BR": "âr",
+    "en": "ur",
+    "examples": [
+      "C0002",
+      "C0289",
+      "W0161"
+    ]
+  },
+  "san": {
+    "pt-BR": "sán",
+    "en": "sahn",
+    "examples": [
+      "C0003",
+      "W0250",
+      "W0829"
+    ]
+  },
+  "si": {
+    "pt-BR": "sâ",
+    "en": "suh",
+    "examples": [
+      "C0004",
+      "C0329",
+      "W0048"
+    ]
+  },
+  "wu": {
+    "pt-BR": "u",
+    "en": "oo",
+    "examples": [
+      "C0005",
+      "C0106",
+      "W0063"
+    ]
+  },
+  "liu": {
+    "pt-BR": "liôu",
+    "en": "lyoh",
+    "examples": [
+      "C0006",
+      "W0146",
+      "W0190"
+    ]
+  },
+  "qi": {
+    "pt-BR": "tchi",
+    "en": "chee",
+    "examples": [
+      "C0007",
+      "C0091",
+      "C0117"
+    ]
+  },
+  "ba": {
+    "pt-BR": "bá",
+    "en": "bah",
+    "examples": [
+      "C0008",
+      "W0022",
+      "W0023"
+    ]
+  },
+  "jiu": {
+    "pt-BR": "djiôu",
+    "en": "jyoh",
+    "examples": [
+      "C0009",
+      "C0115",
+      "C0211"
+    ]
+  },
+  "shi": {
+    "pt-BR": "shâ",
+    "en": "shuh",
+    "examples": [
+      "C0010",
+      "C0087",
+      "C0107"
+    ]
+  },
+  "ling": {
+    "pt-BR": "ling",
+    "en": "ling",
+    "examples": [
+      "C0011",
+      "W0063",
+      "W0309"
+    ]
+  },
+  "bai": {
+    "pt-BR": "bái",
+    "en": "beye",
+    "examples": [
+      "C0012",
+      "C0262",
+      "W0183"
+    ]
+  },
+  "qian": {
+    "pt-BR": "tchiên",
+    "en": "chyen",
+    "examples": [
+      "C0013",
+      "C0059",
+      "C0201"
+    ]
+  },
+  "wan": {
+    "pt-BR": "uân",
+    "en": "wahn",
+    "examples": [
+      "C0014",
+      "C0105",
+      "C0254"
+    ]
+  },
+  "liang": {
+    "pt-BR": "liâng",
+    "en": "lyahng",
+    "examples": [
+      "C0015",
+      "W0200",
+      "W0241"
+    ]
+  },
+  "di": {
+    "pt-BR": "di",
+    "en": "dee",
+    "examples": [
+      "C0016",
+      "C0076",
+      "C0127"
+    ]
+  },
+  "ban": {
+    "pt-BR": "bán",
+    "en": "bahn",
+    "examples": [
+      "C0017",
+      "W0027",
+      "W0171"
+    ]
+  },
+  "duo": {
+    "pt-BR": "duô",
+    "en": "dwoh",
+    "examples": [
+      "C0018",
+      "W0170",
+      "W0223"
+    ]
+  },
+  "shao": {
+    "pt-BR": "sháu",
+    "en": "show",
+    "examples": [
+      "C0019",
+      "W0514",
+      "W0590"
+    ]
+  },
+  "ge": {
+    "pt-BR": "gâ",
+    "en": "guh",
+    "examples": [
+      "C0020",
+      "C0309",
+      "W0117"
+    ]
+  },
+  "ren": {
+    "pt-BR": "hân",
+    "en": "run",
+    "examples": [
+      "C0021",
+      "W0014",
+      "W0016"
+    ]
+  },
+  "kou": {
+    "pt-BR": "kôu",
+    "en": "koh",
+    "examples": [
+      "C0022",
+      "W0036",
+      "W0264"
+    ]
+  },
+  "mu": {
+    "pt-BR": "mu",
+    "en": "moo",
+    "examples": [
+      "C0023",
+      "C0025",
+      "W0166"
+    ]
+  },
+  "tian": {
+    "pt-BR": "tiên",
+    "en": "tyen",
+    "examples": [
+      "C0024",
+      "C0092",
+      "C0240"
+    ]
+  },
+  "lin": {
+    "pt-BR": "lin",
+    "en": "leen",
+    "examples": [
+      "C0026",
+      "W0007",
+      "W0097"
+    ]
+  },
+  "sen": {
+    "pt-BR": "sân",
+    "en": "sun",
+    "examples": [
+      "C0027",
+      "W0165"
+    ]
+  },
+  "ri": {
+    "pt-BR": "hi",
+    "en": "ruh",
+    "examples": [
+      "C0028",
+      "W0120",
+      "W0203"
+    ]
+  },
+  "yue": {
+    "pt-BR": "üê",
+    "en": "üeh",
+    "examples": [
+      "C0029",
+      "C0313",
+      "W0150"
+    ]
+  },
+  "ming": {
+    "pt-BR": "ming",
+    "en": "ming",
+    "examples": [
+      "C0030",
+      "C0319",
+      "W0074"
+    ]
+  },
+  "jing": {
+    "pt-BR": "djing",
+    "en": "jing",
+    "examples": [
+      "C0031",
+      "C0048",
+      "C0350"
+    ]
+  },
+  "xin": {
+    "pt-BR": "shin",
+    "en": "sheen",
+    "examples": [
+      "C0032",
+      "C0079",
+      "W0034"
+    ]
+  },
+  "ai": {
+    "pt-BR": "ái",
+    "en": "eye",
+    "examples": [
+      "C0033",
+      "W0148",
+      "W0149"
+    ]
+  },
+  "qing": {
+    "pt-BR": "tchíng",
+    "en": "ching",
+    "examples": [
+      "C0034",
+      "C0187",
+      "C0349"
+    ]
+  },
+  "shui": {
+    "pt-BR": "shuêi",
+    "en": "shway",
+    "examples": [
+      "C0035",
+      "W0163",
+      "W0192"
+    ]
+  },
+  "yu": {
+    "pt-BR": "ü",
+    "en": "ü",
+    "examples": [
+      "C0036",
+      "C0230",
+      "C0270"
+    ]
+  },
+  "xue": {
+    "pt-BR": "shiüê",
+    "en": "shüeh",
+    "examples": [
+      "C0037",
+      "C0314",
+      "W0107"
+    ]
+  },
+  "bing": {
+    "pt-BR": "bing",
+    "en": "bing",
+    "examples": [
+      "C0038",
+      "C0260",
+      "C0293"
+    ]
+  },
+  "feng": {
+    "pt-BR": "fâng",
+    "en": "fung",
+    "examples": [
+      "C0039",
+      "C0282",
+      "W0006"
+    ]
+  },
+  "hua": {
+    "pt-BR": "huá",
+    "en": "hwah",
+    "examples": [
+      "C0040",
+      "C0051",
+      "C0304"
+    ]
+  },
+  "mei": {
+    "pt-BR": "mêi",
+    "en": "may",
+    "examples": [
+      "C0041",
+      "C0042",
+      "C0174"
+    ]
+  },
+  "hai": {
+    "pt-BR": "hái",
+    "en": "heye",
+    "examples": [
+      "C0043",
+      "W0003",
+      "W0079"
+    ]
+  },
+  "bei": {
+    "pt-BR": "bêi",
+    "en": "bay",
+    "examples": [
+      "C0044",
+      "C0253",
+      "W0001"
+    ]
+  },
+  "nan": {
+    "pt-BR": "nán",
+    "en": "nahn",
+    "examples": [
+      "C0045",
+      "C0070",
+      "W0002"
+    ]
+  },
+  "dong": {
+    "pt-BR": "dong",
+    "en": "doong",
+    "examples": [
+      "C0046",
+      "C0101",
+      "W0039"
+    ]
+  },
+  "xi": {
+    "pt-BR": "shi",
+    "en": "shee",
+    "examples": [
+      "C0047",
+      "C0297",
+      "C0315"
+    ]
+  },
+  "zhong": {
+    "pt-BR": "djong",
+    "en": "joong",
+    "examples": [
+      "C0049",
+      "W0012",
+      "W0013"
+    ]
+  },
+  "guo": {
+    "pt-BR": "guô",
+    "en": "gwoh",
+    "examples": [
+      "C0050",
+      "C0146",
+      "C0258"
+    ]
+  },
+  "min": {
+    "pt-BR": "min",
+    "en": "meen",
+    "examples": [
+      "C0052",
+      "W0014",
+      "W0016"
+    ]
+  },
+  "gong": {
+    "pt-BR": "gong",
+    "en": "goong",
+    "examples": [
+      "C0053",
+      "C0328",
+      "W0015"
+    ]
+  },
+  "he": {
+    "pt-BR": "hâ",
+    "en": "huh",
+    "examples": [
+      "C0054",
+      "C0083",
+      "C0246"
+    ]
+  },
+  "shang": {
+    "pt-BR": "sháng",
+    "en": "shahng",
+    "examples": [
+      "C0055",
+      "W0003",
+      "W0079"
+    ]
+  },
+  "xia": {
+    "pt-BR": "shiá",
+    "en": "shyah",
+    "examples": [
+      "C0056",
+      "C0099",
+      "C0231"
+    ]
+  },
+  "zuo": {
+    "pt-BR": "dzuô",
+    "en": "dzwoh",
+    "examples": [
+      "C0057",
+      "C0111",
+      "C0130"
+    ]
+  },
+  "you": {
+    "pt-BR": "iôu",
+    "en": "yoh",
+    "examples": [
+      "C0058",
+      "C0173",
+      "C0237"
+    ]
+  },
+  "hou": {
+    "pt-BR": "hôu",
+    "en": "hoh",
+    "examples": [
+      "C0060",
+      "W0121",
+      "W0327"
+    ]
+  },
+  "ru": {
+    "pt-BR": "hu",
+    "en": "roo",
+    "examples": [
+      "C0061",
+      "W0270",
+      "W0305"
+    ]
+  },
+  "chu": {
+    "pt-BR": "tchu",
+    "en": "choo",
+    "examples": [
+      "C0062",
+      "W0120",
+      "W0271"
+    ]
+  },
+  "men": {
+    "pt-BR": "mân",
+    "en": "mun",
+    "examples": [
+      "C0063",
+      "C0167",
+      "W0047"
+    ]
+  },
+  "wen": {
+    "pt-BR": "un",
+    "en": "woon",
+    "examples": [
+      "C0064",
+      "C0249",
+      "C0302"
+    ]
+  },
+  "jian": {
+    "pt-BR": "djiên",
+    "en": "jyen",
+    "examples": [
+      "C0065",
+      "C0156",
+      "W0094"
+    ]
+  },
+  "an": {
+    "pt-BR": "án",
+    "en": "ahn",
+    "examples": [
+      "C0066",
+      "W0054",
+      "W0274"
+    ]
+  },
+  "jia": {
+    "pt-BR": "djiá",
+    "en": "jyah",
+    "examples": [
+      "C0067",
+      "C0205",
+      "W0004"
+    ]
+  },
+  "xiu": {
+    "pt-BR": "shiôu",
+    "en": "shyoh",
+    "examples": [
+      "C0068",
+      "W0801"
+    ]
+  },
+  "nv": {
+    "pt-BR": "nü",
+    "en": "nü",
+    "examples": [
+      "C0069",
+      "W0433",
+      "W0955"
+    ]
+  },
+  "zi": {
+    "pt-BR": "dzâ",
+    "en": "dzuh",
+    "examples": [
+      "C0071",
+      "C0301",
+      "W0020"
+    ]
+  },
+  "hao": {
+    "pt-BR": "háu",
+    "en": "how",
+    "examples": [
+      "C0072",
+      "C0118",
+      "W0354"
+    ]
+  },
+  "da": {
+    "pt-BR": "dá",
+    "en": "dah",
+    "examples": [
+      "C0073",
+      "C0134",
+      "W0079"
+    ]
+  },
+  "xiao": {
+    "pt-BR": "shiáu",
+    "en": "shyow",
+    "examples": [
+      "C0074",
+      "W0110",
+      "W0110"
+    ]
+  },
+  "gao": {
+    "pt-BR": "gáu",
+    "en": "gow",
+    "examples": [
+      "C0075",
+      "W0315",
+      "W0472"
+    ]
+  },
+  "chang": {
+    "pt-BR": "tcháng",
+    "en": "chahng",
+    "examples": [
+      "C0077",
+      "C0137",
+      "C0310"
+    ]
+  },
+  "duan": {
+    "pt-BR": "duân",
+    "en": "dwahn",
+    "examples": [
+      "C0078",
+      "W0857"
+    ]
+  },
+  "lao": {
+    "pt-BR": "láu",
+    "en": "low",
+    "examples": [
+      "C0080",
+      "W0061",
+      "W0927"
+    ]
+  },
+  "shan": {
+    "pt-BR": "shán",
+    "en": "shahn",
+    "examples": [
+      "C0081",
+      "W0062",
+      "W0067"
+    ]
+  },
+  "chuan": {
+    "pt-BR": "tchuân",
+    "en": "chwahn",
+    "examples": [
+      "C0082",
+      "C0139",
+      "W0048"
+    ]
+  },
+  "jiang": {
+    "pt-BR": "djiâng",
+    "en": "jyahng",
+    "examples": [
+      "C0084",
+      "W0049",
+      "W0065"
+    ]
+  },
+  "hu": {
+    "pt-BR": "hu",
+    "en": "hoo",
+    "examples": [
+      "C0085",
+      "W0051",
+      "W0058"
+    ]
+  },
+  "quan": {
+    "pt-BR": "tchüên",
+    "en": "chüen",
+    "examples": [
+      "C0086",
+      "W0307",
+      "W0502"
+    ]
+  },
+  "tu": {
+    "pt-BR": "tu",
+    "en": "too",
+    "examples": [
+      "C0088",
+      "W0373",
+      "W0384"
+    ]
+  },
+  "huo": {
+    "pt-BR": "huô",
+    "en": "hwoh",
+    "examples": [
+      "C0089",
+      "W0240",
+      "W0313"
+    ]
+  },
+  "guang": {
+    "pt-BR": "guâng",
+    "en": "gwahng",
+    "examples": [
+      "C0090",
+      "C0332",
+      "W0009"
+    ]
+  },
+  "kong": {
+    "pt-BR": "kong",
+    "en": "koong",
+    "examples": [
+      "C0093",
+      "W0198",
+      "W0202"
+    ]
+  },
+  "yun": {
+    "pt-BR": "ün",
+    "en": "ün",
+    "examples": [
+      "C0094",
+      "W0119",
+      "W0223"
+    ]
+  },
+  "yang": {
+    "pt-BR": "iâng",
+    "en": "yahng",
+    "examples": [
+      "C0095",
+      "C0232",
+      "W0008"
+    ]
+  },
+  "yin": {
+    "pt-BR": "in",
+    "en": "een",
+    "examples": [
+      "C0096",
+      "C0269",
+      "C0312"
+    ]
+  },
+  "xing": {
+    "pt-BR": "shing",
+    "en": "shing",
+    "examples": [
+      "C0097",
+      "C0132",
+      "W0201"
+    ]
+  },
+  "chun": {
+    "pt-BR": "tchun",
+    "en": "chwoon",
+    "examples": [
+      "C0098",
+      "W0132",
+      "W0854"
+    ]
+  },
+  "qiu": {
+    "pt-BR": "tchiôu",
+    "en": "chyoh",
+    "examples": [
+      "C0100",
+      "W0247",
+      "W0856"
+    ]
+  },
+  "nian": {
+    "pt-BR": "niên",
+    "en": "nyen",
+    "examples": [
+      "C0102",
+      "W0443",
+      "W0630"
+    ]
+  },
+  "ye": {
+    "pt-BR": "iê",
+    "en": "yeh",
+    "examples": [
+      "C0103",
+      "C0176",
+      "C0275"
+    ]
+  },
+  "zao": {
+    "pt-BR": "dzáu",
+    "en": "dzow",
+    "examples": [
+      "C0104",
+      "W0244",
+      "W0502"
+    ]
+  },
+  "fen": {
+    "pt-BR": "fân",
+    "en": "fun",
+    "examples": [
+      "C0108",
+      "C0256",
+      "W0574"
+    ]
+  },
+  "miao": {
+    "pt-BR": "miáu",
+    "en": "myow",
+    "examples": [
+      "C0109",
+      "W0059",
+      "W0095"
+    ]
+  },
+  "jin": {
+    "pt-BR": "djin",
+    "en": "jeen",
+    "examples": [
+      "C0110",
+      "C0147",
+      "C0257"
+    ]
+  },
+  "xian": {
+    "pt-BR": "shiên",
+    "en": "shyen",
+    "examples": [
+      "C0112",
+      "C0113",
+      "C0128"
+    ]
+  },
+  "zai": {
+    "pt-BR": "dzái",
+    "en": "dzeye",
+    "examples": [
+      "C0114",
+      "W0726",
+      "W0810"
+    ]
+  },
+  "ci": {
+    "pt-BR": "tsâ",
+    "en": "tsuh",
+    "examples": [
+      "C0116",
+      "W0104",
+      "W0145"
+    ]
+  },
+  "sui": {
+    "pt-BR": "suêi",
+    "en": "sway",
+    "examples": [
+      "C0119",
+      "W0280",
+      "R035"
+    ]
+  },
+  "dian": {
+    "pt-BR": "diên",
+    "en": "dyen",
+    "examples": [
+      "C0120",
+      "C0210",
+      "C0216"
+    ]
+  },
+  "che": {
+    "pt-BR": "tchâ",
+    "en": "chuh",
+    "examples": [
+      "C0121",
+      "W0277",
+      "W0312"
+    ]
+  },
+  "zhan": {
+    "pt-BR": "dján",
+    "en": "jahn",
+    "examples": [
+      "C0122",
+      "W0130",
+      "W0257"
+    ]
+  },
+  "lu": {
+    "pt-BR": "lu",
+    "en": "loo",
+    "examples": [
+      "C0123",
+      "W0073",
+      "W0077"
+    ]
+  },
+  "jie": {
+    "pt-BR": "djiê",
+    "en": "jyeh",
+    "examples": [
+      "C0124",
+      "W0004",
+      "W0068"
+    ]
+  },
+  "qiao": {
+    "pt-BR": "tchiáu",
+    "en": "chyow",
+    "examples": [
+      "C0125",
+      "W0080",
+      "W0099"
+    ]
+  },
+  "tie": {
+    "pt-BR": "tiê",
+    "en": "tyeh",
+    "examples": [
+      "C0126",
+      "W0315",
+      "W0318"
+    ]
+  },
+  "piao": {
+    "pt-BR": "piáu",
+    "en": "pyow",
+    "examples": [
+      "C0129",
+      "W0109",
+      "W0109"
+    ]
+  },
+  "wei": {
+    "pt-BR": "uêi",
+    "en": "way",
+    "examples": [
+      "C0131",
+      "W0140",
+      "W0296"
+    ]
+  },
+  "dao": {
+    "pt-BR": "dáu",
+    "en": "dow",
+    "examples": [
+      "C0133",
+      "W0196",
+      "W0287"
+    ]
+  },
+  "fei": {
+    "pt-BR": "fêi",
+    "en": "fay",
+    "examples": [
+      "C0135",
+      "W0258",
+      "W0288"
+    ]
+  },
+  "ji": {
+    "pt-BR": "dji",
+    "en": "jee",
+    "examples": [
+      "C0136",
+      "C0228",
+      "C0320"
+    ]
+  },
+  "hang": {
+    "pt-BR": "háng",
+    "en": "hahng",
+    "examples": [
+      "C0138",
+      "W0257",
+      "W0259"
+    ]
+  },
+  "gang": {
+    "pt-BR": "gáng",
+    "en": "gahng",
+    "examples": [
+      "C0140",
+      "W0046",
+      "W0480"
+    ]
+  },
+  "zou": {
+    "pt-BR": "dzôu",
+    "en": "dzoh",
+    "examples": [
+      "C0141",
+      "W0133",
+      "W0158"
+    ]
+  },
+  "pao": {
+    "pt-BR": "páu",
+    "en": "pow",
+    "examples": [
+      "C0142",
+      "W0794",
+      "W0934"
+    ]
+  },
+  "lai": {
+    "pt-BR": "lái",
+    "en": "leye",
+    "examples": [
+      "C0143",
+      "E0013",
+      "E0019"
+    ]
+  },
+  "qu": {
+    "pt-BR": "tchü",
+    "en": "chü",
+    "examples": [
+      "C0144",
+      "C0324",
+      "W0151"
+    ]
+  },
+  "hui": {
+    "pt-BR": "huêi",
+    "en": "hway",
+    "examples": [
+      "C0145",
+      "C0184",
+      "W0144"
+    ]
+  },
+  "kai": {
+    "pt-BR": "kái",
+    "en": "keye",
+    "examples": [
+      "C0148",
+      "W0119",
+      "W0346"
+    ]
+  },
+  "guan": {
+    "pt-BR": "guân",
+    "en": "gwahn",
+    "examples": [
+      "C0149",
+      "W0272",
+      "W0441"
+    ]
+  },
+  "zhuan": {
+    "pt-BR": "djuân",
+    "en": "jwahn",
+    "examples": [
+      "C0150",
+      "W0282",
+      "W0290"
+    ]
+  },
+  "ting": {
+    "pt-BR": "ting",
+    "en": "ting",
+    "examples": [
+      "C0151",
+      "C0157",
+      "W0096"
+    ]
+  },
+  "deng": {
+    "pt-BR": "dâng",
+    "en": "dung",
+    "examples": [
+      "C0152",
+      "C0218",
+      "W0263"
+    ]
+  },
+  "huan": {
+    "pt-BR": "huân",
+    "en": "hwahn",
+    "examples": [
+      "C0153",
+      "W0209",
+      "W0342"
+    ]
+  },
+  "zhao": {
+    "pt-BR": "djáu",
+    "en": "jow",
+    "examples": [
+      "C0154",
+      "W0124",
+      "W0268"
+    ]
+  },
+  "kan": {
+    "pt-BR": "kán",
+    "en": "kahn",
+    "examples": [
+      "C0155",
+      "W0131",
+      "E0073"
+    ]
+  },
+  "shuo": {
+    "pt-BR": "shuô",
+    "en": "shwoh",
+    "examples": [
+      "C0158",
+      "W0008",
+      "W0904"
+    ]
+  },
+  "du": {
+    "pt-BR": "du",
+    "en": "doo",
+    "examples": [
+      "C0159",
+      "W0032",
+      "W0220"
+    ]
+  },
+  "xie": {
+    "pt-BR": "shiê",
+    "en": "shyeh",
+    "examples": [
+      "C0160",
+      "C0188",
+      "W0488"
+    ]
+  },
+  "wo": {
+    "pt-BR": "uô",
+    "en": "woh",
+    "examples": [
+      "C0161",
+      "W0125",
+      "W0957"
+    ]
+  },
+  "ni": {
+    "pt-BR": "ni",
+    "en": "nee",
+    "examples": [
+      "C0162",
+      "W0125",
+      "W0937"
+    ]
+  },
+  "nin": {
+    "pt-BR": "nin",
+    "en": "neen",
+    "examples": [
+      "C0163",
+      "W0938"
+    ]
+  },
+  "ta": {
+    "pt-BR": "tá",
+    "en": "tah",
+    "examples": [
+      "C0164",
+      "C0165",
+      "C0166"
+    ]
+  },
+  "shei": {
+    "pt-BR": "shêi",
+    "en": "shay",
+    "examples": [
+      "C0168",
+      "E0170"
+    ]
+  },
+  "na": {
+    "pt-BR": "ná",
+    "en": "nah",
+    "examples": [
+      "C0169",
+      "C0171",
+      "C0196"
+    ]
+  },
+  "zhe": {
+    "pt-BR": "djâ",
+    "en": "juh",
+    "examples": [
+      "C0170",
+      "W0390",
+      "W0636"
+    ]
+  },
+  "bu": {
+    "pt-BR": "bu",
+    "en": "boo",
+    "examples": [
+      "C0175",
+      "W0116",
+      "W0189"
+    ]
+  },
+  "dou": {
+    "pt-BR": "dôu",
+    "en": "doh",
+    "examples": [
+      "C0177",
+      "C0259",
+      "W0554"
+    ]
+  },
+  "hen": {
+    "pt-BR": "hân",
+    "en": "hun",
+    "examples": [
+      "C0178",
+      "E0118",
+      "E0188"
+    ]
+  },
+  "tai": {
+    "pt-BR": "tái",
+    "en": "teye",
+    "examples": [
+      "C0179",
+      "W0199",
+      "W0233"
+    ]
+  },
+  "zui": {
+    "pt-BR": "dzuêi",
+    "en": "dzway",
+    "examples": [
+      "C0180",
+      "W0073",
+      "W0784"
+    ]
+  },
+  "xiang": {
+    "pt-BR": "shiâng",
+    "en": "shyahng",
+    "examples": [
+      "C0181",
+      "C0209",
+      "C0244"
+    ]
+  },
+  "yao": {
+    "pt-BR": "iáu",
+    "en": "yow",
+    "examples": [
+      "C0182",
+      "C0294",
+      "W0124"
+    ]
+  },
+  "neng": {
+    "pt-BR": "nâng",
+    "en": "nung",
+    "examples": [
+      "C0183",
+      "W0116",
+      "W0754"
+    ]
+  },
+  "ke": {
+    "pt-BR": "kâ",
+    "en": "kuh",
+    "examples": [
+      "C0185",
+      "C0252",
+      "W0362"
+    ]
+  },
+  "dui": {
+    "pt-BR": "duêi",
+    "en": "dway",
+    "examples": [
+      "C0189",
+      "W0398",
+      "W0941"
+    ]
+  },
+  "cuo": {
+    "pt-BR": "tsuô",
+    "en": "tswoh",
+    "examples": [
+      "C0190"
+    ]
+  },
+  "gei": {
+    "pt-BR": "guêi",
+    "en": "gay",
+    "examples": [
+      "C0191",
+      "E0103",
+      "E0114"
+    ]
+  },
+  "yong": {
+    "pt-BR": "iong",
+    "en": "yoong",
+    "examples": [
+      "C0192",
+      "W0682",
+      "W0796"
+    ]
+  },
+  "bang": {
+    "pt-BR": "báng",
+    "en": "bahng",
+    "examples": [
+      "C0193",
+      "W0765",
+      "E0073"
+    ]
+  },
+  "rang": {
+    "pt-BR": "háng",
+    "en": "rahng",
+    "examples": [
+      "C0194"
+    ]
+  },
+  "dai": {
+    "pt-BR": "dái",
+    "en": "deye",
+    "examples": [
+      "C0195",
+      "W0083",
+      "W0087"
+    ]
+  },
+  "fang": {
+    "pt-BR": "fáng",
+    "en": "fahng",
+    "examples": [
+      "C0197",
+      "C0212",
+      "C0336"
+    ]
+  },
+  "mai": {
+    "pt-BR": "mái",
+    "en": "meye",
+    "examples": [
+      "C0199",
+      "C0200",
+      "W0341"
+    ]
+  },
+  "yuan": {
+    "pt-BR": "iuên",
+    "en": "üen",
+    "examples": [
+      "C0202",
+      "C0296",
+      "C0327"
+    ]
+  },
+  "kuai": {
+    "pt-BR": "kuái",
+    "en": "kwhy",
+    "examples": [
+      "C0203",
+      "C0344",
+      "W0241"
+    ]
+  },
+  "gui": {
+    "pt-BR": "guêi",
+    "en": "gway",
+    "examples": [
+      "C0204",
+      "C0276",
+      "W0007"
+    ]
+  },
+  "ka": {
+    "pt-BR": "ká",
+    "en": "kah",
+    "examples": [
+      "C0206",
+      "W0455",
+      "W0605"
+    ]
+  },
+  "fu": {
+    "pt-BR": "fu",
+    "en": "foo",
+    "examples": [
+      "C0207",
+      "W0005",
+      "W0059"
+    ]
+  },
+  "bao": {
+    "pt-BR": "báu",
+    "en": "bow",
+    "examples": [
+      "C0208",
+      "C0250",
+      "W0226"
+    ]
+  },
+  "lou": {
+    "pt-BR": "lôu",
+    "en": "loh",
+    "examples": [
+      "C0213",
+      "W0257",
+      "W0426"
+    ]
+  },
+  "chuang": {
+    "pt-BR": "tchuâng",
+    "en": "chwahng",
+    "examples": [
+      "C0214",
+      "C0215",
+      "W0297"
+    ]
+  },
+  "ti": {
+    "pt-BR": "ti",
+    "en": "tee",
+    "examples": [
+      "C0217",
+      "W0281",
+      "W0426"
+    ]
+  },
+  "cha": {
+    "pt-BR": "tchá",
+    "en": "chah",
+    "examples": [
+      "C0219",
+      "W0181",
+      "W0494"
+    ]
+  },
+  "fan": {
+    "pt-BR": "fán",
+    "en": "fahn",
+    "examples": [
+      "C0220",
+      "W0363",
+      "W0509"
+    ]
+  },
+  "mi": {
+    "pt-BR": "mi",
+    "en": "mee",
+    "examples": [
+      "C0221",
+      "W0571",
+      "W0574"
+    ]
+  },
+  "mian": {
+    "pt-BR": "miên",
+    "en": "myen",
+    "examples": [
+      "C0222",
+      "W0393",
+      "W0394"
+    ]
+  },
+  "cai": {
+    "pt-BR": "tsái",
+    "en": "tseye",
+    "examples": [
+      "C0223",
+      "W0236",
+      "W0510"
+    ]
+  },
+  "tang": {
+    "pt-BR": "táng",
+    "en": "tahng",
+    "examples": [
+      "C0224",
+      "C0235",
+      "W0088"
+    ]
+  },
+  "rou": {
+    "pt-BR": "hôu",
+    "en": "roh",
+    "examples": [
+      "C0225",
+      "W0562",
+      "W0563"
+    ]
+  },
+  "niu": {
+    "pt-BR": "niôu",
+    "en": "nyoh",
+    "examples": [
+      "C0226",
+      "W0560",
+      "W0562"
+    ]
+  },
+  "zhu": {
+    "pt-BR": "dju",
+    "en": "joo",
+    "examples": [
+      "C0227",
+      "C0271",
+      "W0070"
+    ]
+  },
+  "ya": {
+    "pt-BR": "iá",
+    "en": "yah",
+    "examples": [
+      "C0229",
+      "W0024",
+      "W0027"
+    ]
+  },
+  "dan": {
+    "pt-BR": "dán",
+    "en": "dahn",
+    "examples": [
+      "C0233",
+      "W0364",
+      "W0376"
+    ]
+  },
+  "nai": {
+    "pt-BR": "nái",
+    "en": "neye",
+    "examples": [
+      "C0234",
+      "W0560",
+      "W0607"
+    ]
+  },
+  "yan": {
+    "pt-BR": "iên",
+    "en": "yen",
+    "examples": [
+      "C0236",
+      "C0290",
+      "C0318"
+    ]
+  },
+  "cu": {
+    "pt-BR": "tsu",
+    "en": "tsoo",
+    "examples": [
+      "C0238"
+    ]
+  },
+  "la": {
+    "pt-BR": "lá",
+    "en": "lah",
+    "examples": [
+      "C0239",
+      "W0527",
+      "W0528"
+    ]
+  },
+  "suan": {
+    "pt-BR": "suân",
+    "en": "swahn",
+    "examples": [
+      "C0241",
+      "W0531"
+    ]
+  },
+  "ku": {
+    "pt-BR": "ku",
+    "en": "koo",
+    "examples": [
+      "C0242",
+      "W0662"
+    ]
+  },
+  "chi": {
+    "pt-BR": "tchâ",
+    "en": "chuh",
+    "examples": [
+      "C0245",
+      "W0522",
+      "W0652"
+    ]
+  },
+  "re": {
+    "pt-BR": "hâ",
+    "en": "ruh",
+    "examples": [
+      "C0247",
+      "W0243",
+      "W0477"
+    ]
+  },
+  "leng": {
+    "pt-BR": "lâng",
+    "en": "lung",
+    "examples": [
+      "C0248",
+      "W0126",
+      "W0126"
+    ]
+  },
+  "e": {
+    "pt-BR": "â",
+    "en": "uh",
+    "examples": [
+      "C0251",
+      "W0028",
+      "W0696"
+    ]
+  },
+  "ping": {
+    "pt-BR": "ping",
+    "en": "ping",
+    "examples": [
+      "C0255",
+      "C0335",
+      "W0542"
+    ]
+  },
+  "se": {
+    "pt-BR": "sâ",
+    "en": "suh",
+    "examples": [
+      "C0261",
+      "W0640",
+      "W0641"
+    ]
+  },
+  "hei": {
+    "pt-BR": "hêi",
+    "en": "hay",
+    "examples": [
+      "C0263",
+      "W0643",
+      "R203"
+    ]
+  },
+  "hong": {
+    "pt-BR": "hong",
+    "en": "hoong",
+    "examples": [
+      "C0264",
+      "W0080",
+      "W0182"
+    ]
+  },
+  "lan": {
+    "pt-BR": "lán",
+    "en": "lahn",
+    "examples": [
+      "C0265",
+      "C0278",
+      "W0177"
+    ]
+  },
+  "lv": {
+    "pt-BR": "lü",
+    "en": "lü",
+    "examples": [
+      "C0266",
+      "W0157",
+      "W0413"
+    ]
+  },
+  "huang": {
+    "pt-BR": "huâng",
+    "en": "hwahng",
+    "examples": [
+      "C0267",
+      "W0006",
+      "W0064"
+    ]
+  },
+  "cao": {
+    "pt-BR": "tsáu",
+    "en": "tsow",
+    "examples": [
+      "C0272",
+      "W0112",
+      "W0545"
+    ]
+  },
+  "shu": {
+    "pt-BR": "shu",
+    "en": "shoo",
+    "examples": [
+      "C0273",
+      "C0303",
+      "W0164"
+    ]
+  },
+  "zhi": {
+    "pt-BR": "djâ",
+    "en": "juh",
+    "examples": [
+      "C0274",
+      "C0307",
+      "C0343"
+    ]
+  },
+  "tao": {
+    "pt-BR": "táu",
+    "en": "tow",
+    "examples": [
+      "C0277",
+      "W0024",
+      "W0174"
+    ]
+  },
+  "niao": {
+    "pt-BR": "niáu",
+    "en": "nyow",
+    "examples": [
+      "C0279",
+      "W0213",
+      "W0891"
+    ]
+  },
+  "ma": {
+    "pt-BR": "má",
+    "en": "mah",
+    "examples": [
+      "C0280",
+      "W0409",
+      "W0412"
+    ]
+  },
+  "long": {
+    "pt-BR": "long",
+    "en": "loong",
+    "examples": [
+      "C0281",
+      "W0066",
+      "W0216"
+    ]
+  },
+  "mao": {
+    "pt-BR": "máu",
+    "en": "mow",
+    "examples": [
+      "C0283",
+      "W0211",
+      "W0482"
+    ]
+  },
+  "gou": {
+    "pt-BR": "gôu",
+    "en": "goh",
+    "examples": [
+      "C0284"
+    ]
+  },
+  "chong": {
+    "pt-BR": "tchong",
+    "en": "choong",
+    "examples": [
+      "C0285",
+      "W0704",
+      "W0705"
+    ]
+  },
+  "shou": {
+    "pt-BR": "shôu",
+    "en": "shoh",
+    "examples": [
+      "C0286",
+      "W0032",
+      "W0153"
+    ]
+  },
+  "zu": {
+    "pt-BR": "dzu",
+    "en": "dzoo",
+    "examples": [
+      "C0287",
+      "W0117",
+      "W0367"
+    ]
+  },
+  "tou": {
+    "pt-BR": "tôu",
+    "en": "toh",
+    "examples": [
+      "C0288",
+      "W0129",
+      "W0489"
+    ]
+  },
+  "shen": {
+    "pt-BR": "shân",
+    "en": "shun",
+    "examples": [
+      "C0291",
+      "C0334",
+      "W0011"
+    ]
+  },
+  "sheng": {
+    "pt-BR": "shâng",
+    "en": "shung",
+    "examples": [
+      "C0292",
+      "C0311",
+      "W0156"
+    ]
+  },
+  "tong": {
+    "pt-BR": "tong",
+    "en": "toong",
+    "examples": [
+      "C0299",
+      "W0019",
+      "W0058"
+    ]
+  },
+  "lei": {
+    "pt-BR": "lêi",
+    "en": "lay",
+    "examples": [
+      "C0300",
+      "W0234",
+      "R127"
+    ]
+  },
+  "bi": {
+    "pt-BR": "bi",
+    "en": "bee",
+    "examples": [
+      "C0305",
+      "W0067",
+      "W0678"
+    ]
+  },
+  "mo": {
+    "pt-BR": "mô",
+    "en": "maw",
+    "examples": [
+      "C0306",
+      "W0128",
+      "W0348"
+    ]
+  },
+  "gu": {
+    "pt-BR": "gu",
+    "en": "goo",
+    "examples": [
+      "C0321",
+      "W0053",
+      "W0064"
+    ]
+  },
+  "cheng": {
+    "pt-BR": "tchâng",
+    "en": "chung",
+    "examples": [
+      "C0322",
+      "W0033",
+      "W0056"
+    ]
+  },
+  "cun": {
+    "pt-BR": "tsun",
+    "en": "tswoon",
+    "examples": [
+      "C0325",
+      "W0497",
+      "W0652"
+    ]
+  },
+  "zhen": {
+    "pt-BR": "djân",
+    "en": "jun",
+    "examples": [
+      "C0326",
+      "C0347",
+      "W0005"
+    ]
+  },
+  "han": {
+    "pt-BR": "hán",
+    "en": "hahn",
+    "examples": [
+      "C0331",
+      "W0018",
+      "W0020"
+    ]
+  },
+  "zhou": {
+    "pt-BR": "djôu",
+    "en": "joh",
+    "examples": [
+      "C0333",
+      "W0009",
+      "W0069"
+    ]
+  },
+  "wai": {
+    "pt-BR": "uái",
+    "en": "why",
+    "examples": [
+      "C0337",
+      "W0029",
+      "W0030"
+    ]
+  },
+  "nei": {
+    "pt-BR": "nêi",
+    "en": "nay",
+    "examples": [
+      "C0338",
+      "W0302"
+    ]
+  },
+  "li": {
+    "pt-BR": "li",
+    "en": "lee",
+    "examples": [
+      "C0339",
+      "W0065",
+      "W0084"
+    ]
+  },
+  "pang": {
+    "pt-BR": "páng",
+    "en": "pahng",
+    "examples": [
+      "C0340",
+      "W0397",
+      "W0569"
+    ]
+  },
+  "man": {
+    "pt-BR": "mán",
+    "en": "mahn",
+    "examples": [
+      "C0345",
+      "W0577"
+    ]
+  },
+  "zheng": {
+    "pt-BR": "djâng",
+    "en": "jung",
+    "examples": [
+      "C0346",
+      "W0160",
+      "W0269"
+    ]
+  },
+  "zhang": {
+    "pt-BR": "djáng",
+    "en": "jahng",
+    "examples": [
+      "W0004",
+      "W0122",
+      "W0325"
+    ]
+  },
+  "rong": {
+    "pt-BR": "hong",
+    "en": "roong",
+    "examples": [
+      "W0005",
+      "W0657",
+      "W0986"
+    ]
+  },
+  "cong": {
+    "pt-BR": "tsong",
+    "en": "tsoong",
+    "examples": [
+      "W0010",
+      "W0533",
+      "E0076"
+    ]
+  },
+  "pu": {
+    "pt-BR": "pu",
+    "en": "poo",
+    "examples": [
+      "W0019",
+      "W0024",
+      "W0072"
+    ]
+  },
+  "ying": {
+    "pt-BR": "ing",
+    "en": "ing",
+    "examples": [
+      "W0025",
+      "W0175",
+      "W0757"
+    ]
+  },
+  "fa": {
+    "pt-BR": "fá",
+    "en": "fah",
+    "examples": [
+      "W0026",
+      "W0286",
+      "W0347"
+    ]
+  },
+  "ao": {
+    "pt-BR": "áu",
+    "en": "ow",
+    "examples": [
+      "W0047",
+      "W0138"
+    ]
+  },
+  "su": {
+    "pt-BR": "su",
+    "en": "soo",
+    "examples": [
+      "W0049",
+      "W0101",
+      "W0442"
+    ]
+  },
+  "tan": {
+    "pt-BR": "tán",
+    "en": "tahn",
+    "examples": [
+      "W0055",
+      "W0071",
+      "W0197"
+    ]
+  },
+  "qin": {
+    "pt-BR": "tchin",
+    "en": "cheen",
+    "examples": [
+      "W0060"
+    ]
+  },
+  "huai": {
+    "pt-BR": "huái",
+    "en": "hwhy",
+    "examples": [
+      "W0060",
+      "W0788",
+      "E0032"
+    ]
+  },
+  "sha": {
+    "pt-BR": "shá",
+    "en": "shah",
+    "examples": [
+      "W0079",
+      "W0197"
+    ]
+  },
+  "chao": {
+    "pt-BR": "tcháu",
+    "en": "chow",
+    "examples": [
+      "W0087",
+      "W0088",
+      "W0089"
+    ]
+  },
+  "song": {
+    "pt-BR": "song",
+    "en": "soong",
+    "examples": [
+      "W0089",
+      "W0180"
+    ]
+  },
+  "qiang": {
+    "pt-BR": "tchiâng",
+    "en": "chyahng",
+    "examples": [
+      "W0098"
+    ]
+  },
+  "ding": {
+    "pt-BR": "ding",
+    "en": "ding",
+    "examples": [
+      "W0100",
+      "W0186",
+      "W0383"
+    ]
+  },
+  "diao": {
+    "pt-BR": "diáu",
+    "en": "dyow",
+    "examples": [
+      "W0101",
+      "W0913"
+    ]
+  },
+  "chou": {
+    "pt-BR": "tchôu",
+    "en": "choh",
+    "examples": [
+      "W0103"
+    ]
+  },
+  "kuo": {
+    "pt-BR": "kuô",
+    "en": "kwoh",
+    "examples": [
+      "W0113"
+    ]
+  },
+  "ceng": {
+    "pt-BR": "tsâng",
+    "en": "tsung",
+    "examples": [
+      "W0114",
+      "W0114",
+      "W0470"
+    ]
+  },
+  "zong": {
+    "pt-BR": "dzong",
+    "en": "dzoong",
+    "examples": [
+      "W0118",
+      "W0697"
+    ]
+  },
+  "pian": {
+    "pt-BR": "piên",
+    "en": "pyen",
+    "examples": [
+      "W0135",
+      "W0631",
+      "W0635"
+    ]
+  },
+  "cang": {
+    "pt-BR": "tsâng",
+    "en": "tsahng",
+    "examples": [
+      "W0136",
+      "W0299",
+      "W0300"
+    ]
+  },
+  "mang": {
+    "pt-BR": "máng",
+    "en": "mahng",
+    "examples": [
+      "W0136",
+      "W0548"
+    ]
+  },
+  "xuan": {
+    "pt-BR": "shüên",
+    "en": "shüen",
+    "examples": [
+      "W0157",
+      "W0735",
+      "W0895"
+    ]
+  },
+  "pi": {
+    "pt-BR": "pi",
+    "en": "pee",
+    "examples": [
+      "W0162",
+      "W0616",
+      "W0789"
+    ]
+  },
+  "pa": {
+    "pt-BR": "pá",
+    "en": "pah",
+    "examples": [
+      "W0162",
+      "W0983"
+    ]
+  },
+  "jiao": {
+    "pt-BR": "djiáu",
+    "en": "jyow",
+    "examples": [
+      "W0187",
+      "W0371",
+      "W0372"
+    ]
+  },
+  "bian": {
+    "pt-BR": "biên",
+    "en": "byen",
+    "examples": [
+      "W0191",
+      "W0193",
+      "W0194"
+    ]
+  },
+  "luo": {
+    "pt-BR": "luô",
+    "en": "lwoh",
+    "examples": [
+      "W0203",
+      "W0289",
+      "W0718"
+    ]
+  },
+  "ran": {
+    "pt-BR": "hán",
+    "en": "rahn",
+    "examples": [
+      "W0208"
+    ]
+  },
+  "xiong": {
+    "pt-BR": "shiong",
+    "en": "shyoong",
+    "examples": [
+      "W0211"
+    ]
+  },
+  "die": {
+    "pt-BR": "diê",
+    "en": "dyeh",
+    "examples": [
+      "W0212"
+    ]
+  },
+  "que": {
+    "pt-BR": "tchüê",
+    "en": "chüeh",
+    "examples": [
+      "W0214",
+      "W0449"
+    ]
+  },
+  "gua": {
+    "pt-BR": "guá",
+    "en": "gwah",
+    "examples": [
+      "W0231",
+      "W0547",
+      "W0552"
+    ]
+  },
+  "nuan": {
+    "pt-BR": "nuân",
+    "en": "nwahn",
+    "examples": [
+      "W0240",
+      "W0476"
+    ]
+  },
+  "gan": {
+    "pt-BR": "gán",
+    "en": "gahn",
+    "examples": [
+      "W0244",
+      "W0474",
+      "W0774"
+    ]
+  },
+  "shai": {
+    "pt-BR": "shái",
+    "en": "sheye",
+    "examples": [
+      "W0252"
+    ]
+  },
+  "pai": {
+    "pt-BR": "pái",
+    "en": "peye",
+    "examples": [
+      "W0265",
+      "W0714",
+      "W0764"
+    ]
+  },
+  "tuo": {
+    "pt-BR": "tuô",
+    "en": "twoh",
+    "examples": [
+      "W0278",
+      "W0279",
+      "W0377"
+    ]
+  },
+  "pan": {
+    "pt-BR": "pán",
+    "en": "pahn",
+    "examples": [
+      "W0282",
+      "W0516",
+      "R090"
+    ]
+  },
+  "gai": {
+    "pt-BR": "gái",
+    "en": "geye",
+    "examples": [
+      "W0294",
+      "E0047"
+    ]
+  },
+  "tui": {
+    "pt-BR": "tuêi",
+    "en": "tway",
+    "examples": [
+      "W0295",
+      "W0451",
+      "W0672"
+    ]
+  },
+  "kao": {
+    "pt-BR": "káu",
+    "en": "kow",
+    "examples": [
+      "W0297",
+      "W0583",
+      "W0584"
+    ]
+  },
+  "bin": {
+    "pt-BR": "bin",
+    "en": "been",
+    "examples": [
+      "W0301",
+      "W0441"
+    ]
+  },
+  "xun": {
+    "pt-BR": "shün",
+    "en": "shün",
+    "examples": [
+      "W0311"
+    ]
+  },
+  "lie": {
+    "pt-BR": "liê",
+    "en": "lyeh",
+    "examples": [
+      "W0317"
+    ]
+  },
+  "zhun": {
+    "pt-BR": "djun",
+    "en": "jwoon",
+    "examples": [
+      "W0361"
+    ]
+  },
+  "biao": {
+    "pt-BR": "biáu",
+    "en": "byow",
+    "examples": [
+      "W0362",
+      "R190"
+    ]
+  },
+  "wang": {
+    "pt-BR": "uâng",
+    "en": "wahng",
+    "examples": [
+      "W0363",
+      "W0368",
+      "W0718"
+    ]
+  },
+  "ju": {
+    "pt-BR": "djü",
+    "en": "jü",
+    "examples": [
+      "W0387",
+      "W0693",
+      "W0752"
+    ]
+  },
+  "ce": {
+    "pt-BR": "tsâ",
+    "en": "tsuh",
+    "examples": [
+      "W0431",
+      "W0432",
+      "W0433"
+    ]
+  },
+  "she": {
+    "pt-BR": "shâ",
+    "en": "shuh",
+    "examples": [
+      "W0443",
+      "W0730",
+      "W1006"
+    ]
+  },
+  "shuang": {
+    "pt-BR": "shuâng",
+    "en": "shwahng",
+    "examples": [
+      "W0459",
+      "W0461"
+    ]
+  },
+  "lian": {
+    "pt-BR": "liên",
+    "en": "lyen",
+    "examples": [
+      "W0468",
+      "W0661",
+      "W0725"
+    ]
+  },
+  "tiao": {
+    "pt-BR": "tiáu",
+    "en": "tyow",
+    "examples": [
+      "W0475",
+      "W0573",
+      "E0096"
+    ]
+  },
+  "shua": {
+    "pt-BR": "shuá",
+    "en": "shwah",
+    "examples": [
+      "W0484",
+      "W0747",
+      "E0132"
+    ]
+  },
+  "chui": {
+    "pt-BR": "tchuêi",
+    "en": "chway",
+    "examples": [
+      "W0487"
+    ]
+  },
+  "sao": {
+    "pt-BR": "sáu",
+    "en": "sow",
+    "examples": [
+      "W0498",
+      "W0691",
+      "E0136"
+    ]
+  },
+  "rao": {
+    "pt-BR": "háu",
+    "en": "row",
+    "examples": [
+      "W0499",
+      "W0500"
+    ]
+  },
+  "can": {
+    "pt-BR": "tsán",
+    "en": "tsahn",
+    "examples": [
+      "W0502",
+      "W0504",
+      "W0505"
+    ]
+  },
+  "xu": {
+    "pt-BR": "shü",
+    "en": "shü",
+    "examples": [
+      "W0503",
+      "W0743",
+      "W0967"
+    ]
+  },
+  "ning": {
+    "pt-BR": "ning",
+    "en": "ning",
+    "examples": [
+      "W0550"
+    ]
+  },
+  "meng": {
+    "pt-BR": "mâng",
+    "en": "mung",
+    "examples": [
+      "W0550"
+    ]
+  },
+  "hun": {
+    "pt-BR": "hun",
+    "en": "hwoon",
+    "examples": [
+      "W0580"
+    ]
+  },
+  "tun": {
+    "pt-BR": "tun",
+    "en": "twoon",
+    "examples": [
+      "W0580"
+    ]
+  },
+  "liao": {
+    "pt-BR": "liáu",
+    "en": "lyow",
+    "examples": [
+      "W0598"
+    ]
+  },
+  "kuang": {
+    "pt-BR": "kuâng",
+    "en": "kwahng",
+    "examples": [
+      "W0599"
+    ]
+  },
+  "pin": {
+    "pt-BR": "pin",
+    "en": "peen",
+    "examples": [
+      "W0630",
+      "W0715",
+      "W0790"
+    ]
+  },
+  "chen": {
+    "pt-BR": "tchân",
+    "en": "chun",
+    "examples": [
+      "W0659",
+      "R131",
+      "R161"
+    ]
+  },
+  "qun": {
+    "pt-BR": "tchün",
+    "en": "chün",
+    "examples": [
+      "W0660",
+      "W0661"
+    ]
+  },
+  "wa": {
+    "pt-BR": "uá",
+    "en": "wah",
+    "examples": [
+      "W0664",
+      "R098"
+    ]
+  },
+  "kuan": {
+    "pt-BR": "kuân",
+    "en": "kwahn",
+    "examples": [
+      "W0683",
+      "W0685",
+      "W0692"
+    ]
+  },
+  "nao": {
+    "pt-BR": "náu",
+    "en": "now",
+    "examples": [
+      "W0709",
+      "W0710"
+    ]
+  },
+  "ben": {
+    "pt-BR": "bân",
+    "en": "bun",
+    "examples": [
+      "W0710"
+    ]
+  },
+  "sou": {
+    "pt-BR": "sôu",
+    "en": "soh",
+    "examples": [
+      "W0733",
+      "W0773"
+    ]
+  },
+  "suo": {
+    "pt-BR": "suô",
+    "en": "swoh",
+    "examples": [
+      "W0733",
+      "W0764"
+    ]
+  },
+  "ze": {
+    "pt-BR": "dzâ",
+    "en": "dzuh",
+    "examples": [
+      "W0735"
+    ]
+  },
+  "zan": {
+    "pt-BR": "dzán",
+    "en": "dzahn",
+    "examples": [
+      "W0744"
+    ]
+  },
+  "bo": {
+    "pt-BR": "bô",
+    "en": "baw",
+    "examples": [
+      "W0745",
+      "W0876",
+      "R105"
+    ]
+  },
+  "ruan": {
+    "pt-BR": "huân",
+    "en": "rwahn",
+    "examples": [
+      "W0756",
+      "E0160"
+    ]
+  },
+  "kang": {
+    "pt-BR": "káng",
+    "en": "kahng",
+    "examples": [
+      "W0769"
+    ]
+  },
+  "teng": {
+    "pt-BR": "tâng",
+    "en": "tung",
+    "examples": [
+      "W0775",
+      "W0777",
+      "W0781"
+    ]
+  },
+  "geng": {
+    "pt-BR": "gâng",
+    "en": "gung",
+    "examples": [
+      "W0799",
+      "E0179"
+    ]
+  },
+  "shun": {
+    "pt-BR": "shun",
+    "en": "shwoon",
+    "examples": [
+      "W0909"
+    ]
+  },
+  "zhuang": {
+    "pt-BR": "djuâng",
+    "en": "jwahng",
+    "examples": [
+      "W0936"
+    ]
+  },
+  "peng": {
+    "pt-BR": "pâng",
+    "en": "pung",
+    "examples": [
+      "W0945"
+    ]
+  },
+  "me": {
+    "pt-BR": "mâ",
+    "en": "muh",
+    "examples": [
+      "W0961",
+      "W0962",
+      "W0963"
+    ]
+  },
+  "zen": {
+    "pt-BR": "dzân",
+    "en": "dzun",
+    "examples": [
+      "W0963",
+      "E0020"
+    ]
+  },
+  "jue": {
+    "pt-BR": "djüê",
+    "en": "jüeh",
+    "examples": [
+      "W0971",
+      "R006"
+    ]
+  },
+  "de": {
+    "pt-BR": "dâ",
+    "en": "duh",
+    "examples": [
+      "W0971",
+      "W0975",
+      "E0024"
+    ]
+  },
+  "le": {
+    "pt-BR": "lâ",
+    "en": "luh",
+    "examples": [
+      "W0980",
+      "E0029",
+      "E0032"
+    ]
+  },
+  "za": {
+    "pt-BR": "dzá",
+    "en": "dzah",
+    "examples": [
+      "W0988"
+    ]
+  },
+  "te": {
+    "pt-BR": "tâ",
+    "en": "tuh",
+    "examples": [
+      "W0992"
+    ]
+  },
+  "bie": {
+    "pt-BR": "biê",
+    "en": "byeh",
+    "examples": [
+      "W0992",
+      "E0124"
+    ]
+  },
+  "lun": {
+    "pt-BR": "lun",
+    "en": "lwoon",
+    "examples": [
+      "E0012"
+    ]
+  },
+  "diu": {
+    "pt-BR": "diôu",
+    "en": "dyoh",
+    "examples": [
+      "E0152",
+      "E0153"
+    ]
+  },
+  "gun": {
+    "pt-BR": "gun",
+    "en": "gwoon",
+    "examples": [
+      "R002"
+    ]
+  },
+  "pie": {
+    "pt-BR": "piê",
+    "en": "pyeh",
+    "examples": [
+      "R004"
+    ]
+  },
+  "jiong": {
+    "pt-BR": "djiong",
+    "en": "jyoong",
+    "examples": [
+      "R013"
+    ]
+  },
+  "ne": {
+    "pt-BR": "nâ",
+    "en": "nuh",
+    "examples": [
+      "R104"
+    ]
+  },
+  "fou": {
+    "pt-BR": "fôu",
+    "en": "foh",
+    "examples": [
+      "R121"
+    ]
+  },
+  "gen": {
+    "pt-BR": "gân",
+    "en": "gun",
+    "examples": [
+      "R138"
+    ]
+  },
+  "chuo": {
+    "pt-BR": "tchuô",
+    "en": "chwoh",
+    "examples": [
+      "R162"
+    ]
+  },
+  "zhui": {
+    "pt-BR": "djuêi",
+    "en": "jway",
+    "examples": [
+      "R172"
+    ]
+  }
+}

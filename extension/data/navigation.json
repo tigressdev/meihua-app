@@ -1,0 +1,207 @@
+{
+  "primary": [
+    {
+      "id": "home",
+      "label": {
+        "pt-BR": "Início",
+        "en": "Home",
+        "zh-CN": "首页"
+      },
+      "route": "/",
+      "icon": "home",
+      "children": []
+    },
+    {
+      "id": "dictionary",
+      "label": {
+        "pt-BR": "Dicionário",
+        "en": "Dictionary",
+        "zh-CN": "词典"
+      },
+      "route": "/dictionary",
+      "icon": "book-open",
+      "children": [
+        {
+          "label": {
+            "pt-BR": "Palavras e expressões",
+            "en": "Words and phrases",
+            "zh-CN": "词语与短句"
+          },
+          "route": "/dictionary"
+        },
+        {
+          "label": {
+            "pt-BR": "Caracteres",
+            "en": "Characters",
+            "zh-CN": "汉字"
+          },
+          "route": "/hanzi"
+        },
+        {
+          "label": {
+            "pt-BR": "Radicais",
+            "en": "Radicals",
+            "zh-CN": "部首"
+          },
+          "route": "/radicals"
+        },
+        {
+          "label": {
+            "pt-BR": "Pronúncia",
+            "en": "Pronunciation",
+            "zh-CN": "发音"
+          },
+          "route": "/pronunciation"
+        },
+        {
+          "label": {
+            "pt-BR": "Revisão",
+            "en": "Review",
+            "zh-CN": "复习"
+          },
+          "route": "/dictionary/review",
+          "availability": "phase6; hidden until ready"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "label": {
+        "pt-BR": "Música",
+        "en": "Music",
+        "zh-CN": "音乐"
+      },
+      "route": "/song",
+      "icon": "music",
+      "children": [
+        {
+          "label": {
+            "pt-BR": "Canção",
+            "en": "Song",
+            "zh-CN": "歌曲"
+          },
+          "route": "/song"
+        },
+        {
+          "label": {
+            "pt-BR": "Conexões",
+            "en": "Connections",
+            "zh-CN": "词义关联"
+          },
+          "route": "/routes"
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "label": {
+        "pt-BR": "Minha jornada",
+        "en": "My journey",
+        "zh-CN": "我的旅程"
+      },
+      "route": "/journey",
+      "icon": "map",
+      "children": [
+        {
+          "label": {
+            "pt-BR": "Roteiro",
+            "en": "Itinerary",
+            "zh-CN": "行程"
+          },
+          "route": "/journey"
+        },
+        {
+          "label": {
+            "pt-BR": "Passaporte",
+            "en": "Passport",
+            "zh-CN": "旅行护照"
+          },
+          "route": "/passport"
+        },
+        {
+          "label": {
+            "pt-BR": "Modo viagem",
+            "en": "Travel mode",
+            "zh-CN": "旅行模式"
+          },
+          "route": "/travel"
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "label": {
+        "pt-BR": "Cultura",
+        "en": "Culture",
+        "zh-CN": "文化"
+      },
+      "route": "/culture",
+      "icon": "landmark",
+      "children": []
+    }
+  ],
+  "global": {
+    "search": "/search",
+    "language": [
+      "pt-BR",
+      "en",
+      "zh-CN"
+    ],
+    "travelShortcut": {
+      "route": "/travel",
+      "label": {
+        "pt-BR": "Modo viagem",
+        "en": "Travel mode",
+        "zh-CN": "旅行模式"
+      },
+      "placement": "topbar or sticky mobile action; not a sixth nav item"
+    }
+  },
+  "match": {
+    "/e/:id": "dictionary",
+    "/g/:glyph": "dictionary",
+    "/radical/:id": "dictionary",
+    "/journey/:id": "journey",
+    "/travel/:id": "journey",
+    "/culture/:key": "culture",
+    "/culture/:key/:article": "culture",
+    "/routes": "music",
+    "/pronunciation": "dictionary",
+    "/passport": "journey",
+    "/search": "none"
+  },
+  "flags": {
+    "writingEnabled": false,
+    "learnerReviewEnabled": false,
+    "editorialReviewNavEnabled": false,
+    "personalExamplesAutoShow": false,
+    "songPlaybackEnabled": "only-after-licensed-or-local-media-and-cues"
+  },
+  "legacy": {
+    "/review": "keep old editorial report or redirect to /tools/content-review (internal); not a learner review",
+    "/writing": "redirect into /hanzi with unavailable status when disabled",
+    "/writing/:glyph": "redirect into /g/:glyph, preserving glyph and return context"
+  },
+  "passport": {
+    "storeKey": "meihua.progress",
+    "version": 1,
+    "stampIdentity": "cityId (W####), never index",
+    "progress": "count distinct valid stamps / 11",
+    "action": {
+      "pt-BR": "Carimbar visita",
+      "en": "Stamp visit",
+      "zh-CN": "盖章纪念到访"
+    },
+    "undo": {
+      "pt-BR": "Desfazer carimbo",
+      "en": "Undo stamp",
+      "zh-CN": "撤销盖章"
+    },
+    "description": {
+      "pt-BR": "Seu registro de passagem, não de domínio do idioma.",
+      "en": "Your travel record, not a measure of language mastery.",
+      "zh-CN": "这是旅行纪念记录，不代表语言掌握程度。"
+    },
+    "display": "muted outline for future stops; wine stamp for explicitly marked visits; preserve actual itinerary order, no auto-stamp; no required animations"
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "anchor": "爱",
+    "body": {
+      "pt-BR": "Em 愛 você reencontra 心. A forma usada no roteiro é 爱. O coração é sua pista visual para lembrar da variante.",
+      "en": "Look for 心 in 愛. Your route uses 爱. The heart is a visual cue for the other form.",
+      "zh-CN": "在愛里找心。行程中主要会遇到爱。用心记住这两种写法。"
+    }
+  },
+  {
+    "anchor": "月",
+    "body": {
+      "pt-BR": "月 pode representar lua ou, em outros caracteres, uma forma gráfica ligada à carne. Compare 明 e 脚.",
+      "en": "月 may mean moon or stand for a form related to flesh. Compare 明 and 脚.",
+      "zh-CN": "月可表示月亮，也可能是肉的变形。比较明和脚。"
+    }
+  },
+  {
+    "anchor": "京",
+    "body": {
+      "pt-BR": "Troque 北 por 南. 京 mantém a ideia de capital nos dois nomes.",
+      "en": "Swap 北 for 南. 京 carries the idea of capital in both names.",
+      "zh-CN": "把北换成南。京在两个地名中都表示都城。"
+    }
+  },
+  {
+    "anchor": "口",
+    "body": {
+      "pt-BR": "Imagine uma abertura em 入口 e 出口. Em 人口, use a sua imagem de uma população com voz.",
+      "en": "Picture an opening in 入口 and 出口. For 人口 imagine a population with a voice.",
+      "zh-CN": "入口和出口的口可想成开口。记人口时，想象大家在说话。"
+    }
+  },
+  {
+    "anchor": "木",
+    "body": {
+      "pt-BR": "Encontre a árvore em 梅, depois procure duas árvores em 林 e três em 森.",
+      "en": "Find the tree in 梅, two in 林 and three in 森.",
+      "zh-CN": "在梅里找木，再找林里的两个木和森里的三个木。"
+    }
+  },
+  {
+    "anchor": "梅",
+    "body": {
+      "pt-BR": "梅 e 海 compartilham 每. À esquerda aparecem madeira e água. A pronúncia atual muda.",
+      "en": "梅 and 海 share 每. On the left are wood and water. Their modern readings differ.",
+      "zh-CN": "梅和海都有每，左边分别是木和氵，读音不同。"
+    }
+  },
+  {
+    "anchor": "晶",
+    "body": {
+      "pt-BR": "Três sóis ou um prédio de janelinhas? Use a sua imagem das janelas para contar três 日.",
+      "en": "Three suns or windows on a building? Count three 日 using the window image.",
+      "zh-CN": "像三个太阳，还是一排窗户？数一数里面的三个日。"
+    }
+  },
+  {
+    "anchor": "休",
+    "body": {
+      "pt-BR": "Imagine alguém encostado numa árvore para descansar. Esta é uma pista de memória.",
+      "en": "Imagine someone resting against a tree. This is a memory cue.",
+      "zh-CN": "想象一个人靠着树休息。这是记忆提示。"
+    }
+  },
+  {
+    "anchor": "吗",
+    "body": {
+      "pt-BR": "Ao fim de 这个辣吗, a pergunta admite sim ou não. A última sílaba é leve.",
+      "en": "At the end of 这个辣吗 this turns it into a yes-or-no question. Keep it light.",
+      "zh-CN": "这个辣吗是是非问句，句末的吗读轻声。"
+    }
+  },
+  {
+    "anchor": "请",
+    "body": {
+      "pt-BR": "Antes de um pedido como 请写下来, ajuda a pedir com delicadeza.",
+      "en": "Before a request such as 请写下来 it adds politeness.",
+      "zh-CN": "请放在请求前面，语气更客气。"
+    }
+  },
+  {
+    "anchor": "有",
+    "body": {
+      "pt-BR": "Em 有电梯吗 você pergunta se há elevador. Em 我有预订, diz que tem uma reserva.",
+      "en": "In 有电梯吗 you ask if there is a lift. In 我有预订 you say you have a booking.",
+      "zh-CN": "有电梯吗问是否存在。我有预订表示拥有预订。"
+    }
+  },
+  {
+    "anchor": "张",
+    "body": {
+      "pt-BR": "Em 一张票, 张 é a medida que acompanha o bilhete. Guarde o conjunto.",
+      "en": "In 一张票, 张 is the measure word for the ticket. Learn it as a chunk.",
+      "zh-CN": "一张票中的张是量词，可以整体记忆。"
+    }
+  },
+  {
+    "anchor": "两",
+    "body": {
+      "pt-BR": "Para contar duas malas, ouça 两个行李箱. Para o número 2 isolado, use 二.",
+      "en": "For two suitcases listen for 两个行李箱. For the isolated number use 二.",
+      "zh-CN": "数行李箱说两个行李箱。单独读数字用二。"
+    }
+  },
+  {
+    "anchor": "行",
+    "body": {
+      "pt-BR": "Em 行李 e 银行 o mesmo desenho tem leituras diferentes. Ouça a palavra inteira.",
+      "en": "The same character sounds different in 行李 and 银行. Listen to the whole word.",
+      "zh-CN": "行在行李和银行中读音不同，听完整的词。"
+    }
+  },
+  {
+    "anchor": "红茶",
+    "body": {
+      "pt-BR": "A cor do nome chinês é vermelha. Em português, peça chá preto.",
+      "en": "The Chinese name says red. In English this is black tea.",
+      "zh-CN": "红茶的英文名称用黑色来表示。"
+    }
+  },
+  {
+    "anchor": "北京南站",
+    "body": {
+      "pt-BR": "Separe 北京 e 南站. O sul descreve a estação em Pequim.",
+      "en": "Split 北京 and 南站. South describes the station in Beijing.",
+      "zh-CN": "分成北京和南站。南指车站的方位。"
+    }
+  }
+]

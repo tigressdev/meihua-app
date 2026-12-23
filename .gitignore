@@ -1,0 +1,21 @@
+node_modules
+dist
+public/content
+*.lrc
+!public/media/song/*.lrc
+private*.json
+public/audio/*.mp3
+samples/
+
+reports/
+
+# Secrets (Azure Speech key lives only in .env.local)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Pronunciation pipeline (dev only: carries internal readings, never public)
+tts-work/
+.venv-tts/

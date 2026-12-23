@@ -1,0 +1,1244 @@
+{
+ "source": "kit 1.0 + extension internal readings; sandhi only where the kit marks it",
+ "rows": [
+  {
+   "row": 0,
+   "startMs": 26930,
+   "text": "真情像草原廣闊",
+   "chars": [
+    {
+     "index": 0,
+     "char": "真",
+     "startMs": 26930,
+     "pinyin": "zhēn",
+     "source": "W0111"
+    },
+    {
+     "index": 1,
+     "char": "情",
+     "startMs": 27450,
+     "pinyin": "qíng",
+     "source": "W0111"
+    },
+    {
+     "index": 2,
+     "char": "像",
+     "startMs": 28650,
+     "pinyin": null
+    },
+    {
+     "index": 3,
+     "char": "草",
+     "startMs": 29170,
+     "pinyin": "cǎo",
+     "source": "W0112"
+    },
+    {
+     "index": 4,
+     "char": "原",
+     "startMs": 29620,
+     "pinyin": "yuán",
+     "source": "W0112"
+    },
+    {
+     "index": 5,
+     "char": "廣",
+     "startMs": 30090,
+     "pinyin": "guǎng",
+     "source": "W0113"
+    },
+    {
+     "index": 6,
+     "char": "闊",
+     "startMs": 30970,
+     "pinyin": "kuò",
+     "source": "W0113"
+    }
+   ]
+  },
+  {
+   "row": 1,
+   "startMs": 33700,
+   "text": "層層風雨不能阻隔",
+   "chars": [
+    {
+     "index": 0,
+     "char": "層",
+     "startMs": 33700,
+     "pinyin": "céng",
+     "source": "W0114"
+    },
+    {
+     "index": 1,
+     "char": "層",
+     "startMs": 34280,
+     "pinyin": "céng",
+     "source": "W0114"
+    },
+    {
+     "index": 2,
+     "char": "風",
+     "startMs": 35470,
+     "pinyin": "fēng",
+     "source": "W0115"
+    },
+    {
+     "index": 3,
+     "char": "雨",
+     "startMs": 35840,
+     "pinyin": "yǔ",
+     "source": "W0115"
+    },
+    {
+     "index": 4,
+     "char": "不",
+     "startMs": 36040,
+     "pinyin": "bù",
+     "source": "W0116"
+    },
+    {
+     "index": 5,
+     "char": "能",
+     "startMs": 36380,
+     "pinyin": "néng",
+     "source": "W0116"
+    },
+    {
+     "index": 6,
+     "char": "阻",
+     "startMs": 36850,
+     "pinyin": "zǔ",
+     "source": "W0117"
+    },
+    {
+     "index": 7,
+     "char": "隔",
+     "startMs": 38030,
+     "pinyin": "gé",
+     "source": "W0117"
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "startMs": 40510,
+   "text": "總有雲開日出時候",
+   "chars": [
+    {
+     "index": 0,
+     "char": "總",
+     "startMs": 40510,
+     "pinyin": "zóng",
+     "source": "W0118",
+     "sandhi": "third-tone"
+    },
+    {
+     "index": 1,
+     "char": "有",
+     "startMs": 41100,
+     "pinyin": "yǒu",
+     "source": "W0118"
+    },
+    {
+     "index": 2,
+     "char": "雲",
+     "startMs": 42360,
+     "pinyin": "yún",
+     "source": "W0119"
+    },
+    {
+     "index": 3,
+     "char": "開",
+     "startMs": 42740,
+     "pinyin": "kāi",
+     "source": "W0119"
+    },
+    {
+     "index": 4,
+     "char": "日",
+     "startMs": 43960,
+     "pinyin": "rì",
+     "source": "W0120"
+    },
+    {
+     "index": 5,
+     "char": "出",
+     "startMs": 44480,
+     "pinyin": "chū",
+     "source": "W0120"
+    },
+    {
+     "index": 6,
+     "char": "時",
+     "startMs": 45630,
+     "pinyin": "shí",
+     "source": "W0121"
+    },
+    {
+     "index": 7,
+     "char": "候",
+     "startMs": 46140,
+     "pinyin": "hòu",
+     "source": "W0121"
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "startMs": 47750,
+   "text": "萬丈陽光照耀你我",
+   "chars": [
+    {
+     "index": 0,
+     "char": "萬",
+     "startMs": 47750,
+     "pinyin": "wàn",
+     "source": "W0122"
+    },
+    {
+     "index": 1,
+     "char": "丈",
+     "startMs": 48250,
+     "pinyin": "zhàng",
+     "source": "W0122"
+    },
+    {
+     "index": 2,
+     "char": "陽",
+     "startMs": 48700,
+     "pinyin": "yáng",
+     "source": "W0123"
+    },
+    {
+     "index": 3,
+     "char": "光",
+     "startMs": 49110,
+     "pinyin": "guāng",
+     "source": "W0123"
+    },
+    {
+     "index": 4,
+     "char": "照",
+     "startMs": 49930,
+     "pinyin": "zhào",
+     "source": "W0124"
+    },
+    {
+     "index": 5,
+     "char": "耀",
+     "startMs": 50240,
+     "pinyin": "yào",
+     "source": "W0124"
+    },
+    {
+     "index": 6,
+     "char": "你",
+     "startMs": 50460,
+     "pinyin": "ní",
+     "source": "W0125",
+     "sandhi": "third-tone"
+    },
+    {
+     "index": 7,
+     "char": "我",
+     "startMs": 51210,
+     "pinyin": "wǒ",
+     "source": "W0125"
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "startMs": 54110,
+   "text": "真情像梅花開過",
+   "chars": [
+    {
+     "index": 0,
+     "char": "真",
+     "startMs": 54110,
+     "pinyin": "zhēn",
+     "source": "W0111"
+    },
+    {
+     "index": 1,
+     "char": "情",
+     "startMs": 54610,
+     "pinyin": "qíng",
+     "source": "W0111"
+    },
+    {
+     "index": 2,
+     "char": "像",
+     "startMs": 55890,
+     "pinyin": null
+    },
+    {
+     "index": 3,
+     "char": "梅",
+     "startMs": 56430,
+     "pinyin": "méi",
+     "source": "W0106"
+    },
+    {
+     "index": 4,
+     "char": "花",
+     "startMs": 56790,
+     "pinyin": "huā",
+     "source": "W0106"
+    },
+    {
+     "index": 5,
+     "char": "開",
+     "startMs": 57180,
+     "pinyin": "kāi",
+     "source": "C0148"
+    },
+    {
+     "index": 6,
+     "char": "過",
+     "startMs": 58200,
+     "pinyin": "guò",
+     "source": "C0146"
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "startMs": 60990,
+   "text": "冷冷冰雪不能淹沒",
+   "chars": [
+    {
+     "index": 0,
+     "char": "冷",
+     "startMs": 60990,
+     "pinyin": "léng",
+     "source": "W0126",
+     "sandhi": "third-tone"
+    },
+    {
+     "index": 1,
+     "char": "冷",
+     "startMs": 61530,
+     "pinyin": "lěng",
+     "source": "W0126"
+    },
+    {
+     "index": 2,
+     "char": "冰",
+     "startMs": 62690,
+     "pinyin": "bīng",
+     "source": "W0127"
+    },
+    {
+     "index": 3,
+     "char": "雪",
+     "startMs": 63020,
+     "pinyin": "xuě",
+     "source": "W0127"
+    },
+    {
+     "index": 4,
+     "char": "不",
+     "startMs": 63270,
+     "pinyin": "bù",
+     "source": "W0116"
+    },
+    {
+     "index": 5,
+     "char": "能",
+     "startMs": 63610,
+     "pinyin": "néng",
+     "source": "W0116"
+    },
+    {
+     "index": 6,
+     "char": "淹",
+     "startMs": 64070,
+     "pinyin": "yān",
+     "source": "W0128"
+    },
+    {
+     "index": 7,
+     "char": "沒",
+     "startMs": 65370,
+     "pinyin": "mò",
+     "source": "W0128"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "startMs": 67710,
+   "text": "就在最冷枝頭綻放",
+   "chars": [
+    {
+     "index": 0,
+     "char": "就",
+     "startMs": 67710,
+     "pinyin": null
+    },
+    {
+     "index": 1,
+     "char": "在",
+     "startMs": 68320,
+     "pinyin": "zài",
+     "source": "character-in-entries"
+    },
+    {
+     "index": 2,
+     "char": "最",
+     "startMs": 69540,
+     "pinyin": "zuì",
+     "source": "C0180"
+    },
+    {
+     "index": 3,
+     "char": "冷",
+     "startMs": 69990,
+     "pinyin": "lěng",
+     "source": "C0248"
+    },
+    {
+     "index": 4,
+     "char": "枝",
+     "startMs": 71170,
+     "pinyin": "zhī",
+     "source": "W0129"
+    },
+    {
+     "index": 5,
+     "char": "頭",
+     "startMs": 71650,
+     "pinyin": "tóu",
+     "source": "W0129"
+    },
+    {
+     "index": 6,
+     "char": "綻",
+     "startMs": 72830,
+     "pinyin": "zhàn",
+     "source": "W0130"
+    },
+    {
+     "index": 7,
+     "char": "放",
+     "startMs": 73340,
+     "pinyin": "fàng",
+     "source": "W0130"
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "startMs": 74900,
+   "text": "看見春天走向你我",
+   "chars": [
+    {
+     "index": 0,
+     "char": "看",
+     "startMs": 74900,
+     "pinyin": "kàn",
+     "source": "W0131"
+    },
+    {
+     "index": 1,
+     "char": "見",
+     "startMs": 75460,
+     "pinyin": "jiàn",
+     "source": "W0131"
+    },
+    {
+     "index": 2,
+     "char": "春",
+     "startMs": 75860,
+     "pinyin": "chūn",
+     "source": "W0132"
+    },
+    {
+     "index": 3,
+     "char": "天",
+     "startMs": 76300,
+     "pinyin": "tiān",
+     "source": "W0132"
+    },
+    {
+     "index": 4,
+     "char": "走",
+     "startMs": 77090,
+     "pinyin": "zǒu",
+     "source": "W0133"
+    },
+    {
+     "index": 5,
+     "char": "向",
+     "startMs": 77420,
+     "pinyin": "xiàng",
+     "source": "W0133"
+    },
+    {
+     "index": 6,
+     "char": "你",
+     "startMs": 77700,
+     "pinyin": "ní",
+     "source": "W0125",
+     "sandhi": "third-tone"
+    },
+    {
+     "index": 7,
+     "char": "我",
+     "startMs": 78410,
+     "pinyin": "wǒ",
+     "source": "W0125"
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "startMs": 81800,
+   "text": "雪花飄飄北風蕭蕭",
+   "chars": [
+    {
+     "index": 0,
+     "char": "雪",
+     "startMs": 81800,
+     "pinyin": "xuě",
+     "source": "W0107"
+    },
+    {
+     "index": 1,
+     "char": "花",
+     "startMs": 83110,
+     "pinyin": "huā",
+     "source": "W0107"
+    },
+    {
+     "index": 2,
+     "char": "飄",
+     "startMs": 83590,
+     "pinyin": "piāo",
+     "source": "W0109"
+    },
+    {
+     "index": 3,
+     "char": "飄",
+     "startMs": 84460,
+     "pinyin": "piāo",
+     "source": "W0109"
+    },
+    {
+     "index": 4,
+     "char": "北",
+     "startMs": 85280,
+     "pinyin": "běi",
+     "source": "W0108"
+    },
+    {
+     "index": 5,
+     "char": "風",
+     "startMs": 85680,
+     "pinyin": "fēng",
+     "source": "W0108"
+    },
+    {
+     "index": 6,
+     "char": "蕭",
+     "startMs": 86070,
+     "pinyin": "xiāo",
+     "source": "W0110"
+    },
+    {
+     "index": 7,
+     "char": "蕭",
+     "startMs": 86940,
+     "pinyin": "xiāo",
+     "source": "W0110"
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "startMs": 88550,
+   "text": "天地一片蒼茫",
+   "chars": [
+    {
+     "index": 0,
+     "char": "天",
+     "startMs": 88550,
+     "pinyin": "tiān",
+     "source": "W0134"
+    },
+    {
+     "index": 1,
+     "char": "地",
+     "startMs": 89060,
+     "pinyin": "dì",
+     "source": "W0134"
+    },
+    {
+     "index": 2,
+     "char": "一",
+     "startMs": 90270,
+     "pinyin": "yí",
+     "source": "W0135",
+     "sandhi": "yi"
+    },
+    {
+     "index": 3,
+     "char": "片",
+     "startMs": 90680,
+     "pinyin": "piàn",
+     "source": "W0135"
+    },
+    {
+     "index": 4,
+     "char": "蒼",
+     "startMs": 91560,
+     "pinyin": "cāng",
+     "source": "W0136"
+    },
+    {
+     "index": 5,
+     "char": "茫",
+     "startMs": 92030,
+     "pinyin": "máng",
+     "source": "W0136"
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "startMs": 95370,
+   "text": "一翦寒梅傲立雪中",
+   "chars": [
+    {
+     "index": 0,
+     "char": "一",
+     "startMs": 95370,
+     "pinyin": "yī",
+     "source": "C0001"
+    },
+    {
+     "index": 1,
+     "char": "翦",
+     "startMs": 96630,
+     "pinyin": null
+    },
+    {
+     "index": 2,
+     "char": "寒",
+     "startMs": 97160,
+     "pinyin": "hán",
+     "source": "W0137"
+    },
+    {
+     "index": 3,
+     "char": "梅",
+     "startMs": 97980,
+     "pinyin": "méi",
+     "source": "W0137"
+    },
+    {
+     "index": 4,
+     "char": "傲",
+     "startMs": 98900,
+     "pinyin": "ào",
+     "source": "W0138"
+    },
+    {
+     "index": 5,
+     "char": "立",
+     "startMs": 99250,
+     "pinyin": "lì",
+     "source": "W0138"
+    },
+    {
+     "index": 6,
+     "char": "雪",
+     "startMs": 99640,
+     "pinyin": "xuě",
+     "source": "W0139"
+    },
+    {
+     "index": 7,
+     "char": "中",
+     "startMs": 100470,
+     "pinyin": "zhōng",
+     "source": "W0139"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "startMs": 102150,
+   "text": "只為伊人飄香",
+   "chars": [
+    {
+     "index": 0,
+     "char": "只",
+     "startMs": 102150,
+     "pinyin": "zhǐ",
+     "source": "W0140"
+    },
+    {
+     "index": 1,
+     "char": "為",
+     "startMs": 102660,
+     "pinyin": "wèi",
+     "source": "W0140"
+    },
+    {
+     "index": 2,
+     "char": "伊",
+     "startMs": 103910,
+     "pinyin": "yī",
+     "source": "W0141"
+    },
+    {
+     "index": 3,
+     "char": "人",
+     "startMs": 104380,
+     "pinyin": "rén",
+     "source": "W0141"
+    },
+    {
+     "index": 4,
+     "char": "飄",
+     "startMs": 105090,
+     "pinyin": "piāo",
+     "source": "W0142"
+    },
+    {
+     "index": 5,
+     "char": "香",
+     "startMs": 105630,
+     "pinyin": "xiāng",
+     "source": "W0142"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "startMs": 109030,
+   "text": "愛我所愛無怨無悔",
+   "chars": [
+    {
+     "index": 0,
+     "char": "愛",
+     "startMs": 109030,
+     "pinyin": "ài",
+     "source": "C0033"
+    },
+    {
+     "index": 1,
+     "char": "我",
+     "startMs": 110340,
+     "pinyin": "wǒ",
+     "source": "C0161"
+    },
+    {
+     "index": 2,
+     "char": "所",
+     "startMs": 110750,
+     "pinyin": "suǒ",
+     "source": "character-in-entries"
+    },
+    {
+     "index": 3,
+     "char": "愛",
+     "startMs": 111260,
+     "pinyin": "ài",
+     "source": "C0033"
+    },
+    {
+     "index": 4,
+     "char": "無",
+     "startMs": 112390,
+     "pinyin": "wú",
+     "source": "W0143"
+    },
+    {
+     "index": 5,
+     "char": "怨",
+     "startMs": 112830,
+     "pinyin": "yuàn",
+     "source": "W0143"
+    },
+    {
+     "index": 6,
+     "char": "無",
+     "startMs": 113340,
+     "pinyin": "wú",
+     "source": "W0144"
+    },
+    {
+     "index": 7,
+     "char": "悔",
+     "startMs": 114070,
+     "pinyin": "huǐ",
+     "source": "W0144"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "startMs": 115700,
+   "text": "此情長留心間",
+   "chars": [
+    {
+     "index": 0,
+     "char": "此",
+     "startMs": 115700,
+     "pinyin": "cǐ",
+     "source": "W0145"
+    },
+    {
+     "index": 1,
+     "char": "情",
+     "startMs": 116200,
+     "pinyin": "qíng",
+     "source": "W0145"
+    },
+    {
+     "index": 2,
+     "char": "長",
+     "startMs": 119070,
+     "pinyin": "cháng",
+     "source": "W0146"
+    },
+    {
+     "index": 3,
+     "char": "留",
+     "startMs": 119770,
+     "pinyin": "liú",
+     "source": "W0146"
+    },
+    {
+     "index": 4,
+     "char": "心",
+     "startMs": 123850,
+     "pinyin": "xīn",
+     "source": "W0147"
+    },
+    {
+     "index": 5,
+     "char": "間",
+     "startMs": 126440,
+     "pinyin": "jiān",
+     "source": "W0147"
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "startMs": 156450,
+   "text": "雪花飄飄北風蕭蕭",
+   "chars": [
+    {
+     "index": 0,
+     "char": "雪",
+     "startMs": 156450,
+     "pinyin": "xuě",
+     "source": "W0107"
+    },
+    {
+     "index": 1,
+     "char": "花",
+     "startMs": 157870,
+     "pinyin": "huā",
+     "source": "W0107"
+    },
+    {
+     "index": 2,
+     "char": "飄",
+     "startMs": 158320,
+     "pinyin": "piāo",
+     "source": "W0109"
+    },
+    {
+     "index": 3,
+     "char": "飄",
+     "startMs": 159220,
+     "pinyin": "piāo",
+     "source": "W0109"
+    },
+    {
+     "index": 4,
+     "char": "北",
+     "startMs": 160060,
+     "pinyin": "běi",
+     "source": "W0108"
+    },
+    {
+     "index": 5,
+     "char": "風",
+     "startMs": 160430,
+     "pinyin": "fēng",
+     "source": "W0108"
+    },
+    {
+     "index": 6,
+     "char": "蕭",
+     "startMs": 160840,
+     "pinyin": "xiāo",
+     "source": "W0110"
+    },
+    {
+     "index": 7,
+     "char": "蕭",
+     "startMs": 161720,
+     "pinyin": "xiāo",
+     "source": "W0110"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "startMs": 163370,
+   "text": "天地一片蒼茫",
+   "chars": [
+    {
+     "index": 0,
+     "char": "天",
+     "startMs": 163370,
+     "pinyin": "tiān",
+     "source": "W0134"
+    },
+    {
+     "index": 1,
+     "char": "地",
+     "startMs": 163830,
+     "pinyin": "dì",
+     "source": "W0134"
+    },
+    {
+     "index": 2,
+     "char": "一",
+     "startMs": 165050,
+     "pinyin": "yí",
+     "source": "W0135",
+     "sandhi": "yi"
+    },
+    {
+     "index": 3,
+     "char": "片",
+     "startMs": 165480,
+     "pinyin": "piàn",
+     "source": "W0135"
+    },
+    {
+     "index": 4,
+     "char": "蒼",
+     "startMs": 166330,
+     "pinyin": "cāng",
+     "source": "W0136"
+    },
+    {
+     "index": 5,
+     "char": "茫",
+     "startMs": 166790,
+     "pinyin": "máng",
+     "source": "W0136"
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "startMs": 170110,
+   "text": "一翦寒梅傲立雪中",
+   "chars": [
+    {
+     "index": 0,
+     "char": "一",
+     "startMs": 170110,
+     "pinyin": "yī",
+     "source": "C0001"
+    },
+    {
+     "index": 1,
+     "char": "翦",
+     "startMs": 171370,
+     "pinyin": null
+    },
+    {
+     "index": 2,
+     "char": "寒",
+     "startMs": 171900,
+     "pinyin": "hán",
+     "source": "W0137"
+    },
+    {
+     "index": 3,
+     "char": "梅",
+     "startMs": 172740,
+     "pinyin": "méi",
+     "source": "W0137"
+    },
+    {
+     "index": 4,
+     "char": "傲",
+     "startMs": 173630,
+     "pinyin": "ào",
+     "source": "W0138"
+    },
+    {
+     "index": 5,
+     "char": "立",
+     "startMs": 174030,
+     "pinyin": "lì",
+     "source": "W0138"
+    },
+    {
+     "index": 6,
+     "char": "雪",
+     "startMs": 174420,
+     "pinyin": "xuě",
+     "source": "W0139"
+    },
+    {
+     "index": 7,
+     "char": "中",
+     "startMs": 175280,
+     "pinyin": "zhōng",
+     "source": "W0139"
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "startMs": 176890,
+   "text": "只為伊人飄香",
+   "chars": [
+    {
+     "index": 0,
+     "char": "只",
+     "startMs": 176890,
+     "pinyin": "zhǐ",
+     "source": "W0140"
+    },
+    {
+     "index": 1,
+     "char": "為",
+     "startMs": 177420,
+     "pinyin": "wèi",
+     "source": "W0140"
+    },
+    {
+     "index": 2,
+     "char": "伊",
+     "startMs": 178690,
+     "pinyin": "yī",
+     "source": "W0141"
+    },
+    {
+     "index": 3,
+     "char": "人",
+     "startMs": 179140,
+     "pinyin": "rén",
+     "source": "W0141"
+    },
+    {
+     "index": 4,
+     "char": "飄",
+     "startMs": 179870,
+     "pinyin": "piāo",
+     "source": "W0142"
+    },
+    {
+     "index": 5,
+     "char": "香",
+     "startMs": 180400,
+     "pinyin": "xiāng",
+     "source": "W0142"
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "startMs": 183940,
+   "text": "愛我所愛無怨無悔",
+   "chars": [
+    {
+     "index": 0,
+     "char": "愛",
+     "startMs": 183940,
+     "pinyin": "ài",
+     "source": "C0033"
+    },
+    {
+     "index": 1,
+     "char": "我",
+     "startMs": 185100,
+     "pinyin": "wǒ",
+     "source": "C0161"
+    },
+    {
+     "index": 2,
+     "char": "所",
+     "startMs": 185510,
+     "pinyin": "suǒ",
+     "source": "character-in-entries"
+    },
+    {
+     "index": 3,
+     "char": "愛",
+     "startMs": 186630,
+     "pinyin": "ài",
+     "source": "C0033"
+    },
+    {
+     "index": 4,
+     "char": "無",
+     "startMs": 187140,
+     "pinyin": "wú",
+     "source": "W0143"
+    },
+    {
+     "index": 5,
+     "char": "怨",
+     "startMs": 187600,
+     "pinyin": "yuàn",
+     "source": "W0143"
+    },
+    {
+     "index": 6,
+     "char": "無",
+     "startMs": 188120,
+     "pinyin": "wú",
+     "source": "W0144"
+    },
+    {
+     "index": 7,
+     "char": "悔",
+     "startMs": 188870,
+     "pinyin": "huǐ",
+     "source": "W0144"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "startMs": 190490,
+   "text": "此情長留心間",
+   "chars": [
+    {
+     "index": 0,
+     "char": "此",
+     "startMs": 190490,
+     "pinyin": "cǐ",
+     "source": "W0145"
+    },
+    {
+     "index": 1,
+     "char": "情",
+     "startMs": 191020,
+     "pinyin": "qíng",
+     "source": "W0145"
+    },
+    {
+     "index": 2,
+     "char": "長",
+     "startMs": 193830,
+     "pinyin": "cháng",
+     "source": "W0146"
+    },
+    {
+     "index": 3,
+     "char": "留",
+     "startMs": 194510,
+     "pinyin": "liú",
+     "source": "W0146"
+    },
+    {
+     "index": 4,
+     "char": "心",
+     "startMs": 198630,
+     "pinyin": "xīn",
+     "source": "W0147"
+    },
+    {
+     "index": 5,
+     "char": "間",
+     "startMs": 201100,
+     "pinyin": "jiān",
+     "source": "W0147"
+    }
+   ]
+  }
+ ],
+ "review": [
+  {
+   "row": 0,
+   "text": "真情像草原廣闊",
+   "reason": "no approved reading for 像"
+  },
+  {
+   "row": 4,
+   "text": "真情像梅花開過",
+   "reason": "no approved reading for 像"
+  },
+  {
+   "row": 6,
+   "text": "就在最冷枝頭綻放",
+   "reason": "no approved reading for 就"
+  },
+  {
+   "row": 10,
+   "text": "一翦寒梅傲立雪中",
+   "reason": "no approved reading for 翦"
+  },
+  {
+   "row": 16,
+   "text": "一翦寒梅傲立雪中",
+   "reason": "no approved reading for 翦"
+  }
+ ],
+ "tokenEntries": {
+  "v01-t01": "W0111",
+  "v01-t03": "W0112",
+  "v01-t04": "W0113",
+  "v02-t01": "W0114",
+  "v02-t02": "W0115",
+  "v02-t03": "W0116",
+  "v02-t04": "W0117",
+  "v03-t01": "W0118",
+  "v03-t02": "W0119",
+  "v03-t03": "W0120",
+  "v03-t04": "W0121",
+  "v04-t01": "W0122",
+  "v04-t02": "W0123",
+  "v04-t03": "W0124",
+  "v04-t04": "W0125",
+  "v05-t01": "W0111",
+  "v05-t03": "W0106",
+  "v06-t01": "W0126",
+  "v06-t02": "W0127",
+  "v06-t03": "W0116",
+  "v06-t04": "W0128",
+  "v07-t03": "W0129",
+  "v07-t04": "W0130",
+  "v08-t01": "W0131",
+  "v08-t02": "W0132",
+  "v08-t03": "W0133",
+  "v08-t04": "W0125",
+  "v09-t01": "W0107",
+  "v09-t02": "W0109",
+  "v09-t03": "W0108",
+  "v09-t04": "W0110",
+  "v10-t01": "W0134",
+  "v10-t02": "W0135",
+  "v10-t03": "W0136",
+  "v11-t02": "W0137",
+  "v11-t03": "W0138",
+  "v11-t04": "W0139",
+  "v12-t01": "W0140",
+  "v12-t02": "W0141",
+  "v12-t03": "W0142",
+  "v13-t01": "C0033",
+  "v13-t02": "C0161",
+  "v13-t04": "W0143",
+  "v13-t05": "W0144",
+  "v14-t01": "W0145",
+  "v14-t02": "W0146",
+  "v14-t03": "W0147"
+ }
+}

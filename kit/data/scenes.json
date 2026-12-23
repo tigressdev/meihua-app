@@ -1,0 +1,214 @@
+[
+  {
+    "id": "scene-airport",
+    "title": {
+      "pt-BR": "Imigração",
+      "en": "Immigration",
+      "zh-CN": "入境"
+    },
+    "anchors": [
+      "W0268",
+      "W0270",
+      "W0272",
+      "W0275"
+    ],
+    "showCard": "E0023"
+  },
+  {
+    "id": "scene-rail",
+    "title": {
+      "pt-BR": "Estação",
+      "en": "Railway station",
+      "zh-CN": "火车站"
+    },
+    "anchors": [
+      "W0320",
+      "W0330",
+      "W0333",
+      "W0334"
+    ],
+    "showCard": "E0049"
+  },
+  {
+    "id": "scene-metro",
+    "title": {
+      "pt-BR": "Metrô",
+      "en": "Metro",
+      "zh-CN": "地铁"
+    },
+    "anchors": [
+      "W0319",
+      "W0342",
+      "W0304"
+    ],
+    "showCard": "E0076"
+  },
+  {
+    "id": "scene-hotel",
+    "title": {
+      "pt-BR": "Hotel",
+      "en": "Hotel",
+      "zh-CN": "酒店"
+    },
+    "anchors": [
+      "W0445",
+      "W0467",
+      "W0428"
+    ],
+    "showCard": "E0087"
+  },
+  {
+    "id": "scene-food",
+    "title": {
+      "pt-BR": "Restaurante",
+      "en": "Restaurant",
+      "zh-CN": "餐厅"
+    },
+    "anchors": [
+      "W0510",
+      "W0571",
+      "W0513"
+    ],
+    "showCard": "E0108"
+  },
+  {
+    "id": "scene-market",
+    "title": {
+      "pt-BR": "Supermercado",
+      "en": "Supermarket",
+      "zh-CN": "超市"
+    },
+    "anchors": [
+      "W0542",
+      "W0560",
+      "W0674"
+    ],
+    "showCard": "E0134"
+  },
+  {
+    "id": "scene-care",
+    "title": {
+      "pt-BR": "Farmácia e hospital",
+      "en": "Pharmacy and hospital",
+      "zh-CN": "药店和医院"
+    },
+    "anchors": [
+      "W0627",
+      "W0758",
+      "W0761"
+    ],
+    "showCard": "E0142"
+  },
+  {
+    "id": "scene-shopping",
+    "title": {
+      "pt-BR": "Compras",
+      "en": "Shopping",
+      "zh-CN": "购物"
+    },
+    "anchors": [
+      "W0654",
+      "W0633",
+      "W0653"
+    ],
+    "showCard": "E0124"
+  },
+  {
+    "id": "scene-ride",
+    "title": {
+      "pt-BR": "Carro por aplicativo",
+      "en": "Ride hailing",
+      "zh-CN": "网约车"
+    },
+    "anchors": [
+      "W0369",
+      "W0382",
+      "W0383"
+    ],
+    "showCard": "E0061"
+  },
+  {
+    "id": "scene-tour",
+    "title": {
+      "pt-BR": "Atrações",
+      "en": "Attractions",
+      "zh-CN": "景点"
+    },
+    "anchors": [
+      "W0872",
+      "W0873",
+      "W0874"
+    ],
+    "showCard": "E0165"
+  },
+  {
+    "id": "scene-pay",
+    "title": {
+      "pt-BR": "Pagamento",
+      "en": "Payments",
+      "zh-CN": "支付"
+    },
+    "anchors": [
+      "W0687",
+      "W0689",
+      "W0690"
+    ],
+    "showCard": "E0136"
+  },
+  {
+    "id": "scene-public",
+    "title": {
+      "pt-BR": "Sinalização",
+      "en": "Signs",
+      "zh-CN": "标志"
+    },
+    "anchors": [
+      "W0429",
+      "W0430",
+      "W0307"
+    ],
+    "showCard": "E0075"
+  },
+  {
+    "id": "scene-spa",
+    "title": {
+      "pt-BR": "Termas",
+      "en": "Hot springs",
+      "zh-CN": "温泉"
+    },
+    "anchors": [
+      "W0793",
+      "W0797",
+      "W0799"
+    ],
+    "showCard": "E0180"
+  },
+  {
+    "id": "scene-tea",
+    "title": {
+      "pt-BR": "Casa de chá",
+      "en": "Tea house",
+      "zh-CN": "茶馆"
+    },
+    "anchors": [
+      "W0609",
+      "W0612",
+      "W0613"
+    ],
+    "showCard": "E0115"
+  },
+  {
+    "id": "scene-return",
+    "title": {
+      "pt-BR": "Despacho de malas",
+      "en": "Bag drop",
+      "zh-CN": "行李托运"
+    },
+    "anchors": [
+      "W0278",
+      "W0265",
+      "W0276"
+    ],
+    "showCard": "E0027"
+  }
+]

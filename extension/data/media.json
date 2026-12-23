@@ -1,0 +1,272 @@
+[
+  {
+    "id": "photo-beijing",
+    "caption": {
+      "pt-BR": "Portão Meridiano da Cidade Proibida",
+      "en": "Meridian Gate of the Forbidden City",
+      "zh-CN": "故宫午门"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_330.jpg",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-nanjing",
+    "caption": {
+      "pt-BR": "Festival de Qinhuai em 2018",
+      "en": "Qinhuai Lantern Festival in 2018",
+      "zh-CN": "2018年秦淮灯会"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Qinhuai_Lantern_Festival_Nanjing_2018.jpg",
+    "author": "Zhou Guanhuai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-zhang",
+    "caption": {
+      "pt-BR": "Pilares de arenito de Wulingyuan",
+      "en": "Wulingyuan sandstone pillars",
+      "zh-CN": "武陵源砂岩峰柱"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:The_sandstone_pillars_of_Wulingyuan_(53963199701).jpg",
+    "author": "Scott Edmunds",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-feng",
+    "caption": {
+      "pt-BR": "Casas de madeira às margens do Tuojiang",
+      "en": "Wooden houses by the Tuojiang",
+      "zh-CN": "沱江边的木屋"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Fenghuang_aka_Phoenix_Town.jpg",
+    "author": "D.teil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-guilin",
+    "caption": {
+      "pt-BR": "Rio Li",
+      "en": "Li River",
+      "zh-CN": "漓江"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Guilin_li_river.jpg",
+    "author": "Mgmoscatello",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-yulong",
+    "caption": {
+      "pt-BR": "Jangadas no rio Yulong",
+      "en": "Rafts on the Yulong River",
+      "zh-CN": "遇龙河竹筏"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Yulong.JPG",
+    "author": "Qeqertaq",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-canton",
+    "caption": {
+      "pt-BR": "Torre de Cantão",
+      "en": "Canton Tower",
+      "zh-CN": "广州塔"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Canton_Tower.jpg",
+    "author": "ChinaTravelSavvy.Com – China Travel Guide (Chinatravelsavvy)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-shenzhen",
+    "caption": {
+      "pt-BR": "Vista de Shenzhen em 2015",
+      "en": "Shenzhen skyline in 2015",
+      "zh-CN": "2015年深圳天际线"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline.jpg",
+    "author": "Wishds",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-pearl",
+    "caption": {
+      "pt-BR": "Torre Pérola Oriental",
+      "en": "Oriental Pearl Tower",
+      "zh-CN": "东方明珠广播电视塔"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower.JPG",
+    "author": "Shizhao",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "met-plum-moon",
+    "caption": {
+      "pt-BR": "Contemplando ameixeiras ao luar",
+      "en": "Viewing plum blossoms by moonlight",
+      "zh-CN": "月下赏梅"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/44638",
+    "author": "Ma Yuan · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-plum-winter",
+    "caption": {
+      "pt-BR": "Ameixeira invernal",
+      "en": "Wintry plum",
+      "zh-CN": "寒梅"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/41191",
+    "author": "Ni Jing · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-landscape",
+    "caption": {
+      "pt-BR": "Paisagem segundo um poema de Wang Wei",
+      "en": "Landscape after a poem by Wang Wei",
+      "zh-CN": "王维诗意山水"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/41194",
+    "author": "Tang Di · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-oracle",
+    "caption": {
+      "pt-BR": "Osso oracular da dinastia Shang",
+      "en": "Shang oracle bone",
+      "zh-CN": "商代甲骨"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/60695",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-robe",
+    "caption": {
+      "pt-BR": "Traje com dragão da era Yongzheng",
+      "en": "Yongzheng-period dragon robe",
+      "zh-CN": "雍正时期龙袍"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/70537",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-phoenix",
+    "caption": {
+      "pt-BR": "Prato com dragão e fênix",
+      "en": "Dish with dragon and phoenix",
+      "zh-CN": "龙凤纹盘"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/42543",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "met-guqin",
+    "caption": {
+      "pt-BR": "Músico tocando guqin",
+      "en": "Musician playing guqin",
+      "zh-CN": "古琴演奏图"
+    },
+    "url": "https://www.metmuseum.org/art/collection/search/506073",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": false
+  },
+  {
+    "id": "photo-furong",
+    "caption": {
+      "pt-BR": "Cachoeira de Furong em 2012",
+      "en": "Furong waterfall in 2012",
+      "zh-CN": "2012年芙蓉镇瀑布"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Wv_Furong_banner.jpg",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  },
+  {
+    "id": "photo-conghua",
+    "caption": {
+      "pt-BR": "Rio Liuxi na região termal de Conghua",
+      "en": "Liuxi River in the Conghua hot spring area",
+      "zh-CN": "从化温泉一带的流溪河"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Liuxi_River_(Area_of_Conghua_Hot_Spring).jpg",
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usage": "documentary-reference",
+    "status": "license-page-verified; binary-not-bundled",
+    "creditRequired": true
+  }
+]

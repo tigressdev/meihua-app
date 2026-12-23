@@ -1,0 +1,49 @@
+{
+  "version": "4.0-complement-1",
+  "baseVersion": "1.0",
+  "status": "editorial-draft",
+  "locales": [
+    "pt-BR",
+    "en",
+    "zh-CN"
+  ],
+  "counts": {
+    "cityStops": 11,
+    "highlights": 24,
+    "newCultureArticles": 25,
+    "cultureTopics": 12,
+    "scenes": 15,
+    "uniqueSceneExpressions": 175,
+    "newWords": 13,
+    "newExpressions": 32,
+    "newDialogues": 4,
+    "sources": 33,
+    "mediaReferences": 18,
+    "newAudioJobs": 45,
+    "newUIStrings": 35,
+    "artCandidates": 7
+  },
+  "sha256": {
+    "CLAUDE.md": "3ecd104907feaefd4031697ac1abd2e760e02d38f1e7cea359d1637860da81e6",
+    "README.md": "fac0d539fa041ebcf330f385a63c30b7073c0ebd4f3084b1180289d1f46ad68c",
+    "data/art-candidates.json": "d5a3347c978f35398acea337c6f6d7b3d798dd24f45c36efd4ac60e8c5eade30",
+    "data/audio-extension.json": "e38d8ac60bd6a1ef96fdb37d774dc9bef36ca4df2ff284b9bcf79f8aafd48ad8",
+    "data/culture-extension.json": "9d6de9beec48fc6b5e06c4c6bbdcec7eb216c5fe624732982898a1ed13a296a0",
+    "data/dialogue-extension.json": "560db5e013cf0dbac7e0cf49a8e8066d8740916334f3862c18bca5ebf0cda93f",
+    "data/dictionary-extension.json": "2fcbd3ccc855189a1fa73c62a96eb6824aa83d2f3e022573911f0a9ac31dc585",
+    "data/journey-extension.json": "d4cd4946cc1d7ef8576ab656012afba83ab10643d2c416ca69b88d120f6a12f4",
+    "data/media.json": "040a96dff1247a5da3def1623a0655db84ae3f826f1fa6136ddf623b87150b93",
+    "data/navigation.json": "cac7467c5b36db3b37942ad73fc0648460f4e7d038c4d0014bc0eb3cca05eb29",
+    "data/sources.json": "76d2a65a1ef014defc5e39034fd3c259b68fdf627cd904b45a655af53abcb0e5",
+    "data/travel-extension.json": "d6751bbe481f3db36cb9e6370170f1f1a699ffc5df22fa662e62871ccec82c50",
+    "data/ui-extension.json": "d1f5807a5c1b4c955b6231a667ae1a00670c3fadcce2a2d7cce12f34035d9b08",
+    "docs/AUDITORIA.md": "fc49e8bdd950b88a4d1e73e35abc7a15e8a7880e69b482f2aaaea4e32a23d0d9",
+    "docs/CONTRATO.md": "bc8eceb25c89c95755f388df349cf369f9febdcbef4c823abb718ad99e4bb66f",
+    "docs/UX.md": "dc41671eb3ba22b83c98f40d28557b2f400ec6595851e3af2cdb895f88cffba8",
+    "docs/language-review.csv": "e96c9d4d8ce97aa06b7c9dfa67b61ca82ce6ea414ea0b80e1b844c127e13f3e6",
+    "docs/ui-review.csv": "46c63e9d9c320dd49ffd034413ca383bbc5552141a445f906ff73183bb2fad6b",
+    "tools/build_overlay.py": "62e957764a324a1f55e002f3e2a39d7a529ea5d2530ca53071a8ce12be3ee3e4",
+    "tools/validate_extension.py": "f56b1e47fbca83094285bd695ad6acd3f337aae427a321b1a767d66387a39640",
+    "tools/verify_audio.py": "22f7063798ffd145f42bd284e89849d58ee05eef9b5aa883490f2950b0471d2c"
+  }
+}

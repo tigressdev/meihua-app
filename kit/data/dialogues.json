@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "ref": "E0006",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "ref": "E0007",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  [
+    {
+      "ref": "E0009",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "ref": "E0010",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ]
+]

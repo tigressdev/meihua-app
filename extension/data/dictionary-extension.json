@@ -1,0 +1,1530 @@
+{
+  "words": [
+    {
+      "id": "W1015",
+      "topic": "location",
+      "text": {
+        "pt-BR": "Rio Tuojiang",
+        "en": "Tuojiang River",
+        "zh-CN": "沱江"
+      },
+      "guide": {
+        "pt-BR": "tuô djiâng",
+        "en": "twoh jyahng"
+      },
+      "tone": [
+        2,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "tuo2",
+          "jiang1"
+        ]
+      }
+    },
+    {
+      "id": "W1016",
+      "topic": "heritage",
+      "text": {
+        "pt-BR": "muralha Ming",
+        "en": "Ming city wall",
+        "zh-CN": "明城墙"
+      },
+      "guide": {
+        "pt-BR": "ming tchâng tchiâng",
+        "en": "ming chung chyahng"
+      },
+      "tone": [
+        2,
+        2,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ming2",
+          "cheng2",
+          "qiang2"
+        ]
+      }
+    },
+    {
+      "id": "W1017",
+      "topic": "calendar",
+      "text": {
+        "pt-BR": "adivinha de lanterna",
+        "en": "lantern riddle",
+        "zh-CN": "灯谜"
+      },
+      "guide": {
+        "pt-BR": "dâng mi",
+        "en": "dung mee"
+      },
+      "tone": [
+        1,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "deng1",
+          "mi2"
+        ]
+      }
+    },
+    {
+      "id": "W1018",
+      "topic": "heritage",
+      "text": {
+        "pt-BR": "casa sobre estacas",
+        "en": "stilt house",
+        "zh-CN": "吊脚楼"
+      },
+      "guide": {
+        "pt-BR": "diáu djiáu lôu",
+        "en": "dyow jyow loh"
+      },
+      "tone": [
+        4,
+        3,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "diao4",
+          "jiao3",
+          "lou2"
+        ]
+      }
+    },
+    {
+      "id": "W1019",
+      "topic": "nature",
+      "text": {
+        "pt-BR": "jangada de bambu",
+        "en": "bamboo raft",
+        "zh-CN": "竹筏"
+      },
+      "guide": {
+        "pt-BR": "dju fá",
+        "en": "joo fah"
+      },
+      "tone": [
+        2,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "zhu2",
+          "fa2"
+        ]
+      }
+    },
+    {
+      "id": "W1020",
+      "topic": "nature",
+      "text": {
+        "pt-BR": "pico de arenito",
+        "en": "sandstone peak pillar",
+        "zh-CN": "砂岩峰柱"
+      },
+      "guide": {
+        "pt-BR": "shá iên fâng dju",
+        "en": "shah yen fung joo"
+      },
+      "tone": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "sha1",
+          "yan2",
+          "feng1",
+          "zhu4"
+        ]
+      }
+    },
+    {
+      "id": "W1021",
+      "topic": "nature",
+      "text": {
+        "pt-BR": "carste",
+        "en": "karst",
+        "zh-CN": "喀斯特"
+      },
+      "guide": {
+        "pt-BR": "ká sâ tâ",
+        "en": "kah suh tuh"
+      },
+      "tone": [
+        1,
+        1,
+        4
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ka1",
+          "si1",
+          "te4"
+        ]
+      }
+    },
+    {
+      "id": "W1022",
+      "topic": "music",
+      "text": {
+        "pt-BR": "guqin",
+        "en": "guqin",
+        "zh-CN": "古琴"
+      },
+      "guide": {
+        "pt-BR": "gu tchin",
+        "en": "goo cheen"
+      },
+      "tone": [
+        3,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "gu3",
+          "qin2"
+        ]
+      }
+    },
+    {
+      "id": "W1023",
+      "topic": "art",
+      "text": {
+        "pt-BR": "osso oracular inscrito (escrita)",
+        "en": "oracle bone script",
+        "zh-CN": "甲骨文"
+      },
+      "guide": {
+        "pt-BR": "djiá gu un",
+        "en": "jyah goo woon"
+      },
+      "tone": [
+        3,
+        3,
+        2
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "jia3",
+          "gu3",
+          "wen2"
+        ]
+      }
+    },
+    {
+      "id": "W1024",
+      "topic": "art",
+      "text": {
+        "pt-BR": "espaço deixado em branco",
+        "en": "deliberate empty space",
+        "zh-CN": "留白"
+      },
+      "guide": {
+        "pt-BR": "liôu bái",
+        "en": "lyoh beye"
+      },
+      "tone": [
+        2,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "liu2",
+          "bai2"
+        ]
+      }
+    },
+    {
+      "id": "W1025",
+      "topic": "art",
+      "text": {
+        "pt-BR": "três amigos do inverno",
+        "en": "Three Friends of Winter",
+        "zh-CN": "岁寒三友"
+      },
+      "guide": {
+        "pt-BR": "suêi hán sán iôu",
+        "en": "sway hahn sahn yoh"
+      },
+      "tone": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "sui4",
+          "han2",
+          "san1",
+          "you3"
+        ]
+      }
+    },
+    {
+      "id": "W1026",
+      "topic": "heritage",
+      "text": {
+        "pt-BR": "mirante",
+        "en": "viewpoint",
+        "zh-CN": "观景台"
+      },
+      "guide": {
+        "pt-BR": "guân djing tái",
+        "en": "gwahn jing teye"
+      },
+      "tone": [
+        1,
+        3,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "guan1",
+          "jing3",
+          "tai2"
+        ]
+      }
+    },
+    {
+      "id": "W1027",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "zona econômica especial",
+        "en": "special economic zone",
+        "zh-CN": "经济特区"
+      },
+      "guide": {
+        "pt-BR": "djing dji tâ tchü",
+        "en": "jing jee tuh chü"
+      },
+      "tone": [
+        1,
+        4,
+        4,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "jing1",
+          "ji4",
+          "te4",
+          "qu1"
+        ]
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "E0201",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Este é o trem certo?",
+        "en": "Is this the right train?",
+        "zh-CN": "是这趟车吗？"
+      },
+      "guide": {
+        "pt-BR": "shâ djâ táng tchâ má",
+        "en": "shuh juh tahng chuh mah"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        1,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "shi4",
+          "zhe4",
+          "tang4",
+          "che1",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0202",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Onde fica a entrada da estação?",
+        "en": "Where is the station entrance?",
+        "zh-CN": "车站入口在哪里？"
+      },
+      "guide": {
+        "pt-BR": "tchâ dján hu kôu dzái ná li",
+        "en": "chuh jahn roo koh dzeye nah lee"
+      },
+      "tone": [
+        1,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "sandhiHints": [
+        [
+          5,
+          7,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "che1",
+          "zhan4",
+          "ru4",
+          "kou3",
+          "zai4",
+          "na3",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0203",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Onde fica o ponto de embarque?",
+        "en": "Where is the pickup point?",
+        "zh-CN": "上车点在哪里？"
+      },
+      "guide": {
+        "pt-BR": "sháng tchâ diên dzái ná li",
+        "en": "shahng chuh dyen dzeye nah lee"
+      },
+      "tone": [
+        4,
+        1,
+        3,
+        4,
+        3,
+        3
+      ],
+      "sandhiHints": [
+        [
+          4,
+          6,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "shang4",
+          "che1",
+          "dian3",
+          "zai4",
+          "na3",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0204",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Estou na saída norte.",
+        "en": "I am at the north exit.",
+        "zh-CN": "我在北出口。"
+      },
+      "guide": {
+        "pt-BR": "uô dzái bêi tchu kôu",
+        "en": "woh dzeye bay choo koh"
+      },
+      "tone": [
+        3,
+        4,
+        3,
+        1,
+        3
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "wo3",
+          "zai4",
+          "bei3",
+          "chu1",
+          "kou3"
+        ]
+      }
+    },
+    {
+      "id": "E0205",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Pode confirmar se há elevador?",
+        "en": "Could you confirm whether there is a lift?",
+        "zh-CN": "请确认有没有电梯。"
+      },
+      "guide": {
+        "pt-BR": "tchíng tchüê hân iôu mêi iôu diên ti",
+        "en": "ching chüeh run yoh may yoh dyen tee"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        3,
+        2,
+        3,
+        4,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "que4",
+          "ren4",
+          "you3",
+          "mei2",
+          "you3",
+          "dian4",
+          "ti1"
+        ]
+      }
+    },
+    {
+      "id": "E0206",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "O quarto tem vista?",
+        "en": "Does the room have a view?",
+        "zh-CN": "房间有景观吗？"
+      },
+      "guide": {
+        "pt-BR": "fáng djiên iôu djing guân má",
+        "en": "fahng jyen yoh jing gwahn mah"
+      },
+      "tone": [
+        2,
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "sandhiHints": [
+        [
+          2,
+          4,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "fang2",
+          "jian1",
+          "you3",
+          "jing3",
+          "guan1",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0207",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Pode separar a pimenta?",
+        "en": "Could you serve the chilli separately?",
+        "zh-CN": "辣椒可以分开放吗？"
+      },
+      "guide": {
+        "pt-BR": "lá djiáu kâ í fân kái fáng má",
+        "en": "lah jyow kuh ee fun keye fahng mah"
+      },
+      "tone": [
+        4,
+        1,
+        3,
+        3,
+        1,
+        1,
+        4,
+        0
+      ],
+      "sandhiHints": [
+        [
+          2,
+          4,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "la4",
+          "jiao1",
+          "ke3",
+          "yi3",
+          "fen1",
+          "kai1",
+          "fang4",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0208",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Quero experimentar o chá branco.",
+        "en": "I would like to try white tea.",
+        "zh-CN": "我想尝尝白茶。"
+      },
+      "guide": {
+        "pt-BR": "uô shiâng tcháng tcháng bái tchá",
+        "en": "woh shyahng chahng chahng beye chah"
+      },
+      "tone": [
+        3,
+        3,
+        2,
+        0,
+        2,
+        2
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "wo3",
+          "xiang3",
+          "chang2",
+          "chang5",
+          "bai2",
+          "cha2"
+        ]
+      }
+    },
+    {
+      "id": "E0209",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Quero experimentar o oolong.",
+        "en": "I would like to try oolong tea.",
+        "zh-CN": "我想尝尝乌龙茶。"
+      },
+      "guide": {
+        "pt-BR": "uô shiâng tcháng tcháng u long tchá",
+        "en": "woh shyahng chahng chahng oo loong chah"
+      },
+      "tone": [
+        3,
+        3,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "wo3",
+          "xiang3",
+          "chang2",
+          "chang5",
+          "wu1",
+          "long2",
+          "cha2"
+        ]
+      }
+    },
+    {
+      "id": "E0210",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Pode adicionar água quente?",
+        "en": "Could you add hot water?",
+        "zh-CN": "可以加热水吗？"
+      },
+      "guide": {
+        "pt-BR": "kâ í djiá hâ shuêi má",
+        "en": "kuh ee jyah ruh shway mah"
+      },
+      "tone": [
+        3,
+        3,
+        1,
+        4,
+        3,
+        0
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "ke3",
+          "yi3",
+          "jia1",
+          "re4",
+          "shui3",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0211",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Este preço é por unidade?",
+        "en": "Is this the price per item?",
+        "zh-CN": "这是单价吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ shâ dán djiá má",
+        "en": "juh shuh dahn jyah mah"
+      },
+      "tone": [
+        4,
+        4,
+        1,
+        4,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "zhe4",
+          "shi4",
+          "dan1",
+          "jia4",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0212",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Pode conferir o valor?",
+        "en": "Could you check the amount?",
+        "zh-CN": "请核对一下金额。"
+      },
+      "guide": {
+        "pt-BR": "tchíng hâ duêi í shiá djin â",
+        "en": "ching huh dway ee shyah jeen uh"
+      },
+      "tone": [
+        3,
+        2,
+        4,
+        1,
+        4,
+        1,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "he2",
+          "dui4",
+          "yi1",
+          "xia4",
+          "jin1",
+          "e2"
+        ]
+      }
+    },
+    {
+      "id": "E0213",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "O pagamento não funcionou.",
+        "en": "The payment did not go through.",
+        "zh-CN": "支付失败了。"
+      },
+      "guide": {
+        "pt-BR": "djâ fu shâ bái lâ",
+        "en": "juh foo shuh beye luh"
+      },
+      "tone": [
+        1,
+        4,
+        1,
+        4,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "zhi1",
+          "fu4",
+          "shi1",
+          "bai4",
+          "le5"
+        ]
+      }
+    },
+    {
+      "id": "E0214",
+      "topic": "help",
+      "text": {
+        "pt-BR": "Pode escrever o nome deste lugar em chinês?",
+        "en": "Could you write this place name in Chinese?",
+        "zh-CN": "请用中文写下这个地名。"
+      },
+      "guide": {
+        "pt-BR": "tchíng iong djong un shiê shiá djâ gâ di ming",
+        "en": "ching yoong joong woon shyeh shyah juh guh dee ming"
+      },
+      "tone": [
+        3,
+        4,
+        1,
+        2,
+        3,
+        4,
+        4,
+        0,
+        4,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "yong4",
+          "zhong1",
+          "wen2",
+          "xie3",
+          "xia4",
+          "zhe4",
+          "ge5",
+          "di4",
+          "ming2"
+        ]
+      }
+    },
+    {
+      "id": "E0215",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Onde fica a entrada da atração?",
+        "en": "Where is the attraction entrance?",
+        "zh-CN": "景区入口在哪里？"
+      },
+      "guide": {
+        "pt-BR": "djing tchü hu kôu dzái ná li",
+        "en": "jing chü roo koh dzeye nah lee"
+      },
+      "tone": [
+        3,
+        1,
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "sandhiHints": [
+        [
+          5,
+          7,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "jing3",
+          "qu1",
+          "ru4",
+          "kou3",
+          "zai4",
+          "na3",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0216",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Onde embarco na jangada?",
+        "en": "Where do I board the bamboo raft?",
+        "zh-CN": "在哪里上竹筏？"
+      },
+      "guide": {
+        "pt-BR": "dzái ná li sháng dju fá",
+        "en": "dzeye nah lee shahng joo fah"
+      },
+      "tone": [
+        4,
+        3,
+        3,
+        4,
+        2,
+        2
+      ],
+      "sandhiHints": [
+        [
+          1,
+          3,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "zai4",
+          "na3",
+          "li3",
+          "shang4",
+          "zhu2",
+          "fa2"
+        ]
+      }
+    },
+    {
+      "id": "E0217",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Quanto tempo dura o passeio?",
+        "en": "How long does the tour take?",
+        "zh-CN": "游览需要多长时间？"
+      },
+      "guide": {
+        "pt-BR": "iôu lán shü iáu duô tcháng shâ djiên",
+        "en": "yoh lahn shü yow dwoh chahng shuh jyen"
+      },
+      "tone": [
+        2,
+        3,
+        1,
+        4,
+        1,
+        2,
+        2,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "you2",
+          "lan3",
+          "xu1",
+          "yao4",
+          "duo1",
+          "chang2",
+          "shi2",
+          "jian1"
+        ]
+      }
+    },
+    {
+      "id": "E0218",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Onde fica a saída do passeio?",
+        "en": "Where is the exit from the scenic area?",
+        "zh-CN": "景区出口在哪里？"
+      },
+      "guide": {
+        "pt-BR": "djing tchü tchu kôu dzái ná li",
+        "en": "jing chü choo koh dzeye nah lee"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        3,
+        4,
+        3,
+        3
+      ],
+      "sandhiHints": [
+        [
+          5,
+          7,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "jing3",
+          "qu1",
+          "chu1",
+          "kou3",
+          "zai4",
+          "na3",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0219",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Há toalhas disponíveis?",
+        "en": "Are towels available?",
+        "zh-CN": "提供毛巾吗？"
+      },
+      "guide": {
+        "pt-BR": "ti gong máu djin má",
+        "en": "tee goong mow jeen mah"
+      },
+      "tone": [
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "ti2",
+          "gong1",
+          "mao2",
+          "jin1",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0220",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Preciso levar uma toalha?",
+        "en": "Do I need to bring a towel?",
+        "zh-CN": "需要自带毛巾吗？"
+      },
+      "guide": {
+        "pt-BR": "shü iáu dzâ dái máu djin má",
+        "en": "shü yow dzuh deye mow jeen mah"
+      },
+      "tone": [
+        1,
+        4,
+        4,
+        4,
+        2,
+        1,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "xu1",
+          "yao4",
+          "zi4",
+          "dai4",
+          "mao2",
+          "jin1",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0221",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Onde levo a bagagem para despachar?",
+        "en": "Where do I take luggage for check-in?",
+        "zh-CN": "在哪里托运行李？"
+      },
+      "guide": {
+        "pt-BR": "dzái ná li tuô ün shing li",
+        "en": "dzeye nah lee twoh ün shing lee"
+      },
+      "tone": [
+        4,
+        3,
+        3,
+        1,
+        4,
+        2,
+        3
+      ],
+      "sandhiHints": [
+        [
+          1,
+          3,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "zai4",
+          "na3",
+          "li3",
+          "tuo1",
+          "yun4",
+          "xing2",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0222",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Quero confirmar o peso total.",
+        "en": "I would like to confirm the total weight.",
+        "zh-CN": "我想确认总重量。"
+      },
+      "guide": {
+        "pt-BR": "uô shiâng tchüê hân dzong djong liâng",
+        "en": "woh shyahng chüeh run dzoong joong lyahng"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "wo3",
+          "xiang3",
+          "que4",
+          "ren4",
+          "zong3",
+          "zhong4",
+          "liang4"
+        ]
+      }
+    },
+    {
+      "id": "E0223",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Pode me indicar o mirante?",
+        "en": "Could you point me towards the viewpoint?",
+        "zh-CN": "请问观景台在哪里？"
+      },
+      "guide": {
+        "pt-BR": "tchíng un guân djing tái dzái ná li",
+        "en": "ching woon gwahn jing teye dzeye nah lee"
+      },
+      "tone": [
+        3,
+        4,
+        1,
+        3,
+        2,
+        4,
+        3,
+        3
+      ],
+      "sandhiHints": [
+        [
+          6,
+          8,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "wen4",
+          "guan1",
+          "jing3",
+          "tai2",
+          "zai4",
+          "na3",
+          "li3"
+        ]
+      }
+    },
+    {
+      "id": "E0224",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Posso buscar a mala mais tarde?",
+        "en": "Can I collect my luggage later?",
+        "zh-CN": "可以晚点来取行李吗？"
+      },
+      "guide": {
+        "pt-BR": "kâ í uân diên lái tchü shing li má",
+        "en": "kuh ee wahn dyen leye chü shing lee mah"
+      },
+      "tone": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        0
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ],
+        [
+          1,
+          3,
+          "33"
+        ],
+        [
+          2,
+          4,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "ke3",
+          "yi3",
+          "wan3",
+          "dian3",
+          "lai2",
+          "qu3",
+          "xing2",
+          "li3",
+          "ma5"
+        ]
+      }
+    },
+    {
+      "id": "E0225",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Sim, este trem vai para Nanjing.",
+        "en": "Yes, this train goes to Nanjing.",
+        "zh-CN": "对，这趟车去南京。"
+      },
+      "guide": {
+        "pt-BR": "duêi djâ táng tchâ tchü nán djing",
+        "en": "dway juh tahng chuh chü nahn jing"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        1,
+        4,
+        2,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "dui4",
+          "zhe4",
+          "tang4",
+          "che1",
+          "qu4",
+          "nan2",
+          "jing1"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0226",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Aguarde na plataforma dois.",
+        "en": "Please wait on platform two.",
+        "zh-CN": "请在二号站台等候。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dzái âr háu dján tái dâng hôu",
+        "en": "ching dzeye ur how jahn teye dung hoh"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        2,
+        3,
+        4
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "zai4",
+          "er4",
+          "hao4",
+          "zhan4",
+          "tai2",
+          "deng3",
+          "hou4"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0227",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Sim, temos quartos com janela.",
+        "en": "Yes, we have rooms with windows.",
+        "zh-CN": "有，我们有带窗户的房间。"
+      },
+      "guide": {
+        "pt-BR": "iôu uô mân iôu dái tchuâng hu dâ fáng djiên",
+        "en": "yoh woh mun yoh deye chwahng hoo duh fahng jyen"
+      },
+      "tone": [
+        3,
+        3,
+        0,
+        3,
+        4,
+        1,
+        4,
+        0,
+        2,
+        1
+      ],
+      "sandhiHints": [
+        [
+          0,
+          2,
+          "33"
+        ]
+      ],
+      "internal": {
+        "pinyin": [
+          "you3",
+          "wo3",
+          "men5",
+          "you3",
+          "dai4",
+          "chuang1",
+          "hu4",
+          "de5",
+          "fang2",
+          "jian1"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0228",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "O elevador fica à direita.",
+        "en": "The lift is on the right.",
+        "zh-CN": "电梯在右边。"
+      },
+      "guide": {
+        "pt-BR": "diên ti dzái iôu biên",
+        "en": "dyen tee dzeye yoh byen"
+      },
+      "tone": [
+        4,
+        1,
+        4,
+        4,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "dian4",
+          "ti1",
+          "zai4",
+          "you4",
+          "bian1"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0229",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Embarque na frente, por favor.",
+        "en": "Please board up ahead.",
+        "zh-CN": "请在前面上船。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dzái tchiên miên sháng tchuân",
+        "en": "ching dzeye chyen myen shahng chwahn"
+      },
+      "tone": [
+        3,
+        4,
+        2,
+        4,
+        4,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "qing3",
+          "zai4",
+          "qian2",
+          "mian4",
+          "shang4",
+          "chuan2"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0230",
+      "topic": "culture",
+      "text": {
+        "pt-BR": "Leva aproximadamente uma hora.",
+        "en": "It takes about an hour.",
+        "zh-CN": "大约需要一个小时。"
+      },
+      "guide": {
+        "pt-BR": "dá üê shü iáu í gâ shiáu shâ",
+        "en": "dah üeh shü yow ee guh shyow shuh"
+      },
+      "tone": [
+        4,
+        1,
+        1,
+        4,
+        1,
+        0,
+        3,
+        2
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "da4",
+          "yue1",
+          "xu1",
+          "yao4",
+          "yi1",
+          "ge5",
+          "xiao3",
+          "shi2"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0231",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Você escaneia este código QR.",
+        "en": "You scan this QR code.",
+        "zh-CN": "您扫这个二维码。"
+      },
+      "guide": {
+        "pt-BR": "nin sáu djâ gâ âr uêi má",
+        "en": "neen sow juh guh ur way mah"
+      },
+      "tone": [
+        2,
+        3,
+        4,
+        0,
+        4,
+        2,
+        3
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "nin2",
+          "sao3",
+          "zhe4",
+          "ge5",
+          "er4",
+          "wei2",
+          "ma3"
+        ]
+      },
+      "neverAutoShow": true
+    },
+    {
+      "id": "E0232",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "O pagamento foi bem-sucedido.",
+        "en": "The payment was successful.",
+        "zh-CN": "支付成功了。"
+      },
+      "guide": {
+        "pt-BR": "djâ fu tchâng gong lâ",
+        "en": "juh foo chung goong luh"
+      },
+      "tone": [
+        1,
+        4,
+        2,
+        1,
+        0
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "zhi1",
+          "fu4",
+          "cheng2",
+          "gong1",
+          "le5"
+        ]
+      },
+      "neverAutoShow": true
+    }
+  ]
+}

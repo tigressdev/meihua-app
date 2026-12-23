@@ -1,0 +1,542 @@
+[
+  {
+    "id": "scene-airport",
+    "path": "public/art/scene-airport.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Imigração",
+      "en": "Immigration",
+      "zh-CN": "入境"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Immigration. Distinct visual anchors in reading order: passport, entry into a country, customs, luggage. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-rail",
+    "path": "public/art/scene-rail.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Estação",
+      "en": "Railway station",
+      "zh-CN": "火车站"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Railway station. Distinct visual anchors in reading order: Beijing South Station, ticket gate, platform, carriage. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-metro",
+    "path": "public/art/scene-metro.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Metrô",
+      "en": "Metro",
+      "zh-CN": "地铁"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Metro. Distinct visual anchors in reading order: metro station, transfer, exit. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-hotel",
+    "path": "public/art/scene-hotel.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Hotel",
+      "en": "Hotel",
+      "zh-CN": "酒店"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Hotel. Distinct visual anchors in reading order: reception, window, lift. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-food",
+    "path": "public/art/scene-food.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Restaurante",
+      "en": "Restaurant",
+      "zh-CN": "餐厅"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Restaurant. Distinct visual anchors in reading order: menu, cooked rice, chopsticks. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-market",
+    "path": "public/art/scene-market.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Supermercado",
+      "en": "Supermarket",
+      "zh-CN": "超市"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Supermarket. Distinct visual anchors in reading order: apple, milk, checkout. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-care",
+    "path": "public/art/scene-care.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Farmácia e hospital",
+      "en": "Pharmacy and hospital",
+      "zh-CN": "药店和医院"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Pharmacy and hospital. Distinct visual anchors in reading order: pharmacy, hospital, emergency department. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-shopping",
+    "path": "public/art/scene-shopping.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Compras",
+      "en": "Shopping",
+      "zh-CN": "购物"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Shopping. Distinct visual anchors in reading order: fitting room, price, clothing size. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-ride",
+    "path": "public/art/scene-ride.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Carro por aplicativo",
+      "en": "Ride hailing",
+      "zh-CN": "网约车"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Ride hailing. Distinct visual anchors in reading order: driver, address, location. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-tour",
+    "path": "public/art/scene-tour.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Atrações",
+      "en": "Attractions",
+      "zh-CN": "景点"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Attractions. Distinct visual anchors in reading order: admission ticket, appointment, open to the public. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-pay",
+    "path": "public/art/scene-pay.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Pagamento",
+      "en": "Payments",
+      "zh-CN": "支付"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Payments. Distinct visual anchors in reading order: Alipay, WeChat Pay, QR code. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-public",
+    "path": "public/art/scene-public.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Sinalização",
+      "en": "Signs",
+      "zh-CN": "标志"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Signs. Distinct visual anchors in reading order: restroom, toilet, emergency exit. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-spa",
+    "path": "public/art/scene-spa.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Termas",
+      "en": "Hot springs",
+      "zh-CN": "温泉"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Hot springs. Distinct visual anchors in reading order: hot spring, swimsuit, changing room. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-tea",
+    "path": "public/art/scene-tea.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Casa de chá",
+      "en": "Tea house",
+      "zh-CN": "茶馆"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Tea house. Distinct visual anchors in reading order: tea leaves, white tea, oolong tea. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "scene-return",
+    "path": "public/art/scene-return.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "Despacho de malas",
+      "en": "Bag drop",
+      "zh-CN": "行李托运"
+    },
+    "placement": "Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details.",
+    "prompt": "An adult traveller’s eye-level view in mainland China, Bag drop. Distinct visual anchors in reading order: check luggage, boarding pass, suitcase. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Separate these objects. Leave blank signboards for later HTML labels. No visible identifying details. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-01",
+    "path": "public/art/city-01.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Pequim",
+      "en": "Beijing",
+      "zh-CN": "北京"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "北京, Forbidden City roof and a distant winter wall. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-02",
+    "path": "public/art/city-02.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Nanjing",
+      "en": "Nanjing",
+      "zh-CN": "南京"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "南京, lantern reflections along Qinhuai River. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-03",
+    "path": "public/art/city-03.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh-CN": "张家界"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "张家界, mist and sandstone pillars. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-04",
+    "path": "public/art/city-04.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Furong",
+      "en": "Furong Town",
+      "zh-CN": "芙蓉镇"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "芙蓉镇, waterfall below timber houses. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-05",
+    "path": "public/art/city-05.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Fenghuang, fênix",
+      "en": "Fenghuang, phoenix",
+      "zh-CN": "凤凰"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "凤凰, stilt houses and a river bridge. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-06",
+    "path": "public/art/city-06.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Guilin",
+      "en": "Guilin",
+      "zh-CN": "桂林"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "桂林, karst hills on the Li River. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-07",
+    "path": "public/art/city-07.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Yangshuo",
+      "en": "Yangshuo",
+      "zh-CN": "阳朔"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "阳朔, Yulong River bamboo raft. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-08",
+    "path": "public/art/city-08.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Guangzhou",
+      "en": "Guangzhou",
+      "zh-CN": "广州"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "广州, Canton Tower above the Pearl River. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-09",
+    "path": "public/art/city-09.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Conghua",
+      "en": "Conghua",
+      "zh-CN": "从化"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "从化, steaming open-air hot spring. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-10",
+    "path": "public/art/city-10.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Shenzhen",
+      "en": "Shenzhen",
+      "zh-CN": "深圳"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "深圳, modern Shenzhen towers, small service robot. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "city-11",
+    "path": "public/art/city-11.webp",
+    "ratio": "16:9",
+    "alt": {
+      "pt-BR": "Xangai",
+      "en": "Shanghai",
+      "zh-CN": "上海"
+    },
+    "placement": "Keep the left third pale and calm for the destination title.",
+    "prompt": "上海, Oriental Pearl Tower seen across the Huangpu. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density, selective gongbi detail in foreground. Keep the left third pale and calm for the destination title. Aspect ratio 16:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "xiaomei",
+    "path": "public/art/xiaomei.webp",
+    "ratio": "1:1",
+    "alt": {
+      "pt-BR": "Xiaomei com um prendedor de ameixeira",
+      "en": "Xiaomei wearing a plum hairpin",
+      "zh-CN": "小梅戴着梅花发簪"
+    },
+    "placement": "Protect all contours with ten percent margin.",
+    "prompt": "Original adult Chinese guide Xiaomei, calm oval face, low black bun with plum pin, wine sash, ivory hanfu with ink edging, full figure, looking left. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Protect all contours with ten percent margin. Aspect ratio 1:1. Isolated subject on true transparent background. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "bird",
+    "path": "public/art/bird.webp",
+    "ratio": "1:1",
+    "alt": {
+      "pt-BR": "Pardal num galho",
+      "en": "Sparrow on a branch",
+      "zh-CN": "枝头的麻雀"
+    },
+    "placement": "Protect all contours with ten percent margin.",
+    "prompt": "Small Eurasian tree sparrow with chestnut crown, black cheek spot, perched on a single twig. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Protect all contours with ten percent margin. Aspect ratio 1:1. Isolated subject on true transparent background. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "flower",
+    "path": "public/art/flower.webp",
+    "ratio": "1:1",
+    "alt": {
+      "pt-BR": "Flor de ameixeira branca",
+      "en": "White plum blossom",
+      "zh-CN": "白梅花"
+    },
+    "placement": "Protect all contours with ten percent margin.",
+    "prompt": "Single white Prunus mume blossom and two wine buds on a grey branch. Gongbi-inspired hand-painted album leaf, precise fine outlines, translucent mineral pigments, contemporary opal backdrop. Protect all contours with ten percent margin. Aspect ratio 1:1. Isolated subject on true transparent background. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "music",
+    "path": "public/art/music.webp",
+    "ratio": "21:9",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Clear left  sixty percent.",
+    "prompt": "Winter plum tree in a light snowfall, diagonal gust from the north, no people. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Clear left  sixty percent. Aspect ratio 21:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "hero",
+    "path": "public/art/hero.webp",
+    "ratio": "21:9",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Clear left  sixty percent.",
+    "prompt": "Old angular branch reaching in from upper right, small white blossoms and few wine-red buds. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Clear left  sixty percent. Aspect ratio 21:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "mist",
+    "path": "public/art/mist.webp",
+    "ratio": "21:9",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Clear left  sixty percent.",
+    "prompt": "Faint distant karst hills layered in silver mist. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Clear left  sixty percent. Aspect ratio 21:9. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "paper",
+    "path": "public/art/paper.webp",
+    "ratio": "4:3",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Uniform throughout.",
+    "prompt": "Seamless macro photograph of neutral ivory Xuan paper, extremely subtle sparse natural fibres, no creases, even light. tileable organic texture. Uniform throughout. Aspect ratio 4:3. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "hero-mobile",
+    "path": "public/art/hero-mobile.webp",
+    "ratio": "4:5",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Branch or landscape in upper third. Leave lower area blank.",
+    "prompt": "Old angular branch reaching in from upper right, small white blossoms and few wine-red buds. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Branch or landscape in upper third. Leave lower area blank. Aspect ratio 4:5. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "mist-mobile",
+    "path": "public/art/mist-mobile.webp",
+    "ratio": "4:5",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Branch or landscape in upper third. Leave lower area blank.",
+    "prompt": "Faint distant karst hills layered in silver mist. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Branch or landscape in upper third. Leave lower area blank. Aspect ratio 4:5. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  },
+  {
+    "id": "music-mobile",
+    "path": "public/art/music-mobile.webp",
+    "ratio": "4:5",
+    "alt": {
+      "pt-BR": "",
+      "en": "",
+      "zh-CN": ""
+    },
+    "placement": "Branch or landscape in upper third. Leave lower area blank.",
+    "prompt": "Winter plum tree in a light snowfall, diagonal gust from the north, no people. Traditional Chinese monochrome ink wash, subtle dry brush, irregular white space, restrained ink density. Branch or landscape in upper third. Leave lower area blank. Aspect ratio 4:5. Chinese plum blossoms, when present, have five round petals, reddish buds and fine pale stamens. Restrained black ink, pearl white, subtle wine #922145. No text, pseudo-writing, watermark, signature, logo, QR code, generated seals, yellow paper, heavy sepia, interface or frames.",
+    "fallback": "opal",
+    "generator": "Helen",
+    "status": "planned"
+  }
+]

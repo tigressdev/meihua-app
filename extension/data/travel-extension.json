@@ -1,0 +1,1201 @@
+[
+  {
+    "sceneId": "scene-airport",
+    "intro": {
+      "pt-BR": "Comece pela imigração e siga até a retirada da bagagem. Treine a sequência de perguntas de uma chegada.",
+      "en": "Start at immigration and continue to baggage reclaim. Practise the sequence of arrival questions.",
+      "zh-CN": "从入境检查开始，继续到行李提取，练习入境时常见的问题。"
+    },
+    "recognise": {
+      "pt-BR": "Passaporte, entrada no país, alfândega, mala.",
+      "en": "Passport, entry into the country, customs, luggage.",
+      "zh-CN": "护照、入境、海关、行李。"
+    },
+    "practicalNote": {
+      "pt-BR": "Mostre documentos reais apenas ao agente autorizado. Cartões com informações de viagem são modelos, não declarações automáticas.",
+      "en": "Show real documents only to authorised staff. Travel-detail cards are templates, not automatic declarations.",
+      "zh-CN": "仅向有权查验的工作人员出示真实证件。旅行信息卡片是示例，不会自动替你作出声明。"
+    },
+    "entryIds": [
+      "W0268",
+      "W0270",
+      "W0272",
+      "W0275"
+    ],
+    "groups": [
+      {
+        "id": "scene-airport-1",
+        "title": {
+          "pt-BR": "Motivo e documentos",
+          "en": "Purpose and documents",
+          "zh-CN": "来访目的与证件"
+        },
+        "expressionIds": [
+          "E0023",
+          "E0024",
+          "E0025",
+          "E0013"
+        ]
+      },
+      {
+        "id": "scene-airport-2",
+        "title": {
+          "pt-BR": "Bagagem",
+          "en": "Baggage",
+          "zh-CN": "行李"
+        },
+        "expressionIds": [
+          "E0030",
+          "E0031",
+          "E0032"
+        ]
+      },
+      {
+        "id": "scene-airport-3",
+        "title": {
+          "pt-BR": "Da chegada ao centro",
+          "en": "From arrival to the centre",
+          "zh-CN": "从机场到市区"
+        },
+        "expressionIds": [
+          "E0021",
+          "E0039",
+          "E0040"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-return",
+      "scene-metro",
+      "scene-ride"
+    ],
+    "cityIds": [
+      "W0001",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-rail",
+    "intro": {
+      "pt-BR": "Pratique localizar estação, plataforma, vagão e assento sem depender da tradução do nome da cidade.",
+      "en": "Practise finding station, platform, carriage and seat without depending on a translated city name.",
+      "zh-CN": "练习辨认车站、站台、车厢和座位，不必依赖城市名的翻译。"
+    },
+    "recognise": {
+      "pt-BR": "Estação, trem, plataforma, bilhete.",
+      "en": "Station, train, platform, ticket.",
+      "zh-CN": "车站、火车、站台、车票。"
+    },
+    "practicalNote": {
+      "pt-BR": "Compare número, estação e horário no seu bilhete antes de entrar.",
+      "en": "Check the number, station and time on your ticket before boarding.",
+      "zh-CN": "进站或上车前核对车次、车站和时间。"
+    },
+    "entryIds": [
+      "W0320",
+      "W0330",
+      "W0333",
+      "W0334"
+    ],
+    "groups": [
+      {
+        "id": "scene-rail-1",
+        "title": {
+          "pt-BR": "Comprar e trocar",
+          "en": "Buy and change tickets",
+          "zh-CN": "购票与改签"
+        },
+        "expressionIds": [
+          "E0043",
+          "E0044",
+          "E0045",
+          "E0046",
+          "E0047"
+        ]
+      },
+      {
+        "id": "scene-rail-2",
+        "title": {
+          "pt-BR": "Confirmar o destino",
+          "en": "Confirm the destination",
+          "zh-CN": "确认目的地"
+        },
+        "expressionIds": [
+          "E0041",
+          "E0042",
+          "E0052",
+          "E0053",
+          "E0201"
+        ]
+      },
+      {
+        "id": "scene-rail-3",
+        "title": {
+          "pt-BR": "Embarcar",
+          "en": "Boarding",
+          "zh-CN": "乘车"
+        },
+        "expressionIds": [
+          "E0049",
+          "E0050",
+          "E0051",
+          "E0060",
+          "E0202"
+        ]
+      },
+      {
+        "id": "scene-rail-4",
+        "title": {
+          "pt-BR": "Durante a viagem",
+          "en": "During the trip",
+          "zh-CN": "途中"
+        },
+        "expressionIds": [
+          "E0054",
+          "E0055",
+          "E0056",
+          "E0057"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-metro",
+      "scene-ride",
+      "scene-public"
+    ],
+    "cityIds": [
+      "W0001",
+      "W0002",
+      "W0004",
+      "W0007",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-metro",
+    "intro": {
+      "pt-BR": "Reconheça a próxima estação, a troca de linha e a letra ou número da saída.",
+      "en": "Recognise the next station, line changes and the exit letter or number.",
+      "zh-CN": "辨认下一站、换乘信息以及出口字母或编号。"
+    },
+    "recognise": {
+      "pt-BR": "Metrô, plataforma, saída.",
+      "en": "Metro, platform, exit.",
+      "zh-CN": "地铁、站台、出口。"
+    },
+    "practicalNote": {
+      "pt-BR": "A saída indicada no mapa pode ser diferente da que fica mais próxima do destino; confirme o endereço.",
+      "en": "The exit shown on a map may differ from the closest one to the destination; confirm the address.",
+      "zh-CN": "地图标注的出口未必离目的地最近，请核对地址。"
+    },
+    "entryIds": [
+      "W0319",
+      "W0342",
+      "W0304"
+    ],
+    "groups": [
+      {
+        "id": "scene-metro-1",
+        "title": {
+          "pt-BR": "Encontrar a linha",
+          "en": "Find the line",
+          "zh-CN": "寻找线路"
+        },
+        "expressionIds": [
+          "E0058",
+          "E0054",
+          "E0056",
+          "E0059"
+        ]
+      },
+      {
+        "id": "scene-metro-2",
+        "title": {
+          "pt-BR": "Descer e sair",
+          "en": "Alight and exit",
+          "zh-CN": "下车与出站"
+        },
+        "expressionIds": [
+          "E0055",
+          "E0076",
+          "E0204",
+          "E0075"
+        ]
+      },
+      {
+        "id": "scene-metro-3",
+        "title": {
+          "pt-BR": "Se se perder",
+          "en": "If you get lost",
+          "zh-CN": "迷路时"
+        },
+        "expressionIds": [
+          "E0057",
+          "E0072",
+          "E0073"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-public",
+      "scene-rail",
+      "scene-ride"
+    ],
+    "cityIds": [
+      "W0001",
+      "W0002",
+      "W0009",
+      "W0011",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-hotel",
+    "intro": {
+      "pt-BR": "Resolva reserva, janela, elevador e bagagem em uma sequência útil desde a recepção até o quarto.",
+      "en": "Handle reservation, window, lift and luggage in a useful sequence from reception to your room.",
+      "zh-CN": "从前台到客房，依次练习预订、窗户、电梯与行李相关表达。"
+    },
+    "recognise": {
+      "pt-BR": "Recepção, janela, elevador.",
+      "en": "Reception, window, lift.",
+      "zh-CN": "前台、窗户、电梯。"
+    },
+    "practicalNote": {
+      "pt-BR": "As solicitações são pedidos, não garantias de disponibilidade. Confirme características antes de aceitar a reserva.",
+      "en": "Requests are not guarantees of availability. Confirm room features before accepting a booking.",
+      "zh-CN": "这些表达是请求，并不保证有相应服务。确认房型条件后再接受预订。"
+    },
+    "entryIds": [
+      "W0445",
+      "W0467",
+      "W0428"
+    ],
+    "groups": [
+      {
+        "id": "scene-hotel-1",
+        "title": {
+          "pt-BR": "Reserva e chegada",
+          "en": "Booking and arrival",
+          "zh-CN": "预订与入住"
+        },
+        "expressionIds": [
+          "E0081",
+          "E0082",
+          "E0083",
+          "E0084",
+          "E0085",
+          "E0086"
+        ]
+      },
+      {
+        "id": "scene-hotel-2",
+        "title": {
+          "pt-BR": "Quarto e vista",
+          "en": "Room and view",
+          "zh-CN": "客房与景观"
+        },
+        "expressionIds": [
+          "E0087",
+          "E0088",
+          "E0089",
+          "E0090",
+          "E0091",
+          "E0092",
+          "E0206"
+        ]
+      },
+      {
+        "id": "scene-hotel-3",
+        "title": {
+          "pt-BR": "Elevador e problemas",
+          "en": "Lift and problems",
+          "zh-CN": "电梯与客房问题"
+        },
+        "expressionIds": [
+          "E0093",
+          "E0205",
+          "E0094",
+          "E0095",
+          "E0096"
+        ]
+      },
+      {
+        "id": "scene-hotel-4",
+        "title": {
+          "pt-BR": "Café e saída",
+          "en": "Breakfast and departure",
+          "zh-CN": "早餐与退房"
+        },
+        "expressionIds": [
+          "E0097",
+          "E0098",
+          "E0099",
+          "E0100",
+          "E0224"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-ride",
+      "scene-pay",
+      "scene-spa"
+    ],
+    "cityIds": [
+      "W0001",
+      "W0010",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-food",
+    "intro": {
+      "pt-BR": "Da quantidade de pessoas ao pedido, ingredientes e conta. Aprenda a reconhecer o que está à mesa.",
+      "en": "From party size to ordering, ingredients and the bill. Learn to recognise what is on the table.",
+      "zh-CN": "从人数到点餐、食材和结账，学习辨认桌上的物品。"
+    },
+    "recognise": {
+      "pt-BR": "Cardápio, arroz cozido, hashis.",
+      "en": "Menu, cooked rice, chopsticks.",
+      "zh-CN": "菜单、米饭、筷子。"
+    },
+    "practicalNote": {
+      "pt-BR": "Se uma restrição for médica, confira os ingredientes diretamente com o restaurante; o app não garante ausência de alérgenos.",
+      "en": "If a restriction is medical, confirm ingredients directly with the restaurant; the app cannot guarantee absence of allergens.",
+      "zh-CN": "如有医疗相关饮食限制，请直接向餐厅确认食材；应用无法保证不含过敏原。"
+    },
+    "entryIds": [
+      "W0510",
+      "W0571",
+      "W0513"
+    ],
+    "groups": [
+      {
+        "id": "scene-food-1",
+        "title": {
+          "pt-BR": "Chegar e pedir",
+          "en": "Arrival and ordering",
+          "zh-CN": "入座与点餐"
+        },
+        "expressionIds": [
+          "E0101",
+          "E0102",
+          "E0103",
+          "E0104",
+          "E0105",
+          "E0106",
+          "E0107"
+        ]
+      },
+      {
+        "id": "scene-food-2",
+        "title": {
+          "pt-BR": "Sabor e ingredientes",
+          "en": "Flavour and ingredients",
+          "zh-CN": "口味与食材"
+        },
+        "expressionIds": [
+          "E0108",
+          "E0109",
+          "E0110",
+          "E0111",
+          "E0112",
+          "E0113",
+          "E0207"
+        ]
+      },
+      {
+        "id": "scene-food-3",
+        "title": {
+          "pt-BR": "Arroz e bebidas",
+          "en": "Rice and drinks",
+          "zh-CN": "米饭与饮品"
+        },
+        "expressionIds": [
+          "E0114",
+          "E0115",
+          "E0116",
+          "E0117"
+        ]
+      },
+      {
+        "id": "scene-food-4",
+        "title": {
+          "pt-BR": "Terminar",
+          "en": "Finishing",
+          "zh-CN": "用餐结束"
+        },
+        "expressionIds": [
+          "E0118",
+          "E0119",
+          "E0120"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-tea",
+      "scene-pay",
+      "scene-market"
+    ],
+    "cityIds": [
+      "W0009",
+      "W0007"
+    ]
+  },
+  {
+    "sceneId": "scene-market",
+    "intro": {
+      "pt-BR": "Leia itens, quantidades e valores; confirme se o preço é individual ou total.",
+      "en": "Read items, quantities and prices; confirm whether the price is per item or total.",
+      "zh-CN": "辨认商品、数量和价格，确认是单价还是总价。"
+    },
+    "recognise": {
+      "pt-BR": "Produtos e preços.",
+      "en": "Products and prices.",
+      "zh-CN": "商品与价格。"
+    },
+    "practicalNote": {
+      "pt-BR": "Confira unidade, quantidade e total antes de pagar.",
+      "en": "Check the unit, quantity and total before paying.",
+      "zh-CN": "付款前核对计价单位、数量和总额。"
+    },
+    "entryIds": [
+      "W0542",
+      "W0560",
+      "W0674"
+    ],
+    "groups": [
+      {
+        "id": "scene-market-1",
+        "title": {
+          "pt-BR": "Escolher",
+          "en": "Choose",
+          "zh-CN": "挑选"
+        },
+        "expressionIds": [
+          "E0121",
+          "E0130",
+          "E0211",
+          "E0131"
+        ]
+      },
+      {
+        "id": "scene-market-2",
+        "title": {
+          "pt-BR": "Pagar",
+          "en": "Pay",
+          "zh-CN": "付款"
+        },
+        "expressionIds": [
+          "E0132",
+          "E0134",
+          "E0136",
+          "E0137",
+          "E0139"
+        ]
+      },
+      {
+        "id": "scene-market-3",
+        "title": {
+          "pt-BR": "Confirmar ingrediente",
+          "en": "Confirm ingredients",
+          "zh-CN": "确认食材"
+        },
+        "expressionIds": [
+          "E0112",
+          "E0113"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-shopping",
+      "scene-pay",
+      "scene-food"
+    ],
+    "cityIds": []
+  },
+  {
+    "sceneId": "scene-care",
+    "intro": {
+      "pt-BR": "Encontre ajuda e comunique uma necessidade real em poucas palavras.",
+      "en": "Find help and communicate an actual need in a few words.",
+      "zh-CN": "寻找帮助，用简单句子表达真实需求。"
+    },
+    "recognise": {
+      "pt-BR": "Farmácia, hospital, médico.",
+      "en": "Pharmacy, hospital, doctor.",
+      "zh-CN": "药店、医院、医生。"
+    },
+    "practicalNote": {
+      "pt-BR": "Selecione sintomas apenas se realmente se aplicarem. Não use cartões como diagnóstico, orientação clínica ou lista automática de condições.",
+      "en": "Select symptoms only if they really apply. Do not use cards as diagnosis, clinical advice or an automatic list of conditions.",
+      "zh-CN": "仅在真实符合时选择症状卡片。卡片不能用于诊断、医疗建议或自动描述病情。"
+    },
+    "entryIds": [
+      "W0627",
+      "W0758",
+      "W0761"
+    ],
+    "groups": [
+      {
+        "id": "scene-care-1",
+        "title": {
+          "pt-BR": "Pedir ajuda",
+          "en": "Ask for help",
+          "zh-CN": "寻求帮助"
+        },
+        "expressionIds": [
+          "E0141",
+          "E0142",
+          "E0143",
+          "E0144",
+          "E0145",
+          "E0146",
+          "E0147"
+        ]
+      },
+      {
+        "id": "scene-care-2",
+        "title": {
+          "pt-BR": "Sintomas – seleção explícita",
+          "en": "Symptoms – select explicitly",
+          "zh-CN": "症状（主动选择）"
+        },
+        "expressionIds": [
+          "E0148",
+          "E0149"
+        ]
+      },
+      {
+        "id": "scene-care-3",
+        "title": {
+          "pt-BR": "Comunicação",
+          "en": "Communication",
+          "zh-CN": "沟通"
+        },
+        "expressionIds": [
+          "E0015",
+          "E0016",
+          "E0019",
+          "E0160"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-public",
+      "scene-ride"
+    ],
+    "cityIds": []
+  },
+  {
+    "sceneId": "scene-shopping",
+    "intro": {
+      "pt-BR": "Experimente, compare tamanhos e confirme preços e devolução.",
+      "en": "Try items, compare sizes and confirm prices and return options.",
+      "zh-CN": "试穿试用、比较尺码、确认价格和退换选项。"
+    },
+    "recognise": {
+      "pt-BR": "Cor, tamanho e preço.",
+      "en": "Colour, size and price.",
+      "zh-CN": "颜色、尺码与价格。"
+    },
+    "practicalNote": {
+      "pt-BR": "Pergunte pela política de troca da loja antes da compra; não assuma direito específico de devolução.",
+      "en": "Ask about the shop’s return policy before purchasing; do not assume a specific return entitlement.",
+      "zh-CN": "购买前询问店铺退换规定，不预设一定可以退货。"
+    },
+    "entryIds": [
+      "W0654",
+      "W0633",
+      "W0653"
+    ],
+    "groups": [
+      {
+        "id": "scene-shopping-1",
+        "title": {
+          "pt-BR": "Preço e escolha",
+          "en": "Price and choice",
+          "zh-CN": "价格与选择"
+        },
+        "expressionIds": [
+          "E0121",
+          "E0122",
+          "E0123",
+          "E0124",
+          "E0129",
+          "E0130"
+        ]
+      },
+      {
+        "id": "scene-shopping-2",
+        "title": {
+          "pt-BR": "Tamanho e provar",
+          "en": "Size and try on",
+          "zh-CN": "尺码与试穿"
+        },
+        "expressionIds": [
+          "E0125",
+          "E0126",
+          "E0127",
+          "E0128"
+        ]
+      },
+      {
+        "id": "scene-shopping-3",
+        "title": {
+          "pt-BR": "Total e recibo",
+          "en": "Total and receipt",
+          "zh-CN": "总价与收据"
+        },
+        "expressionIds": [
+          "E0131",
+          "E0139",
+          "E0140",
+          "E0211"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-pay",
+      "scene-market"
+    ],
+    "cityIds": [
+      "W0011"
+    ]
+  },
+  {
+    "sceneId": "scene-ride",
+    "intro": {
+      "pt-BR": "Confirme o local de embarque e o destino com o motorista.",
+      "en": "Confirm the pickup position and destination with the driver.",
+      "zh-CN": "与司机确认上车地点和目的地。"
+    },
+    "recognise": {
+      "pt-BR": "Endereço, carro e destino.",
+      "en": "Address, car and destination.",
+      "zh-CN": "地址、车辆与目的地。"
+    },
+    "practicalNote": {
+      "pt-BR": "Mostre o endereço real no aplicativo de transporte, sem salvar dados pessoais desnecessários no Meihua.",
+      "en": "Show the actual address in the ride app without storing unnecessary personal data in Meihua.",
+      "zh-CN": "在打车应用中出示真实地址，无需在Meihua中保存不必要的个人信息。"
+    },
+    "entryIds": [
+      "W0369",
+      "W0382",
+      "W0383"
+    ],
+    "groups": [
+      {
+        "id": "scene-ride-1",
+        "title": {
+          "pt-BR": "Embarque",
+          "en": "Pickup",
+          "zh-CN": "上车"
+        },
+        "expressionIds": [
+          "E0203",
+          "E0061",
+          "E0077",
+          "E0078",
+          "E0080"
+        ]
+      },
+      {
+        "id": "scene-ride-2",
+        "title": {
+          "pt-BR": "Trajeto",
+          "en": "Journey",
+          "zh-CN": "途中"
+        },
+        "expressionIds": [
+          "E0063",
+          "E0064",
+          "E0066",
+          "E0067",
+          "E0068"
+        ]
+      },
+      {
+        "id": "scene-ride-3",
+        "title": {
+          "pt-BR": "Chegada",
+          "en": "Arrival",
+          "zh-CN": "抵达"
+        },
+        "expressionIds": [
+          "E0062",
+          "E0159",
+          "E0181"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-metro",
+      "scene-hotel",
+      "scene-public"
+    ],
+    "cityIds": [
+      "W0010",
+      "W0008"
+    ]
+  },
+  {
+    "sceneId": "scene-tour",
+    "intro": {
+      "pt-BR": "Da entrada ao mirante: compre ingresso, confirme regras e reconheça os elementos do destino.",
+      "en": "From entrance to viewpoint: buy tickets, confirm rules and recognise destination features.",
+      "zh-CN": "从入口到观景台，练习购票、确认规定和辨认景区元素。"
+    },
+    "recognise": {
+      "pt-BR": "Entrada, ingresso, atração.",
+      "en": "Entrance, ticket, attraction.",
+      "zh-CN": "入口、门票、景点。"
+    },
+    "practicalNote": {
+      "pt-BR": "Verifique os horários, reservas e condições de funcionamento em fontes atuais; os cartões são perguntas, não informações em tempo real.",
+      "en": "Check hours, booking and operating conditions using current sources; cards contain questions, not live information.",
+      "zh-CN": "通过最新渠道核对开放时间、预约和运营情况；卡片是提问工具，不提供实时信息。"
+    },
+    "entryIds": [
+      "W0872",
+      "W0873",
+      "W0874"
+    ],
+    "groups": [
+      {
+        "id": "scene-tour-1",
+        "title": {
+          "pt-BR": "Entrada e ingresso",
+          "en": "Entrance and ticket",
+          "zh-CN": "入园与购票"
+        },
+        "expressionIds": [
+          "E0161",
+          "E0162",
+          "E0163",
+          "E0164",
+          "E0215"
+        ]
+      },
+      {
+        "id": "scene-tour-2",
+        "title": {
+          "pt-BR": "Fotografar e reconhecer",
+          "en": "Photograph and recognise",
+          "zh-CN": "拍照与辨认"
+        },
+        "expressionIds": [
+          "E0165",
+          "E0166",
+          "E0167",
+          "E0169",
+          "E0170",
+          "E0171",
+          "E0223"
+        ]
+      },
+      {
+        "id": "scene-tour-3",
+        "title": {
+          "pt-BR": "Barco e percurso",
+          "en": "Boat and route",
+          "zh-CN": "乘船与游览"
+        },
+        "expressionIds": [
+          "E0191",
+          "E0192",
+          "E0216",
+          "E0217",
+          "E0218"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-public",
+      "scene-pay"
+    ],
+    "cityIds": [
+      "W0004",
+      "W0005",
+      "W0006",
+      "W0007",
+      "W0008",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-pay",
+    "intro": {
+      "pt-BR": "Pratique perguntar a forma de pagamento, conferir o valor e confirmar se a cobrança ocorreu.",
+      "en": "Practise asking about payment methods, checking the amount and confirming whether payment went through.",
+      "zh-CN": "练习询问付款方式、核对金额和确认付款结果。"
+    },
+    "recognise": {
+      "pt-BR": "Pagamento, leitura do QR e confirmação.",
+      "en": "Payment, QR scan and confirmation.",
+      "zh-CN": "支付、扫码、确认。"
+    },
+    "practicalNote": {
+      "pt-BR": "Não escaneie códigos desconhecidos nem confirme uma cobrança sem verificar valor e destinatário.",
+      "en": "Do not scan unrecognised codes or authorise a charge without checking amount and recipient.",
+      "zh-CN": "不要扫描来历不明的二维码；确认付款前核对金额和收款方。"
+    },
+    "entryIds": [
+      "W0687",
+      "W0689",
+      "W0690"
+    ],
+    "groups": [
+      {
+        "id": "scene-pay-1",
+        "title": {
+          "pt-BR": "Formas de pagamento",
+          "en": "Payment methods",
+          "zh-CN": "付款方式"
+        },
+        "expressionIds": [
+          "E0132",
+          "E0133",
+          "E0134",
+          "E0135"
+        ]
+      },
+      {
+        "id": "scene-pay-2",
+        "title": {
+          "pt-BR": "QR e confirmação",
+          "en": "QR and confirmation",
+          "zh-CN": "扫码与确认"
+        },
+        "expressionIds": [
+          "E0136",
+          "E0212",
+          "E0137",
+          "E0138",
+          "E0213"
+        ]
+      },
+      {
+        "id": "scene-pay-3",
+        "title": {
+          "pt-BR": "Comprovante",
+          "en": "Receipt",
+          "zh-CN": "凭证"
+        },
+        "expressionIds": [
+          "E0139",
+          "E0140"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-market",
+      "scene-shopping",
+      "scene-food"
+    ],
+    "cityIds": [
+      "W0009",
+      "W0011",
+      "W0003"
+    ]
+  },
+  {
+    "sceneId": "scene-public",
+    "intro": {
+      "pt-BR": "O núcleo visual é distinguir entrada e saída, identificar direções e pedir ajuda sem frases longas.",
+      "en": "The visual core is distinguishing entrance from exit, identifying directions and asking for help without long sentences.",
+      "zh-CN": "核心任务是辨认入口与出口、识别方向，用短句寻求帮助。"
+    },
+    "recognise": {
+      "pt-BR": "Entrada, saída, banheiro, elevador.",
+      "en": "Entrance, exit, toilet, lift.",
+      "zh-CN": "入口、出口、卫生间、电梯。"
+    },
+    "practicalNote": {
+      "pt-BR": "Leia a placa inteira e sua seta. Preserve a diferença entre um símbolo de direção e uma instrução de acesso.",
+      "en": "Read the full sign and its arrow. Distinguish a direction sign from an access instruction.",
+      "zh-CN": "阅读完整标志与箭头，区分方向指示和通行要求。"
+    },
+    "entryIds": [
+      "W0429",
+      "W0430",
+      "W0307"
+    ],
+    "groups": [
+      {
+        "id": "scene-public-1",
+        "title": {
+          "pt-BR": "Orientação",
+          "en": "Orientation",
+          "zh-CN": "方向"
+        },
+        "expressionIds": [
+          "E0021",
+          "E0022",
+          "E0065",
+          "E0066",
+          "E0067",
+          "E0068",
+          "E0069",
+          "E0070",
+          "E0071"
+        ]
+      },
+      {
+        "id": "scene-public-2",
+        "title": {
+          "pt-BR": "Acessos e instalações",
+          "en": "Access and facilities",
+          "zh-CN": "出入口与设施"
+        },
+        "expressionIds": [
+          "E0074",
+          "E0075",
+          "E0076",
+          "E0202"
+        ]
+      },
+      {
+        "id": "scene-public-3",
+        "title": {
+          "pt-BR": "Comunicar dificuldade",
+          "en": "Communicate difficulty",
+          "zh-CN": "沟通困难"
+        },
+        "expressionIds": [
+          "E0072",
+          "E0073",
+          "E0017",
+          "E0018",
+          "E0019",
+          "E0214"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-metro",
+      "scene-tour"
+    ],
+    "cityIds": []
+  },
+  {
+    "sceneId": "scene-spa",
+    "intro": {
+      "pt-BR": "No estabelecimento termal, confirme roupa, toalha, vestiário e armário.",
+      "en": "At the hot spring venue, confirm swimwear, towels, changing room and locker.",
+      "zh-CN": "在温泉场所确认泳衣、毛巾、更衣室和储物柜。"
+    },
+    "recognise": {
+      "pt-BR": "Água termal, vestiário e armário.",
+      "en": "Hot spring water, changing room and locker.",
+      "zh-CN": "温泉、更衣室、储物柜。"
+    },
+    "practicalNote": {
+      "pt-BR": "Respeite a sinalização local e pergunte sobre as regras específicas do estabelecimento.",
+      "en": "Follow local signs and ask about venue-specific rules.",
+      "zh-CN": "遵守现场标志，询问场所的具体规定。"
+    },
+    "entryIds": [
+      "W0793",
+      "W0797",
+      "W0799"
+    ],
+    "groups": [
+      {
+        "id": "scene-spa-1",
+        "title": {
+          "pt-BR": "Local e acesso",
+          "en": "Location and access",
+          "zh-CN": "地点与出入"
+        },
+        "expressionIds": [
+          "E0177",
+          "E0161",
+          "E0163",
+          "E0164"
+        ]
+      },
+      {
+        "id": "scene-spa-2",
+        "title": {
+          "pt-BR": "Preparação",
+          "en": "Preparation",
+          "zh-CN": "准备"
+        },
+        "expressionIds": [
+          "E0178",
+          "E0179",
+          "E0180",
+          "E0219",
+          "E0220"
+        ]
+      },
+      {
+        "id": "scene-spa-3",
+        "title": {
+          "pt-BR": "Orientar-se",
+          "en": "Finding your way",
+          "zh-CN": "寻找方向"
+        },
+        "expressionIds": [
+          "E0074",
+          "E0075",
+          "E0021"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-hotel",
+      "scene-pay"
+    ],
+    "cityIds": [
+      "W0010"
+    ]
+  },
+  {
+    "sceneId": "scene-tea",
+    "intro": {
+      "pt-BR": "Observe variedades de chá e pratique pedidos simples, sem transformar a cena em aula de gramática.",
+      "en": "Observe tea varieties and practise simple requests without turning the scene into a grammar lesson.",
+      "zh-CN": "观察茶的种类，练习简单点单，不必学习复杂语法。"
+    },
+    "recognise": {
+      "pt-BR": "Folhas, chá branco e chá oolong.",
+      "en": "Tea leaves, white tea and oolong tea.",
+      "zh-CN": "茶叶、白茶、乌龙茶。"
+    },
+    "practicalNote": {
+      "pt-BR": "As variedades têm aromas e preparações diferentes; pergunte o que está disponível naquele local.",
+      "en": "Varieties differ in aroma and preparation; ask what is available at that venue.",
+      "zh-CN": "不同茶类的香气与制作方式不同，请询问当时供应的品种。"
+    },
+    "entryIds": [
+      "W0609",
+      "W0612",
+      "W0613"
+    ],
+    "groups": [
+      {
+        "id": "scene-tea-1",
+        "title": {
+          "pt-BR": "Escolher chá",
+          "en": "Choose tea",
+          "zh-CN": "选茶"
+        },
+        "expressionIds": [
+          "E0106",
+          "E0115",
+          "E0208",
+          "E0209"
+        ]
+      },
+      {
+        "id": "scene-tea-2",
+        "title": {
+          "pt-BR": "Durante o serviço",
+          "en": "During service",
+          "zh-CN": "品茶时"
+        },
+        "expressionIds": [
+          "E0210",
+          "E0118"
+        ]
+      },
+      {
+        "id": "scene-tea-3",
+        "title": {
+          "pt-BR": "Preço e conta",
+          "en": "Price and bill",
+          "zh-CN": "价格与结账"
+        },
+        "expressionIds": [
+          "E0121",
+          "E0120",
+          "E0139"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-food",
+      "scene-pay"
+    ],
+    "cityIds": [
+      "W0009"
+    ]
+  },
+  {
+    "sceneId": "scene-return",
+    "intro": {
+      "pt-BR": "Prepare o retorno: balcão, despacho, peso, portão e embarque.",
+      "en": "Prepare for departure: counter, bag drop, weight, gate and boarding.",
+      "zh-CN": "为返程做准备：值机柜台、行李托运、重量、登机口与登机。"
+    },
+    "recognise": {
+      "pt-BR": "Despacho, bagagem e balcão.",
+      "en": "Bag drop, baggage and counter.",
+      "zh-CN": "行李托运、行李、柜台。"
+    },
+    "practicalNote": {
+      "pt-BR": "Use a quantidade e peso reais das malas; confirme franquias com a companhia aérea, pois variam por bilhete.",
+      "en": "Use actual bag count and weight; confirm allowances with the airline, as they vary by ticket.",
+      "zh-CN": "使用真实的行李件数与重量，向航空公司确认额度，因为不同机票的规定不同。"
+    },
+    "entryIds": [
+      "W0278",
+      "W0265",
+      "W0276"
+    ],
+    "groups": [
+      {
+        "id": "scene-return-1",
+        "title": {
+          "pt-BR": "Despacho",
+          "en": "Bag drop",
+          "zh-CN": "托运"
+        },
+        "expressionIds": [
+          "E0027",
+          "E0028",
+          "E0029",
+          "E0221",
+          "E0222",
+          "E0034"
+        ]
+      },
+      {
+        "id": "scene-return-2",
+        "title": {
+          "pt-BR": "Assento e conexão",
+          "en": "Seat and connection",
+          "zh-CN": "座位与转机"
+        },
+        "expressionIds": [
+          "E0033",
+          "E0035",
+          "E0036"
+        ]
+      },
+      {
+        "id": "scene-return-3",
+        "title": {
+          "pt-BR": "Embarque",
+          "en": "Boarding",
+          "zh-CN": "登机"
+        },
+        "expressionIds": [
+          "E0037",
+          "E0038",
+          "E0021"
+        ]
+      }
+    ],
+    "relatedSceneIds": [
+      "scene-airport",
+      "scene-ride"
+    ],
+    "cityIds": [
+      "W0003"
+    ]
+  }
+]

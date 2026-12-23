@@ -1,0 +1,31 @@
+{
+  "optional": true,
+  "scoring": false,
+  "glyphs": [
+    "一",
+    "二",
+    "三",
+    "十",
+    "人",
+    "口",
+    "木",
+    "中"
+  ],
+  "steps": [
+    {
+      "pt-BR": "Observe o sentido do traço.",
+      "en": "Watch the stroke direction.",
+      "zh-CN": "观察笔画方向。"
+    },
+    {
+      "pt-BR": "Trace por cima do modelo.",
+      "en": "Trace over the model.",
+      "zh-CN": "沿着范字描写。"
+    },
+    {
+      "pt-BR": "Oculte o modelo e tente uma vez.",
+      "en": "Hide the model and try once.",
+      "zh-CN": "隐藏范字，试写一次。"
+    }
+  ]
+}

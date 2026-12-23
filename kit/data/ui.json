@@ -1,0 +1,357 @@
+{
+  "home": {
+    "pt-BR": "Início",
+    "en": "Home",
+    "zh-CN": "首页"
+  },
+  "explore": {
+    "pt-BR": "Explorar",
+    "en": "Explore",
+    "zh-CN": "探索"
+  },
+  "learn": {
+    "pt-BR": "Aprender",
+    "en": "Learn",
+    "zh-CN": "学习"
+  },
+  "read": {
+    "pt-BR": "Leitura",
+    "en": "Reading",
+    "zh-CN": "阅读"
+  },
+  "review": {
+    "pt-BR": "Revisar",
+    "en": "Review",
+    "zh-CN": "复习"
+  },
+  "today": {
+    "pt-BR": "Hoje",
+    "en": "Today",
+    "zh-CN": "今天"
+  },
+  "trip": {
+    "pt-BR": "Minha jornada",
+    "en": "My journey",
+    "zh-CN": "我的旅程"
+  },
+  "passport": {
+    "pt-BR": "Passaporte",
+    "en": "Passport",
+    "zh-CN": "护照"
+  },
+  "art": {
+    "pt-BR": "Pintura",
+    "en": "Painting",
+    "zh-CN": "绘画"
+  },
+  "culture": {
+    "pt-BR": "Cultura",
+    "en": "Culture",
+    "zh-CN": "文化"
+  },
+  "song": {
+    "pt-BR": "Música",
+    "en": "Music",
+    "zh-CN": "音乐"
+  },
+  "dictionary": {
+    "pt-BR": "Dicionário",
+    "en": "Dictionary",
+    "zh-CN": "词典"
+  },
+  "radicals": {
+    "pt-BR": "Radicais",
+    "en": "Radicals",
+    "zh-CN": "部首"
+  },
+  "components": {
+    "pt-BR": "Componentes",
+    "en": "Components",
+    "zh-CN": "部件"
+  },
+  "characters": {
+    "pt-BR": "Caracteres",
+    "en": "Characters",
+    "zh-CN": "汉字"
+  },
+  "words": {
+    "pt-BR": "Palavras",
+    "en": "Words",
+    "zh-CN": "词语"
+  },
+  "expressions": {
+    "pt-BR": "Expressões",
+    "en": "Expressions",
+    "zh-CN": "常用语"
+  },
+  "listen": {
+    "pt-BR": "Ouvir",
+    "en": "Listen",
+    "zh-CN": "听"
+  },
+  "repeat": {
+    "pt-BR": "Ouvir de novo",
+    "en": "Listen again",
+    "zh-CN": "再听一次"
+  },
+  "tone": {
+    "pt-BR": "Tons",
+    "en": "Tones",
+    "zh-CN": "声调"
+  },
+  "pron": {
+    "pt-BR": "Guia de pronúncia",
+    "en": "Pronunciation guide",
+    "zh-CN": "发音指南"
+  },
+  "writing": {
+    "pt-BR": "Traços",
+    "en": "Strokes",
+    "zh-CN": "笔画"
+  },
+  "travel": {
+    "pt-BR": "Modo viagem",
+    "en": "Travel mode",
+    "zh-CN": "旅行模式"
+  },
+  "search": {
+    "pt-BR": "Buscar",
+    "en": "Search",
+    "zh-CN": "搜索"
+  },
+  "settings": {
+    "pt-BR": "Preferências",
+    "en": "Settings",
+    "zh-CN": "设置"
+  },
+  "lang": {
+    "pt-BR": "Idioma",
+    "en": "Language",
+    "zh-CN": "语言"
+  },
+  "offline": {
+    "pt-BR": "Disponível offline",
+    "en": "Available offline",
+    "zh-CN": "可离线使用"
+  },
+  "download": {
+    "pt-BR": "Baixar pacote",
+    "en": "Download pack",
+    "zh-CN": "下载资源包"
+  },
+  "audioPending": {
+    "pt-BR": "Áudio em preparação",
+    "en": "Audio pending",
+    "zh-CN": "音频准备中"
+  },
+  "noResults": {
+    "pt-BR": "Nenhum resultado",
+    "en": "No results",
+    "zh-CN": "没有结果"
+  },
+  "retry": {
+    "pt-BR": "Tentar de novo",
+    "en": "Try again",
+    "zh-CN": "重试"
+  },
+  "continue": {
+    "pt-BR": "Continuar",
+    "en": "Continue",
+    "zh-CN": "继续"
+  },
+  "next": {
+    "pt-BR": "Próximo",
+    "en": "Next",
+    "zh-CN": "下一个"
+  },
+  "back": {
+    "pt-BR": "Voltar",
+    "en": "Back",
+    "zh-CN": "返回"
+  },
+  "show": {
+    "pt-BR": "Mostrar ao atendente",
+    "en": "Show to staff",
+    "zh-CN": "出示给工作人员"
+  },
+  "progress": {
+    "pt-BR": "Progresso",
+    "en": "Progress",
+    "zh-CN": "进度"
+  },
+  "export": {
+    "pt-BR": "Exportar progresso",
+    "en": "Export progress",
+    "zh-CN": "导出进度"
+  },
+  "import": {
+    "pt-BR": "Importar progresso",
+    "en": "Import progress",
+    "zh-CN": "导入进度"
+  },
+  "close": {
+    "pt-BR": "Fechar",
+    "en": "Close",
+    "zh-CN": "关闭"
+  },
+  "answer": {
+    "pt-BR": "Mostrar resposta",
+    "en": "Show answer",
+    "zh-CN": "显示答案"
+  },
+  "correct": {
+    "pt-BR": "Acertou!",
+    "en": "Correct!",
+    "zh-CN": "答对了！"
+  },
+  "translate": {
+    "pt-BR": "Mostrar tradução",
+    "en": "Show translation",
+    "zh-CN": "显示翻译"
+  },
+  "simplified": {
+    "pt-BR": "Simplificado",
+    "en": "Simplified",
+    "zh-CN": "简体"
+  },
+  "traditional": {
+    "pt-BR": "Curiosidade cultural",
+    "en": "Cultural note",
+    "zh-CN": "文化小知识"
+  },
+  "empty": {
+    "pt-BR": "Comece pela primeira descoberta",
+    "en": "Start with your first discovery",
+    "zh-CN": "开始第一次探索"
+  },
+  "play": {
+    "pt-BR": "Reproduzir",
+    "en": "Play",
+    "zh-CN": "播放"
+  },
+  "pause": {
+    "pt-BR": "Pausar",
+    "en": "Pause",
+    "zh-CN": "暂停"
+  },
+  "sync": {
+    "pt-BR": "Marcar início da linha",
+    "en": "Mark line start",
+    "zh-CN": "标记本行起点"
+  },
+  "local": {
+    "pt-BR": "Abrir arquivo pessoal",
+    "en": "Open personal file",
+    "zh-CN": "打开个人文件"
+  },
+  "original": {
+    "pt-BR": "Forma de referência",
+    "en": "Reference form",
+    "zh-CN": "参考字形"
+  },
+  "variants": {
+    "pt-BR": "Outras formas",
+    "en": "Other forms",
+    "zh-CN": "其他字形"
+  },
+  "related": {
+    "pt-BR": "Onde aparece",
+    "en": "Where it appears",
+    "zh-CN": "相关词语"
+  },
+  "history": {
+    "pt-BR": "História",
+    "en": "History",
+    "zh-CN": "历史"
+  },
+  "nature": {
+    "pt-BR": "Natureza",
+    "en": "Nature",
+    "zh-CN": "自然"
+  },
+  "weather": {
+    "pt-BR": "Clima",
+    "en": "Weather",
+    "zh-CN": "天气"
+  },
+  "street": {
+    "pt-BR": "Na rua",
+    "en": "Street",
+    "zh-CN": "街道"
+  },
+  "hotel": {
+    "pt-BR": "Hospedagem",
+    "en": "Hotels",
+    "zh-CN": "住宿"
+  },
+  "airport": {
+    "pt-BR": "Aeroporto",
+    "en": "Airport",
+    "zh-CN": "机场"
+  },
+  "rail": {
+    "pt-BR": "Trens",
+    "en": "Rail",
+    "zh-CN": "铁路"
+  },
+  "food": {
+    "pt-BR": "Comida",
+    "en": "Food",
+    "zh-CN": "美食"
+  },
+  "shops": {
+    "pt-BR": "Compras",
+    "en": "Shopping",
+    "zh-CN": "购物"
+  },
+  "tech": {
+    "pt-BR": "Tecnologia",
+    "en": "Technology",
+    "zh-CN": "科技"
+  },
+  "calendar": {
+    "pt-BR": "Calendário",
+    "en": "Calendar",
+    "zh-CN": "日历"
+  },
+  "health": {
+    "pt-BR": "Saúde e bem-estar",
+    "en": "Health and wellness",
+    "zh-CN": "健康"
+  },
+  "social": {
+    "pt-BR": "Conversas",
+    "en": "Conversation",
+    "zh-CN": "交流"
+  },
+  "help": {
+    "pt-BR": "Ajuda",
+    "en": "Help",
+    "zh-CN": "帮助"
+  },
+  "journey": {
+    "pt-BR": "Roteiro",
+    "en": "Itinerary",
+    "zh-CN": "行程"
+  },
+  "core": {
+    "pt-BR": "Base",
+    "en": "Basics",
+    "zh-CN": "基础"
+  },
+  "location": {
+    "pt-BR": "Lugares",
+    "en": "Places",
+    "zh-CN": "地点"
+  },
+  "heritage": {
+    "pt-BR": "Patrimônio",
+    "en": "Heritage",
+    "zh-CN": "文化遗产"
+  },
+  "music": {
+    "pt-BR": "Música",
+    "en": "Music",
+    "zh-CN": "音乐"
+  }
+}

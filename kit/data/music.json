@@ -1,0 +1,100 @@
+{
+  "title": "W0105",
+  "artist": "费玉清",
+  "mode": "local-media",
+  "sync": "LRC",
+  "offsetMs": 0,
+  "lyricsPublic": false,
+  "lines": [
+    {
+      "id": 1,
+      "text": {
+        "pt-BR": "Flocos de neve flutuam",
+        "en": "Snowflakes drift",
+        "zh-CN": "雪花飘飘"
+      },
+      "vocab": [
+        "W0107",
+        "W0109"
+      ],
+      "startMs": null,
+      "guide": {
+        "pt-BR": "shiüê huá piáu piáu",
+        "en": "shüeh hwah pyow pyow"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "xue3",
+          "hua1",
+          "piao1",
+          "piao1"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "pt-BR": "O vento norte assobia",
+        "en": "The north wind whistles",
+        "zh-CN": "北风萧萧"
+      },
+      "vocab": [
+        "W0108",
+        "W0110"
+      ],
+      "startMs": null,
+      "guide": {
+        "pt-BR": "bêi fâng shiáu shiáu",
+        "en": "bay fung shyow shyow"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "sandhiHints": [],
+      "internal": {
+        "pinyin": [
+          "bei3",
+          "feng1",
+          "xiao1",
+          "xiao1"
+        ]
+      }
+    }
+  ],
+  "themes": [
+    [
+      "W0111",
+      "W0112",
+      "W0113",
+      "W0115",
+      "W0123"
+    ],
+    [
+      "W0106",
+      "W0127",
+      "W0130",
+      "W0132"
+    ],
+    [
+      "W0134",
+      "W0136",
+      "W0137",
+      "W0139"
+    ],
+    [
+      "W0143",
+      "W0144",
+      "W0147"
+    ]
+  ]
+}
