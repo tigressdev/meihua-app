@@ -1,0 +1,160 @@
+{
+  "$comment": "Exemplo que passa na verificação. Todos os textos são cópias do acervo aprovado; nada aqui é novo. Para experimentar: node scripts/import-editorial.mjs editorial/templates/example.json --dry-run",
+  "format": 1,
+  "packId": "example",
+  "version": 1,
+  "title": "Exemplo: um artigo aprovado, em blocos",
+  "createdAt": "2026-12-23",
+  "mode": "incremental",
+  "replaces": [
+    "article:north-south"
+  ],
+  "articles": [
+    {
+      "id": "north-south",
+      "title": {
+        "pt-BR": "Duas capitais, uma direção",
+        "en": "Two capitals, two directions",
+        "zh-CN": "南北两京"
+      },
+      "subtitle": {
+        "pt-BR": "Cidade Proibida",
+        "en": "Forbidden City",
+        "zh-CN": "故宫"
+      },
+      "body": {
+        "pt-BR": "北京 e 南京 compartilham 京, capital. Nanjing permite observar o começo da dinastia Ming na sua muralha; a Cidade Proibida de Pequim registra a transferência do centro imperial para o norte no reinado Yongle.",
+        "en": "北京 and 南京 share 京, capital. Nanjing’s wall recalls the early Ming; Beijing’s Forbidden City records the move of imperial power north under Yongle.",
+        "zh-CN": "北京与南京共有京字。南京城墙让人想起明初历史，故宫则见证了永乐时期帝国政治中心北移。"
+      },
+      "blocks": [
+        {
+          "type": "figure",
+          "mediaId": "photo-beijing"
+        },
+        {
+          "type": "heading",
+          "text": {
+            "pt-BR": "Cidade Proibida",
+            "en": "Forbidden City",
+            "zh-CN": "故宫"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "pt-BR": "Construído de 1406 a 1420 sob o imperador Yongle, o palácio foi residência de soberanos Ming e Qing. Pátios e portões organizavam o acesso à corte e materializavam suas hierarquias.",
+            "en": "Built from 1406 to 1420 under the Yongle emperor, the palace housed Ming and Qing rulers. Courts and gates regulated access and embodied court hierarchy.",
+            "zh-CN": "故宫始建于1406年，1420年建成，是明清两代皇帝的宫殿。层层院落和宫门体现了宫廷礼制与等级秩序。"
+          }
+        },
+        {
+          "type": "characterBreakdown",
+          "entryId": "W0001"
+        },
+        {
+          "type": "heading",
+          "text": {
+            "pt-BR": "Muralha Ming",
+            "en": "Ming city wall",
+            "zh-CN": "明城墙"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "pt-BR": "A construção começou em 1366 e durou cerca de 28 anos. O sistema de muralhas distinguia o recinto palaciano, a cidade imperial, a capital e o perímetro exterior.",
+            "en": "Construction began in 1366 and lasted around 28 years. The wall system distinguished the palace, imperial city, capital and outer enclosure.",
+            "zh-CN": "南京明城墙自1366年开始修筑，历时约28年。城垣分为宫城、皇城、京城和外郭等层次。"
+          }
+        },
+        {
+          "type": "characterBreakdown",
+          "entryId": "W0002"
+        },
+        {
+          "type": "vocabulary",
+          "entryIds": [
+            "W0001",
+            "W0002",
+            "W0053"
+          ]
+        },
+        {
+          "type": "contextualObservation",
+          "text": {
+            "pt-BR": "Compare os portões e encontre as placas de entrada e saída.",
+            "en": "Compare the gateways and find entrance and exit signs.",
+            "zh-CN": "比较宫门，寻找入口和出口的标志。"
+          }
+        },
+        {
+          "type": "linkedCity",
+          "cityId": "W0001"
+        },
+        {
+          "type": "linkedScene",
+          "sceneId": "scene-tour"
+        },
+        {
+          "type": "relatedArticles",
+          "articleIds": [
+            "court-ritual"
+          ]
+        },
+        {
+          "type": "practice"
+        }
+      ],
+      "topicKeys": [
+        "history",
+        "architecture"
+      ],
+      "cityIds": [
+        "W0001",
+        "W0002"
+      ],
+      "landmarkIds": [
+        "forbidden",
+        "ming-wall"
+      ],
+      "sceneIds": [
+        "scene-tour"
+      ],
+      "historicalPeriodIds": [],
+      "entryIds": [
+        "W0001",
+        "W0002",
+        "W0053"
+      ],
+      "characterIds": [
+        "C0044"
+      ],
+      "mediaIds": [
+        "photo-beijing"
+      ],
+      "sourceIds": [
+        "palace",
+        "nanjing-wall"
+      ],
+      "relatedArticleIds": [
+        "court-ritual"
+      ],
+      "learningObjectives": [
+        {
+          "pt-BR": "Associe 北 ao norte e 南 ao sul; localize as duas cidades.",
+          "en": "Associate 北 with north and 南 with south; locate both cities.",
+          "zh-CN": "把北与北方、南与南方联系起来，在地图上找到两座城市。"
+        }
+      ],
+      "observation": {
+        "pt-BR": "Associe 北 ao norte e 南 ao sul; localize as duas cidades.",
+        "en": "Associate 北 with north and 南 with south; locate both cities.",
+        "zh-CN": "把北与北方、南与南方联系起来，在地图上找到两座城市。"
+      },
+      "editorialStatus": "approved",
+      "sourceKind": "sourced",
+      "version": 2
+    }
+  ]
+}

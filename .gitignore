@@ -19,3 +19,10 @@ reports/
 # Pronunciation pipeline (dev only: carries internal readings, never public)
 tts-work/
 .venv-tts/
+# Originals of the documentary images (tools/media); only the WebP renditions are versioned
+media-work/
+__pycache__/
+.venv-media/
+
+# Screenshots of the browser suites
+e2e-shots/

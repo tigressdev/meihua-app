@@ -2,13 +2,15 @@ import { Play } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useContent } from "../content/ContentProvider";
-import { pathsThrough } from "../content/store";
 import { useLocale } from "../i18n/locale";
 import { Reading } from "../components/Reading";
-import { EntryLink } from "../components/EntryLink";
+import { LexemeList } from "../components/InlineLexeme";
 import { Zh } from "../components/Zh";
+import { BringRecording } from "../audio/BringRecording";
+import { songTiming, type SongTiming } from "../audio/recording";
 import { SongMedia, type SongMediaState } from "../audio/SongMedia";
 import { SongPlayer, useSongBundle } from "../audio/SongPlayer";
+import { useAppOffline } from "../offline/worker";
 
 const LAST_LINE = "meihua.song.line";
 
@@ -21,6 +23,7 @@ export function Song() {
   const target = Number(
     params.get("line") ?? hash.match(/^#line-(\d+)$/)?.[1] ?? NaN,
   );
+  const verse = params.get("verse")?.match(/^v\d{2}$/)?.[0];
   const refs = useRef(new Map<number, HTMLElement>());
   const playback = c.nav.flags.songPlaybackEnabled !== false;
   const [media, setMedia] = useState<SongMediaState>({
@@ -35,8 +38,16 @@ export function Song() {
   );
   const zhLines = useMemo(() => mediaLines.map((l) => l.zh), [mediaLines]);
   // With Helen's recording present the page is only the listening experience (her request).
-  const bundle = useSongBundle(playback ? zhLines : []);
+  const [brought, setBrought] = useState(0);
+  const bundle = useSongBundle(playback ? zhLines : [], brought);
   const bundled = playback && !!bundle;
+  // Published without the recording, but with its timing: her own copy can take its place on the device.
+  const { ready } = useAppOffline();
+  const [timing, setTiming] = useState<SongTiming | null>(null);
+  const bare = playback && bundle === null;
+  useEffect(() => {
+    if (bare) void songTiming().then(setTiming);
+  }, [bare]);
 
   useEffect(() => {
     if (!Number.isFinite(target)) return;
@@ -73,6 +84,7 @@ export function Song() {
           onState={onState}
           seekRef={seek}
           target={Number.isFinite(target) ? target : undefined}
+          verse={verse}
         />
       )}
       {!bundled && (playback ? bundle !== undefined : true) && (
@@ -86,6 +98,7 @@ export function Song() {
                 {t("noAudio")}
               </p>
             );
+            if (timing && ready) return <BringRecording timing={timing} onKept={() => setBrought((n) => n + 1)} />;
             return playback ? (
               <>
                 {notice}
@@ -123,23 +136,7 @@ export function Song() {
                     {pick(line.text)}
                   </p>
                 )}
-                <ul className="chips" aria-label={t("words")}>
-                  {line.vocab.map((id) => {
-                    const e = c.entries.get(id);
-                    if (!e) return null;
-                    const p = pathsThrough(c, id).find((x) => x.step === 0);
-                    const q = new URLSearchParams({ ret: `song:${line.id}` });
-                    if (p) {
-                      q.set("path", String(p.path));
-                      q.set("step", "0");
-                    }
-                    return (
-                      <li key={id}>
-                        <EntryLink entry={e} to={`/e/${id}?${q}`} />
-                      </li>
-                    );
-                  })}
-                </ul>
+                <LexemeList ids={line.vocab} ret={`song:${line.id}`} label={t("words")} study />
                 {media.timed.has(line.id) && (
                   <button
                     type="button"
@@ -158,19 +155,7 @@ export function Song() {
           <section aria-labelledby="themes">
             <h2 id="themes">{t("themes")}</h2>
             {c.music.themes.map((group, i) => (
-              <ul className="chips" key={i}>
-                {group.map((id) => {
-                  const e = c.entries.get(id);
-                  return e ? (
-                    <li key={id}>
-                      <EntryLink
-                        entry={e}
-                        to={`/e/${id}?ret=song:${c.music.lines[0]?.id ?? 1}`}
-                      />
-                    </li>
-                  ) : null;
-                })}
-              </ul>
+              <LexemeList key={i} ids={group} ret={`song:${c.music.lines[0]?.id ?? 1}`} />
             ))}
           </section>
           <p>

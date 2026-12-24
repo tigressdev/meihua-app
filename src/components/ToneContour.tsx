@@ -39,12 +39,12 @@ export function ContourSvg({ points }: { points: number[] }) {
 
 /** Stand-alone row of drawings, used for the connected-speech comparison. */
 export function ToneContour({ tones, mode = 'lexical' }: { tones: number[]; mode?: 'lexical' | 'connected' }) {
-  const { tones: data } = useContent();
+  const { pitchLevels } = useContent();
   const { t } = useLocale();
   return (
     <span className="contours" role="img" aria-label={`${t('tone')}: ${tones.join(', ')}`}>
       {tones.map((_, i) => (
-        <ContourSvg key={i} points={contourFor(tones, i, mode, data.pitchLevels)} />
+        <ContourSvg key={i} points={contourFor(tones, i, mode, pitchLevels)} />
       ))}
     </span>
   );

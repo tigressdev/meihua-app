@@ -1,12 +1,15 @@
-import { useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { AudioLines, Blocks, PenLine } from 'lucide-react';
-import { useContent } from '../content/ContentProvider';
+import { ListFilter } from 'lucide-react';
+import { useEffect, useId, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { Icon } from '../components/Icon';
+import { IconButton } from '../components/IconButton';
+import { LexemeList, StudySwitch, type Lexeme } from '../components/InlineLexeme';
+import { useContent, useSoft } from '../content/ContentProvider';
 import { search } from '../content/search';
-import { isAutoHidden, kindOf, type EntryKind } from '../content/store';
 import type { Entry } from '../content/schemas';
+import { isAutoHidden, kindOf, type EntryKind } from '../content/store';
 import { useLocale } from '../i18n/locale';
-import { EntryLink } from '../components/EntryLink';
+import { ensureGlyphs } from '../styles/fullFonts';
 
 const PAGE = 80;
 const KINDS: { kind: EntryKind; key: string }[] = [
@@ -15,27 +18,38 @@ const KINDS: { kind: EntryKind; key: string }[] = [
   { kind: 'expression', key: 'expressions' },
 ];
 
-/** Browse all 1,564 entries by kind and topic, with the same glyph / guide / gloss search. */
+/**
+ * The list of words, consulted in place. The one search field is in the top bar: what is typed there arrives here
+ * as `q` and looks through everything, characters and index radicals too, unless one kind is chosen.
+ */
 export function Dictionary() {
   const c = useContent();
   const { t, pick, locale } = useLocale();
   const [params, setParams] = useSearchParams();
-  const macro = c.nav.primary.find((m) => m.id === 'dictionary');
-  const label = (route: string) => {
-    const ch = macro?.children.find((x) => x.route === route);
-    return ch ? pick(ch.label) : '';
-  };
-  const kind = (KINDS.find((k) => k.kind === params.get('kind'))?.kind ?? 'word') as EntryKind;
+  const label = c.nav.primary.find((m) => m.id === 'dictionary')?.children.find((x) => x.route === '/dictionary')?.label;
+  const q = (params.get('q') ?? '').trim();
+  const asked = KINDS.find((k) => k.kind === params.get('kind'))?.kind;
+  const kind: EntryKind | null = asked ?? (q ? null : 'word');
   const topic = params.get('topic') ?? '';
-  const q = params.get('q') ?? '';
   const [limit, setLimit] = useState(PAGE);
+  const [filters, setFilters] = useState(false);
+  const [full, setFull] = useState(false);
+  const panel = useId();
+  // Radicals join the results when they arrive; the dictionary alone is enough to search.
+  const withRadicals = useSoft(...(q ? (['KNOWLEDGE'] as const) : []));
+  useEffect(() => void ensureGlyphs(q).catch(() => {}), [q]);
+  useEffect(() => setLimit(PAGE), [q, kind, topic]);
 
-  const base: Entry[] = kind === 'character' ? c.characters : kind === 'word' ? c.words : c.expressions;
+  const base = useMemo<Entry[]>(() => (kind === null ? [...c.entries.values()] : kind === 'character' ? c.characters : kind === 'word' ? c.words : c.expressions), [c, kind]);
   const topics = useMemo(() => [...new Set(base.map((e) => e.topic))], [base]);
-  const list = useMemo(() => {
-    const pool = q.trim() ? search(c, q, 2000).flatMap((h) => (h.kind === 'entry' ? [h.entry] : [])).filter((e) => kindOf(e.id) === kind) : base;
-    return pool.filter((e) => (!topic || e.topic === topic) && !isAutoHidden(e));
-  }, [c, q, base, kind, topic]);
+  const list = useMemo<Lexeme[]>(() => {
+    const fits = (e: Entry) => (kind === null || kindOf(e.id) === kind) && (!topic || e.topic === topic) && !isAutoHidden(e);
+    if (!q) return base.filter(fits);
+    // An exact search may find what the lists leave out, such as her own sample phrases.
+    return search(withRadicals ? c : { entries: c.entries, staffOnly: c.staffOnly }, q, 2000).flatMap((h): Lexeme[] =>
+      h.kind === 'radical' ? (kind === null && !topic ? [h.radical] : []) : (kind === null && !topic) || fits(h.entry) ? [h.entry] : [],
+    );
+  }, [c, q, base, kind, topic, withRadicals]);
 
   const set = (patch: Record<string, string>) => {
     const next = new URLSearchParams(params);
@@ -44,76 +58,51 @@ export function Dictionary() {
       else next.delete(k);
     }
     setParams(next, { replace: true });
-    setLimit(PAGE);
   };
 
   return (
-    <div className="page">
-      <h1 lang={locale}>{label('/dictionary') || t('dictionary')}</h1>
-      <div className="filters dict-search">
-        <label>
-          <span>{t('search')}</span>
-          <input type="search" value={q} onChange={(e) => set({ q: e.target.value })} autoComplete="off" />
-        </label>
-      </div>
-      <ul className="dict-shortcuts" aria-label={pick(macro?.label ?? { 'pt-BR': '', en: '', 'zh-CN': '' })}>
-        <li>
-          <Link to="/hanzi" className="dict-shortcut">
-            <PenLine size={24} strokeWidth={1.7} aria-hidden="true" />
-            <span lang={locale}>
-              {t('hanziLab')} <span lang="zh-CN">(汉字)</span>
-            </span>
-          </Link>
-        </li>
-        <li>
-          <Link to="/radicals" className="dict-shortcut">
-            <Blocks size={24} strokeWidth={1.7} aria-hidden="true" />
-            <span lang={locale}>{label('/radicals')}</span>
-          </Link>
-        </li>
-        <li>
-          <Link to="/pronunciation" className="dict-shortcut">
-            <AudioLines size={24} strokeWidth={1.7} aria-hidden="true" />
-            <span lang={locale}>{label('/pronunciation')}</span>
-          </Link>
-        </li>
-      </ul>
-      <div className="tabs" role="group" aria-label={t('filter')}>
-        {KINDS.filter((k) => k.kind !== 'character' || kind === 'character').map((k) => (
-          <button key={k.kind} type="button" className={`btn ${k.kind === kind ? 'btn-primary' : ''}`} aria-pressed={k.kind === kind} onClick={() => set({ kind: k.kind, topic: '' })}>
-            {t(k.key)}
-          </button>
-        ))}
-      </div>
-      <div className="filters">
-        {topics.length > 1 && (
-          <label>
-            <span>{t('topic')}</span>
-            <select value={topic} onChange={(e) => set({ topic: e.target.value })}>
-              <option value="">{t('all')}</option>
-              {topics.map((tp) => (
-                <option key={tp} value={tp}>
-                  {t(tp)}
-                </option>
-              ))}
-            </select>
-          </label>
-        )}
-      </div>
-      <p className="muted" role="status">
-        {list.length} {t('results')}
-      </p>
-      {list.length === 0 ? (
-        <p>{t('noResults')}</p>
-      ) : (
-        <ul className="results">
-          {list.slice(0, limit).map((e) => (
-            <li key={e.id}>
-              <EntryLink entry={e} />
-            </li>
+    <div className="page dict">
+      <h1 lang={locale}>{label ? pick(label) : t('dictionary')}</h1>
+      <div className="dict-bar">
+        <div className="segments" role="group" aria-label={t('filter')}>
+          {KINDS.filter((k) => k.kind !== 'character' || kind === 'character').map((k) => (
+            // While searching, a second tap on the chosen kind goes back to looking through everything.
+            <button key={k.kind} type="button" aria-pressed={k.kind === kind} onClick={() => set({ kind: q && k.kind === kind ? '' : k.kind, topic: '' })}>
+              {t(k.key)}
+            </button>
           ))}
-        </ul>
-      )}
+        </div>
+        <span className="dict-tools">
+          <IconButton icon={ListFilter} className="ib-soft" label={t('filter')} aria-expanded={filters} aria-controls={panel} data-active={topic ? true : undefined} onClick={() => setFilters(!filters)} />
+          <StudySwitch on={full} onChange={setFull} />
+        </span>
+      </div>
+      <div id={panel} className="dict-filters" hidden={!filters}>
+        <div className="filter">
+          <label htmlFor="dict-topic">{t('topic')}</label>
+          <select id="dict-topic" value={topic} onChange={(e) => set({ topic: e.target.value })}>
+            <option value="">{t('all')}</option>
+            {topics.map((tp) => (
+              <option key={tp} value={tp}>
+                {t(tp)}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+      <p className={q || topic ? 'dict-count muted small' : 'sr-only'}>
+        <span role="status">
+          {list.length} {t('results')}
+        </span>
+        {topic && (
+          <button type="button" className="text-btn" onClick={() => set({ topic: '' })}>
+            {t(topic)} <Icon of="close" size={14} />
+            <span className="sr-only">: {t('clear')}</span>
+          </button>
+        )}
+      </p>
+      {full && <p className="muted small">{t('lx_studyHint')}</p>}
+      {list.length === 0 ? <p>{t('noResults')}</p> : <LexemeList items={list.slice(0, limit)} className="results" study={full ? 'on' : 'off'} />}
       {list.length > limit && (
         <button type="button" className="btn" onClick={() => setLimit((l) => l + PAGE)}>
           {t('more')}

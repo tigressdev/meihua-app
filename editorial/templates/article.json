@@ -1,0 +1,316 @@
+{
+  "$comment": "Modelo em branco. Copie, preencha e apague as partes que não usar. O significado de cada campo está em docs/EDITORIAL_IMPORT.md. Textos em chinês só de fonte verificada: não peça a um tradutor automático.",
+  "format": 1,
+  "packId": "",
+  "version": 1,
+  "title": "",
+  "createdAt": "",
+  "mode": "incremental",
+  "replaces": [],
+  "topics": [
+    {
+      "key": "",
+      "order": 13,
+      "title": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "body": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "links": []
+    }
+  ],
+  "periods": [
+    {
+      "id": "",
+      "title": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "kind": "dynasty",
+      "from": 0,
+      "to": 0,
+      "when": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "text": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "sourceIds": [
+        ""
+      ],
+      "version": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "",
+      "title": "",
+      "url": "https://",
+      "publisher": "",
+      "accessed": "",
+      "purpose": ""
+    }
+  ],
+  "media": [
+    {
+      "id": "",
+      "caption": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "url": "https://",
+      "author": "",
+      "license": "",
+      "licenseUrl": "https://",
+      "usage": "documentary-reference",
+      "status": "",
+      "creditRequired": true
+    }
+  ],
+  "articles": [
+    {
+      "id": "",
+      "slug": "",
+      "title": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "subtitle": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "summary": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "body": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          },
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "figure",
+          "mediaId": "",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "gallery",
+          "mediaIds": [
+            "",
+            ""
+          ],
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "timeline",
+          "title": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          },
+          "items": [
+            {
+              "periodId": ""
+            },
+            {
+              "when": {
+                "pt-BR": "",
+                "en": "",
+                "zh-CN": ""
+              },
+              "title": {
+                "pt-BR": "",
+                "en": "",
+                "zh-CN": ""
+              },
+              "text": {
+                "pt-BR": "",
+                "en": "",
+                "zh-CN": ""
+              },
+              "sourceIds": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          },
+          "by": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          },
+          "sourceId": ""
+        },
+        {
+          "type": "vocabulary",
+          "entryIds": [
+            ""
+          ],
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "characterBreakdown",
+          "entryId": "",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "contextualObservation",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "linkedCity",
+          "cityId": "",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "linkedScene",
+          "sceneId": "",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        },
+        {
+          "type": "relatedArticles",
+          "articleIds": [
+            ""
+          ]
+        },
+        {
+          "type": "practice",
+          "text": {
+            "pt-BR": "",
+            "en": "",
+            "zh-CN": ""
+          }
+        }
+      ],
+      "topicKeys": [
+        ""
+      ],
+      "cityIds": [],
+      "landmarkIds": [],
+      "sceneIds": [],
+      "historicalPeriodIds": [],
+      "entryIds": [],
+      "characterIds": [],
+      "mediaIds": [],
+      "sourceIds": [],
+      "relatedArticleIds": [],
+      "learningObjectives": [
+        {
+          "pt-BR": "",
+          "en": "",
+          "zh-CN": ""
+        }
+      ],
+      "observation": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "readingMinutes": 1,
+      "editorialStatus": "draft",
+      "sourceKind": "sourced",
+      "version": 1
+    }
+  ],
+  "characters": [],
+  "words": [
+    {
+      "id": "W",
+      "topic": "",
+      "text": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "guide": {
+        "pt-BR": "",
+        "en": ""
+      },
+      "tone": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "E",
+      "topic": "",
+      "text": {
+        "pt-BR": "",
+        "en": "",
+        "zh-CN": ""
+      },
+      "guide": {
+        "pt-BR": "",
+        "en": ""
+      },
+      "tone": []
+    }
+  ],
+  "ui": {}
+}

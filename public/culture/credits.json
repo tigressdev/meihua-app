@@ -1,6 +1,7 @@
 [
   {
     "id": "photo-beijing",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Portão Meridiano da Cidade Proibida",
       "en": "Meridian Gate of the Forbidden City",
@@ -12,11 +13,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_330.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-beijing.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-nanjing",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Festival de Qinhuai em 2018",
       "en": "Qinhuai Lantern Festival in 2018",
@@ -28,11 +30,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Qinhuai_Lantern_Festival_Nanjing_2018.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-nanjing.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-zhang",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Pilares de arenito de Wulingyuan",
       "en": "Wulingyuan sandstone pillars",
@@ -44,11 +47,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:The_sandstone_pillars_of_Wulingyuan_(53963199701).jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-zhang.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-feng",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Casas de madeira às margens do Tuojiang",
       "en": "Wooden houses by the Tuojiang",
@@ -60,11 +64,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Fenghuang_aka_Phoenix_Town.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-feng.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-guilin",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Rio Li",
       "en": "Li River",
@@ -76,11 +81,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Guilin_li_river.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-guilin.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-yulong",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Jangadas no rio Yulong",
       "en": "Rafts on the Yulong River",
@@ -92,11 +98,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Yulong.JPG",
     "origin": "commons",
     "localSrc": "/culture/photo-yulong.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-canton",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Torre de Cantão",
       "en": "Canton Tower",
@@ -108,11 +115,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Canton_Tower.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-canton.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-shenzhen",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Vista de Shenzhen em 2015",
       "en": "Shenzhen skyline in 2015",
@@ -124,11 +132,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-shenzhen.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-pearl",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Torre Pérola Oriental",
       "en": "Oriental Pearl Tower",
@@ -140,11 +149,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower.JPG",
     "origin": "commons",
     "localSrc": "/culture/photo-pearl.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-plum-moon",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Contemplando ameixeiras ao luar",
       "en": "Viewing plum blossoms by moonlight",
@@ -156,11 +166,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/44638",
     "origin": "met",
     "localSrc": "/culture/met-plum-moon.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-plum-winter",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Ameixeira invernal",
       "en": "Wintry plum",
@@ -172,11 +183,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/41191",
     "origin": "met",
     "localSrc": "/culture/met-plum-winter.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-landscape",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Paisagem segundo um poema de Wang Wei",
       "en": "Landscape after a poem by Wang Wei",
@@ -188,11 +200,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/41194",
     "origin": "met",
     "localSrc": "/culture/met-landscape.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-oracle",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Osso oracular da dinastia Shang",
       "en": "Shang oracle bone",
@@ -204,11 +217,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/60695",
     "origin": "met",
     "localSrc": "/culture/met-oracle.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-robe",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Traje com dragão da era Yongzheng",
       "en": "Yongzheng-period dragon robe",
@@ -220,11 +234,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/70537",
     "origin": "met",
     "localSrc": "/culture/met-robe.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-phoenix",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Prato com dragão e fênix",
       "en": "Dish with dragon and phoenix",
@@ -236,11 +251,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/42543",
     "origin": "met",
     "localSrc": "/culture/met-phoenix.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "met-guqin",
+    "kind": "artwork",
     "caption": {
       "pt-BR": "Músico tocando guqin",
       "en": "Musician playing guqin",
@@ -252,11 +268,12 @@
     "page": "https://www.metmuseum.org/art/collection/search/506073",
     "origin": "met",
     "localSrc": "/culture/met-guqin.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-furong",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Cachoeira de Furong em 2012",
       "en": "Furong waterfall in 2012",
@@ -268,11 +285,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Wv_Furong_banner.jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-furong.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   },
   {
     "id": "photo-conghua",
+    "kind": "photograph",
     "caption": {
       "pt-BR": "Rio Liuxi na região termal de Conghua",
       "en": "Liuxi River in the Conghua hot spring area",
@@ -284,7 +302,7 @@
     "page": "https://commons.wikimedia.org/wiki/File:Liuxi_River_(Area_of_Conghua_Hot_Spring).jpg",
     "origin": "commons",
     "localSrc": "/culture/photo-conghua.webp",
-    "local": false,
-    "resized": null
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
   }
 ]

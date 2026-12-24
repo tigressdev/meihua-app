@@ -5,13 +5,13 @@ import { describe, expect, it, beforeEach } from 'vitest';
 import { ContentProvider } from './content/ContentProvider';
 import { LocaleProvider } from './i18n/locale';
 import { AppRoutes } from './App';
-import { realContent } from './test/content';
+import { realContent, realStore } from './test/content';
 
 const PINYIN = /\b[a-z]{1,6}[1-5]\b/;
 
 function renderAt(path: string) {
   return render(
-    <ContentProvider loader={realContent}>
+    <ContentProvider store={realStore()}>
       <LocaleProvider>
         <MemoryRouter initialEntries={[path]}>
           <AppRoutes />
@@ -24,12 +24,16 @@ function renderAt(path: string) {
 beforeEach(() => localStorage.clear());
 
 describe('app', () => {
-  it('walks 北风 → 北京 → 南京 → 北京南站 and returns to song line 2', async () => {
+  it('walks 北风 → 北京 → 南京 → 北京南站 on purpose and returns to song line 2', async () => {
     const user = userEvent.setup();
     renderAt('/song');
     const line = await screen.findByText('O vento norte assobia');
     const li = line.closest('li')!;
+    // A tap consults the word in place; the full page is asked for beside the list.
+    expect(within(li).queryByRole('link', { name: /北风/ })).toBeNull();
+    await user.click(within(li).getByRole('button', { name: 'Abrir fichas completas' }));
     await user.click(within(li).getByRole('link', { name: /北风/ }));
+    await user.click((await screen.findAllByRole('link', { name: /^北风 → 北京/ }))[0]!);
     for (const zh of ['北京', '南京', '北京南站']) {
       await user.click(await screen.findByRole('link', { name: new RegExp(`Próximo\\s*${zh}`) }));
       expect(document.getElementById('entry-title')!.textContent).toContain(zh);
@@ -81,10 +85,11 @@ describe('app', () => {
     expect(links).toEqual(['Dicionário', 'Música', 'Minha jornada', 'Cultura']);
     expect(rail.querySelector('a.selected')).toHaveAttribute('aria-label', 'Dicionário');
     expect(within(tabs).getAllByRole('link').map((a) => a.textContent)).toEqual([
-      'Palavras e expressões',
+      'Palavras e expressõesPalavras',
       'Laboratório de caracteres (汉字)Caracteres',
       'Radicais',
       'Pronúncia',
+      'Praticar',
     ]);
     expect(within(tabs).getAllByRole('link')[1]).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('link', { name: 'Modo viagem' })).toBeInTheDocument();
@@ -97,22 +102,28 @@ describe('app', () => {
     expect(screen.getAllByRole('searchbox', { name: 'Buscar' }).some((i) => (i as HTMLInputElement).value === '梅')).toBe(true);
   });
 
-  it('expands 故宫 in place in the north-south article; only the full-entry link navigates', async () => {
+  it('expands 故宫 in place in the north-south article, with the sound and the translation only', async () => {
     const user = userEvent.setup();
     const { container } = renderAt('/culture/history/north-south');
     await screen.findByRole('heading', { level: 1, name: 'Duas capitais, uma direção' });
-    const buttons = [...container.querySelectorAll<HTMLButtonElement>('.mh-gloss button[aria-expanded]')];
-    const ids = buttons.map((b) => b.id.split('_').pop());
+    const words = [...container.querySelectorAll<HTMLElement>('.lexeme')];
+    const ids = words.map((w) => w.dataset.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(container.querySelector('.mh-gloss a')).toBeNull();
-    const gug = buttons.find((b) => b.id.endsWith('W0053-button'))!;
-    await user.click(gug);
-    expect(gug).toHaveAttribute('aria-expanded', 'true');
-    const full = screen.getByRole('link', { name: 'Abrir ficha completa' });
-    expect(full).toHaveAttribute('href', '/e/W0053?ret=culture:north-south');
-    expect(screen.getByText(/Neste nome, 故 significa antigo/)).toBeInTheDocument();
-    await user.click(gug);
-    expect(gug).toHaveAttribute('aria-expanded', 'false');
+    const gug = words.find((w) => w.dataset.id === 'W0053')!;
+    const button = gug.querySelector<HTMLButtonElement>('.lexeme-word')!;
+    expect(gug).not.toHaveTextContent('Cidade Proibida');
+    await user.click(button);
+    expect(button).toHaveAttribute('aria-expanded', 'true');
+    expect(gug).toHaveTextContent('Cidade Proibida');
+    expect(gug.querySelector('a')).toBeNull();
+    expect(gug.querySelectorAll('button')).toHaveLength(2);
+    await user.click(button);
+    expect(button).toHaveAttribute('aria-expanded', 'false');
+  });
+
+  it('keeps what the panels used to say on the full page', async () => {
+    renderAt('/e/W0053?ret=culture:north-south');
+    expect(await screen.findByText(/Neste nome, 故 significa antigo/)).toBeInTheDocument();
   });
 
   it('redirects writing bookmarks while practice is paused', async () => {
@@ -153,8 +164,10 @@ describe('app', () => {
     const staff = c.entries.get('E0225')!.text['zh-CN'];
     const dialogue = document.querySelector('details.dialogue')!;
     expect(dialogue).not.toHaveAttribute('open');
-    expect(within(dialogue as HTMLElement).queryAllByRole('button')).toEqual([]);
-    expect(screen.queryByRole('button', { name: new RegExp(staff) })).toBeNull();
+    // Each turn can be heard, none can be turned into a card to show.
+    const buttons = within(dialogue as HTMLElement).queryAllByRole('button').map((b) => b.textContent ?? '');
+    expect(buttons.filter((b) => !b.startsWith('Reproduzir'))).toEqual([]);
+    expect(screen.queryByRole('button', { name: new RegExp(`Mostrar.*${staff}`) })).toBeNull();
     expect(document.body.textContent).not.toMatch(PINYIN);
   });
 });

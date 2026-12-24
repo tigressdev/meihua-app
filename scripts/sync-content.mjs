@@ -1,12 +1,15 @@
 // Builds public/content from two immutable, checksum-locked sources:
 //   kit/        Meihua kit 1.0 (base contracts)
 //   extension/  meihua-complemento-fase4 (additive overlay, version 4.0-complement-1)
-// Neither source is modified. Merges follow extension/docs/CONTRATO.md.
+// plus the editorial packs that scripts/import-editorial.mjs checked and installed in editorial/packs.
+// No source is modified. Merges follow extension/docs/CONTRATO.md and docs/EDITORIAL_IMPORT.md.
 // Internal pinyin and syllable keys are removed from every public file.
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { missingGlyphs } from './font-coverage.mjs';
+import { installedPacks, overlay } from './lib/editorial.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const kit = join(root, 'kit');
@@ -33,6 +36,8 @@ if (extManifest && extManifest.baseVersion !== kitManifest.version) {
   process.exit(1);
 }
 
+const packs = installedPacks(join(root, 'editorial'));
+
 const kd = (n) => read(join(kit, 'data', `${n}.json`));
 const xd = (n) => read(join(ext, 'data', `${n}.json`));
 
@@ -56,10 +61,12 @@ const write = (name, obj) => {
   writeFileSync(join(out, name), text);
 };
 
-// --- Dictionary: base + extension, no ID or surface collisions.
+// --- What the editorial packs add to topics, articles, sources, pictures and words.
+const editorial = overlay(packs, { topics: kd('culture'), articles: hasExt ? xd('culture-extension') : [], sources: hasExt ? xd('sources') : [], media: hasExt ? xd('media') : [] });
+
+// --- Dictionary: base + extension + packs, no ID or surface collisions.
 const dictionary = kd('dictionary');
-if (hasExt) {
-  const add = xd('dictionary-extension');
+for (const add of [...(hasExt ? [xd('dictionary-extension')] : []), editorial.dictionary]) {
   const ids = new Set(Object.values(dictionary).flat().map((e) => e.id));
   for (const [k, list] of Object.entries(add)) {
     const surfaces = new Set(dictionary[k].map((e) => e.text['zh-CN']));
@@ -149,14 +156,32 @@ if (hasExt) {
 write('ui.json', ui);
 
 // --- Base files, pinyin removed. Syllable and phonetic keys are pinyin, so only values ship.
-for (const n of ['culture', 'dialogues', 'graph', 'journey', 'notes', 'scenes', 'variants', 'writing', 'radicals', 'music', 'tones'])
+for (const n of ['dialogues', 'journey', 'notes', 'scenes', 'variants', 'writing', 'radicals', 'music', 'tones'])
   write(`${n}.json`, strip(kd(n)));
+write('culture.json', strip(editorial.topics));
+write('periods.json', editorial.periods);
+// The kit's character index was made before the extension existed: its words and phrases are added by the
+// same rule (the written form contains the character), after the kit's own.
+const graph = strip(kd('graph'));
+const CJK = /[\u3400-\u9fff\uf900-\ufaff]/g;
+for (const e of [...dictionary.words, ...dictionary.expressions])
+  for (const g of new Set(e.text['zh-CN'].match(CJK) ?? [])) {
+    const list = (graph.occurrences[g] ??= []);
+    if (!list.includes(e.id)) list.push(e.id);
+  }
+write('graph.json', graph);
 write('syllables.json', Object.values(kd('syllables')));
 write('phonetics.json', { reference: kd('phonetics').reference });
 
 // --- Extension files copied as supplied (they carry no pinyin).
 const EXT_FILES = ['journey-extension', 'travel-extension', 'culture-extension', 'dialogue-extension', 'sources', 'media', 'navigation', 'art-candidates'];
-if (hasExt) for (const n of EXT_FILES) write(`${n}.json`, xd(n));
+const MERGED = { 'culture-extension': editorial.articles, sources: editorial.sources, media: editorial.media };
+if (hasExt) for (const n of EXT_FILES) write(`${n}.json`, MERGED[n] ?? xd(n));
+for (const [file, text] of editorial.bodies) {
+  digest.update(file).update(text);
+  mkdirSync(dirname(join(out, file)), { recursive: true });
+  writeFileSync(join(out, file), text);
+}
 
 // --- Art: manifest from the kit, approvals from art/approved.csv (outside the locked kit).
 write('art-manifest.json', read(join(kit, 'art', 'manifest.json')));
@@ -200,16 +225,99 @@ write('strokes.json', strokes);
 mkdirSync(join(root, 'public', 'licenses'), { recursive: true });
 if (hasStrokePackage) copyFileSync(join(strokeDir, 'ARPHICPL.TXT'), join(root, 'public', 'licenses', 'ARPHICPL.txt'));
 
-// Leak guard: no tone-numbered syllable may reach a public file.
-const LEAK = /"(?:[bpmfdtnlgkhjqxzcsrwy]|zh|ch|sh)?[aeiouv]{1,3}(?:ng|n|r)?[1-5]"/;
-for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'scenes', 'journey', 'notes', 'graph', 'ui', ...(hasExt ? EXT_FILES : [])]) {
-  const m = readFileSync(join(out, `${n}.json`), 'utf8').match(LEAK);
-  if (m) throw new Error(`Pinyin leaked into ${n}.json: ${m[0]}`);
+// --- Derived files: the same facts in the shape the app loads first. The originals above stay for
+// tests, the review page and any outside reader; the browser normally asks only for these.
+const FLAG = /^(yes|sim|true|x|1|approved)$/i;
+const hidden = new Set(Object.values(dictionary).flat().filter((e) => e.neverAutoShow || e.personalExample).map((e) => e.id));
+const staffOnly = hasExt ? [...new Set(xd('dialogue-extension').flatMap((d) => d.turns.filter((t) => t.role === 'staff').map((t) => t.ref)))].filter((id) => hidden.has(id)) : [];
+const tones = strip(kd('tones'));
+const approvedArt = new Set(production.filter((p) => FLAG.test(p.approved ?? '')).map((p) => p.id));
+const core = {
+  ui,
+  nav: hasExt ? xd('navigation') : undefined,
+  journey: strip(kd('journey')),
+  staffOnly,
+  pitchLevels: tones.pitchLevels,
+  thirdToneNote: tones.connected[0],
+  art: read(join(kit, 'art', 'manifest.json')).map(({ id, path, ratio, alt }) => ({ id, path, ratio, alt, approved: approvedArt.has(id) })),
+  ...(Object.keys(editorial.chinese).length ? { chinese: editorial.chinese } : {}),
+};
+
+// One row per playable clip: [id, folder, voice, refs]. The path is folder + id + ".mp3".
+const voices = [...new Set(Object.values(verified).map((j) => j.voice))].sort();
+const folderOf = (p) => p.slice(0, p.lastIndexOf('/') + 1);
+const folders = [...new Set(Object.values(verified).map((j) => folderOf(j.path)))].sort();
+const clips = Object.values(verified).map((j) => {
+  const id = j.path.slice(folderOf(j.path).length).replace(/\.mp3$/, '');
+  return [id, folders.indexOf(folderOf(j.path)), voices.indexOf(j.voice), j.refs];
+});
+write('audio-index.json', { voices, folders, clips });
+
+// Which dictionary entry each word of the song is (mapping.json + the token table of pinyin.json), without
+// readings. Lets the rest of the app point at a verse; the song page keeps reading its own files.
+const songFile = (n) => join(root, 'public', 'media', 'song', n);
+const hasSong = ['mapping.json', 'pinyin.json'].every((n) => existsSync(songFile(n)));
+const mapping = hasSong ? read(songFile('mapping.json')) : { verses: [], occurrences: [] };
+const tokenEntries = hasSong ? read(songFile('pinyin.json')).tokenEntries ?? {} : {};
+write(
+  'song-index.json',
+  mapping.verses.map((v) => ({
+    id: v.verseId,
+    zh: v.hanziTraditional,
+    tokens: v.tokens.map((t) => ({ id: t.tokenId, zh: t.hanzi, entry: tokenEntries[t.tokenId] ?? null })),
+    occurrences: mapping.occurrences.filter((o) => o.verseId === v.verseId).map((o) => o.occurrenceId),
+  })),
+);
+
+// Documentary pictures that really are in public/culture (tools/media writes the manifest).
+const mediaManifest = join(root, 'src', 'data', 'media-manifest.json');
+const pictures = existsSync(mediaManifest) ? read(mediaManifest) : [];
+write(
+  'media-local.json',
+  pictures
+    .filter((m) => m.status === 'local' && [m.thumbnailSrc, m.cardSrc, m.readingSrc].every((p) => existsSync(join(root, 'public', p.slice(1)))))
+    .map((m) => ({
+      id: m.id,
+      kind: m.kind,
+      origin: m.origin,
+      width: m.width,
+      height: m.height,
+      thumbnailSrc: m.thumbnailSrc,
+      cardSrc: m.cardSrc,
+      readingSrc: m.readingSrc,
+      widths: [m.renditions.thumb.width, m.renditions.card.width, m.renditions.reading.width],
+      tint: m.tint,
+      attribution: m.attribution,
+      transformation: m.transformation,
+    })),
+);
+
+// Licences of the bundled typefaces travel with the app (SIL OFL 1.1 asks for it).
+for (const [from, to] of [
+  ['@fontsource/noto-sans-sc/LICENSE', 'NotoSansSC-OFL.txt'],
+  ['lxgw-wenkai-webfont/OFL.txt', 'LXGWWenKai-OFL.txt'],
+  ['@fontsource/belleza/LICENSE', 'Belleza-OFL.txt'],
+  ['@fontsource/marcellus/LICENSE', 'Marcellus-OFL.txt'],
+  ['@fontsource/jost/LICENSE', 'Jost-OFL.txt'],
+  ['@fontsource/parisienne/LICENSE', 'Parisienne-OFL.txt'],
+]) {
+  const src = join(root, 'node_modules', from);
+  if (existsSync(src)) copyFileSync(src, join(root, 'public', 'licenses', to));
 }
 
+// Leak guard: no tone-numbered syllable may reach a public file.
+const LEAK = /"(?:[bpmfdtnlgkhjqxzcsrwy]|zh|ch|sh)?[aeiouv]{1,3}(?:ng|n|r)?[1-5]"/;
+for (const [file, text] of editorial.bodies) if (LEAK.test(text)) throw new Error(`Pinyin leaked into ${file}`);
+for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'periods', 'scenes', 'journey', 'notes', 'graph', 'ui', 'audio-index', 'song-index', 'media-local', ...(hasExt ? EXT_FILES : []), null]) {
+  const m = (n ? readFileSync(join(out, `${n}.json`), 'utf8') : JSON.stringify(core)).match(LEAK);
+  if (m) throw new Error(`Pinyin leaked into ${n ?? 'core'}.json: ${m[0]}`);
+}
+
+core.fontGap = missingGlyphs().join('');
+if (core.fontGap) console.warn(`Fonts: ${[...core.fontGap].length} character(s) outside the bundled subsets (${core.fontGap.slice(0, 40)}). They still show, from the complete fonts; rebuild with tools/fonts/subset_fonts.py.`);
+digest.update('core.json').update(JSON.stringify(core));
 const content = digest.digest('hex').slice(0, 16);
-writeFileSync(
-  join(out, 'version.json'),
-  JSON.stringify({ kit: kitManifest.version, extension: extManifest?.version ?? null, status: extManifest?.status ?? kitManifest.status, content, audio: audioCounts }),
-);
-console.log(`Kit ${kitManifest.version}${extManifest ? ` + extension ${extManifest.version}` : ''} verified. Content ${content}.`);
+const version = { kit: kitManifest.version, extension: extManifest?.version ?? null, status: extManifest?.status ?? kitManifest.status, content, audio: audioCounts, ...(packs.length ? { packs: packs.map((p) => `${p.packId}@${p.version}`) } : {}) };
+writeFileSync(join(out, 'version.json'), JSON.stringify(version));
+writeFileSync(join(out, 'core.json'), JSON.stringify({ version, ...core }));
+console.log(`Kit ${kitManifest.version}${extManifest ? ` + extension ${extManifest.version}` : ''} verified${packs.length ? `, ${packs.length} editorial pack(s)` : ''}. Content ${content}.`);

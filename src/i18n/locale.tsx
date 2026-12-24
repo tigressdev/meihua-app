@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { LOCALES, type Locale, type Trilingual } from '../content/schemas';
-import { APP_STRINGS, type AppStringKey } from './appStrings';
+import { APP_STRINGS } from './appStrings';
+import { NEW_STRINGS, type NewString } from './newStrings';
 import { useContent } from '../content/ContentProvider';
 
 export type ReadingHelp = 'pt-BR' | 'en' | 'none';
@@ -12,8 +13,8 @@ interface LocaleState {
   readingHelp: ReadingHelp;
   zhHelp: ReadingHelp;
   setZhHelp: (h: ReadingHelp) => void;
-  /** ui.json key, or an app-shell key. */
-  t: (key: string) => string;
+  /** ui.json key, or an app-shell key. `values` fills {name} gaps. */
+  t: (key: string, values?: Record<string, string | number>) => string;
   pick: (tri: Trilingual) => string;
 }
 
@@ -45,12 +46,16 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   }, [locale, zhHelp]);
 
   const pick = useCallback((tri: Trilingual) => tri[locale], [locale]);
+  const { ui, chinese } = content;
   const t = useCallback(
-    (key: string) => {
-      const tri = content.ui[key] ?? (APP_STRINGS as Record<string, Trilingual>)[key as AppStringKey];
-      return tri ? tri[locale] : key;
+    (key: string, values?: Record<string, string | number>) => {
+      const tri = (NEW_STRINGS as Record<string, NewString>)[key] ?? ui[key] ?? (APP_STRINGS as Record<string, Trilingual>)[key];
+      if (!tri) return key;
+      // New strings may still wait for an approved Chinese version: use the reader's help language.
+      const text = tri[locale] || (locale === 'zh-CN' && chinese[key]) || tri[zhHelp === 'en' ? 'en' : 'pt-BR'];
+      return values ? text.replace(/\{(\w+)\}/g, (whole, name: string) => String(values[name] ?? whole)) : text;
     },
-    [content.ui, locale],
+    [ui, chinese, locale, zhHelp],
   );
 
   const value = useMemo<LocaleState>(

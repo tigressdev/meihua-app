@@ -1,0 +1,98 @@
+# Every push and pull request, checked the way a new computer would: from the lockfile, without keys, without
+# paid services and without creating any media. The owner's song recording is not used here: the suite that
+# needs it ("song", npm run e2e:personal) runs only on her computer and reports itself as skipped elsewhere.
+name: Quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The delivered validators read UTF-8 files without naming the encoding.
+  PYTHONUTF8: '1'
+  # Build as published: the personal recording stays out of dist/ even if the checkout has it.
+  MEIHUA_PUBLIC: '1'
+
+jobs:
+  checks:
+    name: Content, types, lint, unit tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: npm ci
+      - name: Delivered packages, byte by byte
+        run: |
+          npm run validate:kit
+          npm run validate:extension
+      - name: Content build and audit
+        run: |
+          npm run content
+          node scripts/audit-content.mjs --out=reports/ci/content
+          node scripts/graph-report.mjs --out=reports/ci/knowledge
+          node scripts/learning-report.mjs --out=reports/ci/learning
+      - name: Audio and image manifests (nothing is downloaded or generated)
+        run: |
+          python -m pip install --quiet pillow
+          node scripts/audit-audio.mjs --out=reports/ci/audio
+          npm run validate:media
+          python -m unittest discover -s tools/media -p "test_*.py"
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: content-reports
+          path: reports/ci
+          if-no-files-found: ignore
+          retention-days: 14
+
+  browser:
+    name: Browser (${{ matrix.suite }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [regression, offline, mobile, flows, scenes, lexeme]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # Google Chrome comes with the runner image; the scripts find it at /usr/bin/google-chrome.
+      - run: node scripts/e2e-all.mjs --suites=${{ matrix.suite }} --jobs=3 --out=reports/ci/e2e-${{ matrix.suite }}.json
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: browser-${{ matrix.suite }}
+          path: |
+            reports/ci
+            e2e-shots
+          if-no-files-found: ignore
+          retention-days: 7

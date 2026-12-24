@@ -1,0 +1,202 @@
+/* Connections: one label per line on the left, connected things on the right. Shared by the entry
+   pages and the explorer. */
+.cx-row {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 0 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.cx-row > .eyebrow {
+  margin: 0;
+  padding-top: 13px;
+}
+.cx-row > .eyebrow [lang] {
+  font-size: 1.1em;
+}
+.cx-note {
+  margin: 4px 0 6px;
+  max-width: 62ch;
+}
+.cx-chips,
+.cx-places,
+.cx-verses,
+.cx-doors {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cx-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 20px;
+}
+.cx-chip {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 0 8px;
+  width: auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 7px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  white-space: normal;
+  cursor: pointer;
+}
+.cx-chip-zh {
+  color: var(--interact);
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  text-decoration-color: var(--rose);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cx-chip:hover .cx-chip-zh {
+    text-decoration-color: currentColor;
+  }
+}
+.cx-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.cx-places li {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  min-height: 44px;
+}
+.cx-part {
+  font-size: 1.6rem;
+}
+.cx-verses a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--f-zh-2);
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .cx-verses a:hover {
+    color: var(--interact);
+  }
+}
+.cx-verses mark {
+  background: none;
+  color: var(--wine);
+  border-bottom: 2px solid var(--rose);
+}
+.cx-full {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-weight: 500;
+}
+/* ---------- the explorer page ---------- */
+.cx-trail ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cx-trail li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 1.15rem;
+}
+.cx-trail a {
+  display: inline-flex;
+  align-items: center;
+  /* 44 px to touch, without pushing the characters apart. */
+  margin: 0 -13px;
+  padding: 0 13px;
+  min-height: 44px;
+}
+.cx-trail svg {
+  color: var(--ink-2);
+}
+.cx-trail [aria-current] {
+  color: var(--wine);
+  font-weight: 700;
+}
+.cx-focus {
+  margin: 8px 0 24px;
+}
+.cx-head h2 {
+  margin: 0;
+}
+.cx-head .gloss {
+  margin: 4px 0;
+}
+.cx-doors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 36px;
+  margin: 12px 0 36px;
+}
+.cx-door {
+  display: grid;
+  justify-items: start;
+  gap: 0;
+  min-width: 44px;
+  padding: 6px 0 10px;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+.cx-door .cx-chip-zh {
+  color: var(--ink);
+  font-size: 2.9rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .cx-door:hover .cx-chip-zh,
+  .cx-door:hover {
+    color: var(--interact);
+  }
+}
+@media (min-width: 900px) {
+  .cx-focus {
+    display: grid;
+    grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.4fr);
+    gap: 48px;
+    align-items: start;
+  }
+  .cx-head {
+    position: sticky;
+    top: calc(var(--top-h) + 72px);
+  }
+}
+@media (max-width: 600px) {
+  .cx-row {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px 0 4px;
+  }
+  .cx-row > .eyebrow {
+    padding-top: 0;
+  }
+  .cx-doors {
+    gap: 4px 28px;
+  }
+}

@@ -87,7 +87,7 @@ export function WritingPage() {
   const next = c.writing.glyphs[idx + 1];
   return (
     <article className="page writing">
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to="/writing" className="btn btn-return">
           ← {t('writing')}
         </Link>

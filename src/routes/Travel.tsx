@@ -1,27 +1,45 @@
-import { ChevronRight, MessagesSquare, X } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronRight, CloudCheck, CloudDownload, MapPin } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { useContent } from '../content/ContentProvider';
+import { useContent, useSoft } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
 import { ArtSlot } from '../components/ArtSlot';
-import { EntryChips } from '../components/Refs';
-import { Reading } from '../components/Reading';
+import { LexemeList } from '../components/InlineLexeme';
+import { ShowCard } from '../components/ShowCard';
 import { Zh } from '../components/Zh';
+import { formatBytes } from '../offline/packs';
+import { usePacks } from '../offline/usePacks';
+import { favorites, useCollection } from '../persistence/collection';
+import { noteBookmark } from '../pocket/saved';
+import { setHere, useHere } from '../pocket/here';
+import { canShow } from '../pocket/items';
+import { PocketStrip } from './Pocket';
+import { PracticeLink } from '../practice/PracticeLink';
+import { forgetPlaces } from '../scenes/memory';
+import { DialogueView, PhraseGroups } from '../scenes/parts';
+import { ScenePhone, type SceneProps } from '../scenes/ScenePhone';
+import { useOrderedStops } from '../state/stops';
+import { usePhone } from '../state/usePhone';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
-import type { Dialogue, Entry, Trilingual } from '../content/schemas';
+import type { Entry, Trilingual } from '../content/schemas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap((x) => [x['pt-BR'], x.en, x['zh-CN']]).join(' '));
 
-/** Travel mode: scenes as tasks, a filter, and an optional city context that orders but never hides. */
+/** Travel mode: the pocket, scenes as tasks, a filter, and "Estou em…", which orders but never hides. */
 export function Travel() {
   const c = useContent();
   const { t, pick, locale } = useLocale();
   const [params, setParams] = useSearchParams();
-  const city = params.get('city') ?? '';
+  const here = useHere();
+  const stops = useOrderedStops();
+  // A link that names a city wins for this visit; otherwise the place the reader chose last.
+  const asked = params.get('city') ?? here;
+  const city = c.cityIds.has(asked) ? asked : '';
   const [q, setQ] = useState('');
+  useEffect(forgetPlaces, []);
   const f = fold(q.trim());
   const rows = useMemo(
     () =>
@@ -40,17 +58,15 @@ export function Travel() {
         <h1>{t('travel')}</h1>
         {c.artApproved.has('xiaomei') && <ArtSlot id="xiaomei" className="guide-figure" decorative />}
       </header>
-      <div className="filter-row">
+      <PocketStrip />
+      <div className="travel-controls">
         <div className="filter">
-          <label htmlFor="travel-q">{t('filterScenes')}</label>
-          <input id="travel-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
-        </div>
-        <div className="filter">
-          <label htmlFor="travel-city">{t('cityFilter')}</label>
+          <label htmlFor="travel-city">{t('iAmIn')}</label>
           <select
             id="travel-city"
             value={city}
             onChange={(e) => {
+              setHere(e.target.value);
               const next = new URLSearchParams(params);
               if (e.target.value) next.set('city', e.target.value);
               else next.delete('city');
@@ -58,7 +74,7 @@ export function Travel() {
             }}
           >
             <option value="">{t('allCities')}</option>
-            {c.journey.map((s) => {
+            {stops.map((s) => {
               const e = c.entries.get(s.city);
               return (
                 <option key={s.city} value={s.city}>
@@ -68,7 +84,12 @@ export function Travel() {
             })}
           </select>
         </div>
+        <div className="filter">
+          <label htmlFor="travel-q">{t('filterScenes')}</label>
+          <input id="travel-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
+        </div>
       </div>
+      {city && !f && <HereNow city={city} />}
       {city && <p className="muted small">{t('cityFirst')}</p>}
       <p role="status" className="sr-only">
         {ordered.length} / {rows.length}
@@ -96,13 +117,97 @@ export function Travel() {
   );
 }
 
+/** The chosen city in a few lines: its sights and words, saved phrases that serve here, and its download. */
+function HereNow({ city }: { city: string }) {
+  const c = useContent();
+  const { t, pick, locale } = useLocale();
+  const named = useSoft('JOURNEY');
+  const saved = useCollection(favorites);
+  const entry = c.entries.get(city);
+  const stop = c.journey.find((s) => s.city === city);
+  if (!entry || !stop) return null;
+  const sights = named ? (c.cityExt.get(city)?.highlights ?? []) : [];
+  const phrases = new Set([...c.sceneExt.values()].filter((x) => x.cityIds.includes(city)).flatMap((x) => x.groups.flatMap((g) => g.expressionIds)));
+  const entries = (ids: string[]) => ids.map((id) => c.entries.get(id)).filter((e): e is Entry => !!e && !isAutoHidden(e));
+  const mine = entries([...phrases, ...stop.links].filter((id) => saved.has(`entry:${id}`))).slice(0, 6);
+  const sightNames = new Set(sights.map((h) => h.title['zh-CN']));
+  const words = entries(stop.links.filter((id) => id !== city)).filter((e) => !sightNames.has(e.text['zh-CN'])).slice(0, 6);
+  return (
+    <section className="here" aria-labelledby="here-h">
+      <h2 id="here-h">
+        <MapPin size={20} strokeWidth={1.7} aria-hidden="true" />
+        <Link to={`/journey/${city}`}>
+          <Zh>{entry.text['zh-CN']}</Zh>
+          {locale !== 'zh-CN' && <span lang={locale}> {pick(entry.text)}</span>}
+        </Link>
+        <AudioButton refId={city} label={entry.text['zh-CN']} />
+      </h2>
+      <HereRow label={t('hereSights')} items={sights.map((h) => ({ key: h.id, to: `/journey/${city}#hl-${h.id}`, text: h.title }))} />
+      <HereWords label={t('words')} items={words} ret={`city:${city}`} />
+      <HereWords label={t('savedForHere')} items={mine} />
+      <CityPack city={city} />
+    </section>
+  );
+}
+
+function HereWords({ label, items, ret }: { label: string; items: Entry[]; ret?: string }) {
+  if (!items.length) return null;
+  return (
+    <div className="here-row">
+      <p className="eyebrow">{label}</p>
+      <LexemeList items={items} label={label} ret={ret} />
+    </div>
+  );
+}
+
+/** Sights lead to their place in the city's page. */
+function HereRow({ label, items }: { label: string; items: { key: string; to: string; text: Trilingual }[] }) {
+  const { pick, locale } = useLocale();
+  if (!items.length) return null;
+  return (
+    <div className="here-row">
+      <p className="eyebrow">{label}</p>
+      <ul aria-label={label}>
+        {items.map((x) => (
+          <li key={x.key}>
+            <Link to={x.to}>
+              <Zh>{x.text['zh-CN']}</Zh>
+              {locale !== 'zh-CN' && <span lang={locale}>{pick(x.text)}</span>}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function CityPack({ city }: { city: string }) {
+  const { t, locale } = useLocale();
+  const { state, views } = usePacks();
+  const v = state === 'ready' ? views.find((x) => x.pack.packageId === `city-${city}`) : undefined;
+  if (!v) return null;
+  const stored = v.haveFiles === v.pack.files.length;
+  const Icon = stored ? CloudCheck : CloudDownload;
+  return (
+    <p className="here-pack small">
+      <Icon size={18} strokeWidth={1.7} aria-hidden="true" />
+      {stored ? t('cityStored') : <Link to={`/offline#city-${city}`}>{t('cityStore', { size: formatBytes(v.missingBytes, locale) })}</Link>}
+    </p>
+  );
+}
+
 export function SceneView() {
   const { id = '' } = useParams();
   const [params] = useSearchParams();
   const c = useContent();
-  const { t, pick, locale } = useLocale();
-  const [card, setCard] = useState<Entry | null>(null);
+  const { t } = useLocale();
+  const phone = usePhone();
+  const [card, setCard] = useState<string | null>(null);
   const scene = c.scenes.find((s) => s.id === id);
+  const found = !!scene;
+  useEffect(() => {
+    if (found) noteBookmark('travel', `scene:${id}`, `/travel/${id}`);
+  }, [found, id]);
   if (!scene)
     return (
       <div className="page">
@@ -116,13 +221,28 @@ export function SceneView() {
   const dialogues = c.dialogues.filter((d) => d.sceneId === scene.id);
   // Without the complement, fall back to the kit's single show card.
   const groups = ext?.groups ?? [{ id: 'card', title: c.ui.cardFor ?? scene.title, expressionIds: [scene.showCard] }];
+  const deck = [...new Set(groups.flatMap((g) => g.expressionIds))].map((x) => c.entries.get(x)).filter((e): e is Entry => canShow(e));
+  const props = { scene, ext, groups, deck, dialogues, city: city && c.cityIds.has(city) ? city : null, back, onShow: setCard };
+  // The open card belongs to neither layout: turning the phone sideways must not close it.
+  return (
+    <>
+      {phone ? <ScenePhone key={scene.id} {...props} /> : <SceneWide {...props} />}
+      {card && <ShowCard cards={deck} start={card} onClose={() => setCard(null)} />}
+    </>
+  );
+}
+
+/** The page on a tablet or a computer. */
+function SceneWide({ scene, ext, groups, dialogues, city, back, onShow }: SceneProps) {
+  const c = useContent();
+  const { t, pick, locale } = useLocale();
   return (
     <article className="page scene">
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to={back} className="btn btn-return">
           ← {t('travel')}
         </Link>
-        {city && c.cityIds.has(city) && (
+        {city && (
           <Link to={`/journey/${city}`} className="btn btn-return">
             ← <Zh>{c.entries.get(city)?.text['zh-CN']}</Zh>
           </Link>
@@ -145,7 +265,8 @@ export function SceneView() {
       <section aria-labelledby="signs">
         <h2 id="signs">{t('travelSigns')}</h2>
         {ext && <p lang={locale}>{pick(ext.recognise)}</p>}
-        <EntryChips ids={ext?.entryIds ?? scene.anchors} ret={`scene:${scene.id}`} />
+        <LexemeList ids={ext?.entryIds ?? scene.anchors} ret={`scene:${scene.id}`} label={t('travelSigns')} study />
+        <PracticeLink mode="scene" id={scene.id} />
       </section>
       {ext && (
         <aside className="editorial">
@@ -159,38 +280,7 @@ export function SceneView() {
         <p className="notice" lang={locale}>
           {t('travelChoose')}
         </p>
-        {groups.map((g) => (
-          <section key={g.id} className="phrase-group" aria-labelledby={`g-${g.id}`}>
-            <h3 id={`g-${g.id}`} lang={locale}>
-              {pick(g.title)}
-            </h3>
-            <ul className="phrase-list">
-              {g.expressionIds.map((eid) => {
-                const e = c.entries.get(eid);
-                if (!e || isAutoHidden(e)) return null;
-                return (
-                  <li key={eid} className="phrase-row">
-                    <Link to={`/e/${eid}?ret=scene:${scene.id}`} className="phrase-text">
-                      <Reading zh={e.text['zh-CN']} guide={e.guide} tones={e.tone} />
-                      {locale !== 'zh-CN' && (
-                        <span className="phrase-gloss" lang={locale}>
-                          {pick(e.text)}
-                        </span>
-                      )}
-                    </Link>
-                    <span className="phrase-actions">
-                      <AudioButton refId={eid} label={e.text['zh-CN']} />
-                      <button type="button" className="btn" onClick={() => setCard(e)}>
-                        {t('show')}
-                        <span className="sr-only">: {e.text['zh-CN']}</span>
-                      </button>
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ))}
+        <PhraseGroups groups={groups} sceneId={scene.id} onShow={onShow} />
       </section>
       {dialogues.map((d) => (
         <DialogueView key={d.id} d={d} />
@@ -217,69 +307,6 @@ export function SceneView() {
           </ul>
         </section>
       )}
-      {card && <ShowCard entry={card} onClose={() => setCard(null)} />}
     </article>
-  );
-}
-
-/**
- * A simulated exchange, opened deliberately. Staff answers (neverAutoShow) appear only here, labelled
- * with the speaker's role, and no turn can become a show card (showCardAllowed is always false).
- */
-function DialogueView({ d }: { d: Dialogue }) {
-  const c = useContent();
-  const { t, pick, locale } = useLocale();
-  return (
-    <details className="dialogue">
-      <summary>
-        <MessagesSquare size={20} strokeWidth={1.7} aria-hidden="true" /> {t('dialogue')}: <span lang={locale}>{pick(d.title)}</span>
-      </summary>
-      <p className="muted small">{t('dialogueNote')}</p>
-      <ol className="dialogue-turns">
-        {d.turns.map((turn, i) => {
-          const e = c.entries.get(turn.ref);
-          if (!e) return null;
-          return (
-            <li key={i} className={`turn turn-${turn.role}`}>
-              <p className="eyebrow">{turn.role === 'staff' ? t('travelStaff') : t('travelTraveller')}</p>
-              <Reading zh={e.text['zh-CN']} guide={e.guide} tones={e.tone} />
-              {locale !== 'zh-CN' && (
-                <p className="phrase-gloss" lang={locale}>
-                  {pick(e.text)}
-                </p>
-              )}
-              <AudioButton refId={turn.ref} voice={turn.voice} label={e.text['zh-CN']} />
-            </li>
-          );
-        })}
-      </ol>
-    </details>
-  );
-}
-
-/** Full-screen card for staff: large Chinese only, the traveller's language small below. */
-function ShowCard({ entry, onClose }: { entry: Entry; onClose: () => void }) {
-  const { t, pick, locale } = useLocale();
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const d = ref.current;
-    if (d && !d.open) d.showModal?.();
-    return () => d?.close?.();
-  }, []);
-  return (
-    <dialog ref={ref} className="showcard" onClose={onClose} aria-labelledby="showcard-zh">
-      <button type="button" className="icon-btn showcard-close" onClick={onClose}>
-        <X size={24} strokeWidth={1.7} aria-hidden="true" />
-        <span className="sr-only">{t('close')}</span>
-      </button>
-      <Zh as="p" className="showcard-zh">
-        <span id="showcard-zh">{entry.text['zh-CN']}</span>
-      </Zh>
-      {locale !== 'zh-CN' && (
-        <p className="showcard-own" lang={locale}>
-          {pick(entry.text)}
-        </p>
-      )}
-    </dialog>
   );
 }

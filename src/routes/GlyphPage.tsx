@@ -5,7 +5,7 @@ import { useLocale } from '../i18n/locale';
 import { ReturnBar } from '../components/ReturnBar';
 import { Zh } from '../components/Zh';
 import { Occurrences } from './EntryPage';
-import { useCarry } from '../components/EntryLink';
+import { GlyphList } from '../components/GlyphList';
 
 /** A glyph or component. Lessons redirect to their card; others show occurrences, never a broken link. */
 export function GlyphPage() {
@@ -13,7 +13,6 @@ export function GlyphPage() {
   const [params] = useSearchParams();
   const c = useContent();
   const { t, pick, locale } = useLocale();
-  const carry = useCarry();
   const entry = c.byGlyph.get(glyph);
   if (entry) {
     const q = params.toString();
@@ -42,15 +41,7 @@ export function GlyphPage() {
       {partOf.length > 0 && (
         <section aria-labelledby="partof">
           <h2 id="partof">{t('components')}</h2>
-          <ul className="chips">
-            {partOf.map((p) => (
-              <li key={p}>
-                <Link className="glyph-link" to={carry(`/g/${encodeURIComponent(p)}`)}>
-                  <Zh className="glyph-link-zh">{p}</Zh>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <GlyphList glyphs={partOf} />
         </section>
       )}
       {occ.length ? <Occurrences list={occ} /> : !partOf.length && <p>{t('noResults')}</p>}

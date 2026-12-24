@@ -208,7 +208,7 @@ export function AlignedLine({
           <div className="token-actions">
             {entry && (
               <>
-                <Link className="btn btn-small" to={`/e/${entry.id}`}>
+                <Link className="btn btn-small" to={`/e/${entry.id}?ret=song:${verse.verseId}`}>
                   {t('dictionary')}: <span lang="zh-CN">{entry.text['zh-CN']}</span>
                 </Link>
                 <AudioButton refId={entry.id} label={entry.text['zh-CN']} showMissing />

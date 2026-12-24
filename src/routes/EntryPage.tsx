@@ -1,16 +1,32 @@
-import { useEffect } from 'react';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { ArrowLeft, ArrowRight, Presentation } from 'lucide-react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
-import { componentsOf, glyphsOf, kindOf, notesFor, occurrencesOf, pathsThrough, variantFor } from '../content/store';
+import { Need } from '../content/Need';
+import { componentsOf, glyphsOf, isAutoHidden, kindOf, notesFor, occurrencesOf, pathsThrough, variantFor } from '../content/store';
 import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { Reading } from '../components/Reading';
-import { CategoryBadge, EntryLink, useCarry } from '../components/EntryLink';
+import { WhereItAppears } from '../components/Connections';
+import { CategoryBadge } from '../components/EntryLink';
+import { EntryContext } from '../components/EntryContext';
+import { GlyphList } from '../components/GlyphList';
+import { LexemeList } from '../components/InlineLexeme';
 import { ReturnBar } from '../components/ReturnBar';
 import { Zh } from '../components/Zh';
 import { isShortThirdPair, ToneContour } from '../components/ToneContour';
+import { ShowCard } from '../components/ShowCard';
 import { AudioButton } from '../audio/AudioButton';
+import { ListenButton } from '../audio/ListenButton';
+import { SpeedControl } from '../audio/SpeedControl';
+import { Icon } from '../components/Icon';
+import { usePhone } from '../state/usePhone';
+import { ItemMenu, PocketMenuItem, SaveButton } from '../pocket/SaveButton';
+import { noteRecent } from '../pocket/saved';
+import { canShow, savedIdOf } from '../pocket/items';
+import { contextOf, recordExposure } from '../learning/persistence/record';
+import { EntryRecord } from '../practice/EntryRecord';
+import { PracticeLink } from '../practice/PracticeLink';
 
 export const LAST_ENTRY = 'meihua.lastEntry';
 
@@ -18,19 +34,38 @@ export function EntryPage() {
   const { id = '' } = useParams();
   const c = useContent();
   const { t } = useLocale();
+  const [params] = useSearchParams();
   const entry = c.entries.get(id);
   useEffect(() => {
-    if (entry) localStorage.setItem(LAST_ENTRY, entry.id);
+    try {
+      if (entry) localStorage.setItem(LAST_ENTRY, entry.id);
+    } catch {
+      /* private session: nothing to remember */
+    }
+    if (entry && !isAutoHidden(entry)) {
+      void noteRecent(savedIdOf(c, entry));
+      void recordExposure(entry.id, 'opened', contextOf(params.get('ret')));
+    }
+    // Only a new entry counts, not content that arrives later for the same one.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [entry]);
   if (!entry) return <NotFound />;
   return (
     <article className="page entry" aria-labelledby="entry-title">
       <ReturnBar />
-      <RouteStepper entryId={entry.id} />
+      <Need domains={['KNOWLEDGE']} loading={null} failed={null}>
+        <RouteStepper entryId={entry.id} />
+      </Need>
       <EntryHeader entry={entry} />
-      {kindOf(entry.id) === 'character' ? <CharacterDetail entry={entry} /> : <WordDetail entry={entry} />}
-      <EditorialNotes zh={entry.text['zh-CN']} />
-      <PathsList entryId={entry.id} />
+      <EntryContext id={entry.id} />
+      {/* Reading, translation and audio never wait for the graph; only the relations below do. */}
+      <Need domains={['KNOWLEDGE']} inline>
+        {kindOf(entry.id) === 'character' ? <CharacterDetail entry={entry} /> : <WordDetail entry={entry} />}
+        <EditorialNotes zh={entry.text['zh-CN']} />
+        <PathsList entryId={entry.id} />
+        {!isAutoHidden(entry) && <WhereItAppears entry={entry} />}
+      </Need>
+      <EntryRecord id={entry.id} />
       <p className="muted small">{t(entry.topic)}</p>
     </article>
   );
@@ -49,7 +84,8 @@ function NotFound() {
 
 function EntryHeader({ entry }: { entry: Entry }) {
   const { pick, locale, t } = useLocale();
-  const { tones } = useContent();
+  const { thirdToneNote } = useContent();
+  const phone = usePhone();
   const kind = kindOf(entry.id);
   return (
     <header className="entry-head">
@@ -57,17 +93,19 @@ function EntryHeader({ entry }: { entry: Entry }) {
         <Reading zh={entry.text['zh-CN']} guide={entry.guide} tones={entry.tone} size="xl" />
       </h1>
       <div className="entry-meta">
-        <AudioButton refId={entry.id} label={entry.text['zh-CN']} showMissing withSpeed />
+        {!phone && <AudioButton refId={entry.id} label={entry.text['zh-CN']} showMissing withSpeed />}
         {locale !== 'zh-CN' && (
           <p className="gloss" lang={locale}>
             {pick(entry.text)}
           </p>
         )}
         <CategoryBadge entry={entry} />
+        {phone && <PhoneActions entry={entry} />}
+        <EntryActions entry={entry} />
         {isShortThirdPair(entry.tone) && kind === 'word' && (
           <details className="connected">
             <summary>{t('tone')}</summary>
-            <p lang={locale}>{pick(tones.connected[0]!)}</p>
+            <p lang={locale}>{pick(thirdToneNote)}</p>
             <ToneContour tones={entry.tone} mode="connected" />
           </details>
         )}
@@ -77,10 +115,65 @@ function EntryHeader({ entry }: { entry: Entry }) {
   );
 }
 
+/** The two things done most, in the shape they have in the travel scenes. */
+function PhoneActions({ entry }: { entry: Entry }) {
+  const { t } = useLocale();
+  const [showing, setShowing] = useState(false);
+  const zh = entry.text['zh-CN'];
+  return (
+    <>
+      <div className="acts acts-entry">
+        <ListenButton refId={entry.id} label={zh} wide />
+        {canShow(entry) && (
+          <button type="button" className="act" onClick={() => setShowing(true)}>
+            <Icon of="expand" size={19} />
+            {t('showShort')}
+            <span className="sr-only">: {zh}</span>
+          </button>
+        )}
+      </div>
+      <SpeedControl />
+      {showing && <ShowCard cards={[entry]} start={entry.id} onClose={() => setShowing(false)} />}
+    </>
+  );
+}
+
+/** Save is always at hand; showing and the pocket wait behind "…". */
+function EntryActions({ entry }: { entry: Entry }) {
+  const c = useContent();
+  const { t } = useLocale();
+  const phone = usePhone();
+  const [showing, setShowing] = useState(false);
+  // Staff answers and personal samples are not the reader's own phrases: nothing to save or show.
+  if (isAutoHidden(entry)) return null;
+  const zh = entry.text['zh-CN'];
+  const id = savedIdOf(c, entry);
+  return (
+    <div className="entry-actions">
+      <SaveButton id={id} label={zh} text />
+      {canShow(entry) && (
+        <ItemMenu label={zh}>
+          {(close) => (
+            <>
+              {!phone && (
+                <button type="button" onClick={() => (close(), setShowing(true))}>
+                  <Presentation size={20} strokeWidth={1.7} aria-hidden="true" /> {t('show')}
+                </button>
+              )}
+              <PocketMenuItem id={id} done={close} />
+            </>
+          )}
+        </ItemMenu>
+      )}
+      <PracticeLink mode="entry" id={entry.id} />
+      {showing && <ShowCard cards={[entry]} start={entry.id} onClose={() => setShowing(false)} />}
+    </div>
+  );
+}
+
 function CharacterDetail({ entry }: { entry: Entry }) {
   const c = useContent();
   const { t, pick, locale } = useLocale();
-  const carry = useCarry();
   const glyph = entry.text['zh-CN'];
   const radical = 'radical' in entry ? c.radicals.get(entry.radical) : undefined;
   const parts = componentsOf(c, glyph);
@@ -116,37 +209,23 @@ function CharacterDetail({ entry }: { entry: Entry }) {
           </div>
         )}
       </dl>
-      {c.nav.flags.writingEnabled && c.strokes.has(glyph) && (
-        <p>
-          <Link className="btn" to={`/writing/${encodeURIComponent(glyph)}`}>
-            {t('writing')} →
-          </Link>
-        </p>
+      {c.nav.flags.writingEnabled && (
+        <Need domains={['WRITING']} loading={null} failed={null}>
+          <WritingLink glyph={glyph} />
+        </Need>
       )}
       {'contextCheck' in entry && entry.contextCheck && <p className="notice">{t('contextCheck')}</p>}
 
       {parts.length > 0 && (
         <section aria-labelledby="parts">
           <h2 id="parts">{t('visibleParts')}</h2>
-          <ul className="chips">
-            {parts.map((p) => (
-              <li key={p}>
-                <GlyphLink glyph={p} to={carry(`/g/${encodeURIComponent(p)}`)} />
-              </li>
-            ))}
-          </ul>
+          <GlyphList glyphs={parts} />
         </section>
       )}
       {asPartIn.length > 0 && (
         <section aria-labelledby="partof">
           <h2 id="partof">{t('components')}</h2>
-          <ul className="chips">
-            {asPartIn.map((p) => (
-              <li key={p}>
-                <GlyphLink glyph={p} to={carry(`/g/${encodeURIComponent(p)}`)} />
-              </li>
-            ))}
-          </ul>
+          <GlyphList glyphs={asPartIn} />
         </section>
       )}
       {variant && <VariantNote simple={variant.simple} traditional={variant.traditional} />}
@@ -155,10 +234,23 @@ function CharacterDetail({ entry }: { entry: Entry }) {
   );
 }
 
+/** Stroke data is only requested while writing practice is switched on (navigation.json). */
+function WritingLink({ glyph }: { glyph: string }) {
+  const c = useContent();
+  const { t } = useLocale();
+  if (!c.strokes.has(glyph)) return null;
+  return (
+    <p>
+      <Link className="btn" to={`/writing/${encodeURIComponent(glyph)}`}>
+        {t('writing')} →
+      </Link>
+    </p>
+  );
+}
+
 function WordDetail({ entry }: { entry: Entry }) {
   const c = useContent();
   const { t } = useLocale();
-  const carry = useCarry();
   const glyphs = glyphsOf(entry);
   const variant = variantFor(c, entry.text['zh-CN']);
   const containing = occurrencesOf(c, entry.text['zh-CN'], entry.id);
@@ -167,34 +259,12 @@ function WordDetail({ entry }: { entry: Entry }) {
       {glyphs.length > 1 && (
         <section aria-labelledby="glyphs">
           <h2 id="glyphs">{t('glyphs')}</h2>
-          <ul className="chips chips-glyphs">
-            {glyphs.map((g) => (
-              <li key={g}>
-                <GlyphLink glyph={g} to={carry(`/g/${encodeURIComponent(g)}`)} />
-              </li>
-            ))}
-          </ul>
+          <GlyphList glyphs={glyphs} />
         </section>
       )}
       {variant && <VariantNote simple={variant.simple} traditional={variant.traditional} />}
       <Occurrences list={containing} />
     </>
-  );
-}
-
-function GlyphLink({ glyph, to }: { glyph: string; to: string }) {
-  const c = useContent();
-  const { pick, locale } = useLocale();
-  const e = c.byGlyph.get(glyph);
-  return (
-    <Link to={to} className="glyph-link">
-      <Zh className="glyph-link-zh">{glyph}</Zh>
-      {e && locale !== 'zh-CN' && (
-        <span className="entry-link-gloss" lang={locale}>
-          {pick(e.text)}
-        </span>
-      )}
-    </Link>
   );
 }
 
@@ -216,18 +286,11 @@ function VariantNote({ simple, traditional }: { simple: string; traditional: str
 export function Occurrences({ list, title }: { list: Entry[]; title?: string }) {
   const { t } = useLocale();
   if (!list.length) return null;
-  const shown = list.slice(0, 24);
   return (
     <section aria-labelledby="occ">
       <h2 id="occ">{title ?? t('related')}</h2>
       <p className="muted small">{t('spellingNote')}</p>
-      <ul className="chips">
-        {shown.map((e) => (
-          <li key={e.id}>
-            <EntryLink entry={e} />
-          </li>
-        ))}
-      </ul>
+      <LexemeList items={list.slice(0, 24)} study />
     </section>
   );
 }

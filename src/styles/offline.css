@@ -1,0 +1,420 @@
+/* Offline, preferences and messages. Same tokens and type as the rest; rules instead of cards. */
+:root {
+  /* Discreet mineral green for "done" and "correct" only, always with an icon or a word beside it. */
+  --mineral: #38604f;
+  --mineral-soft: #e9efeb;
+  --wine-soft: #f8edf1;
+  --top-h: calc(64px + env(safe-area-inset-top, 0px));
+}
+.shell {
+  min-height: 100dvh;
+}
+.topbar {
+  min-height: var(--top-h);
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.shell-body {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* ---------- Menu ---------- */
+.prefs-toggle {
+  display: inline-grid;
+  position: relative;
+}
+.prefs-mark {
+  position: absolute;
+  right: 3px;
+  bottom: 5px;
+  padding: 1px;
+  border-radius: 50%;
+  background: var(--reading);
+  color: var(--wine);
+}
+.prefs {
+  align-items: center;
+  gap: 8px 20px;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+}
+.prefs-lang {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.prefs-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.prefs-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .prefs-links a:hover {
+    text-decoration: underline;
+  }
+}
+.prefs-status {
+  margin: 0 0 0 auto;
+}
+@media (min-width: 601px) {
+  .prefs-lang {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .prefs-links {
+    flex-direction: column;
+    flex-basis: 100%;
+    gap: 0;
+  }
+  .prefs-links a + a {
+    border-top: 1px solid var(--line);
+  }
+  .prefs-status {
+    margin: 0;
+  }
+}
+@media (max-width: 860px) {
+  .topbar {
+    padding-left: max(8px, env(safe-area-inset-left, 0px));
+    padding-right: max(8px, env(safe-area-inset-right, 0px));
+  }
+}
+
+/* ---------- Messages ---------- */
+.update-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 8px max(16px, env(safe-area-inset-left, 0px));
+  background: var(--xuan);
+  border-bottom: 1px solid var(--line);
+}
+.link-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--interact);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.toaster {
+  position: fixed;
+  z-index: 40;
+  left: 0;
+  right: 0;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  justify-content: center;
+  padding: 0 12px;
+  pointer-events: none;
+}
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 4px 12px;
+  max-width: min(100%, 34rem);
+  padding: 6px 6px 6px 18px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--reading);
+  pointer-events: auto;
+}
+.toast button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.toast .toast-action {
+  padding: 0 10px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.toast button:focus-visible {
+  outline-color: var(--reading);
+  outline-offset: -3px;
+}
+@media (max-width: 760px) {
+  .toaster {
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- Available offline ---------- */
+.btn-quiet {
+  border-color: transparent;
+  background: none;
+  padding-inline: 10px;
+}
+.app-state {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+}
+.app-state svg {
+  flex: none;
+  color: var(--wine);
+}
+.app-state[data-state='ready'] svg {
+  color: var(--mineral);
+}
+.install-hint {
+  display: flex;
+  gap: 14px;
+  margin: 20px 0;
+  padding: 16px 18px;
+  background: var(--xuan);
+  border-radius: var(--radius);
+}
+.install-hint svg {
+  flex: none;
+  color: var(--wine);
+}
+.install-hint h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+.install-hint p {
+  margin: 0;
+  max-width: 60ch;
+}
+.packs {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.pack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.pack h3 {
+  margin: 0 0 2px;
+  font-size: 1.12rem;
+}
+.pack p {
+  margin: 0;
+}
+.pack-about {
+  max-width: 56ch;
+}
+.pack-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.pack-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+.pack-state.is-installed {
+  color: var(--mineral);
+}
+.pack-state.is-damaged,
+.pack-state.is-outdated {
+  color: var(--interact);
+}
+.pack-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 8px;
+}
+.pack-progress,
+.pack-trouble,
+.pack-ask,
+.pack-dates {
+  grid-column: 1 / -1;
+}
+.pack-progress progress {
+  width: 100%;
+  height: 6px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--line);
+  accent-color: var(--wine);
+  appearance: none;
+}
+.pack-progress progress::-webkit-progress-bar {
+  background: var(--line);
+  border-radius: 3px;
+}
+.pack-progress progress::-webkit-progress-value {
+  background: var(--wine);
+  border-radius: 3px;
+}
+.pack-progress progress::-moz-progress-bar {
+  background: var(--wine);
+  border-radius: 3px;
+}
+.pack-trouble {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--interact);
+}
+.pack-trouble svg {
+  flex: none;
+  margin-top: 2px;
+}
+.pack-ask {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 12px 14px;
+  background: var(--xuan);
+  border-radius: var(--radius);
+}
+.pack-ask p {
+  flex: 1 1 16rem;
+}
+.packs-city .pack {
+  padding: 12px 0;
+}
+.packs-city h3 [lang='zh-CN'] {
+  margin-right: 6px;
+  font-size: 1.35rem;
+}
+.rehearsal {
+  margin-top: 40px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.rehearsal > p {
+  max-width: 62ch;
+}
+.rehearsal-result p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rehearsal-result svg {
+  flex: none;
+  color: var(--wine);
+}
+.rehearsal-result[data-ok='true'] svg {
+  color: var(--mineral);
+}
+@media (max-width: 600px) {
+  .pack {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .pack-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .pack-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* ---------- Preferences and backup ---------- */
+.settings-rows {
+  border-top: 1px solid var(--line);
+}
+.settings-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  min-height: 64px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.settings-hint {
+  display: block;
+}
+.backup > p {
+  max-width: 64ch;
+}
+.backup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.backup-actions > p {
+  flex-basis: 100%;
+  margin: 0;
+}
+.backup-preview {
+  margin-top: 20px;
+  padding: 18px;
+  background: var(--reading);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.backup-preview h3 {
+  margin-top: 0;
+}
+.backup-preview table {
+  width: 100%;
+  max-width: 34rem;
+  margin-bottom: 16px;
+  border-collapse: collapse;
+}
+.backup-preview th,
+.backup-preview td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-weight: 400;
+}
+.backup-preview thead th {
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+.backup-preview tbody th {
+  text-align: left;
+}
+.settings-about {
+  margin-top: 40px;
+}
+
+/* ---------- Her own recording, on the song page of the published app ---------- */
+.bring-recording {
+  margin: 8px 0 24px;
+  padding: 18px;
+  background: var(--xuan);
+  border-radius: 14px;
+}
+.bring-recording h2 {
+  margin-top: 0;
+}
+.bring-recording p {
+  max-width: 60ch;
+}

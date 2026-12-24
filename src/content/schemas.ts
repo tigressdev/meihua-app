@@ -213,8 +213,32 @@ export const Article = z.object({
   cityIds: Ids,
   mediaIds: Ids,
   calendarNote: CalendarNote.optional(),
+  /* Articles that came in an editorial pack (src/editorial/schema.ts) may bring more; those of the extension have none of this. */
+  slug: z.string().optional(),
+  subtitle: Trilingual.optional(),
+  summary: Trilingual.optional(),
+  topicKeys: Ids.optional(),
+  landmarkIds: Ids.optional(),
+  sceneIds: Ids.optional(),
+  historicalPeriodIds: Ids.optional(),
+  characterIds: Ids.optional(),
+  relatedArticleIds: Ids.optional(),
+  learningObjectives: z.array(Trilingual).optional(),
+  readingMinutes: z.number().int().positive().optional(),
+  sourceKind: z.string().optional(),
+  version: z.number().int().positive().optional(),
+  pack: z.string().optional(),
+  /** Words the text itself explains, so that the list at the end does not repeat them. */
+  inText: Ids.optional(),
+  /** The text has its own invitation to practise, so the one at the end is left out. */
+  practiceInText: z.boolean().optional(),
+  /** The rest of a long text, fetched when it is opened. Named after its content: a stored copy is never out of date. */
+  bodySrc: z.string().regex(/^articles\/[a-z0-9-]+\.[0-9a-f]{12}\.json$/).optional(),
 });
 export const CultureExtension = z.array(Article);
+/** periods.json: dynasties, periods and events of the editorial packs. Empty until one brings them. */
+export const Periods = z.array(z.object({ id: z.string(), title: Trilingual, kind: z.enum(['dynasty', 'period', 'event']), from: z.number().int(), to: z.number().int().nullable(), when: Trilingual, text: Trilingual.optional(), sourceIds: Ids, version: z.number().int().positive() }));
+export type Period = z.infer<typeof Periods>[number];
 export type Article = z.infer<typeof Article>;
 
 export const SceneGroup = z.object({ id: z.string(), title: Trilingual, expressionIds: Ids });
@@ -273,6 +297,70 @@ export const Navigation = z.object({
   passport: z.object({ action: Trilingual, undo: Trilingual, description: Trilingual }).passthrough(),
 });
 export type Navigation = z.infer<typeof Navigation>;
+
+/* ---------- Derived files (scripts/sync-content.mjs): same facts, smaller shape, no new content ---------- */
+
+/** What ArtSlot needs to draw a picture; production fields (prompt, generator) stay out of the browser. */
+export const ArtRef = ArtItem.pick({ id: true, path: true, ratio: true, alt: true }).extend({ approved: z.boolean() });
+
+/** core.json: everything the shell needs before any page content arrives. */
+export const CoreIndex = z.object({
+  version: ContentVersion,
+  ui: UiStrings,
+  nav: Navigation,
+  journey: Journey,
+  /** Staff answers that may only appear inside an opened dialogue. */
+  staffOnly: Ids,
+  pitchLevels: Tones.shape.pitchLevels,
+  /** tones.connected[0]: the documented rule for a short 3 + 3 word. */
+  thirdToneNote: Trilingual,
+  art: z.array(ArtRef),
+  /** Characters in the content that the bundled font subsets lack; normally empty. */
+  fontGap: z.string().default(''),
+  /** Chinese for interface strings, approved in an editorial pack: key → text. */
+  chinese: z.record(z.string(), z.string().min(1)).default({}),
+});
+export type CoreIndex = z.infer<typeof CoreIndex>;
+
+/** audio-index.json: [clip id, folder, voice, refs] for every clip that may be played. */
+export const AudioIndex = z.object({
+  voices: z.array(z.string()),
+  folders: z.array(z.string().regex(/^public\/audio\/(?:zh-CN\/[a-z-]+\/)?$/)),
+  clips: z.array(z.tuple([z.string().regex(/^[0-9a-f]{16}$/), z.number().int().nonnegative(), z.number().int().nonnegative(), Ids])),
+});
+export type AudioIndex = z.infer<typeof AudioIndex>;
+
+/** song-index.json: the entry behind each sung word; null where the dictionary has none. */
+export const SongIndex = z.array(
+  z.object({
+    id: z.string().regex(/^v\d{2}$/),
+    /** As sung and printed: traditional characters. */
+    zh: z.string().min(1),
+    tokens: z.array(z.object({ id: z.string(), zh: z.string().min(1), entry: z.string().regex(/^[CWE]\d{4}$/).nullable() })),
+    occurrences: Ids,
+  }),
+);
+export type SongVerse = z.infer<typeof SongIndex>[number];
+
+const Src = z.string().regex(/^\/culture\/[a-z0-9/-]+\.(?:webp|avif)$/);
+/** media-local.json: documentary images saved in public/culture (tools/media). */
+export const LocalMedia = z.object({
+  id: z.string(),
+  kind: z.enum(['photograph', 'artwork']),
+  origin: z.enum(['commons', 'met']),
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+  thumbnailSrc: Src,
+  cardSrc: Src,
+  readingSrc: Src,
+  /** Real pixel widths of the three files, for srcset. */
+  widths: z.tuple([z.number().int().positive(), z.number().int().positive(), z.number().int().positive()]),
+  tint: z.string().nullable(),
+  attribution: z.string(),
+  transformation: z.string(),
+});
+export const LocalMediaList = z.array(LocalMedia);
+export type LocalMedia = z.infer<typeof LocalMedia>;
 
 /** syllables.json values only: the build drops the syllable keys, which are pinyin. */
 export const Syllables = z.array(z.object({ 'pt-BR': z.string().min(1), en: z.string().min(1), examples: z.array(z.string()) }));
