@@ -1,20 +1,17 @@
-import { Loader2, Pause, Play } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
-import { useContent } from '../content/ContentProvider';
+import { Loader2, Pause, Volume2 } from 'lucide-react';
 import { useLocale } from '../i18n/locale';
-import { clipFor, clipUrl, currentClip, DEFAULT_VOICE, onExclusiveChange, playExclusive, probeClip } from './clips';
-import { applySpeed, onSpeedChange } from './speed';
+import { isOnline } from '../offline/online';
 import { SpeedControl } from './SpeedControl';
-
-type State = 'idle' | 'loading' | 'playing' | 'error';
+import { useClip } from './useClip';
 
 /**
- * Plays an approved clip for (ref, voice). Renders nothing while the MP3 is absent or unapproved,
- * or a quiet "not available yet" note when `showMissing` is set.
+ * Plays an approved clip for (ref, voice). Renders nothing for an item without a clip,
+ * or a quiet "not available yet" note when `showMissing` is set. audio-index.json only lists clips whose
+ * MP3 exists, so there is no request until the reader presses play.
  */
 export function AudioButton({
   refId,
-  voice = DEFAULT_VOICE,
+  voice,
   label,
   showMissing = false,
   withSpeed = false,
@@ -26,68 +23,23 @@ export function AudioButton({
   /** Show the shared 0,75× / 0,9× / 1× selector next to this button. */
   withSpeed?: boolean;
 }) {
-  const c = useContent();
   const { t } = useLocale();
-  const job = clipFor(c.audio, refId, voice);
-  const url = job ? clipUrl(import.meta.env.BASE_URL, job) : null;
-  const [ok, setOk] = useState<boolean | null>(null);
-  const [state, setState] = useState<State>('idle');
-  const el = useRef<HTMLAudioElement | null>(null);
+  const { known, url, state, toggle } = useClip(refId, voice);
 
-  useEffect(() => {
-    let alive = true;
-    if (url) void probeClip(url).then((v) => alive && setOk(v));
-    return () => {
-      alive = false;
-    };
-  }, [url]);
-
-  useEffect(
-    () =>
-      onExclusiveChange(() => {
-        if (el.current && currentClip() !== el.current) setState((s) => (s === 'playing' || s === 'loading' ? 'idle' : s));
-      }),
-    [],
-  );
-  useEffect(() => () => el.current?.pause(), []);
-  // A speed change also affects a clip that is already playing.
-  useEffect(() => onSpeedChange(() => el.current && applySpeed(el.current)), []);
-
-  if (!url || !ok) return showMissing ? <span className="muted small">{t('travelNoAudio')}</span> : null;
-
-  const toggle = () => {
-    if (!el.current) {
-      const a = new Audio(url);
-      a.addEventListener('playing', () => setState('playing'));
-      a.addEventListener('ended', () => setState('idle'));
-      a.addEventListener('pause', () => setState((s) => (s === 'error' ? s : 'idle')));
-      a.addEventListener('error', () => setState('error'));
-      el.current = a;
-    }
-    const a = el.current;
-    if (state === 'playing') {
-      a.pause();
-      return;
-    }
-    setState('loading');
-    playExclusive(a);
-    applySpeed(a);
-    a.currentTime = 0;
-    a.play().catch(() => setState('error'));
-  };
+  if (!url) return showMissing && known ? <span className="muted small">{t('travelNoAudio')}</span> : null;
 
   const icon = { size: 20, strokeWidth: 1.7, 'aria-hidden': true } as const;
   return (
     <span className="audio-btn-wrap">
-      <button type="button" className="icon-btn audio-btn" onClick={toggle} aria-busy={state === 'loading'}>
-        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} /> : <Play {...icon} />}
+      <button type="button" className="icon-btn audio-btn" onClick={toggle} data-state={state} aria-busy={state === 'loading'}>
+        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} /> : <Volume2 {...icon} />}
         <span className="sr-only">
           {state === 'playing' ? t('pause') : t('play')}: {label}
         </span>
       </button>
       {state === 'error' && (
         <span role="alert" className="small">
-          {t('audioError')}
+          {t(isOnline() ? 'audioError' : 'audioNotOnDevice')}
         </span>
       )}
       {state === 'loading' && <span className="sr-only">{t('audioLoading')}</span>}

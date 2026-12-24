@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { ArrowDown, ArrowUp, RotateCcw, Stamp } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
@@ -6,21 +7,22 @@ import type { JourneyStop } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { ArtSlot } from '../components/ArtSlot';
 import { MediaCredits, SourceList } from '../components/Refs';
-import { ContextGlossary, MediaVisuals, cityArt } from '../meihuaUX/integration';
+import { LexemeList } from '../components/InlineLexeme';
+import { MediaVisuals, cityArt } from '../meihuaUX/integration';
 import { Reading } from '../components/Reading';
 import { AudioButton } from '../audio/AudioButton';
+import { ListenButton } from '../audio/ListenButton';
 import { Zh } from '../components/Zh';
 import { PassportStamp } from '../components/PassportStamp';
-import { effectiveOrder, move, updateProgress, useProgress } from '../state/progress';
+import { SaveButton } from '../pocket/SaveButton';
+import { PracticeLink } from '../practice/PracticeLink';
+import { noteBookmark } from '../pocket/saved';
+import { move, updateProgress, useProgress } from '../state/progress';
+import { useOrderedStops } from '../state/stops';
+import { usePhone } from '../state/usePhone';
+import { DestinationCard } from '../scenes/DestinationCard';
 
 const icon = { size: 24, strokeWidth: 1.7, 'aria-hidden': true } as const;
-
-export function useOrderedStops(): JourneyStop[] {
-  const c = useContent();
-  const p = useProgress();
-  const ids = effectiveOrder(p.order, c.journey.map((s) => s.city));
-  return ids.map((id) => c.journey.find((s) => s.city === id)!).filter(Boolean);
-}
 
 /** 11-stop itinerary: schematic map, reorderable timeline (the accessible list), stamps. */
 export function Journey() {
@@ -29,10 +31,12 @@ export function Journey() {
   const p = useProgress();
   const stops = useOrderedStops();
   const ids = stops.map((s) => s.city);
+  const phone = usePhone();
   const custom = p.order !== null && ids.join() !== c.journey.map((s) => s.city).join();
   return (
     <div className="page">
       <h1>{t('navItinerary')}</h1>
+      {phone && <DestinationCard />}
       <div className="journey-layout">
         <JourneyMap stops={stops} stamps={p.stamps} />
         <section aria-labelledby="timeline" className="journey-timeline">
@@ -148,10 +152,15 @@ export function City() {
   const { id = '' } = useParams();
   const c = useContent();
   const { t, pick, locale } = useLocale();
+  const phone = usePhone();
   const p = useProgress();
   const stops = useOrderedStops();
   const stop = stops.find((s) => s.city === id);
   const city = c.entries.get(id);
+  const found = !!stop && !!city;
+  useEffect(() => {
+    if (found) noteBookmark('journey', `city:${id}`, `/journey/${id}`);
+  }, [found, id]);
   if (!stop || !city)
     return (
       <div className="page">
@@ -169,7 +178,7 @@ export function City() {
   const stamped = p.stamps.includes(id);
   return (
     <article className="page city">
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to="/journey" className="btn btn-return">
           ← {t('trip')}
         </Link>
@@ -184,7 +193,11 @@ export function City() {
             <h1>
               <Reading zh={city.text['zh-CN']} guide={city.guide} tones={city.tone} size="xl" />
             </h1>
-            <AudioButton refId={city.id} label={city.text['zh-CN']} withSpeed />
+            <span className="title-actions">
+              {phone ? <ListenButton refId={city.id} label={city.text['zh-CN']} /> : <AudioButton refId={city.id} label={city.text['zh-CN']} withSpeed />}
+              <SaveButton id={`city:${id}`} label={city.text['zh-CN']} />
+              <PracticeLink mode="city" id={id} />
+            </span>
             {locale !== 'zh-CN' && (
               <p className="gloss" lang={locale}>
                 {pick(city.text)}
@@ -197,7 +210,11 @@ export function City() {
           <h1>
             <Reading zh={city.text['zh-CN']} guide={city.guide} tones={city.tone} size="xl" />
           </h1>
-          <AudioButton refId={city.id} label={city.text['zh-CN']} withSpeed />
+          <span className="title-actions">
+            {phone ? <ListenButton refId={city.id} label={city.text['zh-CN']} /> : <AudioButton refId={city.id} label={city.text['zh-CN']} withSpeed />}
+            <SaveButton id={`city:${id}`} label={city.text['zh-CN']} />
+            <PracticeLink mode="city" id={id} />
+          </span>
           {locale !== 'zh-CN' && (
             <p className="gloss" lang={locale}>
               {pick(city.text)}
@@ -216,28 +233,25 @@ export function City() {
           <h2 id="hl">{t('cityHighlights')}</h2>
           {ext.highlights.map((h) => (
             <article key={h.id} className="highlight" aria-labelledby={`hl-${h.id}`}>
-              <h3 id={`hl-${h.id}`}>
-                <Zh>{h.title['zh-CN']}</Zh>
-                {locale !== 'zh-CN' && (
-                  <span className="h-sub" lang={locale}>
-                    {' '}
-                    · {pick(h.title)}
-                  </span>
-                )}
-              </h3>
+              <div className="highlight-head">
+                <h3 id={`hl-${h.id}`}>
+                  <Zh>{h.title['zh-CN']}</Zh>
+                  {locale !== 'zh-CN' && (
+                    <span className="h-sub" lang={locale}>
+                      {' '}
+                      · {pick(h.title)}
+                    </span>
+                  )}
+                </h3>
+                <SaveButton id={`landmark:${h.id}`} label={h.title['zh-CN']} />
+              </div>
               <MediaVisuals ids={h.mediaIds} fallback={cityArt(c, id)} />
               <p lang={locale}>{pick(h.body)}</p>
               <p className="observe" lang={locale}>
                 <strong>{t('cultureObserve')}:</strong> {pick(h.observe)}
               </p>
-              <ContextGlossary
-                ids={h.entryIds}
-                context={{ kind: 'highlight', cityId: id, highlightId: h.id }}
-                ret={`city:${id}`}
-                visibleMedia={h.mediaIds}
-                label={t('cityWords')}
-              />
-              <MediaCredits ids={h.mediaIds} shown />
+              <LexemeList ids={h.entryIds} ret={`city:${id}`} label={`${t('cityWords')}: ${h.title['zh-CN']}`} />
+              <MediaCredits ids={h.mediaIds} />
               <SourceList ids={h.sourceIds} />
             </article>
           ))}
@@ -245,7 +259,7 @@ export function City() {
       )}
       <section aria-labelledby="here">
         <h2 id="here">{t('cityWords')}</h2>
-        <ContextGlossary ids={stop.links} context={{ kind: 'city', cityId: id }} ret={`city:${id}`} />
+        <LexemeList ids={stop.links} ret={`city:${id}`} study />
       </section>
       {scenes.length > 0 && (
         <section aria-labelledby="useful">

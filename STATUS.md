@@ -1,6 +1,6 @@
 # Meihua · STATUS
 
-Updated 2026-12-20. Phases 1 (vertical slice), 2 (dictionary, Hanzi lab, radicals, pronunciation, writing), 3 (itinerary, passport, discovery, culture) and 4 (Helen's complement `meihua-complemento-fase4`: five-macro navigation, city highlights, travel mode, culture articles, audio gate, local song media) are complete and run locally. 14 of Helen's 36 illustrations (all 11 cities) are mapped and shown. Nothing has been deployed, pushed or published. No images, audio, translations, Chinese or respellings were generated.
+Updated 2026-12-24: see "Onda offline e aprendizagem" at the end, which replaces anything older here about offline use, progress, documentary images, audio and tests. History below, from 2026-12-20. Phases 1 (vertical slice), 2 (dictionary, Hanzi lab, radicals, pronunciation, writing), 3 (itinerary, passport, discovery, culture) and 4 (Helen's complement `meihua-complemento-fase4`: five-macro navigation, city highlights, travel mode, culture articles, audio gate, local song media) are complete and run locally. 14 of Helen's 36 illustrations (all 11 cities) are mapped and shown. Nothing has been deployed, pushed or published. No images, audio, translations, Chinese or respellings were generated.
 
 ## How to run
 
@@ -51,7 +51,7 @@ Checks: `npm run lint`, `npm run typecheck`, `npm test`, `npm run e2e` (needs `n
 - **Passport** (`/passport`): the 11 stamps set in type from `journey.json` (real glyphs, no drawn seals), filled or outlined.
 - **Discovery tile** on Home rotates daily across culture topics, graph routes and scenes, with an "Outra descoberta" button. The continue tile stays.
 - **Culture** (`/culture`): topics opened one at a time in file order (replaced in phase 4 by the open index).
-- Progress (order, stamps, culture count, discovery offset) lives in a versioned local store (`src/state/progress.ts`, key `meihua.progress`, v1) that validates what it reads. Phase 5 moves it to IndexedDB with export/import.
+- Progress (order, stamps, culture count, discovery offset) lives in a versioned local store (`src/state/progress.ts`, key `meihua.progress`, v1) that validates what it reads. Since 2026-12-24 it also lives in IndexedDB, with backup and restore.
 
 ## Completed (phase 4, from `meihua-complemento-fase4.zip`)
 
@@ -117,19 +117,17 @@ Screenshots were reviewed at both widths. Not yet tested on real mobile hardware
 | --- | --- |
 | Distinguish 入口 from 出口 in context | Done (cards, tone pair note, scenes) |
 | Change language without losing the selected item | Done |
-| Play a validated audio sample | **Waiting on audio**: the player and approval gate are ready; no MP3 has been produced or approved yet, so controls stay hidden. |
-| Find a hotel-window request offline | Card works; offline/PWA is phase 5 |
+| Play a validated audio sample | Done: 1,605 approved clips play, online and offline |
+| Find a hotel-window request offline | Done: tested with the server switched off, after a reload (Chrome; real iPhone still to be tried) |
 | Return to the city | Done (city return token) |
 | No generated characters burned into art | Done (no art generated; seal uses real glyph in type) |
 
 ## Remaining dependencies
 
-- **Audio**: run `kit/tools/audio.py` (see `kit/docs/MEDIA.md`) on your machine, compare Xiaoxiao vs Xiaoyi on the six anchors, then copy MP3s into `public/audio/`. The container cannot reach the TTS service, and synthesis is your call.
-- **Art**: 22 remaining images (12 scenes, xiaomei, bird, flower, music, hero, mist, paper and mobile variants) per `kit/art/IMAGE_PROMPT_BOOK.md`, saved at the manifest paths, then mark `approved` in `production.csv`.
-- **Audio for the complement**: `kit/tools/audio.py` only knows the kit's 1572 jobs and writes into `kit/public/audio/`. The 45 complement jobs (37 Xiaoxiao, 8 Yunxi for the staff lines) are in `extension/data/audio-extension.json`. Generate them on your machine, copy all MP3s to `public/audio/`, listen, then list the approved files in `audio/approved.csv`. `extension/tools/verify_audio.py` checks them technically (ffprobe); listening is still yours.
-- **Documentary images** (18 in `media.json`): only credited and linked for now. Downloading or bundling any of them needs your check of each licence page and the crop/credit rules.
-- **Art candidates** (7 in `art-candidates.json`): the files were not in the zip. Send them and I will map them like the others; none is approved automatically.
-- **Mobile hardware** check before claiming offline reliability abroad (phase 5).
+- **Audio**: 268 clips on review hold and 1 proposed. The decisions go in `audio/tts-decisions.csv`; the list is in `reports/wave-5/02-media/audio-pending.csv`.
+- **Art**: 18 of the 36 planned images are approved. Mark the others in `art/approved.csv`.
+- **Documentary images**: all 18 are in the app, with author and licence. 6 sights and 9 articles have no photograph yet.
+- **A real iPhone**: follow `docs/MOBILE_QA.md` before the trip.
 
 ## Editorial questions for Helen
 
@@ -173,11 +171,9 @@ Screenshots were reviewed at both widths. Not yet tested on real mobile hardware
 
 - **Azure AI Speech (20/12, done for eligible items)**: Helen approved ("tudo", max quality). 1,605 MP3s generated with zh-CN-XiaoxiaoNeural (staff lines Yunxi), 48 kHz 192 kbps mono, in `public/audio/zh-CN/<category>/` (77 MB, versionable; `.env.local` ignored). 0 failures, `validate` 0 problems, ~8,300 billable chars sent (≈ US$0.13 at the reference price). 269 held items not generated. `sync-content.mjs` ships every manifest clip (`src/data/audio-manifest.json`, no pinyin) unless `audio/approved.csv` says `no` for it. Play buttons: entry pages (all characters/words/expressions), city pages, tone set, travel rows and dialogues; shared speed selector 0.75× / 0.9× / 1× (pitch kept, remembered in `meihua.audioSpeed`). vite dev sync now ignores `public/audio/zh-CN` and is debounced. Tests: lint, typecheck, 43/43 unit, build OK; e2e not rerun. Nothing committed.
 
-## Next phases (not started)
+## Next phases
 
-4. ~~Audio and local media, LRC line sync with offset, manual timestamping~~ done in phase 4 (player waits for approved MP3s).
-5. IndexedDB progress with versioned schema, import/export, PWA packs.
-6. Exposure vs assessed evidence tracking, full failure-mode tests.
+Phases 4.5 to 6.1 were done on 2026-12-24 (last section). What is left is in `docs/KNOWN_LIMITATIONS.md`.
 
 ## Arte: ameixeira, pardal e Xiaomei (2026-12-21)
 - Aprovadas em art/approved.csv: music (ameixeira na neve, topo da página Música), hero (galho com pardal, capa do Início), bird (pardal, no cartão Descoberta do Início), xiaomei (guia, no topo do Modo viagem). 18/36 imagens.
@@ -217,3 +213,34 @@ Aplicado no app atual, sem recriar nada. A demonstração HTML do kit não foi c
 **Pendências editoriais**
 - 29. Textos novos de interface no appStrings: Neste contexto, Ponto turístico, Aparece neste trecho/artigo, Parada da jornada, Sinais, Frase, Palavras dos percursos (PT/EN/ZH). Precisam da sua revisão.
 - 30. 故 não está entre os 350 caracteres de lição, então aparece sem leitura própria no painel de 故宫; 宫 mostra "gong".
+
+## Onda offline e aprendizagem (2026-12-24)
+
+Fases 4.5, 5, 5.1, 6 e 6.1. Os detalhes estão em `docs/`; aqui fica o resumo.
+
+- **Carregamento**: um arquivo por domínio, pedido quando a tela precisa. Uma falha em Cultura não impede o Dicionário. Fontes chinesas em subconjuntos do acervo.
+- **Imagens documentais**: 18 de 18 no app (11 do Wikimedia Commons, 7 do Met), cada licença confirmada na fonte.
+- **Áudio**: 1.605 arquivos decodificados um a um, todos válidos. Nenhum foi gerado, movido ou trocado.
+- **Offline**: PWA instalável, oito pacotes para baixar, pausar, conferir e remover.
+- **Progresso**: IndexedDB, com migração do que já existia e cópia de segurança em arquivo.
+- **Viagem**: favoritos, Meu bolso de viagem, "Estou em…" e cartão em tela cheia com anterior e próximo.
+- **Conexões**: grafo calculado sobre os dados existentes, com origem e regra em cada relação.
+- **Praticar**: dentro do Dicionário, dez tipos de exercício e revisão em 1, 3, 7, 14, 30 e 60 dias.
+- **Editorial**: importador com simulação e modelos para artigos longos. Nenhum artigo novo foi escrito.
+- **Música**: tela, tempos e camadas iguais. O pinyin continua só nela. Publicações saem sem a gravação; cada pessoa escolhe a sua no aparelho.
+- **Testes**: 985 de 985 no navegador, 220 de 220 unitários; tipos, estilo, kit, extensão e mídia sem erro.
+- **Ainda não testado**: iPhone real, Safari, GitHub Actions e Vercel.
+
+**Atualização visual mobile (2026-12-24)**
+- Até 760 px, as cenas usam `src/scenes` (SceneHero, SignStrip, PhraseDeck, PocketShortcut, IconButton) e `src/styles/scene.css`. A partir de 768 px nada mudou.
+- A arte `scene-airport` está aprovada; a flor continua à espera.
+- Testes: 1217 de 1217 no navegador, 228 de 228 unitários. Detalhes em `reports/wave-5/10-mobile-ui/RESULTADOS.md`.
+
+**Refinamento mobile e consulta lexical (2026-12-24)**
+- Tocar em uma palavra abre som e tradução no próprio lugar (`InlineLexeme`). As páginas completas abrem só de propósito.
+- Dicionário com uma busca só, na barra de cima. `/search` leva a ele.
+- Testes: 1442 de 1442 no navegador, 241 de 241 unitários. Detalhes em `reports/wave-5/11-refinamento-mobile/RELATORIO.md`.
+
+**Pendências editoriais novas**
+- 31. 314 textos novos da interface estão sem chinês, à espera de tradução aprovada: `reports/editorial/linguistic-backlog.csv`.
+- 32. 255 relações prováveis entre caracteres esperam decisão; nenhuma aparece no app.

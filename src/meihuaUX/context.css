@@ -1,18 +1,14 @@
-.mh-rail{display:flex;flex-direction:column;width:68px;gap:5px;padding:8px;box-sizing:border-box;background:#f7f6f2;border-right:1px solid #e6e2df}
-.mh-rail.full{width:212px}.mh-rail a,.mh-rail button,.mh-gloss button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;border:0;background:none;color:inherit;font:inherit;text-decoration:none;border-radius:9px;cursor:pointer}
+.mh-rail{display:flex;flex-direction:column;width:68px;gap:5px;padding:8px;box-sizing:border-box;background:#f7f6f2;border-right:1px solid var(--line)}
+.mh-rail.full{width:212px}.mh-rail a,.mh-rail button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;border:0;background:none;color:inherit;font:inherit;text-decoration:none;border-radius:9px;cursor:pointer}
 .mh-rail.full a{justify-content:flex-start;padding-left:10px}.mh-rail:not(.full) span{display:none}
-.mh-rail .selected,.mh-gloss button[aria-expanded=true]{background:#f3e8ec;color:#922145}
-.mh-gloss>div{margin-block:8px;border:1px solid #e6e2df;border-radius:12px}
-.mh-gloss button{width:100%;text-align:left;padding:10px 14px;justify-content:flex-start;flex-wrap:wrap}
-.mh-gloss button svg{margin-left:auto;width:20px}.mh-gloss button[aria-expanded=true] svg{transform:rotate(180deg)}
-.mh-gloss [role=region]{padding:14px;overflow-wrap:anywhere}
+.mh-rail .selected{background:var(--tint);color:var(--wine)}
 .mh-photo{margin:12px 0}.mh-photo img{width:100%;display:block;max-height:52vh;object-fit:contain;background:#f7f6f2;border-radius:12px}.mh-photo figcaption{font-size:.875rem;margin-top:6px}
 .mh-cover{display:block;position:relative;min-height:110px;background:#f7f6f2;margin-bottom:16px}
 .mh-cover img{width:100%;height:110px;object-fit:cover;border-radius:12px 12px 0 0}
 .mh-cover svg{position:absolute;bottom:-9px;right:12px;border-radius:50%;padding:9px;background:#fff;color:#922145;box-sizing:content-box}
-.mh-rail :focus-visible,.mh-gloss :focus-visible{outline:2px solid #922145;outline-offset:2px}
+.mh-rail :focus-visible{outline:2px solid #922145;outline-offset:2px}
 @media(max-width:760px){
-.mh-rail,.mh-rail.full{width:100%;position:fixed;bottom:0;left:0;z-index:12;flex-direction:row;gap:0;padding:5px 3px calc(5px + env(safe-area-inset-bottom));border-top:1px solid #e6e2df}
+.mh-rail,.mh-rail.full{width:100%;position:fixed;bottom:0;left:0;z-index:12;flex-direction:row;gap:0;padding:5px 3px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .mh-rail a,.mh-rail.full a{flex:1;min-width:0;flex-direction:column;font-size:.8rem;padding:4px 0;text-align:center;gap:2px;overflow-wrap:anywhere}
 .mh-rail button{display:none}.mh-rail:not(.full) span{display:block}
 body:has(.mh-rail) main{padding-bottom:calc(110px + env(safe-area-inset-bottom));min-width:0}

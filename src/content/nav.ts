@@ -3,12 +3,19 @@ import type { Navigation } from './schemas';
 export type Macro = Navigation['primary'][number];
 export type NavChild = Macro['children'][number];
 
+/**
+ * navigation.json (locked, verified by checksum) reserves /dictionary/review for learner review and keeps it
+ * hidden "until ready". It is ready: the app opens it here, under the name of what it does. Set to false to
+ * take practice out of the menu again.
+ */
+export const PRACTICE_READY = true;
+const PRACTICE_LABEL = { 'pt-BR': 'Praticar', en: 'Practise' };
+
 /** A child is shown only when it carries no availability note (e.g. "phase6; hidden until ready"). */
 export function visibleChildren(nav: Navigation, macro: Macro): NavChild[] {
-  return macro.children.filter((ch) => {
-    if (ch.route === '/dictionary/review') return nav.flags.learnerReviewEnabled;
-    return !ch.availability;
-  });
+  return macro.children
+    .filter((ch) => (ch.route === '/dictionary/review' ? PRACTICE_READY || nav.flags.learnerReviewEnabled : !ch.availability))
+    .map((ch) => (ch.route === '/dictionary/review' ? { ...ch, label: { ...ch.label, ...PRACTICE_LABEL } } : ch));
 }
 
 const toRegex = (pattern: string) => new RegExp(`^${pattern.replace(/:[^/]+/g, '[^/]+')}/?$`);

@@ -14,6 +14,7 @@ import {
 import { lastRowBefore, parseWordLrc, rowAt, type TimedRow } from "./karaoke";
 import { alignRows, SongMapping, tokenAt, validateMapping, type AlignedRow, type Issue } from "./alignment";
 import { AlignedLine, LayerControls, loadView } from "./AlignedLine";
+import { ownRecording } from "./recording";
 import type { SongMediaState } from "./SongMedia";
 
 interface Manifest {
@@ -23,6 +24,8 @@ interface Manifest {
   pinyin?: string;
   mapping?: string;
   credit?: string;
+  /** "device" in a published build: the recording is not on the server (scripts/build-pwa.mjs). */
+  recording?: string;
 }
 /** One reading per character of a timed row, built by scripts/song_pinyin.py from approved kit data. */
 export interface PinyinRow {
@@ -107,7 +110,8 @@ export async function loadBundle(lines: string[]): Promise<Loaded | null> {
   if (!safe(man.audio) || !safe(man.words) || !safe(man.kit)) return null;
   const url = `${DIR}${man.audio}`;
   const [ok, words, kit] = await Promise.all([
-    probeClip(url),
+    // A published build has no recording: then only the reader's own copy, kept on the device, counts.
+    man.recording === "device" ? ownRecording().then((own) => !!own && probeClip(url)) : probeClip(url),
     fetchText(`${DIR}${man.words}`, "lrc"),
     fetchText(`${DIR}${man.kit}`, "lrc"),
   ]);
@@ -158,7 +162,7 @@ export async function loadBundle(lines: string[]): Promise<Loaded | null> {
 }
 
 /** undefined while loading, null when no bundle is present. */
-export function useSongBundle(lines: string[]): SongBundle | null | undefined {
+export function useSongBundle(lines: string[], version = 0): SongBundle | null | undefined {
   const [data, setData] = useState<SongBundle | null | undefined>(undefined);
   const key = lines.join("|");
   useEffect(() => {
@@ -167,7 +171,7 @@ export function useSongBundle(lines: string[]): SongBundle | null | undefined {
     return () => {
       alive = false;
     };
-  }, [key]);
+  }, [key, version]);
   return data;
 }
 
@@ -181,6 +185,7 @@ export function SongPlayer({
   onState,
   seekRef,
   target,
+  verse,
 }: {
   data: SongBundle;
   lines: { id: number; zh: string }[];
@@ -188,6 +193,8 @@ export function SongPlayer({
   seekRef: RefObject<((lineId: number) => void) | null>;
   /** Kit line id from a return token (?line=N): the first timed row that sings it is shown and focused. */
   target?: number;
+  /** Verse id from a saved passage (?verse=v03): its first sung occurrence is shown and focused. */
+  verse?: string;
 }) {
   const { t } = useLocale();
   const [now, setNow] = useState(0);
@@ -252,6 +259,7 @@ export function SongPlayer({
   });
 
   const targetRow = useMemo(() => {
+    if (verse) return data.aligned?.findIndex((r) => r?.verse.verseId === verse) ?? -1;
     if (target === undefined || !Number.isFinite(target)) return -1;
     const s = firstStart(
       data.cues,
@@ -260,7 +268,7 @@ export function SongPlayer({
     return s === null
       ? -1
       : data.rows.findIndex((r) => r.startMs <= s && s < r.endMs);
-  }, [data, lines, target]);
+  }, [data, lines, target, verse]);
   useEffect(() => {
     const el = rowRefs.current.get(targetRow);
     if (!el) return;
@@ -346,7 +354,7 @@ export function SongPlayer({
                     key={i}
                     aria-current={i === row ? "true" : undefined}
                     className={`${i === focusRow ? "karaoke-focus" : ""} ${i === targetRow ? "karaoke-target" : ""}`}
-                    id={i === targetRow ? `line-${target}` : undefined}
+                    id={i === targetRow ? (verse ? `verse-${verse}` : `line-${target}`) : undefined}
                     tabIndex={-1}
                     ref={(el) => {
                       if (el) rowRefs.current.set(i, el);

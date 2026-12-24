@@ -1,0 +1,124 @@
+/* Long articles that arrive in editorial packs. One measure for reading, pictures a little wider. */
+.article-sub {
+  margin: -0.35rem 0 1rem;
+  max-width: 60ch;
+  font-size: 1.1rem;
+  color: var(--ink-2);
+}
+.article-goals {
+  margin: 16px 0;
+}
+.article-goals ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+.article-text > p,
+.article-text .editorial > p,
+.block-words > p,
+.block-practice > p,
+.breakdown > p {
+  max-width: 68ch;
+  line-height: 1.7;
+}
+.article-text .editorial > :last-child {
+  margin-bottom: 0;
+}
+.article-text > h2 {
+  margin-top: 2.2rem;
+}
+.article-text > h3 {
+  margin-top: 1.6rem;
+}
+.block-pictures,
+.block-words,
+.block-practice,
+.block-link,
+.timeline,
+.breakdown {
+  margin: 22px 0;
+}
+.quote {
+  margin: 28px 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--wine);
+}
+.quote blockquote {
+  margin: 0;
+  max-width: 50ch;
+  font-family: var(--f-title);
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+.quote blockquote p {
+  margin: 0 0 8px;
+}
+.quote a,
+.block-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--interact);
+}
+.block-link p,
+.block-link ul {
+  margin: 0;
+}
+.block-link ul {
+  list-style: none;
+  padding: 0;
+}
+.timeline > ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.timeline > ol > li {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 4px 24px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.timeline p {
+  margin: 0;
+  max-width: 60ch;
+}
+.timeline-when {
+  color: var(--wine);
+  font-variant-numeric: tabular-nums;
+}
+.timeline-title {
+  font-weight: 500;
+}
+.breakdown ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 44px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.breakdown li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.breakdown li p {
+  margin: 0;
+}
+.breakdown li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--interact);
+}
+.breakdown-zh {
+  font-size: 4.6rem;
+  line-height: 1.1;
+}
+@media (max-width: 600px) {
+  .timeline > ol > li {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,46 @@
+import { CloudOff, Loader2, VolumeX } from 'lucide-react';
+import { Icon } from '../components/Icon';
+import { useLocale } from '../i18n/locale';
+import { isOnline } from '../offline/online';
+import { useClip } from './useClip';
+
+/**
+ * The same player as AudioButton with the loudspeaker of the scenes: a round button beside a title, or the main
+ * action of a phrase (`wide`). Without a clip the round one is absent and the wide one says so in words; with
+ * `always` the round one stays in its place, switched off.
+ */
+export function ListenButton({ refId, label, wide = false, always = false }: { refId: string; label: string; wide?: boolean; always?: boolean }) {
+  const { t } = useLocale();
+  const { known, url, state, toggle } = useClip(refId);
+  // While the list of recordings is being read, the wide one keeps its place, so that nothing moves.
+  if (!url && always)
+    return (
+      <button type="button" className="audio-btn ib ib-glass" data-state={known ? 'none' : 'waiting'} disabled>
+        {known ? <VolumeX size={20} strokeWidth={1.65} aria-hidden="true" /> : <Icon of="speaker" size={20} />}
+        <span className="sr-only">
+          {t(known ? 'travelNoAudio' : 'loading')}: {label}
+        </span>
+      </button>
+    );
+  if (!url) return wide ? known ? <span className="act-none">{t('travelNoAudio')}</span> : <span className="act act-wait" /> : null;
+  const word = t(state === 'playing' ? 'pause' : 'listen');
+  const away = state === 'error' && !isOnline();
+  return (
+    <>
+      <button type="button" className={`audio-btn ${wide ? 'act act-main' : 'ib ib-glass'}`} data-state={away ? 'offline' : state} onClick={toggle} aria-busy={state === 'loading'}>
+        {state === 'loading' ? (
+          <Loader2 size={20} strokeWidth={1.65} aria-hidden="true" className="spin" />
+        ) : (
+          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'speaker'} size={20} />
+        )}
+        {wide && word}
+        <span className="sr-only">{wide ? `: ${label}` : `${word}: ${label}`}</span>
+      </button>
+      {state === 'error' && (
+        <span role="alert" className="act-error small">
+          {t(away ? 'audioNotOnDevice' : 'audioError')}
+        </span>
+      )}
+    </>
+  );
+}

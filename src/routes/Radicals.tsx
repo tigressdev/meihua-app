@@ -1,40 +1,35 @@
+import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { useLocale } from '../i18n/locale';
+import { PracticeLink } from '../practice/PracticeLink';
 import { Zh } from '../components/Zh';
-import { EntryLink } from '../components/EntryLink';
+import { GlyphList } from '../components/GlyphList';
+import { LexemeList, StudySwitch, type Lexeme } from '../components/InlineLexeme';
 import { ReturnBar } from '../components/ReturnBar';
+
+const number = (r: Lexeme) => <span className="glyph-n">{Number(r.id.slice(1))}</span>;
 
 /** 214 Kangxi index keys grouped by stroke count. Reference glyphs stay visible as supplied. */
 export function Radicals() {
   const c = useContent();
-  const { t, pick, locale } = useLocale();
+  const { t } = useLocale();
+  const [full, setFull] = useState(false);
   const groups = new Map<number, typeof c.radicalList>();
   for (const r of c.radicalList) groups.set(r.strokes, [...(groups.get(r.strokes) ?? []), r]);
   return (
     <div className="page">
-      <h1>{t('radicals')}</h1>
-      <p className="muted">{t('kangxiNote')}</p>
+      <div className="page-head">
+        <h1>{t('radicals')}</h1>
+        <StudySwitch on={full} onChange={setFull} />
+      </div>
+      <p className="muted">{t(full ? 'lx_studyHint' : 'kangxiNote')}</p>
       {[...groups].map(([n, list]) => (
         <section key={n} aria-labelledby={`rs-${n}`}>
           <h2 id={`rs-${n}`}>
             {n} {t('strokes')}
           </h2>
-          <ul className="glyph-grid">
-            {list.map((r) => (
-              <li key={r.id}>
-                <Link to={`/radical/${r.id}`} className={`glyph-cell ${c.lessonsByRadical.has(r.id) ? '' : 'glyph-cell-quiet'}`}>
-                  <span className="glyph-n">{r.n}</span>
-                  <Zh className="glyph-cell-zh">{r.text['zh-CN']}</Zh>
-                  {locale !== 'zh-CN' && (
-                    <span className="glyph-cell-gloss" lang={locale}>
-                      {pick(r.text)}
-                    </span>
-                  )}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <LexemeList items={list} grid study={full ? 'on' : 'off'} mark={number} />
         </section>
       ))}
     </div>
@@ -61,7 +56,7 @@ export function RadicalPage() {
   return (
     <article className="page entry">
       <ReturnBar />
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to="/radicals" className="btn btn-return">
           ← {t('radicals')}
         </Link>
@@ -84,6 +79,7 @@ export function RadicalPage() {
               <span lang={readingHelp}>{r.guide[readingHelp]}</span> · {t('radicalReading')}
             </p>
           )}
+          {lessons.length > 0 && <PracticeLink mode="radical" id={r.id} />}
         </div>
       </header>
       {r.forms.length > 0 && (
@@ -103,13 +99,7 @@ export function RadicalPage() {
       <section aria-labelledby="indexed">
         <h2 id="indexed">{t('indexedHere')}</h2>
         {lessons.length ? (
-          <ul className="chips">
-            {lessons.map((e) => (
-              <li key={e.id}>
-                <EntryLink entry={e} />
-              </li>
-            ))}
-          </ul>
+          <LexemeList items={lessons} study />
         ) : (
           <p className="muted">{t('noResults')}</p>
         )}
@@ -119,15 +109,7 @@ export function RadicalPage() {
           <h2 id={`comp-${k}`}>
             {t('asComponent')}: <Zh>{k}</Zh>
           </h2>
-          <ul className="chips">
-            {c.graph.components[k]!.map((g) => (
-              <li key={g}>
-                <Link className="glyph-link" to={`/g/${encodeURIComponent(g)}`}>
-                  <Zh className="glyph-link-zh">{g}</Zh>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <GlyphList glyphs={c.graph.components[k]!} />
         </section>
       ))}
       <nav className="stepper-buttons" aria-label={t('radicals')}>

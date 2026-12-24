@@ -7,7 +7,7 @@ import { Reading } from '../components/Reading';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
 import { ContourSvg } from '../components/ToneContour';
-import { EntryLink } from '../components/EntryLink';
+import { InlineLexeme, LexemeList, useOneOpen } from '../components/InlineLexeme';
 import { Zh } from '../components/Zh';
 
 /** Entries named in a text, found only by exact match of whole Chinese runs. */
@@ -28,13 +28,7 @@ function Item({ item, showLinks = true }: { item: Trilingual; showLinks?: boolea
     <li className="lesson-item">
       <p lang={locale}>{pick(item)}</p>
       {linked.length > 0 && (
-        <ul className="chips">
-          {linked.map((e) => (
-            <li key={e.id}>
-              <EntryLink entry={e} />
-            </li>
-          ))}
-        </ul>
+        <LexemeList items={linked} />
       )}
     </li>
   );
@@ -136,31 +130,38 @@ export function Pronunciation() {
               {t('syllableList')} ({c.syllables.length})
             </h2>
           </summary>
-          <ul className="syllable-list">
-            {c.syllables.map((s, i) => (
-              <li key={i}>
-                {readingHelp !== 'none' && (
-                  <span className="syllable-guide" lang={readingHelp}>
-                    {s.guide[readingHelp]}
-                  </span>
-                )}
-                <span className="syllable-examples">
-                  {s.examples.map((id) => {
-                    // Examples may name a lesson entry or a radical index key (R…).
-                    const e = c.entries.get(id) ?? c.radicals.get(id);
-                    return e ? (
-                      <Link key={id} to={id.startsWith('R') ? `/radical/${id}` : `/e/${id}`} className="syllable-ex">
-                        <Zh>{e.text['zh-CN']}</Zh>
-                      </Link>
-                    ) : null;
-                  })}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <SyllableList />
         </details>
       </section>
       <p className="notice">{t('noAudio')}</p>
     </div>
+  );
+}
+
+/** Every syllable with its examples. The reading heads the line, so the examples show only their characters. */
+function SyllableList() {
+  const c = useContent();
+  const { readingHelp } = useLocale();
+  const { box, open, gone, toggle } = useOneOpen();
+  return (
+    <ul ref={(el) => void (box.current = el)} className="syllable-list">
+      {c.syllables.map((s, i) => (
+        <li key={i}>
+          {readingHelp !== 'none' && (
+            <span className="syllable-guide" lang={readingHelp}>
+              {s.guide[readingHelp]}
+            </span>
+          )}
+          <span className="syllable-examples">
+            {/* A few syllables name the same example twice. */}
+            {[...new Set(s.examples)].map((id) => {
+              // Examples may name a lesson entry or a radical index key (R…).
+              const e = c.entries.get(id) ?? c.radicals.get(id);
+              return e ? <InlineLexeme key={id} item={e} hideGuide open={open === id} instant={gone === id} onToggle={(b) => toggle(e, b)} /> : null;
+            })}
+          </span>
+        </li>
+      ))}
+    </ul>
   );
 }

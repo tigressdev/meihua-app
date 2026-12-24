@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { realContent, fsFetcher } from '../test/content';
+import { realContent, fsFetcher, sources } from '../test/content';
 import { ContentError, componentsOf, loadContent, occurrencesOf } from './store';
 import { componentRouteHops, songCityPath } from './slice';
 import { search, fold } from './search';
@@ -107,7 +107,7 @@ describe('phase 2 adapters', () => {
   });
   it('reads approvals from art/approved.csv without touching the kit', async () => {
     const c = await realContent();
-    expect([...c.artApproved].sort()).toEqual(['bird', 'city-01', 'city-02', 'city-03', 'city-04', 'city-05', 'city-06', 'city-07', 'city-08', 'city-09', 'city-10', 'city-11', 'hero', 'music', 'scene-food', 'scene-hotel', 'scene-tea', 'xiaomei']);
+    expect([...c.artApproved].sort()).toEqual(['bird', 'city-01', 'city-02', 'city-03', 'city-04', 'city-05', 'city-06', 'city-07', 'city-08', 'city-09', 'city-10', 'city-11', 'hero', 'music', 'scene-airport', 'scene-food', 'scene-hotel', 'scene-tea', 'xiaomei']);
   });
 });
 
@@ -155,10 +155,12 @@ describe('phase 4 complement', () => {
     expect(c.entries.get('E0232')).toBeDefined();
     expect(c.cityExt.size).toBe(11);
     expect(c.sceneExt.size).toBe(15);
-    expect(c.articles).toHaveLength(25);
+    const all = sources();
+    expect(all.base.articles).toHaveLength(25);
+    expect(c.articles.map((a) => a.id)).toEqual(all.articles.map((a) => a.id));
     expect(c.dialogues).toHaveLength(4);
-    expect(c.sources.size).toBe(33);
-    expect(c.media.size).toBe(18);
+    expect([...c.sources.keys()]).toEqual(all.sources.map((s) => s.id));
+    expect([...c.media.keys()]).toEqual(all.media.map((m) => m.id));
     for (const s of c.scenes) expect(c.sceneExt.get(s.id)!.entryIds).toEqual(s.anchors);
     expect(c.review.filter((r) => r.detail.startsWith('missing'))).toEqual([]);
   });
@@ -179,7 +181,7 @@ describe('phase 4 complement', () => {
     }
   });
 
-  it('maps paths onto the five macros, hides learner review and keeps search outside them', async () => {
+  it('maps paths onto the five macros, offers practice inside the dictionary and keeps search outside them', async () => {
     const c = await realContent();
     expect(c.nav.primary.map((m) => m.id)).toEqual(['home', 'dictionary', 'music', 'journey', 'culture']);
     const m = (p: string) => macroFor(c.nav, p);
@@ -194,7 +196,9 @@ describe('phase 4 complement', () => {
     expect(m('/search')).toBeNull();
     expect(m('/review')).toBeNull();
     const dict = c.nav.primary.find((x) => x.id === 'dictionary')!;
-    expect(visibleChildren(c.nav, dict).map((x) => x.route)).toEqual(['/dictionary', '/hanzi', '/radicals', '/pronunciation']);
+    expect(visibleChildren(c.nav, dict).map((x) => x.route)).toEqual(['/dictionary', '/hanzi', '/radicals', '/pronunciation', '/dictionary/review']);
+    expect(visibleChildren(c.nav, dict).at(-1)!.label['pt-BR']).toBe('Praticar');
+    expect(m('/dictionary/review')).toBe('dictionary');
     expect(c.nav.flags.writingEnabled).toBe(false);
   });
 

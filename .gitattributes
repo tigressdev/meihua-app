@@ -1,0 +1,5 @@
+# The delivered packages are verified byte by byte against their manifests (scripts/sync-content.mjs, kit and
+# extension validators). Git must store and check out these files exactly as delivered, line endings included.
+# Without this, a Linux checkout (Vercel, GitHub Actions) fails the integrity check.
+kit/** -text
+extension/** -text

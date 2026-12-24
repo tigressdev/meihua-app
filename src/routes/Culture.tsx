@@ -1,12 +1,16 @@
 import { CalendarDays } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import { useLocale } from '../i18n/locale';
 import { MediaCredits, SourceList } from '../components/Refs';
-import { CultureCover, ContextGlossary, MediaVisuals, cityArt, topicArt } from '../meihuaUX/integration';
-import type { Trilingual } from '../content/schemas';
+import { LexemeList } from '../components/InlineLexeme';
+import { CultureCover, MediaVisuals, cityArt, topicArt } from '../meihuaUX/integration';
+import { SaveButton } from '../pocket/SaveButton';
+import { noteBookmark } from '../pocket/saved';
+import { PracticeLink } from '../practice/PracticeLink';
+import type { Article, Trilingual } from '../content/schemas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap((x) => [x['pt-BR'], x.en, x['zh-CN']]).join(' '));
 
@@ -23,7 +27,7 @@ export function Culture() {
     () =>
       c.culture.map((x) => {
         const articles = c.articlesByTopic.get(x.key) ?? [];
-        return { x, articles, text: hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body])) };
+        return { x, articles, text: hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body, ...(a.subtitle ? [a.subtitle] : []), ...(a.summary ? [a.summary] : [])])) };
       }),
     [c],
   );
@@ -51,7 +55,8 @@ export function Culture() {
                 {pick(x.title)}
               </span>
               <span className="muted small" lang={locale}>
-                {articles.map((a) => pick(a.title)).join(' · ')}
+                {articles.slice(0, 4).map((a) => pick(a.title)).join(' · ')}
+                {articles.length > 4 && ` ${t('moreArticles', { n: articles.length - 4 })}`}
               </span>
             </Link>
           </li>
@@ -81,7 +86,7 @@ export function CultureTopic() {
   const articles = c.articlesByTopic.get(key) ?? [];
   return (
     <article className="page culture-page">
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to="/culture" className="btn btn-return">
           ← {t('allTopics')}
         </Link>
@@ -90,7 +95,7 @@ export function CultureTopic() {
       <p lang={locale} className="lead">
         {pick(topic.body)}
       </p>
-      <ContextGlossary ids={topic.links} context={{ kind: 'topic', key }} ret={`culture:${key}`} label={t('words')} />
+      <LexemeList ids={topic.links} ret={`culture:${key}`} label={t('words')} study />
       {articles.length > 0 && (
         <section aria-labelledby="arts">
           <h2 id="arts">{t('articles')}</h2>
@@ -102,7 +107,7 @@ export function CultureTopic() {
                     {pick(a.title)}
                   </span>
                   <span className="muted" lang={locale}>
-                    {pick(a.observe)}
+                    {pick(a.summary ?? a.observe)}
                   </span>
                   {a.calendarNote && (
                     <span className="small">
@@ -119,29 +124,75 @@ export function CultureTopic() {
   );
 }
 
+/** The other articles of a topic: all of them while they are few, otherwise the next ones in order. */
+function neighbours(all: Article[], a: Article, max = 6): Article[] {
+  const at = all.indexOf(a);
+  const others = all.filter((x) => x !== a);
+  return others.length <= max ? others : [...all.slice(at + 1), ...all.slice(0, at)].slice(0, max);
+}
+
+/** Long texts and the code that draws them are fetched only when such an article is opened. */
+const ArticleText = lazy(() => import('../editorial/ArticleText'));
+
 export function CultureArticle() {
   const { key = '', article = '' } = useParams();
   const c = useContent();
   const { t, pick, locale } = useLocale();
   const topic = c.culture.find((x) => x.key === key);
-  const a = c.articles.find((x) => x.id === article && x.topicKey === key);
+  const a = c.articles.find((x) => (x.id === article || x.slug === article) && (x.topicKey === key || x.topicKeys?.includes(key)));
+  const found = !!topic && !!a;
+  const id = a?.id;
+  useEffect(() => {
+    if (found) noteBookmark('culture', `article:${id}`, `/culture/${key}/${id}`);
+  }, [found, key, id]);
   if (!topic || !a) return <NotFound to={topic ? `/culture/${key}` : '/culture'} label={topic ? pick(topic.title) : t('culture')} />;
-  const siblings = c.articlesByTopic.get(key) ?? [];
+  const siblings = neighbours(c.articlesByTopic.get(key) ?? [], a);
+  const closing = [...a.entryIds, ...a.cityIds].filter((e) => !a.inText?.includes(e));
   return (
     <article className="page culture-page">
-      <nav className="return-bar">
+      <nav className="return-bar" aria-label={t('back')}>
         <Link to={`/culture/${key}`} className="btn btn-return">
           ← <span lang={locale}>{pick(topic.title)}</span>
         </Link>
       </nav>
-      <p className="eyebrow" lang={locale}>
-        {pick(topic.title)}
-      </p>
+      <div className="article-top">
+        <p className="eyebrow" lang={locale}>
+          {pick(topic.title)}
+          {a.readingMinutes && <span className="muted"> · {t('readingTime', { n: a.readingMinutes })}</span>}
+        </p>
+        <SaveButton id={`article:${a.id}`} label={pick(a.title)} />
+      </div>
       <h1 lang={locale}>{pick(a.title)}</h1>
+      {a.subtitle && (
+        <p className="article-sub" lang={locale}>
+          {pick(a.subtitle)}
+        </p>
+      )}
       <MediaVisuals ids={a.mediaIds} fallback={cityArt(c, a.cityIds[0]) || topicArt(c, key)} />
       <p lang={locale} className="lead">
         {pick(a.body)}
       </p>
+      {a.learningObjectives && (
+        <div className="article-goals">
+          <p className="eyebrow">{t('learningGoals')}</p>
+          <ul lang={locale}>
+            {a.learningObjectives.map((x) => (
+              <li key={x['pt-BR']}>{pick(x)}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {a.bodySrc && (
+        <Suspense
+          fallback={
+            <p className="muted loading-line" role="status">
+              {t('loading')}
+            </p>
+          }
+        >
+          <ArticleText key={a.id} article={a} />
+        </Suspense>
+      )}
       <aside className="editorial">
         <p className="eyebrow">{t('cultureObserve')}</p>
         <p lang={locale}>{pick(a.observe)}</p>
@@ -158,28 +209,22 @@ export function CultureArticle() {
           <SourceList ids={a.calendarNote.sourceIds} />
         </aside>
       )}
-      {a.entryIds.length + a.cityIds.length > 0 && (
+      {closing.length > 0 && (
         <section aria-labelledby="aw">
           <h2 id="aw">{t('words')}</h2>
-          <ContextGlossary
-            ids={[...a.entryIds, ...a.cityIds]}
-            context={{ kind: 'article', articleId: a.id }}
-            ret={`culture:${a.id}`}
-            visibleMedia={a.mediaIds}
-          />
+          <LexemeList ids={closing} ret={`culture:${a.id}`} study />
+          {!a.practiceInText && <PracticeLink mode="article" id={a.id} ret={`culture:${a.id}`} />}
         </section>
       )}
-      <MediaCredits ids={a.mediaIds} shown />
+      <MediaCredits ids={a.mediaIds} />
       <SourceList ids={a.sourceIds} />
-      {siblings.length > 1 && (
+      {siblings.length > 0 && (
         <nav className="stepper-buttons" aria-label={t('articles')}>
-          {siblings
-            .filter((s) => s.id !== a.id)
-            .map((s) => (
-              <Link key={s.id} className="btn" to={`/culture/${key}/${s.id}`} lang={locale}>
-                {pick(s.title)} →
-              </Link>
-            ))}
+          {siblings.map((s) => (
+            <Link key={s.id} className="btn" to={`/culture/${key}/${s.id}`} lang={locale}>
+              {pick(s.title)} →
+            </Link>
+          ))}
         </nav>
       )}
     </article>

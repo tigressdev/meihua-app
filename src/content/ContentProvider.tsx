@@ -1,63 +1,106 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import { ContentError, loadContent, type Content } from './store';
+import { createContext, useContext, useEffect, useSyncExternalStore, type ReactNode } from 'react';
+import { ContentStore, type DomainStatus } from './contentStore';
+import type { Domain } from './domains';
+import type { Content, ContentError } from './store';
 
+const StoreCtx = createContext<ContentStore | null>(null);
 const Ctx = createContext<Content | null>(null);
 
-type State = { status: 'loading' } | { status: 'ready'; content: Content } | { status: 'error'; error: string; network: boolean };
+let shared: ContentStore | null = null;
+/** The app's one content store. Tests pass their own to ContentProvider. */
+export const appStore = () => (shared ??= new ContentStore());
 
-export function ContentProvider({ children, loader = loadContent }: { children: ReactNode; loader?: () => Promise<Content> }) {
-  const [state, setState] = useState<State>({ status: 'loading' });
-  const [attempt, setAttempt] = useState(0);
-
+/**
+ * Waits only for CORE (navigation, interface strings, route order). Every other domain is asked for by the
+ * page that needs it, so trouble in one part of the content never closes the rest of the app.
+ */
+export function ContentProvider({ children, store = appStore() }: { children: ReactNode; store?: ContentStore }) {
+  const content = useSyncExternalStore(store.subscribe, store.getSnapshot);
   useEffect(() => {
-    let live = true;
-    loader()
-      .then((content) => live && setState({ status: 'ready', content }))
-      .catch(
-        (e: unknown) =>
-          live && setState({ status: 'error', error: e instanceof ContentError ? e.message : String(e), network: e instanceof ContentError && e.reason === 'network' }),
-      );
-    return () => {
-      live = false;
-    };
-  }, [loader, attempt]);
+    void store.load('CORE').catch(() => {});
+  }, [store]);
+  const status = store.status('CORE');
 
-  if (state.status === 'loading')
+  if (status === 'error') return <BootError error={store.error('CORE')} retry={() => void store.load('CORE').catch(() => {})} />;
+  if (status !== 'ready')
     return (
       <p className="boot" role="status" lang="zh-CN">
         梅花 · <span lang="pt-BR">Carregando…</span>
       </p>
     );
-  if (state.status === 'error')
-    return (
-      <div className="boot" role="alert">
-        <p lang="pt-BR">Não foi possível abrir o conteúdo.</p>
-        <p lang="en">The content could not be opened.</p>
-        <p lang="zh-CN">无法打开内容。</p>
-        {state.network && import.meta.env.DEV && (
-          <p className="boot-hint">
-            <span lang="pt-BR">O servidor local parece ter parado. Confira o terminal do “npm run dev”.</span>{' '}
-            <span lang="en">The local dev server seems to have stopped. Check the “npm run dev” terminal.</span>
-          </p>
-        )}
-        <pre className="boot-detail">{state.error}</pre>
-        <button
-          type="button"
-          className="btn"
-          onClick={() => {
-            setState({ status: 'loading' });
-            setAttempt((a) => a + 1);
-          }}
-        >
-          <span lang="pt-BR">Tentar de novo</span> · <span lang="en">Try again</span> · <span lang="zh-CN">重试</span>
-        </button>
-      </div>
-    );
-  return <Ctx.Provider value={state.content}>{children}</Ctx.Provider>;
+  return (
+    <StoreCtx.Provider value={store}>
+      <Ctx.Provider value={content}>{children}</Ctx.Provider>
+    </StoreCtx.Provider>
+  );
 }
 
+/** Before CORE there are no interface strings yet, so this screen speaks all three languages at once. */
+function BootError({ error, retry }: { error: ContentError | null; retry: () => void }) {
+  return (
+    <div className="boot" role="alert">
+      <p lang="pt-BR">Não foi possível abrir o conteúdo.</p>
+      <p lang="en">The content could not be opened.</p>
+      <p lang="zh-CN">无法打开内容。</p>
+      {error?.reason === 'network' && import.meta.env.DEV && (
+        <p className="boot-hint">
+          <span lang="pt-BR">O servidor local parece ter parado. Confira o terminal do “npm run dev”.</span>{' '}
+          <span lang="en">The local dev server seems to have stopped. Check the “npm run dev” terminal.</span>
+        </p>
+      )}
+      <pre className="boot-detail">{error?.message}</pre>
+      <button type="button" className="btn" onClick={retry}>
+        <span lang="pt-BR">Tentar de novo</span> · <span lang="en">Try again</span> · <span lang="zh-CN">重试</span>
+      </button>
+    </div>
+  );
+}
+
+export function useContentStore(): ContentStore {
+  const s = useContext(StoreCtx);
+  if (!s) throw new Error('useContentStore outside ContentProvider');
+  return s;
+}
+
+/** All content that has arrived. Read a field only below a <Need> (or after useDomains says "ready"). */
 export function useContent(): Content {
   const c = useContext(Ctx);
   if (!c) throw new Error('useContent outside ContentProvider');
   return c;
+}
+
+export interface DomainState {
+  status: Exclude<DomainStatus, 'idle'>;
+  error: ContentError | null;
+  retry: () => void;
+}
+
+/** Asks for domains and follows them. A domain that failed before is tried again when a new page asks. */
+export function useDomains(domains: readonly Domain[]): DomainState {
+  const store = useContentStore();
+  useSyncExternalStore(store.subscribe, store.getSnapshot);
+  const key = domains.join();
+  useEffect(() => {
+    for (const d of key ? (key.split(',') as Domain[]) : []) void store.load(d).catch(() => {});
+  }, [store, key]);
+  const failed = domains.find((d) => store.status(d) === 'error');
+  return {
+    status: failed ? 'error' : domains.every((d) => store.has(d)) ? 'ready' : 'loading',
+    error: failed ? store.error(failed) : null,
+    retry: () => {
+      for (const d of domains) void store.load(d).catch(() => {});
+    },
+  };
+}
+
+/** Asks for domains and waits until each has either arrived or failed: "whatever there is, now". */
+export function useSettled(...domains: Domain[]): boolean {
+  const store = useContentStore();
+  useDomains(domains);
+  return domains.every((d) => store.has(d) || store.status(d) === 'error');
+}
+
+/** For extras a page can live without: true once they are readable, silent if they fail. */
+export function useSoft(...domains: Domain[]): boolean {
+  return useDomains(domains).status === 'ready';
 }

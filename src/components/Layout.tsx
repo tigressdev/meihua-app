@@ -1,17 +1,22 @@
-import { Search, Settings2, Signpost } from 'lucide-react';
-import { Suspense, useEffect, useRef, useState, type FormEvent } from 'react';
-import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { CloudDownload, CloudOff, Settings2, Signpost, Star } from 'lucide-react';
+import { Suspense, useEffect, useRef, useState } from 'react';
+import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { activeChild, macroFor, visibleChildren } from '../content/nav';
 import { LOCALES, type Locale } from '../content/schemas';
 import { useLocale, type ReadingHelp } from '../i18n/locale';
+import { SearchField } from './SearchField';
 import { Seal } from './Seal';
 import { Rail } from '../meihuaUX/Context';
+import { useConnectionLine } from '../offline/status';
+import { PageGuard } from './PageGuard';
+import { Toaster } from './Toaster';
+import { UpdateBar } from './UpdateBar';
 
 /** Rail order: Dictionary, Music, My journey, Culture (Helen's UX kit). */
 const RAIL = ['dictionary', 'music', 'journey', 'culture'] as const;
 
-const LOCALE_NAMES: Record<Locale, string> = {
+export const LOCALE_NAMES: Record<Locale, string> = {
   'pt-BR': 'Português',
   en: 'English',
   'zh-CN': '中文',
@@ -21,17 +26,22 @@ export function Layout() {
   const c = useContent();
   const { t, pick, locale, setLocale, zhHelp, setZhHelp } = useLocale();
   const [prefsOpen, setPrefsOpen] = useState(false);
-  const [q, setQ] = useState('');
-  const navigate = useNavigate();
   const location = useLocation();
   const main = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const connection = useConnectionLine();
 
   useEffect(() => setPrefsOpen(false), [location.pathname]);
-
-  const submit = (e: FormEvent) => {
-    e.preventDefault();
-    if (q.trim()) navigate(`/search?q=${encodeURIComponent(q.trim())}`);
-  };
+  useEffect(() => {
+    if (!prefsOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      setPrefsOpen(false);
+      toggle.current?.focus();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [prefsOpen]);
 
   const icon = { size: 24, strokeWidth: 1.7, 'aria-hidden': true } as const;
   const nav = c.nav;
@@ -42,6 +52,27 @@ export function Layout() {
   const travel = nav.global.travelShortcut;
   const railPaths = RAIL.map((id) => nav.primary.find((m) => m.id === id)?.route ?? `/${id}`) as [string, string, string, string];
   const railActive = RAIL.indexOf(active as (typeof RAIL)[number]);
+  // On a phone the tabs are wider than the screen: the current one is brought into view.
+  const tabBar = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const bar = tabBar.current;
+    const here = bar?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (!bar) return;
+    if (here && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = here.offsetLeft - (bar.clientWidth - here.offsetWidth) / 2;
+    const look = () => {
+      const start = bar.scrollLeft > 2;
+      const end = bar.scrollLeft + bar.clientWidth < bar.scrollWidth - 2;
+      bar.dataset.more = start && end ? 'both' : start ? 'start' : end ? 'end' : '';
+    };
+    look();
+    bar.addEventListener('scroll', look, { passive: true });
+    window.addEventListener('resize', look);
+    void document.fonts?.ready.then(look);
+    return () => {
+      bar.removeEventListener('scroll', look);
+      window.removeEventListener('resize', look);
+    };
+  }, [currentTab, active, locale]);
 
   return (
     <div className="shell">
@@ -49,20 +80,11 @@ export function Layout() {
         {t('skip')}
       </a>
       <header className="topbar">
-        <Link to="/dictionary" className="brand" aria-label="Meihua · 梅花">
+        <Link to="/dictionary" className="brand">
           <Seal />
           <span className="brand-word">Meihua</span>
         </Link>
-        <form className="search" role="search" onSubmit={submit}>
-          <label htmlFor="q" className="sr-only">
-            {t('search')}
-          </label>
-          <input id="q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('search')} autoComplete="off" />
-          <button type="submit" className="icon-btn">
-            <Search {...icon} />
-            <span className="sr-only">{t('search')}</span>
-          </button>
-        </form>
+        <SearchField />
         <Link to={travel.route} className="btn travel-shortcut" aria-current={location.pathname.startsWith(travel.route) ? 'page' : undefined}>
           <Signpost {...icon} />
           <span className="travel-label" lang={locale}>
@@ -82,29 +104,48 @@ export function Layout() {
           </select>
           {locale === 'zh-CN' && <HelpSelect id="help" value={zhHelp} onChange={setZhHelp} t={t} />}
         </div>
-        <button type="button" className="icon-btn prefs-toggle" aria-expanded={prefsOpen} aria-controls="prefs" onClick={() => setPrefsOpen((o) => !o)}>
+        <button ref={toggle} type="button" className="icon-btn prefs-toggle" aria-expanded={prefsOpen} aria-controls="prefs" onClick={() => setPrefsOpen((o) => !o)}>
           <Settings2 {...icon} />
-          <span className="sr-only">{t('lang')}</span>
+          {!connection.online && <CloudOff className="prefs-mark" size={16} strokeWidth={2} aria-hidden="true" />}
+          <span className="sr-only">
+            {t('menuMore')}
+            {connection.online ? '' : `. ${t('noConnection')}`}
+          </span>
         </button>
       </header>
       <div id="prefs" className="prefs" hidden={!prefsOpen}>
-        <label htmlFor="lang-nav" className="sr-only">
-          {t('lang')}
-        </label>
-        <select id="lang-nav" value={locale} onChange={(e) => setLocale(e.target.value as Locale)}>
-          {LOCALES.map((l) => (
-            <option key={l} value={l} lang={l}>
-              {LOCALE_NAMES[l]}
-            </option>
-          ))}
-        </select>
-        {locale === 'zh-CN' && <HelpSelect id="help-nav" value={zhHelp} onChange={setZhHelp} t={t} />}
+        <div className="prefs-lang">
+          <label htmlFor="lang-nav" className="sr-only">
+            {t('lang')}
+          </label>
+          <select id="lang-nav" value={locale} onChange={(e) => setLocale(e.target.value as Locale)}>
+            {LOCALES.map((l) => (
+              <option key={l} value={l} lang={l}>
+                {LOCALE_NAMES[l]}
+              </option>
+            ))}
+          </select>
+          {locale === 'zh-CN' && <HelpSelect id="help-nav" value={zhHelp} onChange={setZhHelp} t={t} />}
+        </div>
+        <nav aria-label={t('menuMore')} className="prefs-links">
+          <Link to="/pocket">
+            <Star {...icon} size={20} /> {t('pocket')}
+          </Link>
+          <Link to="/offline">
+            <CloudDownload {...icon} size={20} /> {t('offline')}
+          </Link>
+          <Link to="/settings">
+            <Settings2 {...icon} size={20} /> {t('settings')}
+          </Link>
+        </nav>
+        <p className="prefs-status small muted">{connection.text}</p>
       </div>
+      <UpdateBar />
       <div className="shell-body">
         <Rail locale={locale} paths={railPaths} active={railActive} />
         <main id="main" ref={main} tabIndex={-1}>
           {activeMacro && tabs.length > 1 && (
-            <nav className="subnav" aria-label={pick(activeMacro.label)}>
+            <nav ref={tabBar} className={`subnav ${location.pathname.startsWith(`${travel.route}/`) ? 'subnav-scene' : ''} ${tabs.length > 3 ? 'subnav-many' : ''}`} aria-label={pick(activeMacro.label)}>
               <ul>
                 {tabs.map((ch) => (
                   <li key={ch.route}>
@@ -116,6 +157,12 @@ export function Layout() {
                           </span>
                           <span className="tab-short">{pick(ch.label)}</span>
                         </>
+                      ) : ch.route === '/dictionary' ? (
+                        // On a phone the first word is enough, and the five tabs fit without being cut.
+                        <>
+                          <span className="tab-long">{pick(ch.label)}</span>
+                          <span className="tab-short">{t('words')}</span>
+                        </>
                       ) : (
                         pick(ch.label)
                       )}
@@ -125,22 +172,25 @@ export function Layout() {
               </ul>
             </nav>
           )}
-          <Suspense
-            fallback={
-              <p className="page muted" role="status">
-                {t('loading')}
-              </p>
-            }
-          >
-            <Outlet />
-          </Suspense>
+          <PageGuard resetKey={location.pathname}>
+            <Suspense
+              fallback={
+                <p className="page muted loading-line" role="status">
+                  {t('loading')}
+                </p>
+              }
+            >
+              <Outlet />
+            </Suspense>
+          </PageGuard>
         </main>
       </div>
+      <Toaster />
     </div>
   );
 }
 
-function HelpSelect({ id, value, onChange, t }: { id: string; value: ReadingHelp; onChange: (h: ReadingHelp) => void; t: (k: string) => string }) {
+export function HelpSelect({ id, value, onChange, t }: { id: string; value: ReadingHelp; onChange: (h: ReadingHelp) => void; t: (k: string) => string }) {
   return (
     <>
       <label htmlFor={id} className="sr-only">

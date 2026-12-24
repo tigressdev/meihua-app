@@ -1,0 +1,337 @@
+/* Words consulted where they stand (components/InlineLexeme.tsx), and the dictionary built on them. */
+.lexemes {
+  max-width: 760px;
+  margin: 10px 0;
+  padding: 0;
+  overflow: hidden;
+  list-style: none;
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-card);
+  box-shadow: var(--lift);
+}
+.lexemes > li + li {
+  border-top: 1px solid var(--edge);
+}
+.lexeme {
+  min-width: 0;
+  transition: background-color var(--quick);
+}
+.lexeme[data-open] {
+  background: var(--tint);
+}
+.lexeme-word {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 6px 14px 6px 16px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: background-color var(--quick);
+}
+.lexeme-word:active {
+  background: var(--tint);
+}
+.lexeme-word:focus-visible {
+  outline-offset: -3px;
+  border-radius: 12px;
+}
+.lexeme-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+}
+.lexeme-zh {
+  font-size: 1.4rem;
+  line-height: 1.35;
+}
+.lexeme-guide {
+  color: var(--ink-2);
+  line-height: 1.35;
+}
+.lexeme-chevron {
+  flex: none;
+  color: var(--ink-2);
+  opacity: 0.75;
+  transform: rotate(90deg);
+  transition: transform var(--quick);
+}
+[aria-expanded='true'] > .lexeme-chevron {
+  color: var(--wine);
+  opacity: 1;
+  transform: rotate(-90deg);
+}
+.lexeme-go {
+  flex: none;
+  color: var(--wine);
+}
+
+/* The answer unfolds under the word. Only its height moves, and it is short. */
+.lexeme-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--unfold) ease-out,
+    opacity var(--unfold) ease-out;
+}
+.lexeme-panel[data-open] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+@starting-style {
+  .lexeme-panel[data-open] {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+}
+.lexeme-fold {
+  min-height: 0;
+  overflow: hidden;
+}
+.lexeme-answer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 12px;
+  padding: 2px 16px 12px 12px;
+}
+.lexeme-answer .lexeme-gloss {
+  flex: 1 1 60%;
+  min-width: 0;
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.lexeme-answer .act-error {
+  margin: 0;
+}
+
+/* ---- single characters, side by side ---- */
+.lexemes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  align-items: start;
+  gap: 8px;
+  max-width: none;
+  overflow: visible;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.lexemes-grid > li,
+.lexemes-grid > li + li {
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: var(--card);
+  overflow: hidden;
+}
+.lexemes-grid .lexeme-word {
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  min-height: 98px;
+  padding: 10px 4px 6px;
+  text-align: center;
+}
+.lexemes-grid .lexeme-text {
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+}
+.lexemes-grid .lexeme-zh {
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+.lexemes-grid .lexeme-guide {
+  font-size: 0.9rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.lexemes-grid .lexeme-answer {
+  flex-direction: column;
+  padding: 0 6px 10px;
+  text-align: center;
+}
+.lexemes-grid .lexeme-gloss {
+  flex: none;
+  max-width: 100%;
+  font-size: 0.92rem;
+  line-height: 1.25;
+}
+
+/* ---- the examples of a syllable ---- */
+.syllable-examples .lexeme {
+  border-radius: 12px;
+}
+.syllable-examples .lexeme-word {
+  width: auto;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 4px;
+  padding: 2px 8px;
+}
+.syllable-examples .lexeme-answer {
+  padding: 0 10px 8px 6px;
+}
+
+/* ---- the way to the full pages, beside the list and never inside an answer ---- */
+.text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--interact);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color var(--quick);
+}
+.text-btn:active {
+  background: var(--tint);
+}
+.lexemes-study {
+  margin: -4px 0 6px;
+}
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 0.6em;
+}
+.page-head h1 {
+  margin: 0;
+}
+.ib-soft {
+  border-radius: 14px;
+  color: var(--ink);
+}
+.ib-soft[aria-pressed='true'],
+.ib-soft[aria-expanded='true'],
+.ib-soft[data-active] {
+  background: var(--tint);
+  color: var(--wine);
+}
+
+/* ---- dictionary ---- */
+.dict-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 760px;
+}
+.dict-tools {
+  display: flex;
+  gap: 2px;
+}
+.segments {
+  display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  padding: 3px;
+  border-radius: 14px;
+  background: rgb(45 35 35 / 0.05);
+}
+.segments button {
+  flex: 1 1 auto;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 clamp(10px, 4vw, 20px);
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background-color var(--quick),
+    color var(--quick);
+}
+.segments button:active {
+  color: var(--interact);
+}
+.segments button[aria-pressed='true'] {
+  background: #fff;
+  color: var(--wine);
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgb(80 48 57 / 0.1);
+}
+.dict-filters {
+  max-width: 760px;
+  padding: 8px 0 2px;
+}
+.dict-filters .filter {
+  margin: 0;
+}
+.dict-filters select {
+  width: 100%;
+}
+.dict-count {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  margin: 0;
+}
+.dict .results {
+  margin-top: 10px;
+}
+.dict-count + .results {
+  margin-top: 0;
+}
+@media (max-width: 760px) {
+  /* The tab above already says where we are: the words come first. */
+  .dict > h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .page.dict {
+    padding-top: 10px;
+  }
+  .lexeme:not([data-open]) .lexeme-word:hover {
+    background: rgb(45 35 35 / 0.03);
+  }
+  .text-btn:hover {
+    background: var(--tint);
+  }
+  .segments button:hover {
+    color: var(--interact);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lexeme,
+  .lexeme-word,
+  .lexeme-chevron,
+  .lexeme-panel,
+  .segments button,
+  .text-btn {
+    transition: none;
+  }
+}

@@ -1,0 +1,474 @@
+/* Saving, the travel pocket, the card to show and "Estou em…". */
+.save-btn[aria-pressed='true'] {
+  color: var(--wine);
+}
+.save-btn[aria-pressed='true'].btn {
+  border-color: var(--rose);
+}
+.entry-actions,
+.title-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.article-top,
+.highlight-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.article-top .eyebrow {
+  margin: 0;
+}
+.highlight-head h3 {
+  margin: 0;
+}
+.highlight-head {
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+[id^='hl-'],
+.dialogue-box,
+.pack {
+  scroll-margin-top: calc(var(--top-h) + 16px);
+}
+.dialogue-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 4px;
+  margin-top: 20px;
+}
+.dialogue-box .dialogue {
+  margin-top: 0;
+}
+[tabindex='-1']:focus {
+  outline: none;
+}
+
+/* ---------- "…" ---------- */
+.item-menu-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.item-menu {
+  position: absolute;
+  z-index: 15;
+  right: 0;
+  top: calc(100% + 4px);
+  min-width: 15rem;
+  padding: 6px;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 24px rgb(41 40 40 / 0.12);
+}
+.item-menu:not([hidden]) {
+  display: grid;
+}
+.item-menu > button,
+.item-menu > a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) {
+  .item-menu > button:hover:not(:disabled),
+.item-menu > a:hover {
+    background: var(--wine-soft);
+    color: var(--interact);
+  }
+}
+.item-menu > button:disabled {
+  color: var(--ink-2);
+  opacity: 0.55;
+}
+.item-menu svg {
+  flex: none;
+  color: var(--interact);
+}
+.entry-actions .item-menu {
+  right: auto;
+  left: 0;
+}
+
+/* ---------- Pocket page ---------- */
+.pocket-empty {
+  padding: 18px;
+  background: var(--xuan);
+  border-radius: var(--radius);
+}
+.pocket-empty p {
+  margin-top: 0;
+  max-width: 56ch;
+}
+.pocket-cards,
+.fav-list,
+.lately-places {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pocket-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.pocket-text {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 16rem;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .pocket-text:hover .pocket-zh {
+    color: var(--interact);
+  }
+}
+.pocket-zh {
+  font-size: 1.75rem;
+  line-height: 1.3;
+}
+.fav-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.tag {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.tag[aria-pressed='true'] {
+  border-color: transparent;
+  background: var(--wine-soft);
+  color: var(--interact);
+}
+.fav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.fav-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  padding: 8px 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .fav-text:hover .entry-link-zh {
+    color: var(--interact);
+  }
+}
+.fav-pin {
+  color: var(--wine);
+}
+.lately-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  margin-bottom: 8px;
+}
+.lately-places a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 44px;
+  padding-top: 10px;
+}
+
+/* ---------- Travel mode ---------- */
+.pocket-strip {
+  margin: 4px 0 20px;
+}
+.pocket-strip h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+.pocket-strip h2 svg,
+.here h2 > svg {
+  color: var(--wine);
+}
+.pocket-strip p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+/* Positioned, so that text for screen readers inside a sliding row does not widen the page. */
+.pocket-strip ul,
+.here-row ul:not(.lexemes) {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pocket-strip li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.strip-card {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  height: 100%;
+  min-height: 64px;
+  align-content: center;
+  padding: 10px 16px;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--lift);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.15rem;
+  text-align: left;
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) {
+  .strip-card:hover {
+    border-color: var(--interact);
+  }
+}
+.here {
+  margin: 0 0 12px;
+  padding: 14px 18px 10px;
+  background: var(--xuan);
+  border-radius: 20px;
+}
+.here h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 1.35rem;
+}
+.here-row {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  align-items: baseline;
+}
+.here-row ul:not(.lexemes) {
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.here-row a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .here-row {
+    display: block;
+  }
+  .here-row .eyebrow {
+    margin: 6px 0 0;
+  }
+  /* One line each: the rest slides, so that the situations below stay near. */
+  .pocket-strip ul,
+  .here-row ul:not(.lexemes) {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-inline: -16px;
+    padding: 2px 16px;
+    scrollbar-width: none;
+  }
+  .here-row ul:not(.lexemes) {
+    margin-inline: -18px;
+    padding-inline: 18px;
+  }
+  .pocket-strip li {
+    flex: 0 0 auto;
+    max-width: 78vw;
+  }
+}
+.here-pack {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0;
+}
+.here-pack svg {
+  color: var(--mineral);
+}
+
+/* ---------- Card to show ---------- */
+.showcard {
+  width: 100dvw;
+  height: 100dvh;
+  padding: calc(64px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px));
+  justify-content: space-between;
+  gap: 12px;
+}
+.showcard-close {
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: calc(12px + env(safe-area-inset-right, 0px));
+}
+.showcard-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  overflow: auto;
+}
+.showcard-room {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+}
+.showcard-zh {
+  font-size: 1rem;
+}
+/* The size comes from components/cardLines.ts, which fits whole words into the space there is. */
+.showcard-zh > span {
+  display: block;
+  line-height: 1.3;
+}
+.showcard-line {
+  display: block;
+  white-space: nowrap;
+}
+.showcard-hang {
+  margin-right: -0.5em;
+}
+.showcard-own {
+  margin: 0;
+  max-width: 40ch;
+}
+.showcard-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 24px;
+  width: 100%;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.showcard-audio,
+.showcard-marks,
+.showcard-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.showcard-marks [aria-pressed='true'] {
+  color: var(--wine);
+}
+.showcard .icon-btn:disabled {
+  color: var(--line);
+  cursor: default;
+}
+@media (max-height: 480px) {
+  .showcard {
+    padding-top: calc(12px + env(safe-area-inset-top, 0px));
+  }
+  .showcard-main {
+    padding-inline: 48px;
+  }
+}
+@media (max-width: 420px) {
+  .phrase-actions {
+    flex: 1 1 100%;
+  }
+  .phrase-actions > .btn {
+    flex: 1;
+    justify-content: center;
+  }
+  .fav-row .phrase-actions {
+    flex: none;
+  }
+}
+
+/* Two controls side by side, also on a phone. */
+.travel-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 18rem));
+  gap: 0 16px;
+}
+.travel-controls .filter,
+.pocket .filter {
+  min-width: 0;
+  margin-bottom: 12px;
+}
+.travel-controls input,
+.travel-controls select {
+  width: 100%;
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .travel-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 10px;
+  }
+  .pocket .filter {
+    flex: 1 1 100%;
+  }
+  .pocket .filter input,
+  .pocket .filter select {
+    width: 100%;
+    min-width: 0;
+  }
+}
+.fav-row .lexeme {
+  flex: 1;
+  border-radius: 14px;
+}
+.fav-row {
+  align-items: flex-start;
+}
+.fav-row > .phrase-actions {
+  padding-top: 4px;
+}
+.fav-row .lexeme-word {
+  padding-left: 8px;
+}
+.fav-row .lexeme-answer {
+  padding-left: 6px;
+}

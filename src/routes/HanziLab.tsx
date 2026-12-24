@@ -2,36 +2,26 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { useLocale } from '../i18n/locale';
+import { LexemeList, StudySwitch } from '../components/InlineLexeme';
 import { Zh } from '../components/Zh';
 
 /** The 350 lesson characters, kept apart from other glyphs met inside words and phrases. No prerequisites. */
 export function HanziLab() {
   const c = useContent();
-  const { t, pick, locale } = useLocale();
+  const { t } = useLocale();
+  const [full, setFull] = useState(false);
   const [showAll, setShowAll] = useState(false);
   const others = showAll ? c.otherGlyphs : c.otherGlyphs.slice(0, 120);
   return (
     <div className="page">
-      <h1>{t('hanziLab')}</h1>
+      <div className="page-head">
+        <h1>{t('hanziLab')}</h1>
+        <StudySwitch on={full} onChange={setFull} />
+      </div>
+      {full && <p className="muted">{t('lx_studyHint')}</p>}
       <section aria-labelledby="lessons">
         <h2 id="lessons">{t('lessons')}</h2>
-        <ol className="glyph-grid">
-          {c.characters.map((ch, i) => (
-            <li key={ch.id}>
-              <Link to={`/e/${ch.id}`} className="glyph-cell">
-                <span className="glyph-n" aria-hidden="true">
-                  {i + 1}
-                </span>
-                <Zh className="glyph-cell-zh">{ch.text['zh-CN']}</Zh>
-                {locale !== 'zh-CN' && (
-                  <span className="glyph-cell-gloss" lang={locale}>
-                    {pick(ch.text)}
-                  </span>
-                )}
-              </Link>
-            </li>
-          ))}
-        </ol>
+        <LexemeList items={c.characters} grid study={full ? 'on' : 'off'} />
       </section>
       <section aria-labelledby="others">
         <h2 id="others">{t('otherGlyphs')}</h2>

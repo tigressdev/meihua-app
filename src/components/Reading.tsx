@@ -12,7 +12,7 @@ const CJK = /[\u3400-\u9fff\uf900-\ufaff]/;
  */
 export function Reading({ zh, guide, tones, size = 'md', showTones = true }: { zh: string; guide: Guide; tones: number[]; size?: 'sm' | 'md' | 'lg' | 'xl'; showTones?: boolean }) {
   const { readingHelp, t } = useLocale();
-  const { tones: data } = useContent();
+  const { pitchLevels } = useContent();
   const chars = [...zh];
   const cjkCount = chars.filter((ch) => CJK.test(ch)).length;
   const drawTones = showTones && cjkCount === tones.length && tones.length > 0;
@@ -25,7 +25,7 @@ export function Reading({ zh, guide, tones, size = 'md', showTones = true }: { z
           if (isCjk) k++;
           return (
             <span key={i} className="syl">
-              {drawTones && (isCjk ? <ContourSvg points={contourFor(tones, k, 'lexical', data.pitchLevels)} /> : <span className="contour" aria-hidden="true" />)}
+              {drawTones && (isCjk ? <ContourSvg points={contourFor(tones, k, 'lexical', pitchLevels)} /> : <span className="contour" aria-hidden="true" />)}
               <span className="syl-zh">{ch}</span>
             </span>
           );

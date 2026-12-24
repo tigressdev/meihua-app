@@ -1,13 +1,18 @@
 // Browser checks for the first vertical slice at 390 px and 1366 px, plus the Meihua-UX acceptance sweep.
 // Usage: npm run build && npx vite preview --port 4173 & npm run e2e
-// Env: BASE_URL (default http://localhost:4173), CHROME_PATH, SHOTS (screenshot folder).
+// Env: BASE_URL (default http://localhost:4173), CHROME_PATH, SHOTS (screenshot folder),
+//      E2E_ONLY (comma list of parts: 390, 1366, sweep-360 … sweep-1366, sweep-683, blocked, failures; default all),
+//      E2E_JSON (write the results of this run to a JSON file).
 import { chromium } from 'playwright-core';
 import { AxeBuilder } from '@axe-core/playwright';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? 'e2e-shots';
 mkdirSync(SHOTS, { recursive: true });
+// Parts are independent, so scripts/e2e-all.mjs runs them side by side.
+const only = (process.env.E2E_ONLY ?? '').split(',').filter(Boolean);
+const on = (part) => !only.length || only.includes(part);
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome' });
 const results = [];
@@ -15,6 +20,8 @@ const check = (name, ok, detail = '') => {
   results.push({ name, ok, detail });
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? ` — ${detail}` : ''}`);
 };
+/** A picture is there once it has been drawn, not as soon as its element exists. */
+const drawn = (img) => img.evaluate((i) => i.decode().then(() => i.naturalWidth > 0, () => false));
 
 // Internal pinyin and syllable keys must never render: tone-numbered syllables like bei3, feng1.
 const LEAK = /\b(?:[bpmfdtnlgkhjqxzcsrwy]|zh|ch|sh)?[aeiouvü]{1,3}(?:ng|n|r)?[1-5]\b/i;
@@ -33,7 +40,7 @@ async function noOverflow(page, label) {
 }
 
 async function axe(page, label) {
-  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
+  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
   const bad = r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
   check(`axe (serious/critical): ${label}`, bad.length === 0, bad.map((v) => `${v.id}×${v.nodes.length}`).join(', '));
 }
@@ -57,8 +64,8 @@ function silentWav(seconds, rate = 8000) {
   return b;
 }
 
-for (const width of [390, 1366]) {
-  const ctx = await browser.newContext({ viewport: { width, height: width === 390 ? 844 : 900 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+for (const width of [390, 1366].filter((w) => on(String(w)))) {
+  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: width === 390 ? 844 : 900 }, locale: 'pt-BR', reducedMotion: 'reduce' });
   const page = await ctx.newPage();
   // Most checks use the song page without Helen's recording (kit lines, word links); the bundle has its own block.
   const hideBundle = () => page.route('**/media/song/manifest.json', (r) => r.fulfill({ status: 404, body: '' }));
@@ -74,7 +81,11 @@ for (const width of [390, 1366]) {
   await page.getByRole('heading', { level: 1 }).first().waitFor();
   await page.waitForTimeout(400);
   check(`no Início item ${tag}`, (await page.locator('.mh-rail a', { hasText: 'Início' }).count()) === 0 && (await page.locator('.hero').count()) === 0);
-  check(`dictionary first fold: search and three shortcuts ${tag}`, (await page.locator('.dict-search input[type=search]').isVisible()) && (await page.locator('.dict-shortcut').count()) === 3 && (await page.locator('.dict-shortcut').nth(2).evaluate((e) => e.getBoundingClientRect().bottom <= innerHeight)));
+  const first = await page.evaluate(() => ({
+    fields: [...document.querySelectorAll('input[type=search]')].filter((x) => x.getClientRects().length).length,
+    whole: [...document.querySelectorAll('.results .lexeme')].filter((x) => x.getBoundingClientRect().bottom <= (innerWidth <= 760 ? document.querySelector('.mh-rail').getBoundingClientRect().top : innerHeight)).length,
+  }));
+  check(`dictionary first fold: one search field and at least six whole words ${tag}`, first.fields === 1 && first.whole >= 6, JSON.stringify(first));
   check(`dictionary index renders one list ${tag}`, (await page.locator('.results').count()) === 1 && (await page.locator('.glyph-grid').count()) === 0);
   check(`brand goes to the dictionary ${tag}`, (await page.locator('.brand').getAttribute('href')) === '/dictionary');
   await page.screenshot({ path: `${SHOTS}/home-${width}.png`, fullPage: true });
@@ -88,8 +99,12 @@ for (const width of [390, 1366]) {
   await page.screenshot({ path: `${SHOTS}/song-${width}.png`, fullPage: true });
   await axe(page, `song ${tag}`);
   await noLeak(page, `song ${tag}`);
+  await page.locator('#line-2 .lexeme-word', { hasText: '北风' }).click();
+  check(`song line: a word opens in place ${tag}`, page.url().endsWith('/song') && (await page.locator('#line-2 .lexeme-gloss').innerText()).length > 1);
+  await page.locator('#line-2').getByRole('button', { name: 'Abrir fichas completas' }).click();
   await page.locator('#line-2 a', { hasText: '北风' }).click();
   await page.waitForURL(/\/e\/W0108/);
+  await page.getByRole('link', { name: /^北风 → 北京/ }).first().click();
   await page.screenshot({ path: `${SHOTS}/entry-beifeng-${width}.png`, fullPage: true });
   await axe(page, `entry ${tag}`);
   const visited = ['北风'];
@@ -111,11 +126,14 @@ for (const width of [390, 1366]) {
   // Slice 2: 梅 → 每 → 海 → 上海 by component edges and occurrences.
   await page.goto(`${BASE}/e/C0041`);
   await page.locator('#parts').waitFor();
+  await page.locator('section:has(#parts)').getByRole('button', { name: 'Abrir fichas completas' }).first().click();
   await page.locator('section:has(#parts) a', { hasText: '每' }).click();
   await page.waitForURL(/\/e\/C0042/);
+  await page.locator('section:has(#partof)').getByRole('button', { name: 'Abrir fichas completas' }).first().click();
   await page.locator('section:has(#partof) a', { hasText: '海' }).click();
   await page.waitForURL(/\/e\/C0043/);
   await page.screenshot({ path: `${SHOTS}/entry-hai-${width}.png`, fullPage: true });
+  await page.locator('section:has(#occ)').getByRole('button', { name: 'Abrir fichas completas' }).first().click();
   await page.locator('section:has(#occ) a', { hasText: '上海' }).first().click();
   await page.waitForURL(/\/e\/W0003/);
   check(`route 梅→每→海→上海 ${tag}`, true);
@@ -146,66 +164,64 @@ for (const width of [390, 1366]) {
 
   // Hotel window card, full screen.
   await page.goto(`${BASE}/travel/scene-hotel`);
+  if (width <= 760) await page.locator('.sec-link').click();
   await page.getByRole('button', { name: /Mostrar.*我需要一间有窗户的房间。/ }).click();
   const card = page.locator('dialog.showcard');
   await card.waitFor();
   check(`hotel window card ${tag}`, (await card.innerText()).includes('我需要一间有窗户的房间。'));
   await page.screenshot({ path: `${SHOTS}/showcard-hotel-${width}.png` });
   await page.keyboard.press('Escape');
+  // Back to the top of the panel: a row half under its fixed heading would be judged too small to touch.
+  if (width <= 760) await page.locator('dialog.sheet').evaluate((d) => (d.scrollTop = 0));
   await axe(page, `scene ${tag}`);
 
-  // City: 故宫 opens in place (Helen's mandatory case), only "Abrir ficha completa" navigates, and the return restores it.
+  // City: 故宫 opens in place (Helen's mandatory case): the sound and the translation, and nothing else.
   await page.goto(`${BASE}/journey/W0001`);
   const hl = page.locator('article.highlight', { has: page.locator('#hl-forbidden') });
-  const gug = hl.locator('.mh-gloss button[id$="W0053-button"]');
+  const gug = hl.locator('.lexeme[data-id=W0053]');
   await gug.scrollIntoViewIfNeeded();
   const before = page.url();
-  await gug.click();
-  const panel = hl.locator('.mh-gloss [role=region]:not([hidden])');
-  await panel.waitFor();
-  const ptxt = await panel.innerText();
-  check(`故宫 expands below without changing the URL ${tag}`, page.url() === before && (await gug.getAttribute('aria-expanded')) === 'true');
-  check(`故宫 panel: dictionary reading, highlight body, signs, phrase ${tag}`,
-    ptxt.includes('gu gong') && ptxt.includes('1406') && ptxt.includes('入口') && ptxt.includes('出口') && ptxt.replace(/\s+/g, '').includes('我想去故宫') && ptxt.includes('antigo') && ptxt.includes('palácio'), ptxt.replace(/\s+/g, ' ').slice(0, 400));
-  check(`故宫 panel: local MP3 buttons ${tag}`, (await panel.locator('.audio-btn').count()) >= 4);
+  check(`故宫 closed: characters and phonetics, no translation ${tag}`, (await gug.innerText()).replace(/\s+/g, ' ').trim() === '故宫 gu gong', await gug.innerText());
+  await gug.locator('.lexeme-word').click();
+  check(`故宫 expands below without changing the URL ${tag}`, page.url() === before && (await gug.locator('.lexeme-word').getAttribute('aria-expanded')) === 'true');
+  check(`故宫 open: one sound button and the translation only ${tag}`, (await gug.locator('.lexeme-panel :is(button, a, select)').count()) === 1 && (await gug.locator('.lexeme-gloss').innerText()) === 'Cidade Proibida', await gug.locator('.lexeme-panel').innerText());
   const [clip] = await Promise.all([
     page.waitForResponse((r) => /\/audio\/.+\.mp3/.test(r.url()), { timeout: 8000 }).catch(() => null),
-    panel.locator('.mh-panel-head .audio-btn').first().click(),
+    gug.locator('.audio-btn').click(),
   ]);
   const mp3 = clip ? `${clip.status()} ${clip.headers()['content-type'] ?? ''} ${new URL(clip.url()).pathname}` : 'no request';
-  await page.waitForTimeout(300);
-  await panel.locator('.mh-panel-head .audio-btn').first().click();
-  check(`故宫 panel: no photo repeated inside the panel ${tag}`, (await panel.locator('.mh-photo').count()) === 0);
-  await noLeak(page, `故宫 panel ${tag}`);
-  const ruB = hl.locator('.mh-gloss button[id$="W0305-button"]');
-  await ruB.click();
-  const rtxt = await hl.locator('.mh-gloss [role=region]:not([hidden])').innerText();
-  check(`another term swaps the panel ${tag}`, (await gug.getAttribute('aria-expanded')) === 'false' && (await ruB.getAttribute('aria-expanded')) === 'true');
-  check(`入口 shows the passage, not the palace history ${tag}`, /aparece neste trecho/i.test(rtxt) && !rtxt.includes('1406'));
-  await ruB.click();
-  check(`second click closes ${tag}`, (await ruB.getAttribute('aria-expanded')) === 'false');
-  await gug.click();
-  const full = hl.locator('.mh-gloss [role=region]:not([hidden]) > a', { hasText: 'Abrir ficha completa' });
-  await full.scrollIntoViewIfNeeded();
-  const y = (await gug.boundingBox()).y;
-  await full.click();
-  await page.waitForURL(/\/e\/W0053\?ret=city:W0001/);
+  check(`故宫 audio is a local MP3 ${tag}`, /^(200|206) audio\/mpeg \/audio\//.test(mp3), mp3);
+  await noLeak(page, `故宫 open ${tag}`);
+  const door = hl.locator('.lexeme[data-id=W0305] .lexeme-word');
+  await door.click();
+  check(`another word closes the first ${tag}`, (await gug.locator('.lexeme-word').getAttribute('aria-expanded')) === 'false' && (await door.getAttribute('aria-expanded')) === 'true');
+  await door.click();
+  check(`second click closes ${tag}`, (await door.getAttribute('aria-expanded')) === 'false');
+  // The full pages are asked for under the words of the city, and the way back finds the same word.
+  const asks = page.getByRole('button', { name: 'Abrir fichas completas' }).first();
+  await asks.click();
+  const entry = page.locator('.lexemes a.lexeme-word').first();
+  await entry.scrollIntoViewIfNeeded();
+  const [zh, y] = [await entry.locator('.lexeme-zh').innerText(), (await entry.boundingBox()).y];
+  await entry.click();
+  await page.waitForURL(/\/e\/\w+\?ret=city:W0001/);
   await page.getByRole('link', { name: /Voltar a 北京/ }).click();
   await page.waitForURL(/\/journey\/W0001$/);
-  await page.waitForTimeout(400);
-  const back = { y: (await gug.boundingBox()).y, focus: await page.evaluate(() => document.activeElement?.textContent ?? '') };
-  check(`city return restores expansion, position and focus ${tag}`,
-    (await hl.locator('.mh-gloss button[aria-expanded="true"]', { hasText: '故宫' }).count()) === 1 && Math.abs(back.y - y) < 80 && back.focus.includes('故宫'), JSON.stringify({ y, ...back }));
-  check(`故宫 audio is a local MP3 ${tag}`, /^(200|206) audio\/mpeg \/audio\//.test(mp3), mp3);
+  await page.waitForTimeout(600);
+  const back = await page.evaluate(() => ({ y: document.activeElement.getBoundingClientRect().top, focus: document.activeElement.textContent }));
+  check(`city return restores position and focus ${tag}`, Math.abs(back.y - y) < 80 && back.focus.includes(zh), JSON.stringify({ y, zh, ...back }));
   await page.screenshot({ path: `${SHOTS}/city-${width}.png`, fullPage: true });
 
   // Search: accent-insensitive guide, gloss and radical ID.
   for (const [q, expect] of [['shiue', '雪'], ['janela', '窗'], ['shanghai', '上海'], ['R061', '心']]) {
     await page.goto(`${BASE}/search?q=${encodeURIComponent(q)}`);
+    // The page and the radicals are separate downloads: give them a moment, then read what is there.
+    await page.locator('main .results', { hasText: expect }).waitFor({ timeout: 5000 }).catch(() => {});
     const txt = await page.locator('main').innerText();
     check(`search "${q}" ${tag}`, txt.includes(expect));
   }
-  await page.goto(`${BASE}/search?q=xue3`);
+  await page.goto(`${BASE}/search?q=xue3`, { waitUntil: 'networkidle' });
+  await page.locator('main h1').waitFor({ state: 'attached' });
   check(`search ignores pinyin ${tag}`, (await page.locator('main').innerText()).includes('Nenhum resultado'));
 
   // Keyboard: skip link then main focus.
@@ -229,8 +245,8 @@ for (const width of [390, 1366]) {
   await axe(page, `hanzi ${tag}`);
   await noLeak(page, `hanzi ${tag}`);
   await page.goto(`${BASE}/radicals`);
-  await page.locator('.glyph-cell').first().waitFor();
-  check(`214 radicals ${tag}`, (await page.locator('.glyph-cell').count()) === 214);
+  await page.locator('.lexemes-grid .lexeme').first().waitFor();
+  check(`214 radicals ${tag}`, (await page.locator('.lexemes-grid .lexeme').count()) === 214);
   await noOverflow(page, `radicals ${tag}`);
   await page.goto(`${BASE}/radical/R085`);
   await page.locator('#indexed').waitFor();
@@ -259,15 +275,20 @@ for (const width of [390, 1366]) {
   // Approved art renders; unapproved stays a placeholder.
   await page.goto(`${BASE}/journey/W0001`);
   await page.locator('img.city-hero-art').waitFor();
-  check(`approved city art loads ${tag}`, await page.locator('img.city-hero-art').evaluate((i) => i.complete && i.naturalWidth > 0));
+  check(`approved city art loads ${tag}`, await drawn(page.locator('img.city-hero-art')));
   await page.screenshot({ path: `${SHOTS}/city-art-${width}.png` });
   await axe(page, `city art ${tag}`);
   await page.goto(`${BASE}/travel/scene-tea`);
-  await page.locator('img.scene-art').waitFor();
+  await page.locator(width <= 760 ? 'img.sh-art' : 'img.scene-art').waitFor();
   await page.screenshot({ path: `${SHOTS}/scene-tea-${width}.png` });
   await page.goto(`${BASE}/travel/scene-rail`);
-  await page.locator('.art-placeholder').first().waitFor();
-  check(`unapproved scene shows placeholder ${tag}`, (await page.locator('.art-placeholder').count()) === 1);
+  if (width <= 760) {
+    await page.locator('.sh[data-art=no]').waitFor();
+    check(`unapproved scene opens with a band and no empty frame ${tag}`, (await page.locator('.art-placeholder, .sh-art').count()) === 0);
+  } else {
+    await page.locator('.art-placeholder').first().waitFor();
+    check(`unapproved scene shows placeholder ${tag}`, (await page.locator('.art-placeholder').count()) === 1);
+  }
 
   // Phase 3: map + timeline, reorder persists, explicit stamps, passport, culture, discovery.
   await page.goto(`${BASE}/journey`);
@@ -307,7 +328,7 @@ for (const width of [390, 1366]) {
 
   // Phase 4: five macros, local tabs, travel shortcut, city highlights, travel mode, culture articles, local song media.
   await page.goto(`${BASE}/radicals`);
-  await page.locator('.glyph-cell').first().waitFor();
+  await page.locator('.lexemes-grid .lexeme').first().waitFor();
   const macros = await page.locator('.mh-rail a').evaluateAll((as) => as.map((a) => a.getAttribute('aria-label')));
   check(`four destinations in order ${tag}`, macros.join('|') === 'Dicionário|Música|Minha jornada|Cultura', macros.join('|'));
   check(`dictionary destination active on /radicals ${tag}`, (await page.locator('.mh-rail a.selected').getAttribute('aria-label')) === 'Dicionário');
@@ -329,8 +350,10 @@ for (const width of [390, 1366]) {
   check(`travel search ${tag}`, (await page.locator('.task-list li').count()) < 15);
 
   await page.goto(`${BASE}/travel/scene-rail`);
+  if (width <= 760) await page.locator('.sec-link').click();
   await page.locator('.phrase-group').first().waitFor();
   check(`scene groups render ${tag}`, (await page.locator('.phrase-group').count()) >= 2);
+  if (width <= 760) await page.locator('.sheet .sheet-head .ib').click();
   await page.locator('.audio-btn').first().waitFor({ timeout: 5000 }).catch(() => {});
   check(`audio controls for generated clips ${tag}`, (await page.locator('.audio-btn').count()) > 0);
   const staffText = await page.evaluate(async () => {
@@ -362,13 +385,8 @@ for (const width of [390, 1366]) {
   await axe(page, `city highlights ${tag}`);
   await noOverflow(page, `city highlights ${tag}`);
   await noLeak(page, `city highlights ${tag}`);
-  await page.locator('.highlight .mh-gloss button[aria-expanded]').first().click();
-  await page.locator('.highlight .mh-gloss [role=region]:not([hidden]) > a').first().click();
-  await page.getByRole('link', { name: /Voltar a 南京/ }).click();
-  await page.waitForURL(/\/journey\/W0002$/);
-  check(`highlight word returns to the city ${tag}`, page.url().endsWith('/journey/W0002'));
   await page.locator('a[href^="/travel/"]').first().click();
-  await page.locator('.phrase-group').first().waitFor();
+  await page.locator('.phrase-group, .deck').first().waitFor();
   check(`city → scene keeps the city context ${tag}`, page.url().includes('city=W0002'));
 
   await page.goto(`${BASE}/culture/festivals`);
@@ -426,7 +444,7 @@ for (const width of [390, 1366]) {
     await page.locator('.aligned-controls select').first().selectOption('pinyin');
     await page.locator('.aligned-controls select').nth(1).selectOption('en');
     await page.locator('.tok', { hasText: '北' }).click();
-    check(`bundled song: picking a word opens its card ${tag}`, (await page.locator('.token-card .token-zh').innerText()) === '北風' && (await page.locator('.token-card a[href="/e/W0108"]').count()) === 1);
+    check(`bundled song: picking a word opens its card ${tag}`, (await page.locator('.token-card .token-zh').innerText()) === '北風' && (await page.locator('.token-card a[href^="/e/W0108?ret=song:v"]').count()) === 1);
     check(`bundled song: picking does not move the music ${tag}`, (await page.locator('.karaoke audio').evaluate((a) => a.currentTime)) === t0);
     check(`bundled song: picked and timed states are separate ${tag}`, (await page.locator('.tok-picked').getAttribute('aria-label')) === '北風' && (await page.locator('.tok-now').getAttribute('aria-label')) === '雪花');
     await page.locator('.gloss', { hasText: '蕭蕭' }).click();
@@ -506,9 +524,9 @@ for (const width of [390, 1366]) {
 
 // Meihua-UX acceptance sweep: widths, Rail shape, touch targets, keyboard, zoom, blocked network, request hosts.
 const hosts = new Set();
-for (const width of [360, 375, 390, 768, 1024, 1366, 683]) {
+for (const width of [360, 375, 390, 768, 1024, 1366, 683].filter((w) => on(`sweep-${w}`))) {
   const zoom = width === 683; // 1366 px at 200 % zoom
-  const ctx = await browser.newContext({ viewport: { width, height: zoom ? 430 : width <= 760 ? 800 : 860 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: zoom ? 430 : width <= 760 ? 800 : 860 }, locale: 'pt-BR', reducedMotion: 'reduce' });
   const page = await ctx.newPage();
   page.on('request', (r) => hosts.add(new URL(r.url()).host));
   const tag = zoom ? '1366px@200%' : `${width}px`;
@@ -524,7 +542,7 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683]) {
     return { bottom: Math.round(r.bottom), left: r.left, w: r.width, h: r.height, n: links.length, minH: Math.min(...links.map((b) => b.height)), minW: Math.min(...links.map((b) => b.width)) };
   });
   const vh = await page.evaluate(() => innerHeight);
-  if (width <= 760) check(`bottom bar with four destinations ${tag}`, rail.n === 4 && Math.abs(rail.bottom - vh) <= 1 && (await page.locator('.mh-rail > button').isVisible()) === false, JSON.stringify(rail));
+  if (width <= 760) check(`bottom bar with four destinations ${tag}`, rail.n === 4 && vh - rail.bottom >= 8 && vh - rail.bottom <= 12 && rail.minH >= 44 && rail.minW >= 44 && (await page.locator('.mh-rail > button').isVisible()) === false, JSON.stringify(rail));
   else check(`side rail at the left ${tag}`, rail.n === 4 && rail.left === 0 && rail.h > rail.w, JSON.stringify(rail));
   check(`rail targets at least 44 px ${tag}`, rail.minH >= 44 && rail.minW >= 44, JSON.stringify(rail));
   check(`only one navigation bar ${tag}`, (await page.locator('#sidenav, .nav-toggle').count()) === 0);
@@ -533,7 +551,7 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683]) {
   await page.locator('.topic-tile', { hasText: 'História imperial' }).click();
   await page.waitForURL(/\/culture\/history\/north-south$/);
   const url = page.url();
-  const b = page.locator('.mh-gloss button[id$="W0053-button"]');
+  const b = page.locator('.lexeme[data-id=W0053] .lexeme-word').first();
   await b.focus();
   await page.keyboard.press('Enter');
   check(`Enter opens 故宫 in the article ${tag}`, (await b.getAttribute('aria-expanded')) === 'true' && page.url() === url);
@@ -559,7 +577,7 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683]) {
   await page.goto(`${BASE}/dictionary?kind=expression&q=${encodeURIComponent('故宫')}`);
   await page.reload();
   await page.locator('.results li').first().waitFor();
-  check(`dictionary filters survive a refresh ${tag}`, (await page.locator('.dict-search input').inputValue()) === '故宫' && (await page.locator('.tabs [aria-pressed="true"]').innerText()) === 'Expressões');
+  check(`dictionary filters survive a refresh ${tag}`, (await page.locator('#q').inputValue()) === '故宫' && (await page.locator('.segments [aria-pressed="true"]').innerText()) === 'Expressões');
   await page.goto(`${BASE}/song`, { waitUntil: 'networkidle' });
   await page.locator('.karaoke audio, .lyric-lines').first().waitFor();
   await page.waitForTimeout(300);
@@ -574,37 +592,52 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683]) {
   await page.screenshot({ path: `${SHOTS}/ux-culture-${tag.replace('%', '')}.png` });
   await ctx.close();
 }
-{
+if (on('blocked')) {
   // Blocked network: documentary photos fall back to local art labelled as illustration, never credited to the photographer.
-  const ctx = await browser.newContext({ viewport: { width: 1366, height: 860 }, locale: 'pt-BR' });
+  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1366, height: 860 }, locale: 'pt-BR' });
   const page = await ctx.newPage();
   await page.route(/^https:\/\//, (r) => r.abort());
   await page.goto(`${BASE}/culture/history/north-south`);
   const fig = page.locator('h1 + figure.mh-photo');
+  // The photograph is part of the app: outside sites being unreachable changes nothing.
+  await fig.locator('img').waitFor();
+  await page.waitForFunction(() => document.querySelector('h1 + figure.mh-photo img')?.naturalWidth > 0, null, { timeout: 8000 }).catch(() => {});
+  const photo = await fig.evaluate((f) => ({ src: new URL(f.querySelector('img').currentSrc).pathname, w: f.querySelector('img').naturalWidth, cap: f.querySelector('figcaption').innerText, alt: f.querySelector('img').alt }));
+  check('documentary photo is served by the app and labelled as a photograph', /^\/culture\/(card\/|thumb\/)?photo-beijing\.webp$/.test(photo.src) && photo.w > 300 && /^Fotografia/.test(photo.cap) && photo.cap.includes('Another Believer') && photo.cap.includes('CC BY-SA 4.0') && photo.alt.length > 5, JSON.stringify(photo));
+  await page.route(/\/culture\/.*\.webp$/, (r) => r.abort());
+  await page.reload();
   await fig.locator('figcaption', { hasText: 'Ilustração Meihua' }).waitFor({ timeout: 8000 }).catch(() => {});
   const cap = await fig.locator('figcaption').innerText();
-  const okImg = await fig.locator('img').evaluate((i) => i.complete && i.naturalWidth > 0);
+  const okImg = await drawn(fig.locator('img'));
   check(`blocked network: local art, labelled as illustration`, cap === 'Ilustração Meihua' && okImg && !cap.includes('Another Believer'), cap);
   check(`blocked network: documentary credit still accessible`, (await page.locator('.media-credits a[rel~="license"]').count()) >= 1);
   await ctx.close();
 }
+if (hosts.size) {
 const paid = [...hosts].filter((h) => !/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(h) && !/^(upload\.wikimedia\.org|collectionapi\.metmuseum\.org|images\.metmuseum\.org)$/.test(h));
 check('no requests to paid or unknown services', paid.length === 0, paid.join(', '));
+}
 
 // Failure states: failed network and bad JSON for a content file.
-for (const [label, handler] of [
+for (const [label, handler] of !on('failures') ? [] : [
   ['failed network', (r) => r.fulfill({ status: 503, body: '' })],
   ['bad JSON', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"characters": [' })],
 ]) {
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 } });
   const page = await ctx.newPage();
   await page.route('**/content/dictionary.json', handler);
   await page.goto(`${BASE}/`);
   const alert = page.getByRole('alert');
   await alert.waitFor();
   check(`${label} shows recoverable error`, (await alert.innerText()).includes('Tentar de novo'));
+  // The rest of the app stays open while one file is missing.
+  await page.locator('.mh-rail a').nth(3).click();
+  await page.locator('.topic-tile').first().waitFor({ timeout: 8000 }).catch(() => {});
+  check(`${label}: culture still opens`, (await page.locator('.topic-tile').count()) === 12);
+  await page.goBack();
+  await alert.waitFor();
   await page.unroute('**/content/dictionary.json');
-  await page.getByRole('button').click();
+  await alert.getByRole('button').click();
   await page.getByRole('heading', { level: 1 }).waitFor();
   check(`${label} retry recovers`, true);
   await ctx.close();
@@ -613,4 +646,5 @@ for (const [label, handler] of [
 await browser.close();
 const failed = results.filter((r) => !r.ok);
 console.log(`\n${results.length - failed.length}/${results.length} checks passed`);
+if (process.env.E2E_JSON) writeFileSync(process.env.E2E_JSON, JSON.stringify({ suite: 'regression', parts: only, total: results.length, failed: failed.length, results }, null, 1));
 process.exit(failed.length ? 1 : 0);

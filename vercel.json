@@ -1,3 +1,14 @@
 {
-  "rewrites": [{ "source": "/((?!content/|assets/|art/|audio/).*)", "destination": "/index.html" }]
+  "rewrites": [{ "source": "/((?!content/|assets/|art/|audio/|media/|icons/|licenses/|pwa/|.*\\.[A-Za-z0-9]+$).*)", "destination": "/index.html" }],
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" },
+        { "key": "Service-Worker-Allowed", "value": "/" }
+      ]
+    },
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(audio|art|culture|icons)/(.*)\\.(mp3|webp|png)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }] }
+  ]
 }

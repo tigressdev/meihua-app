@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "photo-beijing",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:forbidden",
+      "city:W0001",
+      "cultureArticle:north-south",
+      "cultureArticle:gates"
+    ],
+    "caption": {
+      "pt-BR": "Portão Meridiano da Cidade Proibida",
+      "en": "Meridian Gate of the Forbidden City",
+      "zh-CN": "故宫午门"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_330.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Beijing_%28November_2016%29_-_330.jpg",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-23T21:12:30Z",
+    "sha256": "cc25ef93e14cab437f63a872a8d6279c05c5f52d6c7d3bbce9c600463cbc303b",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 102242,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 2432257
+    },
+    "localSrc": "/culture/photo-beijing.webp",
+    "thumbnailSrc": "/culture/thumb/photo-beijing.webp",
+    "cardSrc": "/culture/card/photo-beijing.webp",
+    "readingSrc": "/culture/photo-beijing.webp",
+    "tint": "#6e7582",
+    "status": "local",
+    "attribution": "Meridian Gate of the Forbidden City · Another Believer · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 15566,
+        "sha256": "7d466a8b4b770033f3ec54fe08a8a13566054acf870387170008698099b9427e"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 37270,
+        "sha256": "e0a6fc7604d613f2fb60a2577798d48de844d3c2a72f71acb67e14b5ff6eff6e"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 102242,
+        "sha256": "3f5360354fa950cd9583bd4236bf419a710d3bb5eb759b5e54f157ac1bb0c1b9"
+      }
+    }
+  },
+  {
+    "id": "photo-nanjing",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:qinhuai",
+      "city:W0002",
+      "cultureArticle:lantern-festival",
+      "cultureArticle:three-rivers"
+    ],
+    "caption": {
+      "pt-BR": "Festival de Qinhuai em 2018",
+      "en": "Qinhuai Lantern Festival in 2018",
+      "zh-CN": "2018年秦淮灯会"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Qinhuai_Lantern_Festival_Nanjing_2018.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Qinhuai_Lantern_Festival_Nanjing_2018.jpg",
+    "author": "Zhou Guanhuai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-23T21:12:30Z",
+    "sha256": "98e79735c7ae49f357685fd122aef44d771c2fa7b6c60f2f228c611055a1419a",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 167678,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2272,
+      "height": 1704,
+      "bytes": 1308725
+    },
+    "localSrc": "/culture/photo-nanjing.webp",
+    "thumbnailSrc": "/culture/thumb/photo-nanjing.webp",
+    "cardSrc": "/culture/card/photo-nanjing.webp",
+    "readingSrc": "/culture/photo-nanjing.webp",
+    "tint": "#65504a",
+    "status": "local",
+    "attribution": "Qinhuai Lantern Festival in 2018 · Zhou Guanhuai · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 25828,
+        "sha256": "9c212703cd6e79e99c822245d25ae41f8d006422f15b0a3d9781309d73979809"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 58550,
+        "sha256": "1d9bc338de65b903f26052e4895f11c64679f87e8232d8c7c003839c63c61cf3"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 167678,
+        "sha256": "3c64bb0dfce0b1d61f40546b9c75c85cbed72e0d491775d2253cfeab0db28ab4"
+      }
+    }
+  },
+  {
+    "id": "photo-zhang",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:wulingyuan",
+      "city:W0004",
+      "cultureArticle:different-rocks"
+    ],
+    "caption": {
+      "pt-BR": "Pilares de arenito de Wulingyuan",
+      "en": "Wulingyuan sandstone pillars",
+      "zh-CN": "武陵源砂岩峰柱"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_sandstone_pillars_of_Wulingyuan_(53963199701).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c4/The_sandstone_pillars_of_Wulingyuan_%2853963199701%29.jpg",
+    "author": "Scott Edmunds",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-23T21:12:33Z",
+    "sha256": "b4b08b8373b93c6c9eab13e1c578cbc4616a6d7e44a2e5dcd4a310e9cdc73e9f",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 455978,
+    "originalFormat": "MPO",
+    "original": {
+      "width": 4032,
+      "height": 3024,
+      "bytes": 5608053
+    },
+    "localSrc": "/culture/photo-zhang.webp",
+    "thumbnailSrc": "/culture/thumb/photo-zhang.webp",
+    "cardSrc": "/culture/card/photo-zhang.webp",
+    "readingSrc": "/culture/photo-zhang.webp",
+    "tint": "#736956",
+    "status": "local",
+    "attribution": "Wulingyuan sandstone pillars · Scott Edmunds · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 55260,
+        "sha256": "e762a222d96d5131f1fcfa8d005c1cc6810b2c663f96acc29b42ff6e39aae593"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 154710,
+        "sha256": "ecc44c77e4f687dab9e8a05ec93db17626100ab372f39474d44059b2167816c8"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 455978,
+        "sha256": "2bdac6fe3bc563c4bbcae45df5bfbace19f55f177d55ee4497c3ece6bd558394"
+      }
+    }
+  },
+  {
+    "id": "photo-feng",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:tuojiang",
+      "city:W0006",
+      "cultureArticle:stilt"
+    ],
+    "caption": {
+      "pt-BR": "Casas de madeira às margens do Tuojiang",
+      "en": "Wooden houses by the Tuojiang",
+      "zh-CN": "沱江边的木屋"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fenghuang_aka_Phoenix_Town.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/07/Fenghuang_aka_Phoenix_Town.jpg",
+    "author": "D.teil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-23T21:12:31Z",
+    "sha256": "dc58dcad46f0bdde01a78d6ac88aab347df393cc0def58a3964c7b4d059ec487",
+    "width": 1000,
+    "height": 664,
+    "bytes": 106426,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1000,
+      "height": 664,
+      "bytes": 351130
+    },
+    "localSrc": "/culture/photo-feng.webp",
+    "thumbnailSrc": "/culture/thumb/photo-feng.webp",
+    "cardSrc": "/culture/card/photo-feng.webp",
+    "readingSrc": "/culture/photo-feng.webp",
+    "tint": "#6a6b6d",
+    "status": "local",
+    "attribution": "Wooden houses by the Tuojiang · D.teil · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 319,
+        "bytes": 27608,
+        "sha256": "c789c1151e0532aef710574e7f8459bb1995d57608e047ba21e85574794c58a7"
+      },
+      "card": {
+        "width": 800,
+        "height": 531,
+        "bytes": 70942,
+        "sha256": "9eb4513d6003d7d1033c615edf5c1480aaed724eb858955209972d6093abf355"
+      },
+      "reading": {
+        "width": 1000,
+        "height": 664,
+        "bytes": 106426,
+        "sha256": "1dd19ba6d035810d4b507add7225eba359dba813a65765b02b59d284acd73f99"
+      }
+    }
+  },
+  {
+    "id": "photo-guilin",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:li-river",
+      "city:W0007",
+      "cultureArticle:different-rocks"
+    ],
+    "caption": {
+      "pt-BR": "Rio Li",
+      "en": "Li River",
+      "zh-CN": "漓江"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Guilin_li_river.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Guilin_li_river.jpg",
+    "author": "Mgmoscatello",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-23T21:12:31Z",
+    "sha256": "82f71615115af1e652880ce9ded173868ba0019e256d60e3edf49f38c0c1535b",
+    "width": 1000,
+    "height": 1333,
+    "bytes": 126432,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1000,
+      "height": 1333,
+      "bytes": 1011482
+    },
+    "localSrc": "/culture/photo-guilin.webp",
+    "thumbnailSrc": "/culture/thumb/photo-guilin.webp",
+    "cardSrc": "/culture/card/photo-guilin.webp",
+    "readingSrc": "/culture/photo-guilin.webp",
+    "tint": "#727f86",
+    "status": "local",
+    "attribution": "Li River · Mgmoscatello · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 17742,
+        "sha256": "38e06018f04cc4067d63027a2c0988904697ceafe6f1c96fece23509803bbada"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 47978,
+        "sha256": "30c6b6e2424b282546f92628ad5bb630c3d7cf3fd4f6b7a8b3bea6685388510a"
+      },
+      "reading": {
+        "width": 1000,
+        "height": 1333,
+        "bytes": 126432,
+        "sha256": "0adca92437c09b5f76bc0471032ca464265ebd3742b3e237266a384c26d220b1"
+      }
+    }
+  },
+  {
+    "id": "photo-yulong",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:yulong-river",
+      "city:W0008",
+      "landmark:raft",
+      "cultureArticle:three-rivers"
+    ],
+    "caption": {
+      "pt-BR": "Jangadas no rio Yulong",
+      "en": "Rafts on the Yulong River",
+      "zh-CN": "遇龙河竹筏"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yulong.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/Yulong.JPG",
+    "author": "Qeqertaq",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-23T21:18:14Z",
+    "sha256": "b014492030d01edfce37c91bc760f21bc961e58e2f0a02a421abc91d82b53535",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 232608,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 699590
+    },
+    "localSrc": "/culture/photo-yulong.webp",
+    "thumbnailSrc": "/culture/thumb/photo-yulong.webp",
+    "cardSrc": "/culture/card/photo-yulong.webp",
+    "readingSrc": "/culture/photo-yulong.webp",
+    "tint": "#645440",
+    "status": "local",
+    "attribution": "Rafts on the Yulong River · Qeqertaq · Wikimedia Commons · CC BY 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 26954,
+        "sha256": "1d4b8c06cc49412a194c1192eb7d9e566cce4464d15dce2fe64d6beca0380c7d"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 69060,
+        "sha256": "231dd605c2c987af10d653f0b493fd8d0676088c84b9df1d5820f17c0e1cda94"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 232608,
+        "sha256": "97ac81643a38a265ffd2d2791a285cda312b448bae1c39218012c23465f31a4b"
+      }
+    }
+  },
+  {
+    "id": "photo-canton",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:canton-tower",
+      "city:W0009"
+    ],
+    "caption": {
+      "pt-BR": "Torre de Cantão",
+      "en": "Canton Tower",
+      "zh-CN": "广州塔"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Canton_Tower.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/31/Canton_Tower.jpg",
+    "author": "ChinaTravelSavvy.Com – China Travel Guide (Chinatravelsavvy)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-23T21:18:25Z",
+    "sha256": "806b2708f7edcc7bce6ffa10ce127f2e38bed3f35b660b5477569ad52150833e",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 35520,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 362582
+    },
+    "localSrc": "/culture/photo-canton.webp",
+    "thumbnailSrc": "/culture/thumb/photo-canton.webp",
+    "cardSrc": "/culture/card/photo-canton.webp",
+    "readingSrc": "/culture/photo-canton.webp",
+    "tint": "#778da7",
+    "status": "local",
+    "attribution": "Canton Tower · ChinaTravelSavvy.Com – China Travel Guide (Chinatravelsavvy) · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 7844,
+        "sha256": "aa3b4701646391a79cd926444147a590b007a4e160018a99e5993e316c44b583"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 15492,
+        "sha256": "bbed200ec65bbf4570dd121ba58b9d2b9f9de036559af4563f8a35f67cf5e32f"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 35520,
+        "sha256": "79537a9e05c4444ba0f31e547dd72695b1fa5e4d8bc447853985407e856cceec"
+      }
+    }
+  },
+  {
+    "id": "photo-shenzhen",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:sez",
+      "city:W0011",
+      "landmark:digital",
+      "cultureArticle:shenzhen-sez"
+    ],
+    "caption": {
+      "pt-BR": "Vista de Shenzhen em 2015",
+      "en": "Shenzhen skyline in 2015",
+      "zh-CN": "2015年深圳天际线"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Shenzhen_Skyline.jpg",
+    "author": "Wishds",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-23T21:18:30Z",
+    "sha256": "244e7c91c36a4cb49676a534bf8a748fa243fc6764138feff6af9bf026265a7f",
+    "width": 1440,
+    "height": 1440,
+    "bytes": 101522,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1920,
+      "bytes": 431663
+    },
+    "localSrc": "/culture/photo-shenzhen.webp",
+    "thumbnailSrc": "/culture/thumb/photo-shenzhen.webp",
+    "cardSrc": "/culture/card/photo-shenzhen.webp",
+    "readingSrc": "/culture/photo-shenzhen.webp",
+    "tint": "#828c7f",
+    "status": "local",
+    "attribution": "Shenzhen skyline in 2015 · Wishds · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 480,
+        "bytes": 21540,
+        "sha256": "121f94093351bd7cf11234bee19c075b85b773dd49afa160e15efcacb3c83ef9"
+      },
+      "card": {
+        "width": 800,
+        "height": 800,
+        "bytes": 46516,
+        "sha256": "b4a3167b3a0446a9f15af6400120ecb6f83ecec8574dc8f28c5d5344f6ada4c0"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1440,
+        "bytes": 101522,
+        "sha256": "a5b4d420a8d4fcfefc037119ffe1a1fe0de0d776fef2df2ed54dfe83e2d550d3"
+      }
+    }
+  },
+  {
+    "id": "photo-pearl",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:oriental-pearl",
+      "city:W0003",
+      "landmark:bund-huangpu"
+    ],
+    "caption": {
+      "pt-BR": "Torre Pérola Oriental",
+      "en": "Oriental Pearl Tower",
+      "zh-CN": "东方明珠广播电视塔"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Oriental_Pearl_Tower.JPG",
+    "author": "Shizhao",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-23T21:18:36Z",
+    "sha256": "3238602f6c850b63ae9d9106ecec2d8a3faf3eae66196d24176cf9a548d0f8f6",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 129740,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 852823
+    },
+    "localSrc": "/culture/photo-pearl.webp",
+    "thumbnailSrc": "/culture/thumb/photo-pearl.webp",
+    "cardSrc": "/culture/card/photo-pearl.webp",
+    "readingSrc": "/culture/photo-pearl.webp",
+    "tint": "#adb6bd",
+    "status": "local",
+    "attribution": "Oriental Pearl Tower · Shizhao · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 21080,
+        "sha256": "cb36ed9f96039ea49db011d2886f0beae52d1baae4981764b7d8f2ec67850c7e"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 47824,
+        "sha256": "ae6e1e06cf1c8a3b95b070e35874d438274227ed2c70b5e15c47eb8de4ca1813"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 129740,
+        "sha256": "ae17fbe68d7b1bf161120919a5668c29cee4908f43ad4058cbdb54cd36e3bb23"
+      }
+    }
+  },
+  {
+    "id": "met-plum-moon",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "cultureArticle:brush-space"
+    ],
+    "caption": {
+      "pt-BR": "Contemplando ameixeiras ao luar",
+      "en": "Viewing plum blossoms by moonlight",
+      "zh-CN": "月下赏梅"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/44638",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/DP160432.jpg",
+    "author": "Ma Yuan · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:45Z",
+    "sha256": "c42d60439857fa6717b851529a65712d9d60c032fb5339dc56794b9596c3c684",
+    "width": 1440,
+    "height": 1345,
+    "bytes": 111884,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1796,
+      "height": 1678,
+      "bytes": 807987
+    },
+    "localSrc": "/culture/met-plum-moon.webp",
+    "thumbnailSrc": "/culture/thumb/met-plum-moon.webp",
+    "cardSrc": "/culture/card/met-plum-moon.webp",
+    "readingSrc": "/culture/met-plum-moon.webp",
+    "tint": "#a6917a",
+    "status": "local",
+    "attribution": "Viewing plum blossoms by moonlight · Ma Yuan · The Metropolitan Museum of Art · Gift of John M. Crawford Jr., in honor of Alfreda Murck, 1986 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 44638,
+    "creditLine": "Gift of John M. Crawford Jr., in honor of Alfreda Murck, 1986",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 448,
+        "bytes": 14056,
+        "sha256": "c4dad31a424d5c5a4686280a93934d497115f4973c9650c1be3cb1b3d943160b"
+      },
+      "card": {
+        "width": 800,
+        "height": 747,
+        "bytes": 34002,
+        "sha256": "57537cf103a4568694b4894bf798fc0aec57deee49d98f1927afd2e52bbdfb33"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1345,
+        "bytes": 111884,
+        "sha256": "fbfb77d2998522f8b031c836ae098f2ce9ab87e12ad74773e8e1774dcd52f880"
+      }
+    }
+  },
+  {
+    "id": "met-plum-winter",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "landmark:plum-festival",
+      "city:W0002",
+      "cultureArticle:plum-winter",
+      "cultureArticle:winter-motif"
+    ],
+    "caption": {
+      "pt-BR": "Ameixeira invernal",
+      "en": "Wintry plum",
+      "zh-CN": "寒梅"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/41191",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/DP235486.jpg",
+    "author": "Ni Jing · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:46Z",
+    "sha256": "e87b8c0ce968f150e2b43c54af77c77fc8a1e8e375b2c3447f64b12f0f03cfd7",
+    "width": 440,
+    "height": 1440,
+    "bytes": 115966,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 593,
+      "height": 1941,
+      "bytes": 1030381
+    },
+    "localSrc": "/culture/met-plum-winter.webp",
+    "thumbnailSrc": "/culture/thumb/met-plum-winter.webp",
+    "cardSrc": "/culture/card/met-plum-winter.webp",
+    "readingSrc": "/culture/met-plum-winter.webp",
+    "tint": "#9a876c",
+    "status": "local",
+    "attribution": "Wintry plum · Ni Jing · The Metropolitan Museum of Art · Purchase, Bequest of Dorothy Graham Bennett, 1983 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 41191,
+    "creditLine": "Purchase, Bequest of Dorothy Graham Bennett, 1983",
+    "renditions": {
+      "thumb": {
+        "width": 147,
+        "height": 480,
+        "bytes": 13472,
+        "sha256": "1108271ac10e056fd39fc8997f1b358ebcfc77d4f9131c7fe80308a697b582ef"
+      },
+      "card": {
+        "width": 244,
+        "height": 800,
+        "bytes": 35850,
+        "sha256": "322171a53153f8410b2a805c9f6dc769733dcfc24701d99acea37141989bd664"
+      },
+      "reading": {
+        "width": 440,
+        "height": 1440,
+        "bytes": 115966,
+        "sha256": "0d3356ec300bd47229778662d236eb4a607aa1580224f54298b2b93ed610e25e"
+      }
+    }
+  },
+  {
+    "id": "met-landscape",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "landmark:mountain-ink",
+      "city:W0004",
+      "landmark:guilin-painting",
+      "city:W0007",
+      "cultureArticle:three-arts"
+    ],
+    "caption": {
+      "pt-BR": "Paisagem segundo um poema de Wang Wei",
+      "en": "Landscape after a poem by Wang Wei",
+      "zh-CN": "王维诗意山水"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/41194",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/DP154120.jpg",
+    "author": "Tang Di · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:48Z",
+    "sha256": "979ff01b5cb341c1f3fed608b62bc196de28f51ec67a6dfd8ff4da11f72c6b65",
+    "width": 956,
+    "height": 1440,
+    "bytes": 79828,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2575,
+      "height": 3880,
+      "bytes": 1958185
+    },
+    "localSrc": "/culture/met-landscape.webp",
+    "thumbnailSrc": "/culture/thumb/met-landscape.webp",
+    "cardSrc": "/culture/card/met-landscape.webp",
+    "readingSrc": "/culture/met-landscape.webp",
+    "tint": "#726146",
+    "status": "local",
+    "attribution": "Landscape after a poem by Wang Wei · Tang Di · The Metropolitan Museum of Art · Gift of Ernest Erickson Foundation, 1985 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 41194,
+    "creditLine": "Gift of Ernest Erickson Foundation, 1985",
+    "renditions": {
+      "thumb": {
+        "width": 319,
+        "height": 480,
+        "bytes": 11042,
+        "sha256": "0e60a93e62f61d8932ddfd3bcae3de8749b49c758f98e67e8777fa53f85d310e"
+      },
+      "card": {
+        "width": 531,
+        "height": 800,
+        "bytes": 26300,
+        "sha256": "eaf302fd62a230fc5d183d895b03ea2e736ed46053a4e8bd7a54c3a6717fefee"
+      },
+      "reading": {
+        "width": 956,
+        "height": 1440,
+        "bytes": 79828,
+        "sha256": "f3a5ba0af5c00f750a52b7de0d2061ca9579975a7794c9339f6045f630612634"
+      }
+    }
+  },
+  {
+    "id": "met-oracle",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "cultureArticle:oracle-bone"
+    ],
+    "caption": {
+      "pt-BR": "Osso oracular da dinastia Shang",
+      "en": "Shang oracle bone",
+      "zh-CN": "商代甲骨"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/60695",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/LC-67_43_15_002.jpg",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:49Z",
+    "sha256": "0d7bcc7b37dd513bb9d7a7b6bc071737be7267c8087e8236423e3313a095832d",
+    "width": 960,
+    "height": 1440,
+    "bytes": 21188,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2667,
+      "height": 4000,
+      "bytes": 1618108
+    },
+    "localSrc": "/culture/met-oracle.webp",
+    "thumbnailSrc": "/culture/thumb/met-oracle.webp",
+    "cardSrc": "/culture/card/met-oracle.webp",
+    "readingSrc": "/culture/met-oracle.webp",
+    "tint": "#c0bdbb",
+    "status": "local",
+    "attribution": "Shang oracle bone · Artista desconhecido / unknown artist · The Metropolitan Museum of Art · Gift of Paul E. Manheim, 1967 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 60695,
+    "creditLine": "Gift of Paul E. Manheim, 1967",
+    "renditions": {
+      "thumb": {
+        "width": 320,
+        "height": 480,
+        "bytes": 2702,
+        "sha256": "d47143eb562c241ccb8cd51d9162133a936c68a84728ca9d34e8137ea284762c"
+      },
+      "card": {
+        "width": 533,
+        "height": 800,
+        "bytes": 6942,
+        "sha256": "6d8c0e443955935891c21432b1da0b4c28eb1ab7478757c0a784407b2fb1d92c"
+      },
+      "reading": {
+        "width": 960,
+        "height": 1440,
+        "bytes": 21188,
+        "sha256": "c11c78be91da32ff199098f92a4e866a1c5e8be15720b4d7619e1b5909ba2d7d"
+      }
+    }
+  },
+  {
+    "id": "met-robe",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "cultureArticle:court-dress",
+      "cultureArticle:hanfu-context"
+    ],
+    "caption": {
+      "pt-BR": "Traje com dragão da era Yongzheng",
+      "en": "Yongzheng-period dragon robe",
+      "zh-CN": "雍正时期龙袍"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/70537",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/199456.jpg",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:50Z",
+    "sha256": "7764e09147ba702157c9bfcb6ac1ae74b9e7a053dc2e9a5a513a42c3ae76052a",
+    "width": 686,
+    "height": 540,
+    "bytes": 68248,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 686,
+      "height": 540,
+      "bytes": 92179
+    },
+    "localSrc": "/culture/met-robe.webp",
+    "thumbnailSrc": "/culture/thumb/met-robe.webp",
+    "cardSrc": "/culture/card/met-robe.webp",
+    "readingSrc": "/culture/met-robe.webp",
+    "tint": "#a7a7a7",
+    "status": "local",
+    "attribution": "Yongzheng-period dragon robe · Artista desconhecido / unknown artist · The Metropolitan Museum of Art · Bequest of Duchesse de Richelieu, in memory of Captain Frederick May Wise, U.S.N., 1972 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 70537,
+    "creditLine": "Bequest of Duchesse de Richelieu, in memory of Captain Frederick May Wise, U.S.N., 1972",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 378,
+        "bytes": 30960,
+        "sha256": "443e86017b411b7ecdf66b3f1c86ee472910dd8e067babfa931a111055fca4dd"
+      },
+      "card": {
+        "width": 686,
+        "height": 540,
+        "bytes": 68248,
+        "sha256": "508707ca19e001263230997518e03e82f51e512ebfd488e39db2bf75eb675f2a"
+      },
+      "reading": {
+        "width": 686,
+        "height": 540,
+        "bytes": 68248,
+        "sha256": "508707ca19e001263230997518e03e82f51e512ebfd488e39db2bf75eb675f2a"
+      }
+    }
+  },
+  {
+    "id": "met-phoenix",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "landmark:fenghuang-name",
+      "city:W0006",
+      "cultureArticle:phoenix-dragon"
+    ],
+    "caption": {
+      "pt-BR": "Prato com dragão e fênix",
+      "en": "Dish with dragon and phoenix",
+      "zh-CN": "龙凤纹盘"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/42543",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/as/original/DP-14609-080.jpg",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:51Z",
+    "sha256": "1e7d5a9e43d120f5f85505ab659ef1282765dcf8839e163b7bd3d7305f011de6",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 129686,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 2260238
+    },
+    "localSrc": "/culture/met-phoenix.webp",
+    "thumbnailSrc": "/culture/thumb/met-phoenix.webp",
+    "cardSrc": "/culture/card/met-phoenix.webp",
+    "readingSrc": "/culture/met-phoenix.webp",
+    "tint": "#717270",
+    "status": "local",
+    "attribution": "Dish with dragon and phoenix · Artista desconhecido / unknown artist · The Metropolitan Museum of Art · Rogers Fund, 1917 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 42543,
+    "creditLine": "Rogers Fund, 1917",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 25728,
+        "sha256": "0b8976b85e37a96a6ef69fd86b94f0af0a4cb236352dac55133928dab4dc033e"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 55154,
+        "sha256": "0524a9d06d20964afeebef2f91e07c682680ac149622ea99f4b261a60a551db3"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 129686,
+        "sha256": "59c357185971c4374ee1fcd14702467f43004b0334cff34324315a9e3aeb62d7"
+      }
+    }
+  },
+  {
+    "id": "met-guqin",
+    "kind": "artwork",
+    "origin": "met",
+    "entityIds": [
+      "cultureArticle:guqin"
+    ],
+    "caption": {
+      "pt-BR": "Músico tocando guqin",
+      "en": "Musician playing guqin",
+      "zh-CN": "古琴演奏图"
+    },
+    "sourcePage": "https://www.metmuseum.org/art/collection/search/506073",
+    "sourceImage": "https://images.metmuseum.org/CRDImages/mi/original/DP211142.jpg",
+    "author": "Artista desconhecido / unknown artist · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-23T21:12:53Z",
+    "sha256": "c5f6fe378bd9e870080a2f7f087824dc4dbcdaa3ab605c55b397c3b98daf137a",
+    "width": 1123,
+    "height": 1440,
+    "bytes": 87718,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3012,
+      "height": 3861,
+      "bytes": 2092556
+    },
+    "localSrc": "/culture/met-guqin.webp",
+    "thumbnailSrc": "/culture/thumb/met-guqin.webp",
+    "cardSrc": "/culture/card/met-guqin.webp",
+    "readingSrc": "/culture/met-guqin.webp",
+    "tint": "#bdb6a7",
+    "status": "local",
+    "attribution": "Musician playing guqin · Artista desconhecido / unknown artist · The Metropolitan Museum of Art · Gift of Lawrence Creshkoff, 1990 · Open Access, CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "objectId": 506073,
+    "creditLine": "Gift of Lawrence Creshkoff, 1990",
+    "renditions": {
+      "thumb": {
+        "width": 374,
+        "height": 480,
+        "bytes": 13936,
+        "sha256": "651175d23e19ea2a7140bc9844c3228294537607f6107e2f38e94f82455d536a"
+      },
+      "card": {
+        "width": 624,
+        "height": 800,
+        "bytes": 31826,
+        "sha256": "aba905f8c0c8a488a40d7fb7b6962feccf592e9020dfc9aaea17d03427022fa3"
+      },
+      "reading": {
+        "width": 1123,
+        "height": 1440,
+        "bytes": 87718,
+        "sha256": "072a9ecfb85c40e52446d499fd71e553523c0346ea42e56a686ba45c21ee4c3e"
+      }
+    }
+  },
+  {
+    "id": "photo-furong",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:furong-waterfall",
+      "city:W0005"
+    ],
+    "caption": {
+      "pt-BR": "Cachoeira de Furong em 2012",
+      "en": "Furong waterfall in 2012",
+      "zh-CN": "2012年芙蓉镇瀑布"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wv_Furong_banner.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/07/Wv_Furong_banner.jpg",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-23T21:18:41Z",
+    "sha256": "c71f027e921bd1c65de44ddefc45ce3022d032561cbe80648c583f1113e01979",
+    "width": 1440,
+    "height": 206,
+    "bytes": 72196,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 274,
+      "bytes": 176680
+    },
+    "localSrc": "/culture/photo-furong.webp",
+    "thumbnailSrc": "/culture/thumb/photo-furong.webp",
+    "cardSrc": "/culture/card/photo-furong.webp",
+    "readingSrc": "/culture/photo-furong.webp",
+    "tint": "#535750",
+    "status": "local",
+    "attribution": "Furong waterfall in 2012 · chensiyuan · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 69,
+        "bytes": 8566,
+        "sha256": "9a57b848e776962bd4a1d4b53a674d1218219fada809222e9f2309b8c48725f3"
+      },
+      "card": {
+        "width": 800,
+        "height": 114,
+        "bytes": 22898,
+        "sha256": "9af5b45670b38ba9222274c8c5615ce4193ffcfcebfb83605d1d5884378baa6a"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 206,
+        "bytes": 72196,
+        "sha256": "1a2b7fe4e5a5860a8ee893dd3c9107b5fcaf0b0c95fe7de3da02046872f7cb90"
+      }
+    }
+  },
+  {
+    "id": "photo-conghua",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "landmark:hot-springs",
+      "city:W0010"
+    ],
+    "caption": {
+      "pt-BR": "Rio Liuxi na região termal de Conghua",
+      "en": "Liuxi River in the Conghua hot spring area",
+      "zh-CN": "从化温泉一带的流溪河"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Liuxi_River_(Area_of_Conghua_Hot_Spring).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/Liuxi_River_%28Area_of_Conghua_Hot_Spring%29.jpg",
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-23T21:18:46Z",
+    "sha256": "c50b74fe78028f0558fa4645cfa6229380b6683735c4adf75cfe4239a7b5f231",
+    "width": 1440,
+    "height": 810,
+    "bytes": 141546,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1080,
+      "bytes": 446695
+    },
+    "localSrc": "/culture/photo-conghua.webp",
+    "thumbnailSrc": "/culture/thumb/photo-conghua.webp",
+    "cardSrc": "/culture/card/photo-conghua.webp",
+    "readingSrc": "/culture/photo-conghua.webp",
+    "tint": "#7d7d77",
+    "status": "local",
+    "attribution": "Liuxi River in the Conghua hot spring area · PQ77wd · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 270,
+        "bytes": 17648,
+        "sha256": "dc4f9d954b392f8af600ec661947c7a496085b5d847b5751c7be3a9335223627"
+      },
+      "card": {
+        "width": 800,
+        "height": 450,
+        "bytes": 45440,
+        "sha256": "dc887840f7206ff62a758761cb8744f7c83d2ffbe82601cbf3c99f2a3bfaddb4"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 810,
+        "bytes": 141546,
+        "sha256": "5afac42fb86b4f6c43322417a972f0a508248c4c549cff43771f2fcb7345cdc4"
+      }
+    }
+  }
+]

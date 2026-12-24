@@ -1,0 +1,748 @@
+/* Travel scenes on the phone, and the parts other pages borrow from them (styles below are scoped to those parts).
+   Colours are the app's own; --glass and --card are the two translucent whites. */
+:root {
+  --glass: rgb(255 255 255 / 0.87);
+  --card: rgb(255 255 255 / 0.88);
+  --tint: #f8edf1;
+  --r-card: 22px;
+  --lift: 0 8px 22px rgb(80 48 57 / 0.05), 0 1px 3px rgb(80 48 57 / 0.04);
+  --quick: 160ms;
+  --unfold: 190ms;
+}
+
+/* ---- round buttons with only a drawing ---- */
+.ib {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.ib-glass {
+  background: var(--glass);
+  border: 1px solid #fff;
+  color: var(--wine);
+  box-shadow: 0 2px 9px rgb(69 37 50 / 0.07);
+}
+.ib-mark {
+  color: var(--wine);
+}
+
+/* ---- the two actions of a phrase ---- */
+.acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.act {
+  flex: 1 1 6.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--tint);
+  color: var(--interact);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.act-main {
+  background: var(--wine);
+  color: #fff;
+}
+.act-main[data-state='playing'] {
+  background: var(--interact);
+}
+.act-wait {
+  visibility: hidden;
+}
+.act-none {
+  flex: 1 1 6.4rem;
+  align-self: center;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+.act-error {
+  flex: 1 1 100%;
+  order: 3;
+}
+
+/* ---- touch, pointer and keyboard ---- */
+.ib,
+.act,
+.signs-row button,
+.row-link,
+.sec-link,
+.sh-place,
+.scene-pick a {
+  transition:
+    transform var(--quick),
+    background-color var(--quick),
+    color var(--quick);
+}
+.ib svg,
+.act svg,
+.signs-row svg,
+.row-link svg {
+  transition: transform var(--quick);
+}
+.ib:active,
+.act:active,
+.signs-row button:active,
+.sec-link:active,
+.sh-place:active,
+.scene-pick a:active {
+  transform: scale(0.955);
+}
+.row-link:active {
+  background: var(--tint);
+}
+@media (hover: hover) and (pointer: fine) {
+  .ib:hover,
+  .signs-row button:hover,
+  .scene-pick a:hover {
+    background: var(--tint);
+    color: var(--wine);
+  }
+  .act-main:hover {
+    background: var(--interact);
+  }
+  .ib:hover svg,
+  .act:hover svg,
+  .signs-row button:hover > svg:first-child,
+  .row-link:hover svg:first-child {
+    transform: translateY(-2px);
+  }
+}
+
+/* ---- opening: picture, veil, title ---- */
+.scene-phone {
+  padding-top: 10px;
+}
+.sh {
+  margin: 0 0 14px;
+}
+.sh-pane {
+  --paper: var(--opal);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--paper);
+}
+.sh[data-art='yes'] .sh-pane {
+  display: grid;
+}
+/* The whole 4:3 picture, up to a limit on wide screens; taller only when large text needs it. */
+.sh[data-art='yes'] .sh-pane::before {
+  content: '';
+  grid-area: 1 / 1;
+  padding-top: min(75%, 360px);
+}
+.sh[data-art='yes'] .sh-text {
+  grid-area: 1 / 1;
+  align-self: start;
+  padding-bottom: 34px;
+}
+.sh-art {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  /* Ends a little higher than the frame, so that the strip rests on paper and not on the drawing. */
+  height: calc(100% - 14px);
+  object-fit: cover;
+}
+.sh-text {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 18px 0 10px;
+}
+/* Each line of text has its own veil, no larger than the words, so that the drawing stays in sight beside them. */
+.sh[data-art='yes'] :is(.sh-place, .sh-title h1, .sh-sub) {
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  box-shadow: 0 0 14px 10px color-mix(in srgb, var(--paper) 86%, transparent);
+}
+.sh[data-clear='right'] .sh-text {
+  margin-left: auto;
+}
+.sh[data-art='no'] .sh-pane {
+  background: linear-gradient(150deg, #fff, var(--xuan));
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.sh[data-art='no'] .sh-text {
+  padding-bottom: 44px;
+}
+.sh-where {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.sh-place {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--wine);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.sh-down {
+  transform: rotate(90deg);
+}
+.sh-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 8px;
+}
+/* The sound button is drawn over the veil of the title. */
+.sh-title .ib {
+  position: relative;
+}
+.sh-title h1 {
+  margin: 0;
+  font-size: clamp(2rem, 11vw, 2.7rem);
+  line-height: 1.2;
+}
+.sh-title h1 [lang] {
+  font-family: var(--f-zh);
+}
+.sh-sub {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  width: fit-content;
+  margin: 0 0 0 8px;
+  line-height: 1.35;
+}
+.sh-guide {
+  color: var(--wine);
+}
+
+/* ---- signs, on the lower edge of the picture ---- */
+.signs {
+  position: relative;
+  margin: -20px 8px 0;
+  overflow: hidden;
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-card);
+  box-shadow: var(--lift);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.signs-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 5px 0;
+  list-style: none;
+}
+.signs-row button[aria-expanded='true'] {
+  background: var(--tint);
+}
+.signs .lexeme-chevron {
+  margin-top: 1px;
+}
+.signs-answer[data-open] {
+  border-top: 1px solid var(--edge);
+}
+.signs-answer .lexeme-answer {
+  padding-top: 10px;
+}
+.signs li {
+  flex: 1 1 0;
+  min-width: min-content;
+  display: flex;
+  margin-left: -1px;
+  border-left: 1px solid var(--line);
+}
+.signs-many li {
+  flex: 1 1 30%;
+}
+.signs-row button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  min-width: 44px;
+  min-height: 72px;
+  padding: 6px 3px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.signs-row button:focus-visible {
+  outline-offset: -3px;
+}
+.signs-row button > svg:first-child {
+  color: var(--wine);
+}
+.signs-zh {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.signs-name {
+  font-size: 0.76rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--ink-2);
+}
+.sh-pane + .signs {
+  z-index: 1;
+}
+
+/* ---- one phrase at a time ---- */
+.sec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sec h2 {
+  margin: 0;
+}
+.sec-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  padding: 0 2px 0 10px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--interact);
+  font: inherit;
+  cursor: pointer;
+}
+.deck,
+.rows {
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-card);
+  box-shadow: var(--lift);
+}
+.deck {
+  padding: 6px 16px 16px;
+  touch-action: pan-y pinch-zoom;
+}
+.deck-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.deck-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.deck-track {
+  position: relative;
+  width: 60px;
+  height: 3px;
+  border-radius: 3px;
+  background: #e6dfe0;
+}
+.deck-track i {
+  position: absolute;
+  inset-block: 0;
+  min-width: 5px;
+  border-radius: 3px;
+  background: var(--wine);
+}
+.deck-tools {
+  display: flex;
+  margin: 0 -10px 0 auto;
+}
+.deck .reading-md .syllables {
+  font-size: 1.8rem;
+}
+.deck .reading-guide {
+  color: var(--wine);
+  font-size: 1.05rem;
+}
+.deck-own {
+  margin: 2px 0 0;
+  color: var(--ink-2);
+}
+
+/* ---- rows that lead somewhere ---- */
+.rows {
+  margin: 12px 0;
+  overflow: hidden;
+}
+.row-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 50px;
+  padding: 8px 14px 8px 16px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.row-link + .row-link {
+  border-top: 1px solid var(--line);
+}
+.row-link:focus-visible {
+  outline-offset: -3px;
+  border-radius: var(--r-card);
+}
+.row-link > svg {
+  flex: none;
+  color: var(--wine);
+}
+.row-link > span {
+  flex: 1;
+  min-width: 0;
+}
+.row-link small {
+  color: var(--ink-2);
+}
+.scene-phone .dialogue-box .dialogue {
+  background: var(--card);
+  border-color: #fff;
+  border-radius: var(--r-card);
+}
+
+/* ---- panels from below ---- */
+.sheet {
+  width: min(560px, 100%);
+  max-width: none;
+  max-height: 88dvh;
+  margin: auto auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 26px 26px 0 0;
+  background: var(--reading);
+  color: inherit;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* A control reached with the keyboard stops below the fixed heading. */
+  scroll-padding: 76px 0 24px;
+}
+.sheet::backdrop {
+  background: rgb(34 23 29 / 0.36);
+}
+.sheet-in {
+  padding: 0 18px calc(24px + env(safe-area-inset-bottom, 0px));
+}
+.sheet-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 -18px 4px;
+  padding: 12px 10px 8px 18px;
+  background: var(--reading);
+}
+.sheet-head h2 {
+  margin: 0;
+}
+.sheet-head h2::first-letter {
+  text-transform: uppercase;
+}
+.sheet h3 {
+  margin: 18px 0 6px;
+  font-size: 1.1rem;
+}
+.sheet p {
+  margin: 0 0 10px;
+}
+.sheet .filter input {
+  width: 100%;
+}
+.sheet .phrase-row:last-child {
+  border-bottom: 0;
+}
+.sheet .sheet-h + .phrase-group h3 {
+  margin-top: 0;
+  font-family: var(--f-text);
+  font-size: 0.95rem;
+  color: var(--ink-2);
+}
+.scene-pick {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.2rem), 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.scene-pick a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  min-height: 56px;
+  padding: 8px 12px;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+}
+.scene-pick a[aria-current] {
+  background: var(--tint);
+}
+.scene-pick svg {
+  flex: none;
+  color: var(--wine);
+}
+.scene-pick span,
+.scene-pick small {
+  display: block;
+  min-width: 0;
+  line-height: 1.25;
+}
+.scene-pick small {
+  color: var(--ink-2);
+}
+html:has(.sheet[open]) {
+  overflow: hidden;
+}
+
+@media (max-width: 760px) {
+  /* Itinerary, passport and travel mode are in the panel behind the place name. */
+  .subnav-scene {
+    display: none;
+  }
+  /* The four destinations float, like the cards above them. */
+  .shell-body > .mh-rail {
+    left: max(12px, env(safe-area-inset-left, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+    /* Just above the home indicator, which fills only the lower part of the inset. */
+    bottom: max(10px, calc(env(safe-area-inset-bottom, 0px) - 8px));
+    width: auto;
+    padding: 5px;
+    border: 1px solid #fff;
+    border-radius: 24px;
+    background: var(--card);
+    box-shadow:
+      0 8px 28px rgb(68 33 39 / 0.1),
+      0 0 0 1px rgb(73 32 56 / 0.03);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+  }
+  .shell-body > .mh-rail a {
+    border-radius: 18px;
+    /* Four names on one line, also when the text is set very large. */
+    font-size: min(0.76rem, 4.3vw);
+  }
+}
+/* ---------- The same language on the other three destinations, on a phone only ---------- */
+.dest {
+  margin: 0 0 18px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-card);
+  box-shadow: var(--lift);
+}
+.dest-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+}
+.dest-in {
+  padding: 12px 16px 16px;
+}
+.dest-where {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--wine);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dest-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dest-title h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+.dest .sh-sub {
+  margin-left: 0;
+}
+.acts-entry {
+  width: 100%;
+  margin-top: 0;
+}
+@media (max-width: 760px) {
+  /* Culture: the drawing of each topic rests on the picture, like the signs of a scene. */
+  .topic-card {
+    border-color: #fff;
+    border-radius: var(--r-card);
+    background: var(--card);
+    box-shadow: var(--lift);
+  }
+  .topic-card .mh-cover {
+    margin-bottom: 20px;
+  }
+  .topic-card .mh-cover svg {
+    left: 16px;
+    right: auto;
+    bottom: -16px;
+    width: 22px;
+    height: 22px;
+    padding: 10px;
+    stroke-width: 1.65;
+    background: var(--glass);
+    border: 1px solid #fff;
+    box-shadow: 0 2px 9px rgb(69 37 50 / 0.07);
+  }
+  .entry-head {
+    border-color: #fff;
+    border-radius: var(--r-card);
+    background: var(--card);
+    box-shadow: var(--lift);
+    padding: 18px;
+  }
+  .entry-meta {
+    width: 100%;
+  }
+}
+@media (max-width: 350px) {
+  .signs {
+    margin-inline: 3px;
+  }
+  .signs-name {
+    font-size: 0.7rem;
+  }
+  .deck {
+    padding-inline: 12px;
+  }
+}
+
+/* ---- solid where glass is not possible or not wanted ---- */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass: #fff;
+    --card: #fff;
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  :root {
+    --glass: #fff;
+    --card: #fff;
+  }
+  .signs,
+  .shell-body > .mh-rail {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ib,
+  .act,
+  .signs-row button,
+  .row-link,
+  .sec-link,
+  .sh-place,
+  .scene-pick a,
+  .ib svg,
+  .act svg,
+  .signs-row svg,
+  .row-link svg {
+    transition: none;
+  }
+  .ib:active,
+  .act:active,
+  .signs-row button:active,
+  .sec-link:active,
+  .sh-place:active,
+  .scene-pick a:active,
+  .ib:hover svg,
+  .act:hover svg,
+  .signs-row button:hover > svg:first-child,
+  .row-link:hover svg:first-child {
+    transform: none;
+  }
+}
+
+/* City page: the name in full, then what can be done with it. */
+@media (max-width: 760px) {
+  .city-hero-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .city-hero-title .gloss {
+    margin: 0;
+  }
+  .city-hero-title .title-actions {
+    order: 1;
+    margin: 6px 0 0;
+  }
+  /* Travel mode: the pocket is a place to open, drawn like the others on this page. */
+  .pocket-strip {
+    padding: 6px 16px 12px;
+    background: var(--card);
+    border: 1px solid var(--edge);
+    border-radius: 20px;
+    box-shadow: var(--lift);
+  }
+  .pocket-strip h2 {
+    margin: 0;
+  }
+  .pocket-strip h2 a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+}
