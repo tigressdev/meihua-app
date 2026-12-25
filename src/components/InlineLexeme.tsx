@@ -107,9 +107,9 @@ export function LexemeAnswer({ item }: { item: Lexeme }) {
 }
 
 /** Which word of a group is open. Opening one closes the other, and the word under the finger does not move. */
-export function useOneOpen(ret?: string | null, quiet = false) {
+export function useOneOpen(ret?: string | null, quiet = false, first: string | null = null) {
   const c = useContent();
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(first);
   const [gone, setGone] = useState<string | null>(null);
   const box = useRef<HTMLElement | null>(null);
   const held = useRef<{ button: HTMLElement; top: number; from: HTMLElement | null } | null>(null);
@@ -156,6 +156,8 @@ export function LexemeList({
   mark,
   className = '',
   quiet = false,
+  first,
+  onOpen,
 }: {
   items?: Lexeme[];
   /** Entries by id. Repeated, personal and never-auto-show ones are left out. */
@@ -169,6 +171,10 @@ export function LexemeList({
   className?: string;
   /** Does not count as recently seen: the list is the list of recent words itself. */
   quiet?: boolean;
+  /** Open from the start, on the way back from another page. */
+  first?: string;
+  /** Tells which one is open now. */
+  onOpen?: (id: string | null) => void;
 }) {
   const c = useContent();
   const { t } = useLocale();
@@ -179,7 +185,7 @@ export function LexemeList({
     () => items ?? [...new Set(ids)].flatMap((id) => (c.entries.get(id) && !isAutoHidden(c.entries.get(id)!) ? [c.entries.get(id)!] : [])),
     [items, ids, c],
   );
-  const { box, open, gone, toggle } = useOneOpen(back, quiet);
+  const { box, open, gone, toggle } = useOneOpen(back, quiet, first ?? null);
   const key = `${pathname}${search}|${label ?? ''}|${list[0]?.id ?? ''}`;
   const [came] = useState(() => (study === true ? takeBack(key) : null));
   const [own, setOwn] = useState(!!came);
@@ -220,7 +226,7 @@ export function LexemeList({
                 </Link>
               </div>
             ) : (
-              <InlineLexeme item={item} open={open === item.id} instant={gone === item.id} mark={mark?.(item)} onToggle={(b) => toggle(item, b)} />
+              <InlineLexeme item={item} open={open === item.id} instant={gone === item.id} mark={mark?.(item)} onToggle={(b) => (toggle(item, b), onOpen?.(open === item.id ? null : item.id))} />
             )}
           </li>
         ))}

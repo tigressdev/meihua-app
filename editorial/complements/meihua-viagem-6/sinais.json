@@ -1,0 +1,538 @@
+[
+  {
+    "sceneId": "scene-airport",
+    "signId": "W0268",
+    "priorityIds": [
+      "E0024",
+      "E0233"
+    ],
+    "literalIds": [
+      "E0024",
+      "E0233"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-airport",
+    "signId": "W0270",
+    "priorityIds": [
+      "E0023",
+      "E0235"
+    ],
+    "literalIds": [
+      "E0235"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-airport",
+    "signId": "W0272",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-airport",
+    "signId": "W0275",
+    "priorityIds": [
+      "E0030",
+      "E0031",
+      "E0032",
+      "E0237",
+      "E0239"
+    ],
+    "literalIds": [
+      "E0030",
+      "E0031",
+      "E0032",
+      "E0237"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-rail",
+    "signId": "W0320",
+    "priorityIds": [
+      "E0041"
+    ],
+    "literalIds": [
+      "E0041"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-rail",
+    "signId": "W0330",
+    "priorityIds": [
+      "E0241",
+      "E0243",
+      "E0060"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-rail",
+    "signId": "W0333",
+    "priorityIds": [
+      "E0049"
+    ],
+    "literalIds": [
+      "E0049"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-rail",
+    "signId": "W0334",
+    "priorityIds": [
+      "E0050",
+      "E0051"
+    ],
+    "literalIds": [
+      "E0050"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-metro",
+    "signId": "W0319",
+    "priorityIds": [
+      "E0058"
+    ],
+    "literalIds": [
+      "E0058"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-metro",
+    "signId": "W0342",
+    "priorityIds": [
+      "E0056"
+    ],
+    "literalIds": [
+      "E0056"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-metro",
+    "signId": "W0304",
+    "priorityIds": [
+      "E0076",
+      "E0204",
+      "E0249"
+    ],
+    "literalIds": [
+      "E0076",
+      "E0204",
+      "E0249"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-hotel",
+    "signId": "W0445",
+    "priorityIds": [
+      "E0081",
+      "E0082",
+      "E0083",
+      "E0084",
+      "E0085",
+      "E0099"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-hotel",
+    "signId": "W0467",
+    "priorityIds": [
+      "E0087",
+      "E0088",
+      "E0257"
+    ],
+    "literalIds": [
+      "E0087",
+      "E0088",
+      "E0257"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-hotel",
+    "signId": "W0428",
+    "priorityIds": [
+      "E0093",
+      "E0205"
+    ],
+    "literalIds": [
+      "E0093",
+      "E0205"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-food",
+    "signId": "W0510",
+    "priorityIds": [
+      "E0103",
+      "E0104"
+    ],
+    "literalIds": [
+      "E0103",
+      "E0104"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-food",
+    "signId": "W0571",
+    "priorityIds": [
+      "E0114"
+    ],
+    "literalIds": [
+      "E0114"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-food",
+    "signId": "W0513",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-market",
+    "signId": "W0542",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-market",
+    "signId": "W0560",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-market",
+    "signId": "W0674",
+    "priorityIds": [
+      "E0131",
+      "E0132",
+      "E0134",
+      "E0136",
+      "E0137",
+      "E0139"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-care",
+    "signId": "W0627",
+    "priorityIds": [
+      "E0147"
+    ],
+    "literalIds": [
+      "E0147"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-care",
+    "signId": "W0758",
+    "priorityIds": [
+      "E0145"
+    ],
+    "literalIds": [
+      "E0145"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-care",
+    "signId": "W0761",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-shopping",
+    "signId": "W0654",
+    "priorityIds": [
+      "E0128",
+      "E0127"
+    ],
+    "literalIds": [
+      "E0128"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-shopping",
+    "signId": "W0633",
+    "priorityIds": [
+      "E0121",
+      "E0122",
+      "E0123"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-shopping",
+    "signId": "W0653",
+    "priorityIds": [
+      "E0125",
+      "E0126",
+      "E0289"
+    ],
+    "literalIds": [
+      "E0289"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-ride",
+    "signId": "W0369",
+    "priorityIds": [
+      "E0203",
+      "E0062",
+      "E0078"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-ride",
+    "signId": "W0382",
+    "priorityIds": [
+      "E0061",
+      "E0159"
+    ],
+    "literalIds": [
+      "E0061",
+      "E0159"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-ride",
+    "signId": "W0383",
+    "priorityIds": [
+      "E0255"
+    ],
+    "literalIds": [
+      "E0255"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tour",
+    "signId": "W0872",
+    "priorityIds": [
+      "E0164"
+    ],
+    "literalIds": [
+      "E0164"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tour",
+    "signId": "W0873",
+    "priorityIds": [
+      "E0163",
+      "E0297",
+      "E0299"
+    ],
+    "literalIds": [
+      "E0163",
+      "E0297",
+      "E0299"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tour",
+    "signId": "W0874",
+    "priorityIds": [
+      "E0161",
+      "E0162"
+    ],
+    "literalIds": [
+      "E0161"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-pay",
+    "signId": "W0687",
+    "priorityIds": [
+      "E0135"
+    ],
+    "literalIds": [
+      "E0135"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-pay",
+    "signId": "W0689",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-pay",
+    "signId": "W0690",
+    "priorityIds": [
+      "E0136"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-public",
+    "signId": "W0429",
+    "priorityIds": [
+      "E0074"
+    ],
+    "literalIds": [
+      "E0074"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-public",
+    "signId": "W0430",
+    "priorityIds": [
+      "E0074"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-public",
+    "signId": "W0307",
+    "priorityIds": [],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-spa",
+    "signId": "W0793",
+    "priorityIds": [
+      "E0177",
+      "E0309"
+    ],
+    "literalIds": [
+      "E0177"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-spa",
+    "signId": "W0797",
+    "priorityIds": [
+      "E0178"
+    ],
+    "literalIds": [
+      "E0178"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-spa",
+    "signId": "W0799",
+    "priorityIds": [
+      "E0179"
+    ],
+    "literalIds": [
+      "E0179"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tea",
+    "signId": "W0609",
+    "priorityIds": [
+      "E0208",
+      "E0209",
+      "E0313",
+      "E0315"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tea",
+    "signId": "W0612",
+    "priorityIds": [
+      "E0208"
+    ],
+    "literalIds": [
+      "E0208"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-tea",
+    "signId": "W0613",
+    "priorityIds": [
+      "E0209"
+    ],
+    "literalIds": [
+      "E0209"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-return",
+    "signId": "W0278",
+    "priorityIds": [
+      "E0028",
+      "E0221",
+      "E0317",
+      "E0319",
+      "E0321",
+      "E0323"
+    ],
+    "literalIds": [
+      "E0028",
+      "E0221",
+      "E0317",
+      "E0321",
+      "E0323"
+    ],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-return",
+    "signId": "W0265",
+    "priorityIds": [
+      "E0034",
+      "E0037",
+      "E0038"
+    ],
+    "literalIds": [],
+    "fallback": "all"
+  },
+  {
+    "sceneId": "scene-return",
+    "signId": "W0276",
+    "priorityIds": [
+      "E0027",
+      "E0029"
+    ],
+    "literalIds": [
+      "E0027"
+    ],
+    "fallback": "all"
+  }
+]

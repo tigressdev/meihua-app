@@ -15,7 +15,7 @@ import { favorites, learningState, sessions } from '../persistence/collection';
 export function usePracticeContext(): PracticeContext | null {
   const store = useContentStore();
   const c = useContent();
-  const settled = useSettled('AUDIO', 'TRAVEL', 'JOURNEY', 'MUSIC', 'CULTURE');
+  const settled = useSettled('AUDIO', 'TRAVEL', 'SITUATIONS', 'JOURNEY', 'MUSIC', 'CULTURE');
   // Texts about the tones, for the explanations; nothing waits for them.
   useSoft('PRONUNCIATION');
   const online = useOnline();

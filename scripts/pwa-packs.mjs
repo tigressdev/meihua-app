@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 /** Content files the app reads. Stroke data is left out while writing practice is switched off. */
 export const APP_CONTENT = [
   'core.json', 'dictionary.json', 'audio-index.json', 'radicals.json', 'graph.json', 'notes.json', 'variants.json',
-  'scenes.json', 'travel-extension.json', 'dialogue-extension.json', 'journey-extension.json', 'culture.json', 'culture-extension.json', 'periods.json',
+  'scenes.json', 'travel-extension.json', 'dialogue-extension.json', 'situations.json', 'scene-signs.json', 'journey-extension.json', 'culture.json', 'culture-extension.json', 'periods.json',
   'sources.json', 'media.json', 'media-local.json', 'music.json', 'song-index.json', 'tones.json', 'syllables.json', 'phonetics.json',
 ];
 /** The song's timing and text layers: small, and needed when the reader opens her own recording offline. */
@@ -57,7 +57,8 @@ export function buildPacks({ files, content, appFiles, contentVersion, createdAt
   const art = new Map(core.art.filter((a) => a.approved).map((a) => [a.id, `/${a.path.replace(/^public\//, '')}`]));
   const artOf = (...values) => [...idsIn(values, new Set(art.keys()))].map((id) => art.get(id));
 
-  const travel = [content.scenes, content['travel-extension'], content['dialogue-extension']];
+  const situations = content.situations ?? [];
+  const travel = [content.scenes, content['travel-extension'], content['dialogue-extension'], situations];
   const journey = [core.journey, content['journey-extension']];
   const bodies = content.bodies ?? {};
   /** An article with the rest of its text, when it has one. */
@@ -85,7 +86,7 @@ export function buildPacks({ files, content, appFiles, contentVersion, createdAt
     const scenes = content['travel-extension'].filter((s) => (ext?.sceneIds ?? []).includes(s.sceneId));
     const texts = articles.map(whole);
     const shown = [ext, ext?.highlights?.map((h) => pictured(h.id)), texts];
-    return [`city-${stop.city}`, [...audioOf(stop, ext, scenes, texts), ...photosOf(shown), ...artOf(stop, ext), ...bodyFiles(articles)]];
+    return [`city-${stop.city}`, [...audioOf(stop, ext, scenes, situations.filter((s) => s.cityIds.includes(stop.city) || (ext?.sceneIds ?? []).includes(s.sceneId)), texts), ...photosOf(shown), ...artOf(stop, ext), ...bodyFiles(articles)]];
   });
 
   const table = [...files].map(([url, f]) => [url, f.bytes, f.hash]);

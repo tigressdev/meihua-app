@@ -1,0 +1,272 @@
+[
+  {
+    "term": "W1028",
+    "example": "E0234",
+    "module": "v6-01",
+    "role": "reply"
+  },
+  {
+    "term": "W1030",
+    "example": "E0235",
+    "module": "v6-01",
+    "role": "traveller"
+  },
+  {
+    "term": "W1033",
+    "example": "E0240",
+    "module": "v6-02",
+    "role": "reply"
+  },
+  {
+    "term": "W0330",
+    "example": "E0242",
+    "module": "v6-03",
+    "role": "reply"
+  },
+  {
+    "term": "W1036",
+    "example": "E0242",
+    "module": "v6-03",
+    "role": "reply"
+  },
+  {
+    "term": "W0327",
+    "example": "E0244",
+    "module": "v6-03",
+    "role": "reply"
+  },
+  {
+    "term": "W1039",
+    "example": "E0248",
+    "module": "v6-04",
+    "role": "reply"
+  },
+  {
+    "term": "W1041",
+    "example": "E0249",
+    "module": "v6-05",
+    "role": "traveller"
+  },
+  {
+    "term": "W1041",
+    "example": "E0250",
+    "module": "v6-05",
+    "role": "reply"
+  },
+  {
+    "term": "W0383",
+    "example": "E0255",
+    "module": "v6-06",
+    "role": "traveller"
+  },
+  {
+    "term": "W0383",
+    "example": "E0256",
+    "module": "v6-06",
+    "role": "reply"
+  },
+  {
+    "term": "W1048",
+    "example": "E0258",
+    "module": "v6-07",
+    "role": "reply"
+  },
+  {
+    "term": "W1050",
+    "example": "E0259",
+    "module": "v6-07",
+    "role": "traveller"
+  },
+  {
+    "term": "W1051",
+    "example": "E0263",
+    "module": "v6-08",
+    "role": "traveller"
+  },
+  {
+    "term": "W1055",
+    "example": "E0266",
+    "module": "v6-09",
+    "role": "reply"
+  },
+  {
+    "term": "W1056",
+    "example": "E0266",
+    "module": "v6-09",
+    "role": "reply"
+  },
+  {
+    "term": "W0442",
+    "example": "E0265",
+    "module": "v6-09",
+    "role": "traveller"
+  },
+  {
+    "term": "W1059",
+    "example": "E0269",
+    "module": "v6-10",
+    "role": "traveller"
+  },
+  {
+    "term": "W1059",
+    "example": "E0271",
+    "module": "v6-10",
+    "role": "traveller"
+  },
+  {
+    "term": "W1060",
+    "example": "E0271",
+    "module": "v6-10",
+    "role": "traveller"
+  },
+  {
+    "term": "W0722",
+    "example": "E0273",
+    "module": "v6-11",
+    "role": "traveller"
+  },
+  {
+    "term": "W0706",
+    "example": "E0275",
+    "module": "v6-11",
+    "role": "traveller"
+  },
+  {
+    "term": "W0706",
+    "example": "E0276",
+    "module": "v6-11",
+    "role": "reply"
+  },
+  {
+    "term": "W1064",
+    "example": "E0279",
+    "module": "v6-12",
+    "role": "traveller"
+  },
+  {
+    "term": "W0529",
+    "example": "E0279",
+    "module": "v6-12",
+    "role": "traveller"
+  },
+  {
+    "term": "W0589",
+    "example": "E0281",
+    "module": "v6-13",
+    "role": "traveller"
+  },
+  {
+    "term": "W1066",
+    "example": "E0283",
+    "module": "v6-13",
+    "role": "traveller"
+  },
+  {
+    "term": "W1067",
+    "example": "E0287",
+    "module": "v6-14",
+    "role": "traveller"
+  },
+  {
+    "term": "W1067",
+    "example": "E0288",
+    "module": "v6-14",
+    "role": "reply"
+  },
+  {
+    "term": "W1072",
+    "example": "E0291",
+    "module": "v6-15",
+    "role": "traveller"
+  },
+  {
+    "term": "W1073",
+    "example": "E0290",
+    "module": "v6-15",
+    "role": "reply"
+  },
+  {
+    "term": "W0653",
+    "example": "E0289",
+    "module": "v6-15",
+    "role": "traveller"
+  },
+  {
+    "term": "W1080",
+    "example": "E0297",
+    "module": "v6-17",
+    "role": "traveller"
+  },
+  {
+    "term": "W1082",
+    "example": "E0301",
+    "module": "v6-18",
+    "role": "traveller"
+  },
+  {
+    "term": "W1088",
+    "example": "E0308",
+    "module": "v6-19",
+    "role": "reply"
+  },
+  {
+    "term": "W1089",
+    "example": "E0308",
+    "module": "v6-19",
+    "role": "reply"
+  },
+  {
+    "term": "W0483",
+    "example": "E0309",
+    "module": "v6-20",
+    "role": "traveller"
+  },
+  {
+    "term": "W0483",
+    "example": "E0310",
+    "module": "v6-20",
+    "role": "reply"
+  },
+  {
+    "term": "W1091",
+    "example": "E0311",
+    "module": "v6-20",
+    "role": "traveller"
+  },
+  {
+    "term": "W1091",
+    "example": "E0312",
+    "module": "v6-20",
+    "role": "reply"
+  },
+  {
+    "term": "W0452",
+    "example": "E0311",
+    "module": "v6-20",
+    "role": "traveller"
+  },
+  {
+    "term": "W0452",
+    "example": "E0312",
+    "module": "v6-20",
+    "role": "reply"
+  },
+  {
+    "term": "W1092",
+    "example": "E0313",
+    "module": "v6-21",
+    "role": "traveller"
+  },
+  {
+    "term": "W1102",
+    "example": "E0323",
+    "module": "v6-23",
+    "role": "traveller"
+  },
+  {
+    "term": "W1103",
+    "example": "E0321",
+    "module": "v6-23",
+    "role": "traveller"
+  }
+]

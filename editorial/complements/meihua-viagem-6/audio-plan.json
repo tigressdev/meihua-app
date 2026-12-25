@@ -1,0 +1,1938 @@
+{
+  "b04ad998204c1ddb": {
+    "source": "人工通道",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1028"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b04ad998204c1ddb.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f60903ffee0f465b": {
+    "source": "自助通道",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1029"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f60903ffee0f465b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3508a2e8b3501dd6": {
+    "source": "入境卡",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1030"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/3508a2e8b3501dd6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1007b9472705a0b9": {
+    "source": "停留时间",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1031"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1007b9472705a0b9.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "72105941142ed0eb": {
+    "source": "外国护照走哪个通道？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0233"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/72105941142ed0eb.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b1cb9ca8f98a10e1": {
+    "source": "请走左边的人工通道。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0234"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b1cb9ca8f98a10e1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4e18e33da5f5c3a2": {
+    "source": "入境卡在哪里填？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0235"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/4e18e33da5f5c3a2.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "91c4cc89444bd61d": {
+    "source": "请在那张桌子上填。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0236"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/91c4cc89444bd61d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2c5fb564a3c60b54": {
+    "source": "行李转盘",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1032"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/2c5fb564a3c60b54.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4d8b073c97f47d3f": {
+    "source": "行李牌",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1033"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/4d8b073c97f47d3f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f1a1e8d7923e0083": {
+    "source": "行李查询处",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1034"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f1a1e8d7923e0083.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2fc1f909d9b34dc7": {
+    "source": "行李提取区",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1035"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/2fc1f909d9b34dc7.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "60c8ae09fa5fdf3d": {
+    "source": "这个航班的行李在哪个转盘？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0237"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/60c8ae09fa5fdf3d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d6a2c2ff0a7dcfc9": {
+    "source": "请去五号转盘。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0238"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d6a2c2ff0a7dcfc9.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d9a6a094291f56e0": {
+    "source": "我只拿到一个箱子，另一个还没到。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0239"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d9a6a094291f56e0.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e7feffe81856ccdd": {
+    "source": "请出示行李牌。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0240"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/e7feffe81856ccdd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "483f995614033674": {
+    "source": "人工检票",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1036"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/483f995614033674.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "212c87af2505116d": {
+    "source": "机器读不了我的护照，怎么办？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0241"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/212c87af2505116d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9384e956ec9752dd": {
+    "source": "请到旁边的人工检票口。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0242"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9384e956ec9752dd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "890044bef1ab464d": {
+    "source": "这趟车开始检票了吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0243"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/890044bef1ab464d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c6f06d6b052627ca": {
+    "source": "还没有，请在候车室等。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0244"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c6f06d6b052627ca.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2e3ca0da92803d4d": {
+    "source": "站内换乘",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1037"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/2e3ca0da92803d4d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "13ef548dbe03995f": {
+    "source": "换乘通道",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1038"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/13ef548dbe03995f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7c453f52cc8b50cb": {
+    "source": "改签窗口",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1039"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7c453f52cc8b50cb.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "90e19ec4cd73b408": {
+    "source": "换乘需要出站吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0245"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/90e19ec4cd73b408.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "0f7e0ad3689289ef": {
+    "source": "不用，跟着换乘标志走。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0246"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/0f7e0ad3689289ef.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ecee87d68e40cfdb": {
+    "source": "我没赶上车，在哪里改签？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0247"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ecee87d68e40cfdb.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "66047c0df463d934": {
+    "source": "改签窗口在楼下。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0248"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/66047c0df463d934.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "84fc639e9cde14b2": {
+    "source": "无障碍电梯",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1040"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/84fc639e9cde14b2.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a089c5ec9596508a": {
+    "source": "直梯",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1041"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/a089c5ec9596508a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "28aa6caa6664a268": {
+    "source": "自动扶梯",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1042"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/28aa6caa6664a268.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f88f4cff054ad60e": {
+    "source": "无障碍通道",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1043"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f88f4cff054ad60e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8e169aa879fb6aba": {
+    "source": "哪个出口有直梯？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0249"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/8e169aa879fb6aba.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9f6ef24f8f86bc26": {
+    "source": "三号出口有直梯。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0250"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9f6ef24f8f86bc26.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bd109f571a86c711": {
+    "source": "我带着两个箱子，能走这边吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0251"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/bd109f571a86c711.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "24549132883c7e8a": {
+    "source": "可以，这边没有台阶。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0252"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/24549132883c7e8a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "558427fad4dba545": {
+    "source": "网约车上车点",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1044"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/558427fad4dba545.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9f74a423cf612122": {
+    "source": "车牌号",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1045"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9f74a423cf612122.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b443a29a442ac8bd": {
+    "source": "地下停车场",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1046"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b443a29a442ac8bd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b5d62a17c2b0b446": {
+    "source": "您在地上还是地下？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0253"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b5d62a17c2b0b446.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "97ae3656328cfdde": {
+    "source": "我在地下一层。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0254"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/97ae3656328cfdde.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "6d380698e209c5a3": {
+    "source": "我找不到上车点，能发个定位吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0255"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/6d380698e209c5a3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9b398905e6f54293": {
+    "source": "我把定位发给您了。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0256"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9b398905e6f54293.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "df664475f58dce74": {
+    "source": "外窗",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1047"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/df664475f58dce74.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "fae04255a991393c": {
+    "source": "内窗",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1048"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/fae04255a991393c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "be5f49b3db35e541": {
+    "source": "无窗房",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1049"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/be5f49b3db35e541.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "770c23ba79c79dcf": {
+    "source": "临街",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1050"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/770c23ba79c79dcf.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b954dd03960a86ea": {
+    "source": "这间房的窗户朝外吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0257"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b954dd03960a86ea.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4d24811b1f64076d": {
+    "source": "这间只有内窗。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0258"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/4d24811b1f64076d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "225da34bd1d00fb1": {
+    "source": "可以换一间不临街的房间吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0259"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/225da34bd1d00fb1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "70e4d02207175369": {
+    "source": "可以，不过要补差价。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0260"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/70e4d02207175369.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "39be0c2f8b762428": {
+    "source": "江景",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1051"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/39be0c2f8b762428.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "529b08e1ed8b3a80": {
+    "source": "城景",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1052"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/529b08e1ed8b3a80.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "80b61a0f82818749": {
+    "source": "高楼层",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1053"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/80b61a0f82818749.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "113d86dd57f49337": {
+    "source": "差价",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1054"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/113d86dd57f49337.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c89415bd9501de25": {
+    "source": "从房间能看到黄浦江吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0261"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c89415bd9501de25.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7e7e9c0626303ed3": {
+    "source": "只能看到一部分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0262"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7e7e9c0626303ed3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bf23104a1d8bced2": {
+    "source": "升级到江景房要加多少钱？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0263"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/bf23104a1d8bced2.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "46b86ff29dfddddc": {
+    "source": "每晚加两百元。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0264"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/46b86ff29dfddddc.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c1a572f65b89957f": {
+    "source": "石板路",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1055"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c1a572f65b89957f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ae5f187ed824db1e": {
+    "source": "台阶",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1056"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ae5f187ed824db1e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9287e02f8bf99e51": {
+    "source": "行李寄存处",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1057"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9287e02f8bf99e51.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ed450de6525cd060": {
+    "source": "从停车场到民宿要爬楼梯吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0265"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ed450de6525cd060.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "5e0b049b0681828c": {
+    "source": "要走一段石板路，还有几级台阶。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0266"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/5e0b049b0681828c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8b3cf028bd059261": {
+    "source": "能帮我把行李搬到门口吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0267"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/8b3cf028bd059261.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ba5d67f4b56d5fe4": {
+    "source": "您到了给我发消息。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0268"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ba5d67f4b56d5fe4.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "97c6273e7a923490": {
+    "source": "收款码",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1058"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/97c6273e7a923490.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "5eb98f8ba8bd1c55": {
+    "source": "扣款",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1059"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/5eb98f8ba8bd1c55.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "40d50de9baf93243": {
+    "source": "重复扣款",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1060"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/40d50de9baf93243.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "340a475a4343ba76": {
+    "source": "我这边显示已扣款，您收到了吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0269"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/340a475a4343ba76.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b044f9487931108f": {
+    "source": "还没收到，请稍等。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0270"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b044f9487931108f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b444e491db4bfac0": {
+    "source": "能帮我查一下有没有重复扣款吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0271"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b444e491db4bfac0.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b20624e6f6d77ec3": {
+    "source": "我查一下交易记录。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0272"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b20624e6f6d77ec3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9d5be1948c87321e": {
+    "source": "移动数据",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1061"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9d5be1948c87321e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "29c10cc58b22597d": {
+    "source": "充电线",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1062"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/29c10cc58b22597d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4390b480dd65f8f6": {
+    "source": "我收不到验证码，还有别的办法吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0273"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/4390b480dd65f8f6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4f9a8a0f639e2151": {
+    "source": "您可以试试邮箱验证。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0274"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/4f9a8a0f639e2151.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "866fb7eff8890ec2": {
+    "source": "这里能借充电宝吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0275"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/866fb7eff8890ec2.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "177f40151ac761f8": {
+    "source": "服务台旁边有充电宝。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0276"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/177f40151ac761f8.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "413faaa4719ede09": {
+    "source": "微辣",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1063"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/413faaa4719ede09.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b2d982f8a843bcc1": {
+    "source": "不辣",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1064"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b2d982f8a843bcc1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "24bc65155a390e13": {
+    "source": "辣椒油",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1065"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/24bc65155a390e13.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ee148573ee7b511e": {
+    "source": "这道菜可以完全不放辣椒吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0277"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ee148573ee7b511e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "991703d4b4974e52": {
+    "source": "酱里已经有辣椒了。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0278"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/991703d4b4974e52.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ecbb673431d87a1a": {
+    "source": "哪道菜不辣，也没有花椒？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0279"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ecbb673431d87a1a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "aa53503ef4af549a": {
+    "source": "清蒸鱼可以吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0280"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/aa53503ef4af549a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d154189c70f9e662": {
+    "source": "茶位费",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1066"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d154189c70f9e662.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1a7b55701c54dcaa": {
+    "source": "一笼虾饺有几个？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0281"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1a7b55701c54dcaa.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "14c0da935b6fd8f3": {
+    "source": "一笼有四个。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0282"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/14c0da935b6fd8f3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "aa3a7c42094f8265": {
+    "source": "茶位费是按人数算的吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0283"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/aa3a7c42094f8265.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "5a54802de0d36490": {
+    "source": "对，每人一份。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0284"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/5a54802de0d36490.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1a132475a2455be4": {
+    "source": "称重",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1067"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1a132475a2455be4.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bd4d9d7544445dac": {
+    "source": "单价",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1068"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/bd4d9d7544445dac.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "126fedbacf08b267": {
+    "source": "每斤",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1069"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/126fedbacf08b267.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d836657635458cc1": {
+    "source": "每公斤",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1070"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d836657635458cc1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ddc53adee691af0f": {
+    "source": "这个价格是一斤还是一公斤的？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0285"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/ddc53adee691af0f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c850d450df1bc293": {
+    "source": "这是一斤的价格。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0286"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c850d450df1bc293.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "067078f980b67d0f": {
+    "source": "水果要先称重吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0287"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/067078f980b67d0f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "0d6658e19e0e0624": {
+    "source": "请先去那边称重。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0288"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/0d6658e19e0e0624.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "89e6f68daef5857a": {
+    "source": "退换货",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1071"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/89e6f68daef5857a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "71b1c4c8e434b131": {
+    "source": "吊牌",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1072"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/71b1c4c8e434b131.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8d25cc01859fc651": {
+    "source": "小票",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1073"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/8d25cc01859fc651.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1b56d555582e7dfe": {
+    "source": "尺码不合适，可以换吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0289"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1b56d555582e7dfe.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f7a0be5b16090008": {
+    "source": "请带上小票。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0290"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f7a0be5b16090008.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b16dd30165a98e4e": {
+    "source": "吊牌已经剪掉了，还能换吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0291"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b16dd30165a98e4e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "81a4579839157954": {
+    "source": "我帮您问一下。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0292"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/81a4579839157954.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "33dd15f77baddf02": {
+    "source": "挂号处",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1074"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/33dd15f77baddf02.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f91810001161364c": {
+    "source": "翻译软件",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1075"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f91810001161364c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7f039d079bfd3ab8": {
+    "source": "药品说明书",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1076"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7f039d079bfd3ab8.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e71d6416bb18dd06": {
+    "source": "英文服务",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1077"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/e71d6416bb18dd06.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e09df014b170d521": {
+    "source": "请问，有会说英语的医生吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0293"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/e09df014b170d521.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d38c62fb6db749ea": {
+    "source": "我帮您联系一下。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0294"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d38c62fb6db749ea.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c5b4824690a02257": {
+    "source": "能把药名写下来吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0295"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c5b4824690a02257.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3966d27cc2064803": {
+    "source": "我写在这张纸上。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0296"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/3966d27cc2064803.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3090502f1f3df4b3": {
+    "source": "预约时段",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1078"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/3090502f1f3df4b3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "aadeab7550758d53": {
+    "source": "上午场",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1079"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/aadeab7550758d53.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "cd14895f29b64806": {
+    "source": "下午场",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1080"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/cd14895f29b64806.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "0c0665e41418244a": {
+    "source": "实名预约",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1081"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/0c0665e41418244a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a5138a20f2e2bcef": {
+    "source": "我预约了下午场，现在可以进去吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0297"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/a5138a20f2e2bcef.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "377f3197b79f53bd": {
+    "source": "请按预约时间入场。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0298"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/377f3197b79f53bd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1e8ea20e3f73b1ec": {
+    "source": "用护照预约的，在哪里核验？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0299"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1e8ea20e3f73b1ec.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8e71711fbea2652b": {
+    "source": "请到人工窗口核验。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0300"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/8e71711fbea2652b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "59a7d05865c50bb8": {
+    "source": "索道",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1082"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/59a7d05865c50bb8.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1e64e3d563665357": {
+    "source": "单程票",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1083"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1e64e3d563665357.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "155e1eba0a40cb92": {
+    "source": "往返票",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1084"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/155e1eba0a40cb92.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d9374fbedb2d8a5d": {
+    "source": "暂停运营",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1085"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d9374fbedb2d8a5d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "23fdb15dd673d011": {
+    "source": "今天索道还开吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0301"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/23fdb15dd673d011.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "43fed842a0bb8440": {
+    "source": "雾太大了，暂时停运了。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0302"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/43fed842a0bb8440.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "73173b0c2fda0f4c": {
+    "source": "下山的末班车几点发车？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0303"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/73173b0c2fda0f4c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d8410968c9df019e": {
+    "source": "请看站牌上的时间。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0304"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d8410968c9df019e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "61ce5c916b1037e2": {
+    "source": "上游",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1086"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/61ce5c916b1037e2.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "79b92029b89ea62f": {
+    "source": "下游",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1087"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/79b92029b89ea62f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "6859868adb4adcf3": {
+    "source": "下船点",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1088"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/6859868adb4adcf3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "21e0a69fca22741d": {
+    "source": "接驳车",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1089"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/21e0a69fca22741d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1c2ae6a5446fb4e7": {
+    "source": "这是去遇龙河码头的车吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0305"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1c2ae6a5446fb4e7.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "b025eb18b0ce511d": {
+    "source": "不是，要去对面坐车。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0306"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/b025eb18b0ce511d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d10d772cfb6e10f3": {
+    "source": "下船后怎么回停车场？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0307"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d10d772cfb6e10f3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f0efcf6db45a0de1": {
+    "source": "下船点有接驳车。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0308"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f0efcf6db45a0de1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "425bd24e2e973702": {
+    "source": "露天温泉",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1090"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/425bd24e2e973702.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "26763ea2e95bc257": {
+    "source": "手环",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1091"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/26763ea2e95bc257.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "47271d33ffaabcfc": {
+    "source": "门票包含浴巾吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0309"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/47271d33ffaabcfc.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "0fb028559936b493": {
+    "source": "浴巾在更衣室里。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0310"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/0fb028559936b493.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "af645c310becc986": {
+    "source": "手环需要交押金吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0311"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/af645c310becc986.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f96506f5b58fb6ba": {
+    "source": "退手环时退押金。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0312"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/f96506f5b58fb6ba.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "16b0afdaf1007167": {
+    "source": "试喝",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1092"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/16b0afdaf1007167.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "63fe58903781fc8b": {
+    "source": "茶样",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1093"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/63fe58903781fc8b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "318dc0eb43e9f536": {
+    "source": "散茶",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1094"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/318dc0eb43e9f536.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2e5334d2da9135d9": {
+    "source": "回甘",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1095"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/2e5334d2da9135d9.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bcd06aa2ead8f068": {
+    "source": "这两种茶可以先试喝吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0313"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/bcd06aa2ead8f068.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "93761622283e5319": {
+    "source": "可以，先试试这款白茶。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0314"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/93761622283e5319.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bb4f669529493f6e": {
+    "source": "有小包装的吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0315"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/bb4f669529493f6e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3870f35c8cf34d3d": {
+    "source": "有，一包五十克。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0316"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/3870f35c8cf34d3d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "aeea96b9361d8536": {
+    "source": "免费行李额",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1096"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/aeea96b9361d8536.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "214de5fc6c5c5974": {
+    "source": "额外行李",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1097"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/214de5fc6c5c5974.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9dcd1906a01c1ff8": {
+    "source": "超重费",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1098"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/9dcd1906a01c1ff8.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d6eaa0d026525aa0": {
+    "source": "行李直挂",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1099"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/d6eaa0d026525aa0.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "aef0439b3727e3dd": {
+    "source": "这张票可以免费托运几件行李？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0317"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/aef0439b3727e3dd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e980bbed6ce8c223": {
+    "source": "我先查一下您的机票。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0318"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/e980bbed6ce8c223.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "757c973143541620": {
+    "source": "第二件行李要另外付费吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0319"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/757c973143541620.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "77c48b719453c711": {
+    "source": "要看您的行李额。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0320"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/77c48b719453c711.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "64bfabf2f463c8ea": {
+    "source": "转机柜台",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1100"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/64bfabf2f463c8ea.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3ffef36b047613db": {
+    "source": "中转机场",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1101"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/3ffef36b047613db.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "90b2dd734ab40cdb": {
+    "source": "重新托运",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1102"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/90b2dd734ab40cdb.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "03e1704eda9d3b72": {
+    "source": "最终目的地",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1103"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/03e1704eda9d3b72.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e6d76689abc45450": {
+    "source": "行李能直接托运到最终目的地吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0321"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/e6d76689abc45450.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1e308d351520ae90": {
+    "source": "请给我看一下下一程的机票。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0322"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/1e308d351520ae90.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7d4420ba6309f55c": {
+    "source": "转机时要重新托运行李吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0323"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7d4420ba6309f55c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a3b7ca0571aa0bff": {
+    "source": "需要，先取行李，再办理托运。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0324"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/a3b7ca0571aa0bff.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7507ebdebc104d6c": {
+    "source": "语速",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1104"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7507ebdebc104d6c.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c414e17c3822b420": {
+    "source": "文字",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1105"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/c414e17c3822b420.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "0f860bcc26b5e553": {
+    "source": "语音消息",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1106"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/0f860bcc26b5e553.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "646b06964b55fdcd": {
+    "source": "地图定位",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W1107"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/646b06964b55fdcd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2cb9f28391fae94d": {
+    "source": "能说慢一点吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0325"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/2cb9f28391fae94d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "89ca3073a449f508": {
+    "source": "好的，我再说一遍。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0326"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/89ca3073a449f508.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7b181dfb9d144cf8": {
+    "source": "请打字给我看，别发语音。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0327"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/7b181dfb9d144cf8.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "6a09cb676b4ae757": {
+    "source": "好，我把地址打出来。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E0328"
+    ],
+    "path": "public/audio/zh-CN/viagem-seis/6a09cb676b4ae757.mp3",
+    "check": "listening",
+    "status": "planned"
+  }
+}

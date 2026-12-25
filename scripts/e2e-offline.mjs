@@ -101,7 +101,8 @@ if (only.includes('install')) {
 
   // Travel pack, from the page, with its button.
   const travel = page.locator('[data-pack="travel"]');
-  check('travel pack shows its real size', /\b1[12](,\d)? MB · 244 áudios/.test(await travel.innerText()), await travel.innerText());
+  const clipsInTravel = packFiles('travel').filter((u) => u.endsWith('.mp3')).length;
+  check('travel pack shows its real size', new RegExp(`\\b\\d+(,\\d)? MB · ${clipsInTravel} áudios`).test(await travel.innerText()), await travel.innerText());
   await travel.getByRole('button', { name: 'Baixar' }).click();
   check('travel pack downloads', await status(page, 'travel', 'installed'), await travel.innerText());
   await page.locator('[data-pack="culture"]').getByRole('button', { name: 'Baixar' }).click();
@@ -251,7 +252,7 @@ if (only.includes('resume')) {
   check('pause stops the download', await status(page, 'journey', 'paused', 5000), await pack.innerText());
   const n1 = await have();
   await page.waitForTimeout(400);
-  check('nothing arrives while paused', (await have()) === n1 && n1 > 0 && n1 < 138, n1);
+  check('nothing arrives while paused', (await have()) === n1 && n1 > 0 && n1 < packFiles('journey').length, n1);
   await page.reload();
   check('a paused download is remembered after a reload', await status(page, 'journey', 'paused', 8000));
   server.state.log = [];
@@ -263,7 +264,7 @@ if (only.includes('resume')) {
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
   check('it goes on by itself when the network is back', await status(page, 'journey', 'installed'), await pack.innerText());
   const asked = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path)).map((r) => r.path);
-  check('files that had arrived are not fetched again', asked.length <= 138 - n1 + 8, `${asked.length} requests for ${138 - n1} missing files`);
+  check('files that had arrived are not fetched again', asked.length <= packFiles('journey').length - n1 + 8, `${asked.length} requests for ${packFiles('journey').length - n1} missing files`);
 
   // Damage one stored file and delete another: found, named and repaired.
   await page.evaluate(async () => {

@@ -105,7 +105,7 @@ describe('packs', () => {
     }
     const all = new Set(list.packs.find((p) => p.packageId === 'all')!.files.map((f) => f.url));
     for (const p of list.packs) if (p.kind !== 'app') for (const f of p.files) expect(all.has(f.url), f.url).toBe(true);
-    expect(list.packs.find((p) => p.packageId === 'audio')!.files).toHaveLength(1605);
+    expect(list.packs.find((p) => p.packageId === 'audio')!.files).toHaveLength((JSON.parse(readFileSync('src/data/audio-manifest.json', 'utf8')) as { meta: { withAudio: number } }).meta.withAudio);
   });
   it('has a voice for every travel phrase that has audio', () => {
     const list = make();

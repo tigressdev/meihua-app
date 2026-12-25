@@ -72,7 +72,8 @@ export function subjects(x: PracticeContext, r: Pick<PlanRequest, 'mode' | 'id'>
       if (!k.has('TRAVEL')) return [];
       const s = c.scenes.find((v) => v.id === r.id);
       const more = c.sceneExt.get(r.id ?? '');
-      return ids([...(s ? [...s.anchors, s.showCard] : []), ...(more?.entryIds ?? []), ...(more?.groups.flatMap((g) => g.expressionIds) ?? [])]);
+      const inside = k.has('SITUATIONS') ? c.situations.filter((v) => v.sceneId === r.id) : [];
+      return ids([...(s ? [...s.anchors, s.showCard] : []), ...(more?.entryIds ?? []), ...(more?.groups.flatMap((g) => g.expressionIds) ?? []), ...inside.flatMap((v) => [...v.entryIds, ...v.exchanges.map((e) => e.traveller)])]);
     }
     case 'article': {
       const a = k.has('CULTURE') ? c.articles.find((v) => v.id === r.id) : undefined;

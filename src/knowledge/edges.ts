@@ -132,6 +132,19 @@ export const FAMILIES: readonly Family[] = [
     },
   },
   {
+    id: 'situations',
+    domains: ['TRAVEL', 'SITUATIONS'],
+    types: ['usedInScene', 'relatedExpression'],
+    *all(c) {
+      for (const s of c.situations) {
+        const ref = `situations.json#${s.id}`;
+        // The scene is the context of its words and of what the traveller says; an answer belongs to its question.
+        for (const e of [...s.entryIds, ...s.exchanges.map((x) => x.traveller)]) yield edge(e, 'usedInScene', `scene:${s.sceneId}`, ref);
+        for (const x of s.exchanges) yield edge(x.traveller, 'relatedExpression', x.reply, ref);
+      }
+    },
+  },
+  {
     id: 'stops',
     domains: ['CORE'],
     types: ['relatedCity'],

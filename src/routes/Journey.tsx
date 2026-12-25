@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ArrowDown, ArrowUp, RotateCcw, Stamp } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
-import { useContent } from '../content/ContentProvider';
+import { useContent, useSoft } from '../content/ContentProvider';
 import { CITY_COORDS } from '../content/geo';
 import type { JourneyStop } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
@@ -21,6 +21,7 @@ import { move, updateProgress, useProgress } from '../state/progress';
 import { useOrderedStops } from '../state/stops';
 import { usePhone } from '../state/usePhone';
 import { DestinationCard } from '../scenes/DestinationCard';
+import { SituationLinks } from '../scenes/SituationLinks';
 
 const icon = { size: 24, strokeWidth: 1.7, 'aria-hidden': true } as const;
 
@@ -154,6 +155,7 @@ export function City() {
   const { t, pick, locale } = useLocale();
   const phone = usePhone();
   const p = useProgress();
+  const more = useSoft('SITUATIONS');
   const stops = useOrderedStops();
   const stop = stops.find((s) => s.city === id);
   const city = c.entries.get(id);
@@ -175,6 +177,7 @@ export function City() {
   const topicKeys = [...new Set([...(ext?.cultureKeys ?? []), ...c.culture.filter((x) => x.links.includes(id)).map((x) => x.key)])];
   const topics = topicKeys.map((k) => c.culture.find((x) => x.key === k)).filter((x) => !!x);
   const scenes = (ext?.sceneIds ?? []).map((sid) => c.scenes.find((x) => x.id === sid)).filter((x) => !!x);
+  const situations = more ? c.situations.filter((x) => x.cityIds.includes(id)) : [];
   const stamped = p.stamps.includes(id);
   return (
     <article className="page city">
@@ -278,6 +281,12 @@ export function City() {
               </li>
             ))}
           </ul>
+          {more && situations.length > 0 && (
+            <>
+              <h3>{t('sc_situations')}</h3>
+              <SituationLinks list={situations} city={id} />
+            </>
+          )}
         </section>
       )}
       {topics.length > 0 && (

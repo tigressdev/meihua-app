@@ -438,6 +438,10 @@ h1 .reading {
   flex-wrap: wrap;
   column-gap: 0.06em;
 }
+.syl-end {
+  display: inline-flex;
+  column-gap: 0.06em;
+}
 .syl {
   display: inline-flex;
   flex-direction: column;
@@ -1685,6 +1689,7 @@ details > summary {
 }
 .phrase-group h3 {
   margin: 20px 0 8px;
+  scroll-margin-top: 16px;
 }
 .phrase-row {
   display: flex;

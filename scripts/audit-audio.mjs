@@ -153,7 +153,7 @@ for (const [id, item] of Object.entries(manifest)) {
   const notes = [];
   if (!item.refs?.length) notes.push('no reference');
   if (rel && !rel.endsWith(`/${id}.mp3`)) notes.push('file name differs from the ID');
-  if (id !== sha16(item.voice, item.text) && item.rate === '+0%') notes.push('ID differs from sha256(voice|text)');
+  if (!item.provider && id !== sha16(item.voice, item.text) && item.rate === '+0%') notes.push('ID differs from sha256(voice|text)');
   for (const r of item.refs ?? []) { const x = textOf(r); if (x && x !== item.text && !item.text.includes(x) && !x.includes(item.text)) notes.push(`text differs from ${r} (${x})`); }
   let status;
   if (rejected) status = 'REJECTED';
@@ -166,7 +166,7 @@ for (const [id, item] of Object.entries(manifest)) {
   else status = 'GENERATED_AND_PRESENT';
   rows.push({
     id, status, text: item.text, voice: item.voice, refs: (item.refs ?? []).join(' '), sections: (item.sections ?? []).join(' '), file: rel ?? '', bytes: t?.bytes ?? '', seconds: t?.decoded ?? t?.seconds ?? '', peak: t?.peak ?? '', sampleRate: t?.sampleRate ?? '', kbps: t?.kbps ?? '',
-    technical: t ? (t.invalid ? `invalid: ${t.invalid}` : 'ok') : 'no file', editorial: rejected ? `rejected: ${approval.notes}` : approval ? `reviewed: ${approval.flag}` : item.status === 'review-hold' ? `held: ${heldWhy.get(id) ?? 'reason in tts-work/review.csv'}` : item.status === 'generated' ? 'batch approved by the owner (2026-12-20); clip not reviewed one by one' : 'waiting', notes: notes.join('; '),
+    technical: t ? (t.invalid ? `invalid: ${t.invalid}` : 'ok') : 'no file', editorial: rejected ? `rejected: ${approval.notes}` : approval ? `reviewed: ${approval.flag}` : item.status === 'review-hold' ? `held: ${heldWhy.get(id) ?? 'reason in tts-work/review.csv'}` : item.provider ? `${item.provider}: not reviewed by ear yet` : item.status === 'generated' ? 'batch approved by the owner (2026-12-20); clip not reviewed one by one' : 'waiting', notes: notes.join('; '),
   });
 }
 for (const [rel, t] of tech) if (!seen.has(rel)) rows.push({ id: rel.split('/').pop().replace('.mp3', ''), status: 'ORPHAN', text: '', voice: '', refs: '', sections: '', file: rel, bytes: t.bytes, seconds: t.seconds ?? '', technical: t.invalid ?? 'ok', editorial: '', notes: 'file without a manifest item' });

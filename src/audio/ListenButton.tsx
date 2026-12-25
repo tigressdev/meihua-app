@@ -9,9 +9,20 @@ import { useClip } from './useClip';
  * action of a phrase (`wide`). Without a clip the round one is absent and the wide one says so in words; with
  * `always` the round one stays in its place, switched off.
  */
-export function ListenButton({ refId, label, wide = false, always = false }: { refId: string; label: string; wide?: boolean; always?: boolean }) {
+export function ListenButton({ refId, ...look }: { refId: string } & Look) {
+  return <ListenFace clip={useClip(refId)} {...look} />;
+}
+
+interface Look {
+  label: string;
+  wide?: boolean;
+  always?: boolean;
+}
+
+/** The button alone, for a clip that something else on the page starts as well. */
+export function ListenFace({ clip, label, wide = false, always = false }: { clip: ReturnType<typeof useClip> } & Look) {
   const { t } = useLocale();
-  const { known, url, state, toggle } = useClip(refId);
+  const { known, url, state, toggle } = clip;
   // While the list of recordings is being read, the wide one keeps its place, so that nothing moves.
   if (!url && always)
     return (

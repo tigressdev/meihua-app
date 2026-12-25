@@ -422,6 +422,8 @@ for (const width of [390, 1366].filter((w) => on(String(w)))) {
     check(`bundled song: active token from the clock (雪花 at 1:23) ${tag}`, (await page.locator('.tok-now').getAttribute('aria-label')) === '雪花');
     check(`bundled song: English line translation ${tag}`, (await page.locator('.aligned-line-tr').innerText()).startsWith('Snowflakes drift'));
     check(`bundled song: active gloss marked, listed not searched ${tag}`, (await page.locator('.gloss-now').innerText()).includes('snowflakes') || (await page.locator('.gloss-now').count()) === 1);
+    check(`bundled song: her own phonetics until a layer is chosen ${tag}`, (await page.locator('.aligned-controls select').first().inputValue()) === 'customPt' && (await page.locator('.karaoke-now ruby').count()) === 0);
+    await page.locator('.aligned-controls select').first().selectOption('pinyin');
     const ruby = await page.locator('.karaoke-now ruby').evaluateAll((rs) => rs.map((r) => [r.firstChild.textContent, r.querySelector('rt').textContent]));
     check(`bundled song: pinyin under each hanzi ${tag}`, ruby.map((x) => x.join('')).join(' ') === '雪xuě 花huā 飄piāo 飄piāo 北běi 風fēng 蕭xiāo 蕭xiāo', JSON.stringify(ruby));
     const below = await page.locator('.karaoke-now ruby').first().evaluate((r) => {

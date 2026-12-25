@@ -36,8 +36,8 @@ npm run e2e
 | `mobile` | 26 páginas em 13 tamanhos: sem rolagem lateral, texto cortado, alvo pequeno, chinês minúsculo ou campo que faça o iPhone ampliar a página; teclado, foco e cartão em tela cheia |
 | `offline` | servidor desligado de verdade: recarga, rota interna, reabertura, busca, áudio e salto, fotos, exercícios, retomada, atualização, falha de atualização, falta de espaço |
 | `flows` | Conexões, prática completa por toque e por teclado, os quatro percursos do pedido e um artigo longo em blocos |
-| `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião |
-| `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200% |
+| `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião; situações: filtro por sinal, treino de escuta, retorno, os 47 sinais nas duas telas, resposta em áudio, as três línguas e a busca |
+| `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200%; grade de caracteres e radicais; três velocidades |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
 Rodar só uma parte:

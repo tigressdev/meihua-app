@@ -17,8 +17,8 @@ describe('content contracts', () => {
   it('parses the delivered kit with the Zod schemas', async () => {
     const c = await realContent();
     expect(c.characters).toHaveLength(350);
-    expect(c.words).toHaveLength(1027);
-    expect(c.expressions).toHaveLength(232);
+    expect(c.words).toHaveLength(sources().words);
+    expect(c.expressions).toHaveLength(sources().expressions);
     expect(c.radicalList).toHaveLength(214);
     expect(c.journey).toHaveLength(11);
     expect(c.scenes).toHaveLength(15);

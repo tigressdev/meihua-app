@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
-const only = (process.env.E2E_ONLY ?? 'places,rules,keeps,links,320,375,390,430,440,large,offline').split(',');
+const only = (process.env.E2E_ONLY ?? 'places,rules,cells,speeds,keeps,links,320,375,390,430,440,large,offline').split(',');
 const SHOTS = process.env.SHOTS ?? join(root, 'e2e-shots');
 mkdirSync(SHOTS, { recursive: true });
 const chrome = process.env.CHROME_PATH ?? ['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', '/usr/bin/google-chrome'].find((p) => existsSync(p));
@@ -185,6 +185,57 @@ await part('rules', async () => {
   const times = await calm.page.evaluate(() => [...document.querySelectorAll('.lexeme-panel, .lexeme-chevron, .lexeme-word')].map((e) => getComputedStyle(e).transitionDuration).filter((d) => d.split(',').some((x) => parseFloat(x) > 0.02)));
   check('reduced motion: words open without a transition', !times.length, times.slice(0, 3).join());
   await calm.ctx.close();
+});
+
+await part('cells', async () => {
+  // Characters and radicals: the answer has a line of its own, so the other cells of the row stay as they were.
+  for (const path of ['/hanzi', '/radicals']) for (const width of [320, 390, 440, 1366]) {
+    const { ctx, page } = await open(path, { width, height: 844, reducedMotion: 'reduce' });
+    const grid = page.locator('.lexemes-grid').first();
+    const cells = grid.locator('.lexeme-word');
+    await cells.first().waitFor();
+    const boxes = () => cells.evaluateAll((l) => l.slice(0, 24).map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top + scrollY, r.width, r.height].map(Math.round); }));
+    const before = await boxes();
+    const bad = [];
+    for (const i of [0, 1, 2, 4]) {
+      await centre(page, cells.nth(i));
+      await cells.nth(i).click();
+      await page.waitForTimeout(40);
+      const now = await boxes();
+      const row = before.map((b, j) => [b, j]).filter(([b]) => b[1] === before[i][1]).map(([, j]) => j);
+      const off = now[row[0]][1] - before[row[0]][1];
+      if (row.some((j) => now[j].join() !== [before[j][0], before[j][1] + off, before[j][2], before[j][3]].join())) bad.push(`${i}: the row changed`);
+      const r = await page.evaluate(() => { const p = document.querySelector('.lexemes-grid .lexeme-panel[data-open]').getBoundingClientRect(); const w = document.activeElement.getBoundingClientRect(); const g = document.querySelector('.lexemes-grid').getBoundingClientRect(); return { under: p.top - w.bottom, wide: p.width - g.width, high: p.height, focus: document.activeElement.getAttribute('aria-expanded') }; });
+      if (r.under < 0 || r.under > 16 || Math.abs(r.wide) > 1 || r.high > 130 || r.focus !== 'true') bad.push(`${i}: ${JSON.stringify(r)}`);
+    }
+    check(`${path} ${width}: the row keeps its shape, one band under it, focus on the cell`, !bad.length, bad.join(' | '));
+    if (width === 390) { const axe = await new AxeBuilder({ page }).include('.lexemes-grid').analyze(); check(`axe: ${path} with an open cell`, !axe.violations.length, axe.violations.map((v) => v.id).join()); }
+    await ctx.close();
+  }
+});
+
+await part('speeds', async () => {
+  for (const speed of ['0,75×', '0,9×', '1×']) {
+    const { ctx, page } = await open('/settings');
+    await page.getByRole('button', { name: speed, exact: true }).last().tap();
+    await go(page, '/dictionary');
+    const words = page.locator('.results .lexeme-word');
+    await centre(page, words.nth(20));
+    await page.evaluate(() => { window.__a = []; const play = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__a.push(this); return play.call(this); }; });
+    const moves = [];
+    const still = async (l, act) => { const y = await top(l); await act(); await page.waitForTimeout(320); moves.push(Math.abs((await top(l)) - y)); };
+    await still(words.nth(20), () => words.nth(20).tap());
+    await still(words.nth(22), () => words.nth(22).tap());
+    const sound = page.locator('.lexeme[data-open] .audio-btn');
+    await still(sound, () => sound.tap());
+    await page.waitForFunction(() => window.__a.length && !window.__a[0].paused);
+    const rate = await page.evaluate(() => window.__a[0].playbackRate);
+    await still(sound, () => sound.tap());
+    const paused = await page.evaluate(() => window.__a[0].paused);
+    await still(words.nth(22), () => words.nth(22).tap());
+    check(`${speed}: open, switch, play, pause and close without a jump`, rate === parseFloat(speed.replace(',', '.')) && paused && moves.every((m) => m <= 1.5), `${rate} ${paused} ${moves}`);
+    await ctx.close();
+  }
 });
 
 await part('keeps', async () => {

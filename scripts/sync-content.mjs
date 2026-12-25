@@ -10,6 +10,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { missingGlyphs } from './font-coverage.mjs';
 import { installedPacks, overlay } from './lib/editorial.mjs';
+import { clipProblem, planProblems, VOICE_FILE } from './lib/voice.mjs';
+import { problemsOf, readComplements, signsOf, situationsOf } from './lib/travel-modules.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const kit = join(root, 'kit');
@@ -78,6 +80,24 @@ for (const add of [...(hasExt ? [xd('dictionary-extension')] : []), editorial.di
     dictionary[k] = [...dictionary[k], ...list];
   }
 }
+
+// --- Study situations of the travel mode, supplied beside an editorial pack. Checked against everything above.
+const complements = readComplements(join(root, 'editorial', 'complements'));
+const known = {
+  entries: new Map(Object.values(dictionary).flat().map((e) => [e.id, e])),
+  sceneIds: new Set(kd('scenes').map((s) => s.id)),
+  cityIds: new Set(kd('journey').map((s) => s.city)),
+  scenes: new Map((hasExt ? xd('travel-extension') : []).map((s) => [s.sceneId, { signs: s.entryIds, phrases: s.groups.flatMap((g) => g.expressionIds) }])),
+  shown: new Set([...kd('scenes').map((s) => s.showCard), ...(hasExt ? xd('travel-extension').flatMap((s) => s.groups.flatMap((g) => g.expressionIds)) : [])]),
+};
+const wrong = complements.flatMap((x) => problemsOf(x, { ...known, pack: packs.find((p) => p.packId === x.packId) }));
+if (wrong.length) throw new Error(`Travel situations: ${wrong.length} problem(s)\n${wrong.join('\n')}`);
+const situations = situationsOf(complements);
+write('situations.json', situations);
+write('scene-signs.json', signsOf(complements));
+// What somebody else answers is never offered as the traveller's own phrase, on any page.
+const heard = new Set(situations.flatMap((s) => s.exchanges.map((x) => x.reply)));
+dictionary.expressions = dictionary.expressions.map((e) => (heard.has(e.id) ? { ...e, heard: true } : e));
 write('dictionary.json', strip(dictionary));
 
 // --- Audio plan: same hash and metadata required to merge refs.
@@ -90,6 +110,12 @@ if (hasExt) {
       base.refs = [...new Set([...base.refs, ...job.refs])];
     } else audio[key] = job;
   }
+}
+// Clips planned by the editorial complements join the plan here, before approvals and the manifest are read.
+for (const { packId, audioPlan } of complements) {
+  const bad = planProblems(audioPlan, { audio, entries: known.entries });
+  if (bad.length) throw new Error(`${packId}: ${bad.length} problem(s) in its audio plan\n${bad.join('\n')}`);
+  Object.assign(audio, structuredClone(audioPlan));
 }
 // Approval lives in app-root audio/approved.csv (file,approved,notes), like art: a clip is
 // "verified" only after a human listened to it and the MP3 is in public/audio. Planned != ready.
@@ -133,7 +159,13 @@ try {
     const job = audio[id];
     if (!job || !item.file || rejected.has(id)) continue;
     const path = `public/${item.file}`;
-    if (!/^public\/audio\/zh-CN\/[a-z-]+\/[0-9a-f]{16}\.mp3$/.test(path) || !existsSync(join(root, path))) continue;
+    if (!VOICE_FILE.test(item.file) || !existsSync(join(root, path))) continue;
+    // Clips made outside the Azure batch carry their origin and hash: only the exact recording of the plan is offered.
+    const why = item.provider && clipProblem(item, job, readFileSync(join(root, path)));
+    if (why) {
+      console.warn(`audio-manifest.json: ${id} left out, ${why}`);
+      continue;
+    }
     job.path = path;
     job.status = 'verified';
   }
@@ -308,7 +340,7 @@ for (const [from, to] of [
 // Leak guard: no tone-numbered syllable may reach a public file.
 const LEAK = /"(?:[bpmfdtnlgkhjqxzcsrwy]|zh|ch|sh)?[aeiouv]{1,3}(?:ng|n|r)?[1-5]"/;
 for (const [file, text] of editorial.bodies) if (LEAK.test(text)) throw new Error(`Pinyin leaked into ${file}`);
-for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'periods', 'scenes', 'journey', 'notes', 'graph', 'ui', 'audio-index', 'song-index', 'media-local', ...(hasExt ? EXT_FILES : []), null]) {
+for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'periods', 'scenes', 'journey', 'notes', 'graph', 'ui', 'audio-index', 'song-index', 'media-local', 'situations', ...(hasExt ? EXT_FILES : []), null]) {
   const m = (n ? readFileSync(join(out, `${n}.json`), 'utf8') : JSON.stringify(core)).match(LEAK);
   if (m) throw new Error(`Pinyin leaked into ${n ?? 'core'}.json: ${m[0]}`);
 }

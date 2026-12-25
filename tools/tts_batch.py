@@ -1375,9 +1375,14 @@ def cmd_manifest(args) -> None:
                 "file": rel(f).replace("public/", "", 1) if f.exists() else None}
         pub[u.id] = item
         dev[u.id] = {**item, "pinyin": u.pinyin, "hold": u.hold, "flags": u.flags}
+    out = ROOT / "src" / "data" / "audio-manifest.json"
+    # Clips of other providers (scripts/import-voice.mjs) are not part of this batch: they stay as they are.
+    old = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {"meta": {}, "items": {}}
+    pub.update({k: v for k, v in old["items"].items() if v.get("provider") and k not in pub})
     meta = {"engine": engine_version(), "generated": now(), "count": len(pub),
             "withAudio": sum(1 for x in pub.values() if x["file"])}
-    out = ROOT / "src" / "data" / "audio-manifest.json"
+    if old["meta"].get("others"):
+        meta["others"] = old["meta"]["others"]
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"meta": meta, "items": pub}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     WORK.mkdir(parents=True, exist_ok=True)

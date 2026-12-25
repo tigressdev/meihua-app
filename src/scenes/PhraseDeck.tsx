@@ -8,13 +8,15 @@ import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { canShow, savedIdOf } from '../pocket/items';
 import { useInPocket } from '../pocket/SaveButton';
+import { ReplyTraining } from './ReplyTraining';
+import type { Replies } from './situations';
 
 /**
  * One phrase at a time. Buttons, a sideways swipe and the arrow keys change it; scrolling up and down stays
  * the browser's. The number is only the place in this list, not progress in learning. What the traveller
  * should not say (staff answers, personal samples) is dropped here too, whoever calls.
  */
-export function PhraseDeck({ cards, at, onMove, onShow, label }: { cards: Entry[]; at: string | undefined; onMove: (id: string) => void; onShow: (id: string) => void; label: string }) {
+export function PhraseDeck({ cards, at, onMove, onShow, label, replies }: { cards: Entry[]; at: string | undefined; onMove: (id: string) => void; onShow: (id: string) => void; label: string; replies?: Replies }) {
   const { t, pick, locale } = useLocale();
   const touch = useRef<{ x: number; y: number } | null>(null);
   const deck = cards.filter(canShow);
@@ -24,6 +26,7 @@ export function PhraseDeck({ cards, at, onMove, onShow, label }: { cards: Entry[
   const n = deck.length;
   const go = (d: number) => n > 1 && onMove(deck[(i + d + n) % n]!.id);
   const zh = e.text['zh-CN'];
+  const reply = replies?.get(e.id);
   return (
     <section
       className="deck"
@@ -84,6 +87,7 @@ export function PhraseDeck({ cards, at, onMove, onShow, label }: { cards: Entry[
           <span className="sr-only">: {zh}</span>
         </button>
       </div>
+      {reply && <ReplyTraining key={e.id} reply={reply} />}
     </section>
   );
 }

@@ -8,19 +8,22 @@ import { Sheet } from '../components/Sheet';
 import { Zh } from '../components/Zh';
 import { useContent } from '../content/ContentProvider';
 import { visibleChildren } from '../content/nav';
-import type { Dialogue, Entry, Scene, SceneExtension } from '../content/schemas';
+import type { Dialogue, Entry, Scene, SceneExtension, Situation } from '../content/schemas';
 import { fold } from '../content/search';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
 import { practicePath } from '../practice/PracticeLink';
 import { artUrl } from '../meihuaUX/integration';
 import { lookOf } from './look';
-import { keepPlace, placeIn } from './memory';
+import { keepPlace } from './memory';
+import { NarrowRow } from './NarrowRow';
 import { DialogueView, PhraseGroups, type PhraseGroup } from './parts';
 import { PhraseDeck } from './PhraseDeck';
 import { PocketShortcut } from './PocketShortcut';
 import { SceneHero } from './SceneHero';
 import { SignStrip } from './SignStrip';
+import type { Replies } from './situations';
+import { useNarrow } from './useNarrow';
 
 export interface SceneProps {
   scene: Scene;
@@ -29,6 +32,13 @@ export interface SceneProps {
   /** Every phrase of the groups that may be shown to somebody, in order. */
   deck: Entry[];
   dialogues: Dialogue[];
+  /** Study situations of this scene, and the one a link asked for. */
+  situations: Situation[];
+  asked: string | null;
+  askedPhrase: string | null;
+  /** The phrases a sign suggests. */
+  suggest: (signId: string) => Entry[];
+  replies: Replies;
   /** The stop this visit started from, when it is a real one. */
   city: string | null;
   back: string;
@@ -36,17 +46,17 @@ export interface SceneProps {
 }
 
 /** A travel scene on the phone: the picture with its title and signs, one phrase, and panels for the rest. */
-export function ScenePhone({ scene, ext, groups, deck, dialogues, city, back, onShow }: SceneProps) {
+export function ScenePhone({ scene, ext, groups, deck, dialogues, situations, asked, askedPhrase, suggest, replies, city, back, onShow }: SceneProps) {
   const c = useContent();
   const { t, pick } = useLocale();
   const root = useRef<HTMLElement>(null);
-  const [before] = useState(() => placeIn(scene.id));
-  const [phrase, setPhrase] = useState(before.phrase);
-  const [panel, setPanel] = useState<string | null>(before.link ? (before.panel ?? null) : null);
   const look = lookOf(scene.id);
   const zh = scene.title['zh-CN'];
   const word = useMemo(() => c.words.find((e) => e.text['zh-CN'] === zh), [c, zh]);
   const signs = (ext?.entryIds ?? scene.anchors).map((id) => c.entries.get(id)).filter((e): e is Entry => !!e && !isAutoHidden(e));
+  const n = useNarrow({ sceneId: scene.id, signs, deck, situations, suggest, asked, askedPhrase });
+  const { before, situation } = n;
+  const [panel, setPanel] = useState<string | null>(before.link ? (before.panel ?? null) : null);
   const src = artUrl(c, scene.id);
   const alt = c.art.get(scene.id)?.alt;
   const close = () => setPanel(null);
@@ -66,7 +76,7 @@ export function ScenePhone({ scene, ext, groups, deck, dialogues, city, back, on
   }, [before, scene.id]);
   const leaving = (e: MouseEvent) => {
     const a = (e.target as HTMLElement).closest('a');
-    if (a && a.target !== '_blank') keepPlace(scene.id, { phrase, panel: panel ?? undefined, link: a.getAttribute('href') ?? undefined });
+    if (a && a.target !== '_blank') keepPlace(scene.id, { phrase: n.current, panel: panel ?? undefined, link: a.getAttribute('href') ?? undefined });
   };
 
   return (
@@ -84,7 +94,7 @@ export function ScenePhone({ scene, ext, groups, deck, dialogues, city, back, on
         paper={look.paper}
         keep={look.keep}
       >
-        <SignStrip signs={signs} ret={`scene:${scene.id}`} />
+        <SignStrip signs={signs} ret={`scene:${scene.id}`} first={before.sign} onOpen={n.openSign} />
       </SceneHero>
 
       {deck.length > 0 && (
@@ -95,7 +105,9 @@ export function ScenePhone({ scene, ext, groups, deck, dialogues, city, back, on
               {t('sc_all')} <Icon of="next" size={16} />
             </button>
           </div>
-          <PhraseDeck cards={deck} at={phrase} onMove={setPhrase} onShow={onShow} label={t('sc_phrases')} />
+          <NarrowRow n={n} situations={situations} />
+          <PhraseDeck cards={n.cards} at={n.current} onMove={n.move} onShow={onShow} label={t('sc_phrases')} replies={replies} />
+          {situation && <LexemeList key={situation.id} ids={situation.entryIds} label={`${t('words')}: ${pick(situation.title)}`} ret={`scene:${scene.id}`} study />}
         </>
       )}
 
@@ -120,7 +132,7 @@ export function ScenePhone({ scene, ext, groups, deck, dialogues, city, back, on
 
       {panel === 'places' && <Places scene={scene} city={city} back={back} onClose={close} />}
       {panel === 'about' && ext && <About ext={ext} signs={signs} ret={`scene:${scene.id}`} city={city} onClose={close} />}
-      {panel === 'all' && <AllPhrases groups={groups} sceneId={scene.id} onShow={onShow} onClose={close} />}
+      {panel === 'all' && <AllPhrases groups={groups} sceneId={scene.id} onShow={onShow} replies={replies} onClose={close} />}
     </article>
   );
 }
@@ -212,7 +224,7 @@ function About({ ext, signs, ret, city, onClose }: { ext: SceneExtension; signs:
 }
 
 /** Every phrase under its heading, with a search over the characters, the reading and the translations. */
-function AllPhrases({ groups, sceneId, onShow, onClose }: { groups: PhraseGroup[]; sceneId: string; onShow: (id: string) => void; onClose: () => void }) {
+function AllPhrases({ groups, sceneId, onShow, replies, onClose }: { groups: PhraseGroup[]; sceneId: string; onShow: (id: string) => void; replies: Replies; onClose: () => void }) {
   const c = useContent();
   const { t, locale } = useLocale();
   const [q, setQ] = useState('');
@@ -220,6 +232,8 @@ function AllPhrases({ groups, sceneId, onShow, onClose }: { groups: PhraseGroup[
   const found = groups
     .map((g) => ({
       ...g,
+      // Under a search only the phrases found are of interest.
+      terms: f ? undefined : g.terms,
       expressionIds: g.expressionIds.filter((id) => {
         const e = c.entries.get(id);
         return !!e && !isAutoHidden(e) && (!f || fold([e.text['zh-CN'], e.text['pt-BR'], e.text.en, e.guide['pt-BR'], e.guide.en].join(' ')).includes(f));
@@ -240,7 +254,7 @@ function AllPhrases({ groups, sceneId, onShow, onClose }: { groups: PhraseGroup[
       <p role="status" className={n ? 'sr-only' : undefined}>
         {n || t('noResults')}
       </p>
-      <PhraseGroups groups={found} sceneId={sceneId} onShow={onShow} />
+      <PhraseGroups groups={found} sceneId={sceneId} onShow={onShow} replies={replies} />
     </Sheet>
   );
 }

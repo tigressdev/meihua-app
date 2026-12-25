@@ -404,6 +404,101 @@
   color: var(--ink-2);
 }
 
+/* ---- narrowing the phrases: one line that slides, under the heading. The heading gives back the height, so that
+   the two actions of the first phrase stay in sight above the bar ---- */
+.scene-phone .sh:has(~ .narrow) {
+  margin-bottom: 6px;
+}
+.sec:has(+ .narrow) {
+  margin: -4px 0 -8px;
+}
+.narrow {
+  display: flex;
+  gap: 8px;
+  position: relative;
+  margin: 0 -16px 6px;
+  padding: 0 16px;
+  scroll-padding: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  list-style: none;
+}
+.narrow li {
+  flex: none;
+}
+.narrow button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.narrow button[aria-pressed='true'] {
+  border-color: var(--wine);
+  background: var(--tint);
+  color: var(--wine);
+  font-weight: 500;
+}
+
+.narrow + .deck {
+  padding-top: 2px;
+}
+.narrow + .deck > .acts {
+  margin-top: 10px;
+}
+
+/* ---- what may be answered ---- */
+.reply {
+  flex: 1 1 100%;
+  margin-top: 6px;
+}
+.reply-ask {
+  margin-left: -8px;
+}
+.reply-box .acts {
+  margin-top: 4px;
+}
+.reply-text:not(:empty) {
+  margin-top: 12px;
+}
+.reply-text .text-btn {
+  margin-left: -8px;
+}
+.reply-gloss {
+  margin: 0;
+  color: var(--ink-2);
+}
+.reply-box > .small {
+  margin: 10px 0 0;
+}
+
+/* ---- links to study situations, from a city or a search ---- */
+.situations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.task-list > li:has(.situations) .task-tile {
+  height: auto;
+}
+h3 + .situations {
+  margin-top: -4px;
+}
+.situations a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 /* ---- rows that lead somewhere ---- */
 .rows {
   margin: 12px 0;

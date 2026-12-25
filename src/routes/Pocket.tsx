@@ -14,6 +14,7 @@ import { PracticeLink } from '../practice/PracticeLink';
 import { bookmarks, favorites, recentEntries, travelPocket, useCollection } from '../persistence/collection';
 import { ItemMenu, PocketMenuItem, SaveMenuItem, StudyMenuItem } from '../pocket/SaveButton';
 import { moveInPocket, pocketRows, setPinned } from '../pocket/saved';
+import { isHeard } from '../content/store';
 import { arrange, canShow, GROUPS, viewOf, type Group, type Order, type SavedView } from '../pocket/items';
 
 const icon = { size: 20, strokeWidth: 1.7, 'aria-hidden': true } as const;
@@ -212,7 +213,7 @@ function Favourites() {
                         <button type="button" onClick={() => (setPinned(row, !row.pinned), close())}>
                           {row.pinned ? <PinOff {...icon} /> : <Pin {...icon} />} {t(row.pinned ? 'unpin' : 'pin')}
                         </button>
-                        <PocketMenuItem id={v.id} done={close} />
+                        {!(v.entry && isHeard(v.entry)) && <PocketMenuItem id={v.id} done={close} />}
                         <SaveMenuItem id={v.id} done={close} />
                         {isWord(v) && <StudyMenuItem to={v.to} />}
                       </>

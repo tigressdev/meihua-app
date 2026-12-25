@@ -20,6 +20,10 @@ import { PracticeLink } from '../practice/PracticeLink';
 import { forgetPlaces } from '../scenes/memory';
 import { DialogueView, PhraseGroups } from '../scenes/parts';
 import { ScenePhone, type SceneProps } from '../scenes/ScenePhone';
+import { SituationLinks } from '../scenes/SituationLinks';
+import { NarrowRow } from '../scenes/NarrowRow';
+import { groupsOf, repliesOf, suggestedBy } from '../scenes/situations';
+import { useNarrow } from '../scenes/useNarrow';
 import { useOrderedStops } from '../state/stops';
 import { usePhone } from '../state/usePhone';
 import { AudioButton } from '../audio/AudioButton';
@@ -27,6 +31,8 @@ import { SpeedControl } from '../audio/SpeedControl';
 import type { Entry, Trilingual } from '../content/schemas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap((x) => [x['pt-BR'], x.en, x['zh-CN']]).join(' '));
+/** What an entry says and how it is read. Reserved entries are never matched. */
+const hayOf = (list: (Entry | undefined)[]) => fold(list.flatMap((e) => (e && !isAutoHidden(e) ? [e.text['pt-BR'], e.text.en, e.text['zh-CN'], e.guide['pt-BR'], e.guide.en] : [])).join(' '));
 
 /** Travel mode: the pocket, scenes as tasks, a filter, and "Estou em…", which orders but never hides. */
 export function Travel() {
@@ -41,15 +47,30 @@ export function Travel() {
   const [q, setQ] = useState('');
   useEffect(forgetPlaces, []);
   const f = fold(q.trim());
+  // Study situations answer the search too; the list works without them.
+  const more = useSoft(...(f ? (['SITUATIONS'] as const) : []));
   const rows = useMemo(
     () =>
       c.scenes.map((s) => {
         const ext = c.sceneExt.get(s.id);
-        return { s, ext, text: hay(s.title, ...(ext ? [ext.intro, ext.recognise, ...ext.groups.map((g) => g.title)] : [])) };
+        const own = ext ? [...ext.entryIds, ...ext.groups.flatMap((g) => g.expressionIds)].map((id) => c.entries.get(id)) : [];
+        return { s, ext, text: `${hay(s.title, ...(ext ? [ext.intro, ext.recognise, ...ext.groups.map((g) => g.title)] : []))} ${hayOf(own)}` };
       }),
     [c],
   );
-  const matched = f ? rows.filter((r) => r.text.includes(f)) : rows;
+  const inside = useMemo(
+    () =>
+      f && more
+        ? c.situations.flatMap((x) => {
+            // An answer that matches leads to the phrase of the traveller it belongs to.
+            const said = x.exchanges.find((y) => hayOf([c.entries.get(y.traveller), c.entries.get(y.reply)]).includes(f));
+            return said || `${hay(x.title)} ${hayOf(x.entryIds.map((id) => c.entries.get(id)))}`.includes(f) ? [{ x, at: said?.traveller }] : [];
+          })
+        : [],
+    [c, f, more],
+  );
+  const at = new Map(inside.flatMap((y) => (y.at ? [[y.x.id, y.at] as const] : [])));
+  const matched = f ? rows.filter((r) => r.text.includes(f) || inside.some((y) => y.x.sceneId === r.s.id)) : rows;
   const inCity = (r: (typeof rows)[number]) => !!city && !!r.ext?.cityIds.includes(city);
   const ordered = city ? [...matched.filter(inCity), ...matched.filter((r) => !inCity(r))] : matched;
   return (
@@ -110,6 +131,7 @@ export function Travel() {
               )}
               <ChevronRight size={20} strokeWidth={1.7} aria-hidden="true" className="task-go" />
             </Link>
+            <SituationLinks list={inside.filter((y) => y.x.sceneId === s.id).map((y) => y.x)} city={city || null} at={at} />
           </li>
         ))}
       </ul>
@@ -122,6 +144,7 @@ function HereNow({ city }: { city: string }) {
   const c = useContent();
   const { t, pick, locale } = useLocale();
   const named = useSoft('JOURNEY');
+  const more = useSoft('SITUATIONS');
   const saved = useCollection(favorites);
   const entry = c.entries.get(city);
   const stop = c.journey.find((s) => s.city === city);
@@ -143,6 +166,12 @@ function HereNow({ city }: { city: string }) {
         <AudioButton refId={city} label={entry.text['zh-CN']} />
       </h2>
       <HereRow label={t('hereSights')} items={sights.map((h) => ({ key: h.id, to: `/journey/${city}#hl-${h.id}`, text: h.title }))} />
+      {more && (
+        <div className="here-row">
+          <p className="eyebrow">{t('sc_situations')}</p>
+          <SituationLinks list={c.situations.filter((x) => x.cityIds.includes(city))} city={city} />
+        </div>
+      )}
       <HereWords label={t('words')} items={words} ret={`city:${city}`} />
       <HereWords label={t('savedForHere')} items={mine} />
       <CityPack city={city} />
@@ -203,6 +232,7 @@ export function SceneView() {
   const { t } = useLocale();
   const phone = usePhone();
   const [card, setCard] = useState<string | null>(null);
+  const more = useSoft('SITUATIONS');
   const scene = c.scenes.find((s) => s.id === id);
   const found = !!scene;
   useEffect(() => {
@@ -220,9 +250,12 @@ export function SceneView() {
   const back = city && c.cityIds.has(city) ? `/travel?city=${city}` : '/travel';
   const dialogues = c.dialogues.filter((d) => d.sceneId === scene.id);
   // Without the complement, fall back to the kit's single show card.
-  const groups = ext?.groups ?? [{ id: 'card', title: c.ui.cardFor ?? scene.title, expressionIds: [scene.showCard] }];
+  // The scene's own phrases come first and in their order; study situations follow.
+  const situations = more ? c.situations.filter((s) => s.sceneId === scene.id) : [];
+  const own = ext?.groups ?? [{ id: 'card', title: c.ui.cardFor ?? scene.title, expressionIds: [scene.showCard] }];
+  const groups = [...own, ...groupsOf(situations)];
   const deck = [...new Set(groups.flatMap((g) => g.expressionIds))].map((x) => c.entries.get(x)).filter((e): e is Entry => canShow(e));
-  const props = { scene, ext, groups, deck, dialogues, city: city && c.cityIds.has(city) ? city : null, back, onShow: setCard };
+  const props = { scene, ext, groups, deck, dialogues, situations, asked: params.get('s'), askedPhrase: params.get('p'), suggest: (sign: string) => suggestedBy(more ? c.sceneSigns.get(`${scene.id} ${sign}`) : undefined, deck), replies: repliesOf(c, situations), city: city && c.cityIds.has(city) ? city : null, back, onShow: setCard };
   // The open card belongs to neither layout: turning the phone sideways must not close it.
   return (
     <>
@@ -233,9 +266,17 @@ export function SceneView() {
 }
 
 /** The page on a tablet or a computer. */
-function SceneWide({ scene, ext, groups, dialogues, city, back, onShow }: SceneProps) {
+function SceneWide({ scene, ext, groups, deck, dialogues, situations, asked, suggest, replies, city, back, onShow }: SceneProps) {
   const c = useContent();
   const { t, pick, locale } = useLocale();
+  const ids = ext?.entryIds ?? scene.anchors;
+  // Here every phrase is on the page, so only a sign narrows them.
+  const n = useNarrow({ sceneId: scene.id, signs: ids.map((id) => c.entries.get(id)).filter((e): e is Entry => !!e), deck, situations, suggest, asked: null, askedPhrase: null });
+  // A link that names a situation opens the page at it.
+  const target = situations.find((s) => s.id === asked)?.groups[0]?.id;
+  useEffect(() => {
+    if (target) document.getElementById(`g-${target}`)?.scrollIntoView({ block: 'start' });
+  }, [target]);
   return (
     <article className="page scene">
       <nav className="return-bar" aria-label={t('back')}>
@@ -265,7 +306,7 @@ function SceneWide({ scene, ext, groups, dialogues, city, back, onShow }: SceneP
       <section aria-labelledby="signs">
         <h2 id="signs">{t('travelSigns')}</h2>
         {ext && <p lang={locale}>{pick(ext.recognise)}</p>}
-        <LexemeList ids={ext?.entryIds ?? scene.anchors} ret={`scene:${scene.id}`} label={t('travelSigns')} study />
+        <LexemeList ids={ids} ret={`scene:${scene.id}`} label={t('travelSigns')} study first={n.before.sign} onOpen={n.openSign} />
         <PracticeLink mode="scene" id={scene.id} />
       </section>
       {ext && (
@@ -280,7 +321,8 @@ function SceneWide({ scene, ext, groups, dialogues, city, back, onShow }: SceneP
         <p className="notice" lang={locale}>
           {t('travelChoose')}
         </p>
-        <PhraseGroups groups={groups} sceneId={scene.id} onShow={onShow} />
+        <NarrowRow n={n} situations={[]} />
+        <PhraseGroups groups={n.signed ? [{ id: n.signed.id, title: n.signed.text, expressionIds: n.cards.map((e) => e.id) }] : groups} sceneId={scene.id} onShow={onShow} replies={replies} />
       </section>
       {dialogues.map((d) => (
         <DialogueView key={d.id} d={d} />

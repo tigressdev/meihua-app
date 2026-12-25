@@ -241,6 +241,19 @@ Fases 4.5, 5, 5.1, 6 e 6.1. Os detalhes estão em `docs/`; aqui fica o resumo.
 - Dicionário com uma busca só, na barra de cima. `/search` leva a ele.
 - Testes: 1442 de 1442 no navegador, 241 de 241 unitários. Detalhes em `reports/wave-5/11-refinamento-mobile/RELATORIO.md`.
 
+**Rodada 6, viagem (2026-12-24)**
+- 24 situações com 80 palavras e 96 frases novas: acervo de 1.785 verbetes. Ficam em `editorial/packs` e `editorial/complements`.
+- Cenas com filtro por sinal e treino "O que posso ouvir?". Caracteres e radicais respondem em uma faixa abaixo da linha.
+- Áudio novo: ver o kit 6.1, abaixo. Os 1.605 antigos não mudaram.
+- Testes: 1504 de 1504 no navegador, 260 de 260 unitários. Detalhes em `reports/viagem-6/RELATORIO.md`.
+
+**Kit 6.1 (2026-12-24)**
+- Os 47 sinais das cenas seguem `sinais.json`. Fechar o sinal traz de volta a frase anterior. Vale também na tela larga.
+- "O que posso ouvir?" toca a resposta no primeiro toque; "Revelar resposta" mostra escrita, leitura e tradução.
+- A busca do Modo viagem alcança palavras, falas, respostas e leituras.
+- Áudio editorial: planejado em `editorial/complements/*/audio-plan.json`, na pasta `viagem-seis`. Voz aprovada por Helen em 2026-12-24, pelas seis amostras. 176 planejados, 176 gerados e oferecidos.
+- Detalhes em `reports/viagem-6.1/RELATORIO.md`.
+
 **Pendências editoriais novas**
 - 31. 314 textos novos da interface estão sem chinês, à espera de tradução aprovada: `reports/editorial/linguistic-backlog.csv`.
 - 32. 255 relações prováveis entre caracteres esperam decisão; nenhuma aparece no app.

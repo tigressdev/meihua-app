@@ -1,4 +1,4 @@
-import { isAutoHidden, type Content } from '../content/store';
+import { isAutoHidden, isHeard, type Content } from '../content/store';
 import type { Entry, Trilingual } from '../content/schemas';
 
 /** What can be saved. The id only points at existing content: nothing of the content is copied. */
@@ -61,9 +61,9 @@ export function groupsOfEntry(e: Entry): Group[] {
 
 /**
  * May this be held up to somebody? Only what the traveller says: a word or a phrase, never a staff answer,
- * a personal sample or a medical claim (neverAutoShow, personalExample).
+ * a personal sample or a medical claim (neverAutoShow, personalExample), nor what somebody may answer (heard).
  */
-export const canShow = (e: Entry | undefined): e is Entry => !!e && !e.id.startsWith('C') && !isAutoHidden(e);
+export const canShow = (e: Entry | undefined): e is Entry => !!e && !e.id.startsWith('C') && !isAutoHidden(e) && !isHeard(e);
 
 export interface SavedView {
   id: string;

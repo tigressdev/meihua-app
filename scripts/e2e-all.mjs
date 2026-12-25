@@ -17,8 +17,8 @@ const SUITES = {
   song: { script: 'scripts/e2e-song.mjs', parts: ['play', 'seek', 'bring'] },
   offline: { script: 'scripts/e2e-offline.mjs', parts: ['install', 'resume', 'update', 'limits'] },
   flows: { script: 'scripts/e2e-flows.mjs', parts: ['connections', 'practice-390', 'practice-1366', 'practice-keys', 'journeys-390', 'journeys-1366', 'editorial-390', 'editorial-1366'] },
-  scenes: { script: 'scripts/e2e-scenes.mjs', parts: ['sizes', 'use', 'return', 'every-320', 'every-390', 'reading', 'offline'] },
-  lexeme: { script: 'scripts/e2e-lexeme.mjs', parts: ['places', 'rules', 'keeps,links', '320,375', '390,430', '440', 'large', 'offline'] },
+  scenes: { script: 'scripts/e2e-scenes.mjs', parts: ['sizes', 'use', 'situations', 'signs', 'languages', 'return', 'every-320', 'every-390', 'reading', 'offline'] },
+  lexeme: { script: 'scripts/e2e-lexeme.mjs', parts: ['places', 'rules', 'cells', 'speeds', 'keeps,links', '320,375', '390,430', '440', 'large', 'offline'] },
 };
 
 const wanted = arg('suites', Object.keys(SUITES).join(',')).split(',').filter(Boolean);

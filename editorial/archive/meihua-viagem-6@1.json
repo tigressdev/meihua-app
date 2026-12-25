@@ -1,0 +1,3770 @@
+{
+  "format": 1,
+  "packId": "meihua-viagem-6",
+  "version": 1,
+  "title": "Na China • Perguntar e entender",
+  "createdAt": "2026-12-24",
+  "mode": "incremental",
+  "replaces": [],
+  "words": [
+    {
+      "id": "W1028",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "fila com atendimento",
+        "en": "staffed lane",
+        "zh-CN": "人工通道"
+      },
+      "guide": {
+        "pt-BR": "hân gong tong dáu",
+        "en": "run goong toong dow"
+      },
+      "tone": [
+        2,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1029",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "fila de autoatendimento",
+        "en": "self-service lane",
+        "zh-CN": "自助通道"
+      },
+      "guide": {
+        "pt-BR": "dzâ dju tong dáu",
+        "en": "dzuh joo toong dow"
+      },
+      "tone": [
+        4,
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1030",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "cartão de entrada",
+        "en": "arrival card",
+        "zh-CN": "入境卡"
+      },
+      "guide": {
+        "pt-BR": "hu djing ká",
+        "en": "roo jing kah"
+      },
+      "tone": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "W1031",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "duração da estadia",
+        "en": "length of stay",
+        "zh-CN": "停留时间"
+      },
+      "guide": {
+        "pt-BR": "ting liôu shâ djiên",
+        "en": "ting lyoh shuh jyen"
+      },
+      "tone": [
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1032",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "esteira de bagagens",
+        "en": "baggage carousel",
+        "zh-CN": "行李转盘"
+      },
+      "guide": {
+        "pt-BR": "shing li djuân pán",
+        "en": "shing lee jwahn pahn"
+      },
+      "tone": [
+        2,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W1033",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "etiqueta de bagagem",
+        "en": "baggage tag",
+        "zh-CN": "行李牌"
+      },
+      "guide": {
+        "pt-BR": "shing li pái",
+        "en": "shing lee peye"
+      },
+      "tone": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "W1034",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "balcão de informações de bagagem",
+        "en": "baggage enquiries",
+        "zh-CN": "行李查询处"
+      },
+      "guide": {
+        "pt-BR": "shing li tchá shün tchu",
+        "en": "shing lee chah shün choo"
+      },
+      "tone": [
+        2,
+        0,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1035",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "área de retirada de bagagem",
+        "en": "baggage reclaim area",
+        "zh-CN": "行李提取区"
+      },
+      "guide": {
+        "pt-BR": "shing li ti tchü tchü",
+        "en": "shing lee tee chü chü"
+      },
+      "tone": [
+        2,
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "W1036",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "conferência manual de bilhetes",
+        "en": "manual ticket check",
+        "zh-CN": "人工检票"
+      },
+      "guide": {
+        "pt-BR": "hân gong djiên piáu",
+        "en": "run goong jyen pyow"
+      },
+      "tone": [
+        2,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1037",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "baldeação dentro da estação",
+        "en": "in-station transfer",
+        "zh-CN": "站内换乘"
+      },
+      "guide": {
+        "pt-BR": "dján nêi huân tchâng",
+        "en": "jahn nay hwahn chung"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1038",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "corredor de conexão",
+        "en": "transfer passage",
+        "zh-CN": "换乘通道"
+      },
+      "guide": {
+        "pt-BR": "huân tchâng tong dáu",
+        "en": "hwahn chung toong dow"
+      },
+      "tone": [
+        4,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1039",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "guichê de remarcação",
+        "en": "ticket change counter",
+        "zh-CN": "改签窗口"
+      },
+      "guide": {
+        "pt-BR": "gái tchiên tchuâng kôu",
+        "en": "geye chyen chwahng koh"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W1040",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "elevador acessível",
+        "en": "accessible lift",
+        "zh-CN": "无障碍电梯"
+      },
+      "guide": {
+        "pt-BR": "u djáng ái diên ti",
+        "en": "oo jahng eye dyen tee"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "W1041",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "elevador vertical",
+        "en": "lift",
+        "zh-CN": "直梯"
+      },
+      "guide": {
+        "pt-BR": "djâ ti",
+        "en": "juh tee"
+      },
+      "tone": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1042",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "escada rolante",
+        "en": "escalator",
+        "zh-CN": "自动扶梯"
+      },
+      "guide": {
+        "pt-BR": "dzâ dong fu ti",
+        "en": "dzuh doong foo tee"
+      },
+      "tone": [
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1043",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "passagem acessível",
+        "en": "accessible passage",
+        "zh-CN": "无障碍通道"
+      },
+      "guide": {
+        "pt-BR": "u djáng ái tong dáu",
+        "en": "oo jahng eye toong dow"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1044",
+      "topic": "street",
+      "text": {
+        "pt-BR": "ponto de embarque de carros por aplicativo",
+        "en": "ride-hailing pick-up point",
+        "zh-CN": "网约车上车点"
+      },
+      "guide": {
+        "pt-BR": "uâng üê tchâ sháng tchâ diên",
+        "en": "wahng üeh chuh shahng chuh dyen"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W1045",
+      "topic": "street",
+      "text": {
+        "pt-BR": "placa do carro",
+        "en": "registration number",
+        "zh-CN": "车牌号"
+      },
+      "guide": {
+        "pt-BR": "tchâ pái háu",
+        "en": "chuh peye how"
+      },
+      "tone": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1046",
+      "topic": "street",
+      "text": {
+        "pt-BR": "estacionamento subterrâneo",
+        "en": "underground car park",
+        "zh-CN": "地下停车场"
+      },
+      "guide": {
+        "pt-BR": "di shiá ting tchâ tcháng",
+        "en": "dee shyah ting chuh chahng"
+      },
+      "tone": [
+        4,
+        4,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W1047",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "janela para o exterior",
+        "en": "outward-facing window",
+        "zh-CN": "外窗"
+      },
+      "guide": {
+        "pt-BR": "uái tchuâng",
+        "en": "why chwahng"
+      },
+      "tone": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "W1048",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "janela interna",
+        "en": "interior window",
+        "zh-CN": "内窗"
+      },
+      "guide": {
+        "pt-BR": "nêi tchuâng",
+        "en": "nay chwahng"
+      },
+      "tone": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "W1049",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "quarto sem janela",
+        "en": "windowless room",
+        "zh-CN": "无窗房"
+      },
+      "guide": {
+        "pt-BR": "u tchuâng fáng",
+        "en": "oo chwahng fahng"
+      },
+      "tone": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "W1050",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "de frente para a rua",
+        "en": "facing the street",
+        "zh-CN": "临街"
+      },
+      "guide": {
+        "pt-BR": "lin djiê",
+        "en": "leen jyeh"
+      },
+      "tone": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1051",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "vista para o rio",
+        "en": "river view",
+        "zh-CN": "江景"
+      },
+      "guide": {
+        "pt-BR": "djiâng djing",
+        "en": "jyahng jing"
+      },
+      "tone": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W1052",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "vista para a cidade",
+        "en": "city view",
+        "zh-CN": "城景"
+      },
+      "guide": {
+        "pt-BR": "tchâng djing",
+        "en": "chung jing"
+      },
+      "tone": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "W1053",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "andar alto",
+        "en": "high floor",
+        "zh-CN": "高楼层"
+      },
+      "guide": {
+        "pt-BR": "gáu lôu tsâng",
+        "en": "gow loh tsung"
+      },
+      "tone": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W1054",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "diferença de preço",
+        "en": "price difference",
+        "zh-CN": "差价"
+      },
+      "guide": {
+        "pt-BR": "tchá djiá",
+        "en": "chah jyah"
+      },
+      "tone": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1055",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "rua de lajes de pedra",
+        "en": "flagstone street",
+        "zh-CN": "石板路"
+      },
+      "guide": {
+        "pt-BR": "shâ bán lu",
+        "en": "shuh bahn loo"
+      },
+      "tone": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1056",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "degraus",
+        "en": "steps",
+        "zh-CN": "台阶"
+      },
+      "guide": {
+        "pt-BR": "tái djiê",
+        "en": "teye jyeh"
+      },
+      "tone": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1057",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "guarda-volumes",
+        "en": "left luggage",
+        "zh-CN": "行李寄存处"
+      },
+      "guide": {
+        "pt-BR": "shing li dji tsun tchu",
+        "en": "shing lee jee tswoon choo"
+      },
+      "tone": [
+        2,
+        0,
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1058",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "código para receber pagamentos",
+        "en": "merchant payment code",
+        "zh-CN": "收款码"
+      },
+      "guide": {
+        "pt-BR": "shôu kuân má",
+        "en": "shoh kwahn mah"
+      },
+      "tone": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "W1059",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "débito em conta",
+        "en": "debit",
+        "zh-CN": "扣款"
+      },
+      "guide": {
+        "pt-BR": "kôu kuân",
+        "en": "koh kwahn"
+      },
+      "tone": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "W1060",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "cobrança duplicada",
+        "en": "duplicate charge",
+        "zh-CN": "重复扣款"
+      },
+      "guide": {
+        "pt-BR": "tchong fu kôu kuân",
+        "en": "choong foo koh kwahn"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "W1061",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "dados móveis",
+        "en": "mobile data",
+        "zh-CN": "移动数据"
+      },
+      "guide": {
+        "pt-BR": "í dong shu djü",
+        "en": "ee doong shoo jü"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1062",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "cabo de carregamento",
+        "en": "charging cable",
+        "zh-CN": "充电线"
+      },
+      "guide": {
+        "pt-BR": "tchong diên shiên",
+        "en": "choong dyen shyen"
+      },
+      "tone": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1063",
+      "topic": "food",
+      "text": {
+        "pt-BR": "levemente apimentado",
+        "en": "mildly spicy",
+        "zh-CN": "微辣"
+      },
+      "guide": {
+        "pt-BR": "uêi lá",
+        "en": "way lah"
+      },
+      "tone": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1064",
+      "topic": "food",
+      "text": {
+        "pt-BR": "não apimentado",
+        "en": "not spicy",
+        "zh-CN": "不辣"
+      },
+      "guide": {
+        "pt-BR": "bu lá",
+        "en": "boo lah"
+      },
+      "tone": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1065",
+      "topic": "food",
+      "text": {
+        "pt-BR": "óleo de pimenta",
+        "en": "chilli oil",
+        "zh-CN": "辣椒油"
+      },
+      "guide": {
+        "pt-BR": "lá djiáu iôu",
+        "en": "lah jyow yoh"
+      },
+      "tone": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "W1066",
+      "topic": "food",
+      "text": {
+        "pt-BR": "taxa de chá por pessoa",
+        "en": "tea charge per person",
+        "zh-CN": "茶位费"
+      },
+      "guide": {
+        "pt-BR": "tchá uêi fêi",
+        "en": "chah way fay"
+      },
+      "tone": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1067",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "pesagem",
+        "en": "weighing",
+        "zh-CN": "称重"
+      },
+      "guide": {
+        "pt-BR": "tchâng djong",
+        "en": "chung joong"
+      },
+      "tone": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1068",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "preço unitário",
+        "en": "unit price",
+        "zh-CN": "单价"
+      },
+      "guide": {
+        "pt-BR": "dán djiá",
+        "en": "dahn jyah"
+      },
+      "tone": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1069",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "por jin de 500 g na China continental",
+        "en": "per jin of 500 g in mainland China",
+        "zh-CN": "每斤"
+      },
+      "guide": {
+        "pt-BR": "mêi djin",
+        "en": "may jeen"
+      },
+      "tone": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "W1070",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "por quilo",
+        "en": "per kilogram",
+        "zh-CN": "每公斤"
+      },
+      "guide": {
+        "pt-BR": "mêi gong djin",
+        "en": "may goong jeen"
+      },
+      "tone": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "W1071",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "devolução e troca",
+        "en": "returns and exchanges",
+        "zh-CN": "退换货"
+      },
+      "guide": {
+        "pt-BR": "tuêi huân huô",
+        "en": "tway hwahn hwoh"
+      },
+      "tone": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1072",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "etiqueta pendurada na peça",
+        "en": "swing tag",
+        "zh-CN": "吊牌"
+      },
+      "guide": {
+        "pt-BR": "diáu pái",
+        "en": "dyow peye"
+      },
+      "tone": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1073",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "cupom da compra",
+        "en": "till receipt",
+        "zh-CN": "小票"
+      },
+      "guide": {
+        "pt-BR": "shiáu piáu",
+        "en": "shyow pyow"
+      },
+      "tone": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1074",
+      "topic": "health",
+      "text": {
+        "pt-BR": "recepção para registro de pacientes",
+        "en": "registration desk",
+        "zh-CN": "挂号处"
+      },
+      "guide": {
+        "pt-BR": "guá háu tchu",
+        "en": "gwah how choo"
+      },
+      "tone": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1075",
+      "topic": "health",
+      "text": {
+        "pt-BR": "aplicativo de tradução",
+        "en": "translation app",
+        "zh-CN": "翻译软件"
+      },
+      "guide": {
+        "pt-BR": "fán í huân djiên",
+        "en": "fahn ee rwahn jyen"
+      },
+      "tone": [
+        1,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1076",
+      "topic": "health",
+      "text": {
+        "pt-BR": "bula",
+        "en": "medicine information leaflet",
+        "zh-CN": "药品说明书"
+      },
+      "guide": {
+        "pt-BR": "iáu pin shuô ming shu",
+        "en": "yow peen shwoh ming shoo"
+      },
+      "tone": [
+        4,
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1077",
+      "topic": "health",
+      "text": {
+        "pt-BR": "atendimento em inglês",
+        "en": "service in English",
+        "zh-CN": "英文服务"
+      },
+      "guide": {
+        "pt-BR": "ing un fu u",
+        "en": "ing woon foo oo"
+      },
+      "tone": [
+        1,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1078",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "horário reservado",
+        "en": "booked time slot",
+        "zh-CN": "预约时段"
+      },
+      "guide": {
+        "pt-BR": "ü üê shâ duân",
+        "en": "ü üeh shuh dwahn"
+      },
+      "tone": [
+        4,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1079",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "sessão da manhã",
+        "en": "morning session",
+        "zh-CN": "上午场"
+      },
+      "guide": {
+        "pt-BR": "sháng u tcháng",
+        "en": "shahng oo chahng"
+      },
+      "tone": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "W1080",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "sessão da tarde",
+        "en": "afternoon session",
+        "zh-CN": "下午场"
+      },
+      "guide": {
+        "pt-BR": "shiá u tcháng",
+        "en": "shyah oo chahng"
+      },
+      "tone": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "W1081",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "reserva em nome do visitante",
+        "en": "real-name booking",
+        "zh-CN": "实名预约"
+      },
+      "guide": {
+        "pt-BR": "shâ ming ü üê",
+        "en": "shuh ming ü üeh"
+      },
+      "tone": [
+        2,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "W1082",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "teleférico",
+        "en": "cableway",
+        "zh-CN": "索道"
+      },
+      "guide": {
+        "pt-BR": "suô dáu",
+        "en": "swoh dow"
+      },
+      "tone": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1083",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "bilhete de ida",
+        "en": "one-way ticket",
+        "zh-CN": "单程票"
+      },
+      "guide": {
+        "pt-BR": "dán tchâng piáu",
+        "en": "dahn chung pyow"
+      },
+      "tone": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1084",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "bilhete de ida e volta",
+        "en": "return ticket",
+        "zh-CN": "往返票"
+      },
+      "guide": {
+        "pt-BR": "uâng fán piáu",
+        "en": "wahng fahn pyow"
+      },
+      "tone": [
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1085",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "serviço temporariamente suspenso",
+        "en": "temporarily out of service",
+        "zh-CN": "暂停运营"
+      },
+      "guide": {
+        "pt-BR": "dzán ting ün ing",
+        "en": "dzahn ting ün ing"
+      },
+      "tone": [
+        4,
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1086",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "rio acima",
+        "en": "upstream",
+        "zh-CN": "上游"
+      },
+      "guide": {
+        "pt-BR": "sháng iôu",
+        "en": "shahng yoh"
+      },
+      "tone": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1087",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "rio abaixo",
+        "en": "downstream",
+        "zh-CN": "下游"
+      },
+      "guide": {
+        "pt-BR": "shiá iôu",
+        "en": "shyah yoh"
+      },
+      "tone": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1088",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "local de desembarque",
+        "en": "landing point",
+        "zh-CN": "下船点"
+      },
+      "guide": {
+        "pt-BR": "shiá tchuân diên",
+        "en": "shyah chwahn dyen"
+      },
+      "tone": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "W1089",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "ônibus de conexão",
+        "en": "shuttle bus",
+        "zh-CN": "接驳车"
+      },
+      "guide": {
+        "pt-BR": "djiê bô tchâ",
+        "en": "jyeh baw chuh"
+      },
+      "tone": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1090",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "termas ao ar livre",
+        "en": "open-air hot springs",
+        "zh-CN": "露天温泉"
+      },
+      "guide": {
+        "pt-BR": "lu tiên un tchüên",
+        "en": "loo tyen woon chüen"
+      },
+      "tone": [
+        4,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "W1091",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "pulseira de acesso",
+        "en": "wristband",
+        "zh-CN": "手环"
+      },
+      "guide": {
+        "pt-BR": "shôu huân",
+        "en": "shoh hwahn"
+      },
+      "tone": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W1092",
+      "topic": "food",
+      "text": {
+        "pt-BR": "provar uma bebida",
+        "en": "taste a drink",
+        "zh-CN": "试喝"
+      },
+      "guide": {
+        "pt-BR": "shâ hâ",
+        "en": "shuh huh"
+      },
+      "tone": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "W1093",
+      "topic": "food",
+      "text": {
+        "pt-BR": "amostra de chá",
+        "en": "tea sample",
+        "zh-CN": "茶样"
+      },
+      "guide": {
+        "pt-BR": "tchá iâng",
+        "en": "chah yahng"
+      },
+      "tone": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1094",
+      "topic": "food",
+      "text": {
+        "pt-BR": "chá a granel",
+        "en": "loose tea",
+        "zh-CN": "散茶"
+      },
+      "guide": {
+        "pt-BR": "sán tchá",
+        "en": "sahn chah"
+      },
+      "tone": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W1095",
+      "topic": "food",
+      "text": {
+        "pt-BR": "doçura que fica após o gole",
+        "en": "lingering sweet aftertaste",
+        "zh-CN": "回甘"
+      },
+      "guide": {
+        "pt-BR": "huêi gán",
+        "en": "hway gahn"
+      },
+      "tone": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "W1096",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "franquia de bagagem incluída",
+        "en": "included baggage allowance",
+        "zh-CN": "免费行李额"
+      },
+      "guide": {
+        "pt-BR": "miên fêi shing li â",
+        "en": "myen fay shing lee uh"
+      },
+      "tone": [
+        3,
+        4,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "W1097",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "bagagem adicional",
+        "en": "extra baggage",
+        "zh-CN": "额外行李"
+      },
+      "guide": {
+        "pt-BR": "â uái shing li",
+        "en": "uh why shing lee"
+      },
+      "tone": [
+        2,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "W1098",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "taxa de excesso de peso",
+        "en": "overweight fee",
+        "zh-CN": "超重费"
+      },
+      "guide": {
+        "pt-BR": "tcháu djong fêi",
+        "en": "chow joong fay"
+      },
+      "tone": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1099",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "bagagem despachada até o destino final",
+        "en": "through-checked baggage",
+        "zh-CN": "行李直挂"
+      },
+      "guide": {
+        "pt-BR": "shing li djâ guá",
+        "en": "shing lee juh gwah"
+      },
+      "tone": [
+        2,
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1100",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "balcão de conexões",
+        "en": "transfer desk",
+        "zh-CN": "转机柜台"
+      },
+      "guide": {
+        "pt-BR": "djuân dji guêi tái",
+        "en": "jwahn jee gway teye"
+      },
+      "tone": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W1101",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "aeroporto de conexão",
+        "en": "transit airport",
+        "zh-CN": "中转机场"
+      },
+      "guide": {
+        "pt-BR": "djong djuân dji tcháng",
+        "en": "joong jwahn jee chahng"
+      },
+      "tone": [
+        1,
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W1102",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "despachar novamente",
+        "en": "check in again",
+        "zh-CN": "重新托运"
+      },
+      "guide": {
+        "pt-BR": "tchong shin tuô ün",
+        "en": "choong sheen twoh ün"
+      },
+      "tone": [
+        2,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "W1103",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "destino final",
+        "en": "final destination",
+        "zh-CN": "最终目的地"
+      },
+      "guide": {
+        "pt-BR": "dzuêi djong mu di di",
+        "en": "dzway joong moo dee dee"
+      },
+      "tone": [
+        4,
+        1,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W1104",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "velocidade da fala",
+        "en": "speaking speed",
+        "zh-CN": "语速"
+      },
+      "guide": {
+        "pt-BR": "ü su",
+        "en": "ü soo"
+      },
+      "tone": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "W1105",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "texto escrito",
+        "en": "written text",
+        "zh-CN": "文字"
+      },
+      "guide": {
+        "pt-BR": "un dzâ",
+        "en": "woon dzuh"
+      },
+      "tone": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W1106",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "mensagem de voz",
+        "en": "voice message",
+        "zh-CN": "语音消息"
+      },
+      "guide": {
+        "pt-BR": "ü in shiáu shi",
+        "en": "ü een shyow shee"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "W1107",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "localização no mapa",
+        "en": "map pin",
+        "zh-CN": "地图定位"
+      },
+      "guide": {
+        "pt-BR": "di tu ding uêi",
+        "en": "dee too ding way"
+      },
+      "tone": [
+        4,
+        2,
+        4,
+        4
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "E0233",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Qual fila uso com passaporte estrangeiro?",
+        "en": "Which lane should I use with a foreign passport?",
+        "zh-CN": "外国护照走哪个通道？"
+      },
+      "guide": {
+        "pt-BR": "uái guô hu djáu dzôu ná gâ tong dáu",
+        "en": "why gwoh hoo jow dzoh nah guh toong dow"
+      },
+      "tone": [
+        4,
+        2,
+        4,
+        4,
+        3,
+        3,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0234",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Use a fila com atendimento à esquerda.",
+        "en": "Please use the staffed lane on the left.",
+        "zh-CN": "请走左边的人工通道。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dzôu dzuô biên dâ hân gong tong dáu",
+        "en": "ching dzoh dzwoh byen duh run goong toong dow"
+      },
+      "tone": [
+        3,
+        3,
+        3,
+        1,
+        0,
+        2,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0235",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Onde preencho o cartão de entrada?",
+        "en": "Where do I fill in the arrival card?",
+        "zh-CN": "入境卡在哪里填？"
+      },
+      "guide": {
+        "pt-BR": "hu djing ká dzái ná li tiên",
+        "en": "roo jing kah dzeye nah lee tyen"
+      },
+      "tone": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "E0236",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Preencha naquela mesa, por favor.",
+        "en": "Please fill it in at that table.",
+        "zh-CN": "请在那张桌子上填。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dzái ná djáng djuô dzâ sháng tiên",
+        "en": "ching dzeye nah jahng jwoh dzuh shahng tyen"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        1,
+        1,
+        0,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "E0237",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Em qual esteira sai a bagagem deste voo?",
+        "en": "Which carousel is for this flight?",
+        "zh-CN": "这个航班的行李在哪个转盘？"
+      },
+      "guide": {
+        "pt-BR": "djâ gâ háng bán dâ shing li dzái ná gâ djuân pán",
+        "en": "juh guh hahng bahn duh shing lee dzeye nah guh jwahn pahn"
+      },
+      "tone": [
+        4,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        4,
+        3,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "E0238",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Vá à esteira cinco.",
+        "en": "Please go to carousel five.",
+        "zh-CN": "请去五号转盘。"
+      },
+      "guide": {
+        "pt-BR": "tchíng tchü u háu djuân pán",
+        "en": "ching chü oo how jwahn pahn"
+      },
+      "tone": [
+        3,
+        4,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "E0239",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Só recebi uma mala. A outra ainda não chegou.",
+        "en": "I only got one suitcase. The other one hasn't arrived yet.",
+        "zh-CN": "我只拿到一个箱子，另一个还没到。"
+      },
+      "guide": {
+        "pt-BR": "uô djâ ná dáu í gâ shiâng dzâ ling í gâ hái mêi dáu",
+        "en": "woh juh nah dow ee guh shyahng dzuh ling ee guh heye may dow"
+      },
+      "tone": [
+        3,
+        3,
+        2,
+        4,
+        1,
+        0,
+        1,
+        0,
+        4,
+        1,
+        0,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "E0240",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Mostre a etiqueta da bagagem, por favor.",
+        "en": "Please show your baggage tag.",
+        "zh-CN": "请出示行李牌。"
+      },
+      "guide": {
+        "pt-BR": "tchíng tchu shâ shing li pái",
+        "en": "ching choo shuh shing lee peye"
+      },
+      "tone": [
+        3,
+        1,
+        4,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "E0241",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "A máquina não lê meu passaporte. O que faço?",
+        "en": "The machine can't read my passport. What should I do?",
+        "zh-CN": "机器读不了我的护照，怎么办？"
+      },
+      "guide": {
+        "pt-BR": "dji tchi du bu liáu uô dâ hu djáu dzân mâ bán",
+        "en": "jee chee doo boo lyow woh duh hoo jow dzun muh bahn"
+      },
+      "tone": [
+        1,
+        4,
+        2,
+        0,
+        3,
+        3,
+        0,
+        4,
+        4,
+        3,
+        0,
+        4
+      ]
+    },
+    {
+      "id": "E0242",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Vá ao portão com atendimento ao lado.",
+        "en": "Please use the staffed gate next to it.",
+        "zh-CN": "请到旁边的人工检票口。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dáu páng biên dâ hân gong djiên piáu kôu",
+        "en": "ching dow pahng byen duh run goong jyen pyow koh"
+      },
+      "tone": [
+        3,
+        4,
+        2,
+        1,
+        0,
+        2,
+        1,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0243",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Já começou o embarque deste trem?",
+        "en": "Has boarding started for this train?",
+        "zh-CN": "这趟车开始检票了吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ táng tchâ kái shâ djiên piáu lâ má",
+        "en": "juh tahng chuh keye shuh jyen pyow luh mah"
+      },
+      "tone": [
+        4,
+        4,
+        1,
+        1,
+        3,
+        3,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E0244",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Ainda não. Aguarde na sala de espera.",
+        "en": "Not yet. Please wait in the waiting room.",
+        "zh-CN": "还没有，请在候车室等。"
+      },
+      "guide": {
+        "pt-BR": "hái mêi iôu tchíng dzái hôu tchâ shâ dâng",
+        "en": "heye may yoh ching dzeye hoh chuh shuh dung"
+      },
+      "tone": [
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0245",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Preciso sair da estação para trocar de trem?",
+        "en": "Do I need to leave the station to change trains?",
+        "zh-CN": "换乘需要出站吗？"
+      },
+      "guide": {
+        "pt-BR": "huân tchâng shü iáu tchu dján má",
+        "en": "hwahn chung shü yow choo jahn mah"
+      },
+      "tone": [
+        4,
+        2,
+        1,
+        4,
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0246",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Não. Siga as placas de conexão.",
+        "en": "No, follow the transfer signs.",
+        "zh-CN": "不用，跟着换乘标志走。"
+      },
+      "guide": {
+        "pt-BR": "bu iong gân djâ huân tchâng biáu djâ dzôu",
+        "en": "boo yoong gun juh hwahn chung byow juh dzoh"
+      },
+      "tone": [
+        4,
+        4,
+        1,
+        0,
+        4,
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0247",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Perdi o trem. Onde posso remarcar?",
+        "en": "I missed my train. Where can I change my ticket?",
+        "zh-CN": "我没赶上车，在哪里改签？"
+      },
+      "guide": {
+        "pt-BR": "uô mêi gán sháng tchâ dzái ná li gái tchiên",
+        "en": "woh may gahn shahng chuh dzeye nah lee geye chyen"
+      },
+      "tone": [
+        3,
+        2,
+        3,
+        4,
+        1,
+        4,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "E0248",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "O guichê de remarcação fica no andar de baixo.",
+        "en": "The ticket change counter is downstairs.",
+        "zh-CN": "改签窗口在楼下。"
+      },
+      "guide": {
+        "pt-BR": "gái tchiên tchuâng kôu dzái lôu shiá",
+        "en": "geye chyen chwahng koh dzeye loh shyah"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "E0249",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Qual saída tem elevador?",
+        "en": "Which exit has a lift?",
+        "zh-CN": "哪个出口有直梯？"
+      },
+      "guide": {
+        "pt-BR": "ná gâ tchu kôu iôu djâ ti",
+        "en": "nah guh choo koh yoh juh tee"
+      },
+      "tone": [
+        3,
+        0,
+        1,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0250",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "A saída três tem elevador.",
+        "en": "Exit three has a lift.",
+        "zh-CN": "三号出口有直梯。"
+      },
+      "guide": {
+        "pt-BR": "sán háu tchu kôu iôu djâ ti",
+        "en": "sahn how choo koh yoh juh tee"
+      },
+      "tone": [
+        1,
+        4,
+        1,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0251",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Estou com duas malas. Posso ir por aqui?",
+        "en": "I have two suitcases. Can I go this way?",
+        "zh-CN": "我带着两个箱子，能走这边吗？"
+      },
+      "guide": {
+        "pt-BR": "uô dái djâ liâng gâ shiâng dzâ nâng dzôu djâ biên má",
+        "en": "woh deye juh lyahng guh shyahng dzuh nung dzoh juh byen mah"
+      },
+      "tone": [
+        3,
+        4,
+        0,
+        3,
+        0,
+        1,
+        0,
+        2,
+        3,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0252",
+      "topic": "rail",
+      "text": {
+        "pt-BR": "Pode. Por aqui não há degraus.",
+        "en": "Yes, there are no steps this way.",
+        "zh-CN": "可以，这边没有台阶。"
+      },
+      "guide": {
+        "pt-BR": "kâ í djâ biên mêi iôu tái djiê",
+        "en": "kuh ee juh byen may yoh teye jyeh"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        1,
+        2,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0253",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Você está no térreo ou no subsolo?",
+        "en": "Are you at ground level or underground?",
+        "zh-CN": "您在地上还是地下？"
+      },
+      "guide": {
+        "pt-BR": "nin dzái di sháng hái shâ di shiá",
+        "en": "neen dzeye dee shahng heye shuh dee shyah"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E0254",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Estou no primeiro subsolo.",
+        "en": "I'm on basement level one.",
+        "zh-CN": "我在地下一层。"
+      },
+      "guide": {
+        "pt-BR": "uô dzái di shiá í tsâng",
+        "en": "woh dzeye dee shyah ee tsung"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E0255",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Não acho o embarque. Pode mandar a localização?",
+        "en": "I can't find the pick-up point. Can you send your location?",
+        "zh-CN": "我找不到上车点，能发个定位吗？"
+      },
+      "guide": {
+        "pt-BR": "uô djáu bu dáu sháng tchâ diên nâng fá gâ ding uêi má",
+        "en": "woh jow boo dow shahng chuh dyen nung fah guh ding way mah"
+      },
+      "tone": [
+        3,
+        3,
+        0,
+        4,
+        4,
+        1,
+        3,
+        2,
+        1,
+        0,
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0256",
+      "topic": "street",
+      "text": {
+        "pt-BR": "Já enviei a localização.",
+        "en": "I've sent you the location.",
+        "zh-CN": "我把定位发给您了。"
+      },
+      "guide": {
+        "pt-BR": "uô bá ding uêi fá guêi nin lâ",
+        "en": "woh bah ding way fah gay neen luh"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        4,
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "E0257",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "A janela deste quarto dá para fora?",
+        "en": "Does this room have a window facing outside?",
+        "zh-CN": "这间房的窗户朝外吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ djiên fáng dâ tchuâng hu tcháu uái má",
+        "en": "juh jyen fahng duh chwahng hoo chow why mah"
+      },
+      "tone": [
+        4,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0258",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Este quarto só tem janela interna.",
+        "en": "This room only has an interior window.",
+        "zh-CN": "这间只有内窗。"
+      },
+      "guide": {
+        "pt-BR": "djâ djiên djâ iôu nêi tchuâng",
+        "en": "juh jyen juh yoh nay chwahng"
+      },
+      "tone": [
+        4,
+        1,
+        3,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "E0259",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Posso mudar para um quarto que não dê para a rua?",
+        "en": "Could I move to a room away from the street?",
+        "zh-CN": "可以换一间不临街的房间吗？"
+      },
+      "guide": {
+        "pt-BR": "kâ í huân í djiên bu lin djiê dâ fáng djiên má",
+        "en": "kuh ee hwahn ee jyen boo leen jyeh duh fahng jyen mah"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        1,
+        1,
+        4,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0260",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Pode, mas precisa pagar a diferença.",
+        "en": "Yes, but you'll need to pay the difference.",
+        "zh-CN": "可以，不过要补差价。"
+      },
+      "guide": {
+        "pt-BR": "kâ í bu guô iáu bu tchá djiá",
+        "en": "kuh ee boo gwoh yow boo chah jyah"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E0261",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Dá para ver o rio Huangpu do quarto?",
+        "en": "Can you see the Huangpu River from the room?",
+        "zh-CN": "从房间能看到黄浦江吗？"
+      },
+      "guide": {
+        "pt-BR": "tsong fáng djiên nâng kán dáu huâng pu djiâng má",
+        "en": "tsoong fahng jyen nung kahn dow hwahng poo jyahng mah"
+      },
+      "tone": [
+        2,
+        2,
+        1,
+        2,
+        4,
+        4,
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0262",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Só dá para ver uma parte.",
+        "en": "You can only see part of it.",
+        "zh-CN": "只能看到一部分。"
+      },
+      "guide": {
+        "pt-BR": "djâ nâng kán dáu í bu fân",
+        "en": "juh nung kahn dow ee boo fun"
+      },
+      "tone": [
+        3,
+        2,
+        4,
+        4,
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0263",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Quanto custa mudar para um quarto com vista para o rio?",
+        "en": "How much extra is a river-view room?",
+        "zh-CN": "升级到江景房要加多少钱？"
+      },
+      "guide": {
+        "pt-BR": "shâng dji dáu djiâng djing fáng iáu djiá duô sháu tchiên",
+        "en": "shung jee dow jyahng jing fahng yow jyah dwoh show chyen"
+      },
+      "tone": [
+        1,
+        2,
+        4,
+        1,
+        3,
+        2,
+        4,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "E0264",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "São duzentos yuans a mais por noite.",
+        "en": "It's two hundred yuan extra per night.",
+        "zh-CN": "每晚加两百元。"
+      },
+      "guide": {
+        "pt-BR": "mêi uân djiá liâng bái iuên",
+        "en": "may wahn jyah lyahng beye üen"
+      },
+      "tone": [
+        3,
+        3,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "E0265",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Do estacionamento até a pousada preciso subir escadas?",
+        "en": "Are there stairs from the car park to the guesthouse?",
+        "zh-CN": "从停车场到民宿要爬楼梯吗？"
+      },
+      "guide": {
+        "pt-BR": "tsong ting tchâ tcháng dáu min su iáu pá lôu ti má",
+        "en": "tsoong ting chuh chahng dow meen soo yow pah loh tee mah"
+      },
+      "tone": [
+        2,
+        2,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0266",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Há um trecho de calçamento de pedra e alguns degraus.",
+        "en": "There is a stretch of flagstones and a few steps.",
+        "zh-CN": "要走一段石板路，还有几级台阶。"
+      },
+      "guide": {
+        "pt-BR": "iáu dzôu í duân shâ bán lu hái iôu dji dji tái djiê",
+        "en": "yow dzoh ee dwahn shuh bahn loo heye yoh jee jee teye jyeh"
+      },
+      "tone": [
+        4,
+        3,
+        1,
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        3,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0267",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Pode me ajudar a levar a bagagem até a entrada?",
+        "en": "Could you help me carry my bags to the entrance?",
+        "zh-CN": "能帮我把行李搬到门口吗？"
+      },
+      "guide": {
+        "pt-BR": "nâng báng uô bá shing li bán dáu mân kôu má",
+        "en": "nung bahng woh bah shing lee bahn dow mun koh mah"
+      },
+      "tone": [
+        2,
+        1,
+        3,
+        3,
+        2,
+        0,
+        1,
+        4,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0268",
+      "topic": "hotel",
+      "text": {
+        "pt-BR": "Quando chegar, me mande uma mensagem.",
+        "en": "Message me when you arrive.",
+        "zh-CN": "您到了给我发消息。"
+      },
+      "guide": {
+        "pt-BR": "nin dáu lâ guêi uô fá shiáu shi",
+        "en": "neen dow luh gay woh fah shyow shee"
+      },
+      "tone": [
+        2,
+        4,
+        0,
+        3,
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0269",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Aqui aparece que o valor foi debitado. Você recebeu?",
+        "en": "It shows a debit on my side. Did you receive it?",
+        "zh-CN": "我这边显示已扣款，您收到了吗？"
+      },
+      "guide": {
+        "pt-BR": "uô djâ biên shiên shâ í kôu kuân nin shôu dáu lâ má",
+        "en": "woh juh byen shyen shuh ee koh kwahn neen shoh dow luh mah"
+      },
+      "tone": [
+        3,
+        4,
+        1,
+        3,
+        4,
+        3,
+        4,
+        3,
+        2,
+        1,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E0270",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Ainda não recebemos. Aguarde um instante.",
+        "en": "We haven't received it yet. Please wait.",
+        "zh-CN": "还没收到，请稍等。"
+      },
+      "guide": {
+        "pt-BR": "hái mêi shôu dáu tchíng sháu dâng",
+        "en": "heye may shoh dow ching show dung"
+      },
+      "tone": [
+        2,
+        2,
+        1,
+        4,
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "E0271",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Pode conferir se houve cobrança duplicada?",
+        "en": "Could you check if I was charged twice?",
+        "zh-CN": "能帮我查一下有没有重复扣款吗？"
+      },
+      "guide": {
+        "pt-BR": "nâng báng uô tchá í shiá iôu mêi iôu tchong fu kôu kuân má",
+        "en": "nung bahng woh chah ee shyah yoh may yoh choong foo koh kwahn mah"
+      },
+      "tone": [
+        2,
+        1,
+        3,
+        2,
+        1,
+        4,
+        3,
+        2,
+        3,
+        2,
+        4,
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0272",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Vou conferir o histórico de transações.",
+        "en": "I'll check the transaction history.",
+        "zh-CN": "我查一下交易记录。"
+      },
+      "guide": {
+        "pt-BR": "uô tchá í shiá djiáu í dji lu",
+        "en": "woh chah ee shyah jyow ee jee loo"
+      },
+      "tone": [
+        3,
+        2,
+        1,
+        4,
+        1,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E0273",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Não recebo o código. Há outro jeito?",
+        "en": "I can't receive the code. Is there another way?",
+        "zh-CN": "我收不到验证码，还有别的办法吗？"
+      },
+      "guide": {
+        "pt-BR": "uô shôu bu dáu iên djâng má hái iôu biê dâ bán fá má",
+        "en": "woh shoh boo dow yen jung mah heye yoh byeh duh bahn fah mah"
+      },
+      "tone": [
+        3,
+        1,
+        0,
+        4,
+        4,
+        4,
+        3,
+        2,
+        3,
+        2,
+        0,
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0274",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Você pode tentar a verificação por e-mail.",
+        "en": "You can try email verification.",
+        "zh-CN": "您可以试试邮箱验证。"
+      },
+      "guide": {
+        "pt-BR": "nin kâ í shâ shâ iôu shiâng iên djâng",
+        "en": "neen kuh ee shuh shuh yoh shyahng yen jung"
+      },
+      "tone": [
+        2,
+        3,
+        3,
+        4,
+        0,
+        2,
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E0275",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "É possível pegar uma bateria portátil emprestada aqui?",
+        "en": "Can I borrow a power bank here?",
+        "zh-CN": "这里能借充电宝吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ li nâng djiê tchong diên báu má",
+        "en": "juh lee nung jyeh choong dyen bow mah"
+      },
+      "tone": [
+        4,
+        3,
+        2,
+        4,
+        1,
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0276",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Há baterias portáteis perto do balcão de atendimento.",
+        "en": "There are power banks by the service desk.",
+        "zh-CN": "服务台旁边有充电宝。"
+      },
+      "guide": {
+        "pt-BR": "fu u tái páng biên iôu tchong diên báu",
+        "en": "foo oo teye pahng byen yoh choong dyen bow"
+      },
+      "tone": [
+        2,
+        4,
+        2,
+        2,
+        1,
+        3,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0277",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Dá para fazer este prato sem nenhuma pimenta chili?",
+        "en": "Can you make this dish with no chilli at all?",
+        "zh-CN": "这道菜可以完全不放辣椒吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ dáu tsái kâ í uân tchüên bu fáng lá djiáu má",
+        "en": "juh dow tseye kuh ee wahn chüen boo fahng lah jyow mah"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        4,
+        4,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0278",
+      "topic": "food",
+      "text": {
+        "pt-BR": "O molho já contém pimenta.",
+        "en": "The sauce already contains chilli.",
+        "zh-CN": "酱里已经有辣椒了。"
+      },
+      "guide": {
+        "pt-BR": "djiâng li í djing iôu lá djiáu lâ",
+        "en": "jyahng lee ee jing yoh lah jyow luh"
+      },
+      "tone": [
+        4,
+        3,
+        3,
+        1,
+        3,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0279",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Qual prato não é picante e não leva pimenta-de-sichuan?",
+        "en": "Which dish is mild and has no Sichuan pepper?",
+        "zh-CN": "哪道菜不辣，也没有花椒？"
+      },
+      "guide": {
+        "pt-BR": "ná dáu tsái bu lá iê mêi iôu huá djiáu",
+        "en": "nah dow tseye boo lah yeh may yoh hwah jyow"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "E0280",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Pode ser peixe no vapor?",
+        "en": "Would steamed fish be all right?",
+        "zh-CN": "清蒸鱼可以吗？"
+      },
+      "guide": {
+        "pt-BR": "tchíng djâng ü kâ í má",
+        "en": "ching jung ü kuh ee mah"
+      },
+      "tone": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0281",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Quantos bolinhos vêm na cestinha de camarão?",
+        "en": "How many prawn dumplings are in a basket?",
+        "zh-CN": "一笼虾饺有几个？"
+      },
+      "guide": {
+        "pt-BR": "í long shiá djiáu iôu dji gâ",
+        "en": "ee loong shyah jyow yoh jee guh"
+      },
+      "tone": [
+        1,
+        2,
+        1,
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0282",
+      "topic": "food",
+      "text": {
+        "pt-BR": "São quatro por cestinha.",
+        "en": "There are four per basket.",
+        "zh-CN": "一笼有四个。"
+      },
+      "guide": {
+        "pt-BR": "í long iôu sâ gâ",
+        "en": "ee loong yoh suh guh"
+      },
+      "tone": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E0283",
+      "topic": "food",
+      "text": {
+        "pt-BR": "A taxa de chá é por pessoa?",
+        "en": "Is the tea charge per person?",
+        "zh-CN": "茶位费是按人数算的吗？"
+      },
+      "guide": {
+        "pt-BR": "tchá uêi fêi shâ án hân shu suân dâ má",
+        "en": "chah way fay shuh ahn run shoo swahn duh mah"
+      },
+      "tone": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E0284",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Sim, uma por pessoa.",
+        "en": "Yes, one charge per person.",
+        "zh-CN": "对，每人一份。"
+      },
+      "guide": {
+        "pt-BR": "duêi mêi hân í fân",
+        "en": "dway may run ee fun"
+      },
+      "tone": [
+        4,
+        3,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0285",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Esse preço é por meio quilo ou por quilo?",
+        "en": "Is this price for half a kilo or a kilo?",
+        "zh-CN": "这个价格是一斤还是一公斤的？"
+      },
+      "guide": {
+        "pt-BR": "djâ gâ djiá gâ shâ í djin hái shâ í gong djin dâ",
+        "en": "juh guh jyah guh shuh ee jeen heye shuh ee goong jeen duh"
+      },
+      "tone": [
+        4,
+        0,
+        4,
+        2,
+        4,
+        1,
+        1,
+        2,
+        4,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0286",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "É o preço de meio quilo.",
+        "en": "That's the price for half a kilo.",
+        "zh-CN": "这是一斤的价格。"
+      },
+      "guide": {
+        "pt-BR": "djâ shâ í djin dâ djiá gâ",
+        "en": "juh shuh ee jeen duh jyah guh"
+      },
+      "tone": [
+        4,
+        4,
+        1,
+        1,
+        0,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "E0287",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Preciso pesar as frutas antes?",
+        "en": "Do I weigh the fruit first?",
+        "zh-CN": "水果要先称重吗？"
+      },
+      "guide": {
+        "pt-BR": "shuêi guô iáu shiên tchâng djong má",
+        "en": "shway gwoh yow shyen chung joong mah"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        1,
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0288",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Pese ali primeiro, por favor.",
+        "en": "Please weigh it over there first.",
+        "zh-CN": "请先去那边称重。"
+      },
+      "guide": {
+        "pt-BR": "tchíng shiên tchü ná biên tchâng djong",
+        "en": "ching shyen chü nah byen chung joong"
+      },
+      "tone": [
+        3,
+        1,
+        4,
+        4,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0289",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "O tamanho não serviu. Posso trocar?",
+        "en": "It doesn't fit. Can I exchange it?",
+        "zh-CN": "尺码不合适，可以换吗？"
+      },
+      "guide": {
+        "pt-BR": "tchâ má bu hâ shâ kâ í huân má",
+        "en": "chuh mah boo huh shuh kuh ee hwahn mah"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        2,
+        4,
+        3,
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0290",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Traga o cupom.",
+        "en": "Please bring the receipt.",
+        "zh-CN": "请带上小票。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dái sháng shiáu piáu",
+        "en": "ching deye shahng shyow pyow"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "E0291",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Já cortei a etiqueta. Ainda posso trocar?",
+        "en": "I cut off the tag. Can I still exchange it?",
+        "zh-CN": "吊牌已经剪掉了，还能换吗？"
+      },
+      "guide": {
+        "pt-BR": "diáu pái í djing djiên diáu lâ hái nâng huân má",
+        "en": "dyow peye ee jing jyen dyow luh heye nung hwahn mah"
+      },
+      "tone": [
+        4,
+        2,
+        3,
+        1,
+        3,
+        4,
+        0,
+        2,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0292",
+      "topic": "shops",
+      "text": {
+        "pt-BR": "Vou perguntar para você.",
+        "en": "I'll ask for you.",
+        "zh-CN": "我帮您问一下。"
+      },
+      "guide": {
+        "pt-BR": "uô báng nin un í shiá",
+        "en": "woh bahng neen woon ee shyah"
+      },
+      "tone": [
+        3,
+        1,
+        2,
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0293",
+      "topic": "health",
+      "text": {
+        "pt-BR": "Há algum médico que fale inglês?",
+        "en": "Is there an English-speaking doctor?",
+        "zh-CN": "请问，有会说英语的医生吗？"
+      },
+      "guide": {
+        "pt-BR": "tchíng un iôu huêi shuô ing ü dâ í shâng má",
+        "en": "ching woon yoh hway shwoh ing ü duh ee shung mah"
+      },
+      "tone": [
+        3,
+        4,
+        3,
+        4,
+        1,
+        1,
+        3,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0294",
+      "topic": "health",
+      "text": {
+        "pt-BR": "Vou tentar entrar em contato para você.",
+        "en": "I'll try to contact one for you.",
+        "zh-CN": "我帮您联系一下。"
+      },
+      "guide": {
+        "pt-BR": "uô báng nin liên shi í shiá",
+        "en": "woh bahng neen lyen shee ee shyah"
+      },
+      "tone": [
+        3,
+        1,
+        2,
+        2,
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0295",
+      "topic": "health",
+      "text": {
+        "pt-BR": "Pode escrever o nome do medicamento?",
+        "en": "Could you write down the name of the medicine?",
+        "zh-CN": "能把药名写下来吗？"
+      },
+      "guide": {
+        "pt-BR": "nâng bá iáu ming shiê shiá lái má",
+        "en": "nung bah yow ming shyeh shyah leye mah"
+      },
+      "tone": [
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "E0296",
+      "topic": "health",
+      "text": {
+        "pt-BR": "Vou escrever neste papel.",
+        "en": "I'll write it on this piece of paper.",
+        "zh-CN": "我写在这张纸上。"
+      },
+      "guide": {
+        "pt-BR": "uô shiê dzái djâ djáng djâ sháng",
+        "en": "woh shyeh dzeye juh jahng juh shahng"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        4,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "E0297",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Reservei para a tarde. Posso entrar agora?",
+        "en": "I booked the afternoon slot. Can I go in now?",
+        "zh-CN": "我预约了下午场，现在可以进去吗？"
+      },
+      "guide": {
+        "pt-BR": "uô ü üê lâ shiá u tcháng shiên dzái kâ í djin tchü má",
+        "en": "woh ü üeh luh shyah oo chahng shyen dzeye kuh ee jeen chü mah"
+      },
+      "tone": [
+        3,
+        4,
+        1,
+        0,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0298",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Entre no horário reservado, por favor.",
+        "en": "Please enter at your booked time.",
+        "zh-CN": "请按预约时间入场。"
+      },
+      "guide": {
+        "pt-BR": "tchíng án ü üê shâ djiên hu tcháng",
+        "en": "ching ahn ü üeh shuh jyen roo chahng"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        1,
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0299",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Reservei com passaporte. Onde faço a verificação?",
+        "en": "I booked with my passport. Where do I get it checked?",
+        "zh-CN": "用护照预约的，在哪里核验？"
+      },
+      "guide": {
+        "pt-BR": "iong hu djáu ü üê dâ dzái ná li hâ iên",
+        "en": "yoong hoo jow ü üeh duh dzeye nah lee huh yen"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        0,
+        4,
+        3,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "E0300",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Faça a verificação no guichê com atendimento.",
+        "en": "Please go to the staffed counter for verification.",
+        "zh-CN": "请到人工窗口核验。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dáu hân gong tchuâng kôu hâ iên",
+        "en": "ching dow run goong chwahng koh huh yen"
+      },
+      "tone": [
+        3,
+        4,
+        2,
+        1,
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "E0301",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "O teleférico ainda funciona hoje?",
+        "en": "Is the cable car still running today?",
+        "zh-CN": "今天索道还开吗？"
+      },
+      "guide": {
+        "pt-BR": "djin tiên suô dáu hái kái má",
+        "en": "jeen tyen swoh dow heye keye mah"
+      },
+      "tone": [
+        1,
+        1,
+        3,
+        4,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0302",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "A neblina está forte. O serviço foi suspenso por enquanto.",
+        "en": "It's too foggy. Service has been suspended for now.",
+        "zh-CN": "雾太大了，暂时停运了。"
+      },
+      "guide": {
+        "pt-BR": "u tái dá lâ dzán shâ ting ün lâ",
+        "en": "oo teye dah luh dzahn shuh ting ün luh"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        0,
+        4,
+        2,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0303",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "A que horas sai o último ônibus para descer a montanha?",
+        "en": "When does the last bus down the mountain leave?",
+        "zh-CN": "下山的末班车几点发车？"
+      },
+      "guide": {
+        "pt-BR": "shiá shán dâ mô bán tchâ dji diên fá tchâ",
+        "en": "shyah shahn duh maw bahn chuh jee dyen fah chuh"
+      },
+      "tone": [
+        4,
+        1,
+        0,
+        4,
+        1,
+        1,
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "E0304",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Veja o horário na placa da parada.",
+        "en": "Please check the time on the bus stop sign.",
+        "zh-CN": "请看站牌上的时间。"
+      },
+      "guide": {
+        "pt-BR": "tchíng kán dján pái sháng dâ shâ djiên",
+        "en": "ching kahn jahn peye shahng duh shuh jyen"
+      },
+      "tone": [
+        3,
+        4,
+        4,
+        2,
+        4,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0305",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Este ônibus vai para o cais do rio Yulong?",
+        "en": "Does this bus go to the Yulong River pier?",
+        "zh-CN": "这是去遇龙河码头的车吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ shâ tchü ü long hâ má tôu dâ tchâ má",
+        "en": "juh shuh chü ü loong huh mah toh duh chuh mah"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        3,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0306",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Não. Pegue o ônibus do outro lado.",
+        "en": "No, take the bus across the road.",
+        "zh-CN": "不是，要去对面坐车。"
+      },
+      "guide": {
+        "pt-BR": "bu shâ iáu tchü duêi miên dzuô tchâ",
+        "en": "boo shuh yow chü dway myen dzwoh chuh"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "E0307",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Como volto ao estacionamento depois de desembarcar?",
+        "en": "How do I get back to the car park after getting off?",
+        "zh-CN": "下船后怎么回停车场？"
+      },
+      "guide": {
+        "pt-BR": "shiá tchuân hôu dzân mâ huêi ting tchâ tcháng",
+        "en": "shyah chwahn hoh dzun muh hway ting chuh chahng"
+      },
+      "tone": [
+        4,
+        2,
+        4,
+        3,
+        0,
+        2,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "E0308",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Há um ônibus de conexão no desembarque.",
+        "en": "There's a shuttle at the landing point.",
+        "zh-CN": "下船点有接驳车。"
+      },
+      "guide": {
+        "pt-BR": "shiá tchuân diên iôu djiê bô tchâ",
+        "en": "shyah chwahn dyen yoh jyeh baw chuh"
+      },
+      "tone": [
+        4,
+        2,
+        3,
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "E0309",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "A entrada inclui toalha de banho?",
+        "en": "Is a bath towel included in the ticket?",
+        "zh-CN": "门票包含浴巾吗？"
+      },
+      "guide": {
+        "pt-BR": "mân piáu báu hán ü djin má",
+        "en": "mun pyow bow hahn ü jeen mah"
+      },
+      "tone": [
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0310",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "As toalhas ficam no vestiário.",
+        "en": "Towels are in the changing room.",
+        "zh-CN": "浴巾在更衣室里。"
+      },
+      "guide": {
+        "pt-BR": "ü djin dzái gâng í shâ li",
+        "en": "ü jeen dzeye gung ee shuh lee"
+      },
+      "tone": [
+        4,
+        1,
+        4,
+        1,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "E0311",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "É preciso deixar caução pela pulseira?",
+        "en": "Is there a deposit for the wristband?",
+        "zh-CN": "手环需要交押金吗？"
+      },
+      "guide": {
+        "pt-BR": "shôu huân shü iáu djiáu iá djin má",
+        "en": "shoh hwahn shü yow jyow yah jeen mah"
+      },
+      "tone": [
+        3,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0312",
+      "topic": "journey",
+      "text": {
+        "pt-BR": "Devolvemos a caução na entrega da pulseira.",
+        "en": "The deposit is refunded when you return the wristband.",
+        "zh-CN": "退手环时退押金。"
+      },
+      "guide": {
+        "pt-BR": "tuêi shôu huân shâ tuêi iá djin",
+        "en": "tway shoh hwahn shuh tway yah jeen"
+      },
+      "tone": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "E0313",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Posso provar estes dois chás antes?",
+        "en": "Can I taste these two teas first?",
+        "zh-CN": "这两种茶可以先试喝吗？"
+      },
+      "guide": {
+        "pt-BR": "djâ liâng djong tchá kâ í shiên shâ hâ má",
+        "en": "juh lyahng joong chah kuh ee shyen shuh huh mah"
+      },
+      "tone": [
+        4,
+        3,
+        3,
+        2,
+        3,
+        3,
+        1,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "E0314",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Sim, prove este chá branco primeiro.",
+        "en": "Yes, try this white tea first.",
+        "zh-CN": "可以，先试试这款白茶。"
+      },
+      "guide": {
+        "pt-BR": "kâ í shiên shâ shâ djâ kuân bái tchá",
+        "en": "kuh ee shyen shuh shuh juh kwahn beye chah"
+      },
+      "tone": [
+        3,
+        3,
+        1,
+        4,
+        0,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "E0315",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Tem em embalagem pequena?",
+        "en": "Do you have a small pack?",
+        "zh-CN": "有小包装的吗？"
+      },
+      "guide": {
+        "pt-BR": "iôu shiáu báu djuâng dâ má",
+        "en": "yoh shyow bow jwahng duh mah"
+      },
+      "tone": [
+        3,
+        3,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E0316",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Sim, são cinquenta gramas por pacote.",
+        "en": "Yes, each pack is fifty grams.",
+        "zh-CN": "有，一包五十克。"
+      },
+      "guide": {
+        "pt-BR": "iôu í báu u shâ kâ",
+        "en": "yoh ee bow oo shuh kuh"
+      },
+      "tone": [
+        3,
+        1,
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "E0317",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Quantos volumes posso despachar sem custo com esta passagem?",
+        "en": "How many bags can I check in for free with this ticket?",
+        "zh-CN": "这张票可以免费托运几件行李？"
+      },
+      "guide": {
+        "pt-BR": "djâ djáng piáu kâ í miên fêi tuô ün dji djiên shing li",
+        "en": "juh jahng pyow kuh ee myen fay twoh ün jee jyen shing lee"
+      },
+      "tone": [
+        4,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        1,
+        4,
+        3,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "E0318",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Vou conferir sua passagem primeiro.",
+        "en": "Let me check your ticket first.",
+        "zh-CN": "我先查一下您的机票。"
+      },
+      "guide": {
+        "pt-BR": "uô shiên tchá í shiá nin dâ dji piáu",
+        "en": "woh shyen chah ee shyah neen duh jee pyow"
+      },
+      "tone": [
+        3,
+        1,
+        2,
+        1,
+        4,
+        2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0319",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Preciso pagar à parte pela segunda mala?",
+        "en": "Is there an extra charge for the second bag?",
+        "zh-CN": "第二件行李要另外付费吗？"
+      },
+      "guide": {
+        "pt-BR": "di âr djiên shing li iáu ling uái fu fêi má",
+        "en": "dee ur jyen shing lee yow ling why foo fay mah"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        2,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0320",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Depende da sua franquia de bagagem.",
+        "en": "That depends on your baggage allowance.",
+        "zh-CN": "要看您的行李额。"
+      },
+      "guide": {
+        "pt-BR": "iáu kán nin dâ shing li â",
+        "en": "yow kahn neen duh shing lee uh"
+      },
+      "tone": [
+        4,
+        4,
+        2,
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "E0321",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Pode despachar a bagagem direto até o destino final?",
+        "en": "Can my bags be checked through to the final destination?",
+        "zh-CN": "行李能直接托运到最终目的地吗？"
+      },
+      "guide": {
+        "pt-BR": "shing li nâng djâ djiê tuô ün dáu dzuêi djong mu di di má",
+        "en": "shing lee nung juh jyeh twoh ün dow dzway joong moo dee dee mah"
+      },
+      "tone": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        1,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E0322",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Mostre a passagem do próximo trecho, por favor.",
+        "en": "Please show me the ticket for your next flight.",
+        "zh-CN": "请给我看一下下一程的机票。"
+      },
+      "guide": {
+        "pt-BR": "tchíng guêi uô kán í shiá shiá í tchâng dâ dji piáu",
+        "en": "ching gay woh kahn ee shyah shyah ee chung duh jee pyow"
+      },
+      "tone": [
+        3,
+        3,
+        3,
+        4,
+        1,
+        4,
+        4,
+        1,
+        2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0323",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Na conexão preciso despachar as malas de novo?",
+        "en": "Do I need to check my bags in again during the connection?",
+        "zh-CN": "转机时要重新托运行李吗？"
+      },
+      "guide": {
+        "pt-BR": "djuân dji shâ iáu tchong shin tuô ün shing li má",
+        "en": "jwahn jee shuh yow choong sheen twoh ün shing lee mah"
+      },
+      "tone": [
+        3,
+        1,
+        2,
+        4,
+        2,
+        1,
+        1,
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E0324",
+      "topic": "airport",
+      "text": {
+        "pt-BR": "Sim. Retire a bagagem e depois despache de novo.",
+        "en": "Yes. Collect your bags first, then check them in again.",
+        "zh-CN": "需要，先取行李，再办理托运。"
+      },
+      "guide": {
+        "pt-BR": "shü iáu shiên tchü shing li dzái bán li tuô ün",
+        "en": "shü yow shyen chü shing lee dzeye bahn lee twoh ün"
+      },
+      "tone": [
+        1,
+        4,
+        1,
+        3,
+        2,
+        0,
+        4,
+        4,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0325",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Pode falar um pouco mais devagar?",
+        "en": "Could you speak a little more slowly?",
+        "zh-CN": "能说慢一点吗？"
+      },
+      "guide": {
+        "pt-BR": "nâng shuô mán í diên má",
+        "en": "nung shwoh mahn ee dyen mah"
+      },
+      "tone": [
+        2,
+        1,
+        4,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E0326",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Claro, vou repetir.",
+        "en": "Of course, I'll say it again.",
+        "zh-CN": "好的，我再说一遍。"
+      },
+      "guide": {
+        "pt-BR": "háu dâ uô dzái shuô í biên",
+        "en": "how duh woh dzeye shwoh ee byen"
+      },
+      "tone": [
+        3,
+        0,
+        3,
+        4,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E0327",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Por favor, digite para eu ler em vez de mandar áudio.",
+        "en": "Please type it for me instead of sending a voice message.",
+        "zh-CN": "请打字给我看，别发语音。"
+      },
+      "guide": {
+        "pt-BR": "tchíng dá dzâ guêi uô kán biê fá ü in",
+        "en": "ching dah dzuh gay woh kahn byeh fah ü een"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "E0328",
+      "topic": "tech",
+      "text": {
+        "pt-BR": "Claro, vou digitar o endereço.",
+        "en": "Sure, I'll type the address.",
+        "zh-CN": "好，我把地址打出来。"
+      },
+      "guide": {
+        "pt-BR": "háu uô bá di djâ dá tchu lái",
+        "en": "how woh bah dee juh dah choo leye"
+      },
+      "tone": [
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        1,
+        2
+      ]
+    }
+  ]
+}
