@@ -9,6 +9,7 @@ import { dirname, extname, isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 import { startServer } from './serve.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (n, d) => process.argv.find((a) => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=') ?? d;
@@ -71,7 +72,7 @@ sizes.entry = entryFiles.map((r) => ({ file: r, bytes: statSync(join(dir, r)).si
 const server = await startServer({ dir, port: 0, config });
 
 async function load(browser, route, profile, scripted) {
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, locale: 'pt-BR', reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, locale: 'pt-BR', reducedMotion: 'reduce', serviceWorkers: 'block' }));
   const page = await ctx.newPage();
   const cdp = await ctx.newCDPSession(page);
   await cdp.send('Network.enable');

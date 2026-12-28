@@ -4,6 +4,7 @@ import { chromium } from 'playwright-core';
 import AxeBuilder from '@axe-core/playwright';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { overlay } from './lib/editorial.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? 'e2e-shots';
@@ -19,7 +20,7 @@ const PHONE = { width: 390, height: 844 };
 const DESKTOP = { width: 1366, height: 768 };
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (viewport, path) => {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();
   page.setDefaultTimeout(8000);
   const errors = [];

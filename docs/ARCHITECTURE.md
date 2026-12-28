@@ -64,6 +64,10 @@ Service worker próprio (`src/sw`), sem Workbox: precisávamos responder a pedid
 
 Os 61 lugares, o plano da viagem e o ponto de retorno ficam em `src/journeyGuide`: regras puras em `core`, armazenamento em `store`, telas em `ui`. O guia só é pedido ao abrir uma página da Jornada, e o dicionário não o carrega. `VITE_JOURNEY_GUIDE=off` gera um app sem essa parte. Formato do arquivo, regras e volta atrás estão em [JOURNEY.md](JOURNEY.md).
 
+## Primeira visita
+
+O passeio com a Xiaomei fica em `src/tour`, é carregado à parte e abre sobre a página atual. Quem o recebe, o que ele guarda e o que ele nunca muda estão em [TOUR.md](TOUR.md).
+
 ## Navegação
 
 Quatro destinos principais: Dicionário, Música, Minha jornada e Cultura. O Modo viagem é um atalho destacado. Prática é uma aba do Dicionário. Bolso, downloads, preferências, histórico e Conexões ficam em lugares secundários.

@@ -7,6 +7,7 @@ import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startServer } from './serve.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
@@ -36,7 +37,7 @@ const textOf = (r) => r.map((w) => w.zh).join('');
 
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (options = {}) => {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce', ...options });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce', ...options }));
   const page = await ctx.newPage();
   await page.goto(`${BASE}/song`);
   await page.locator('.karaoke audio').waitFor();
@@ -161,7 +162,7 @@ if (only.includes('bring')) {
   // The app as published: timing files but no recording.
   const server = await startServer({ dir: join(root, 'dist'), port: 0 });
   server.state.fail = /\/song\.mp3$/;
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();
   await page.goto(`${server.url}/song`);
   await page.evaluate(() => navigator.serviceWorker.ready);

@@ -16,6 +16,7 @@ import { guide } from '../data';
 import { gateOf, photoOf, sceneOf } from '../photos';
 import { editPlan, toggleVisit, useJournal } from '../store/journal';
 import { nameIn, wordsOf } from '../words';
+import { TourHint } from '../../tour/parts';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
 import { PlaceArt, PlaceFigure, SceneFigure } from './PlaceFigure';
@@ -184,6 +185,7 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
           <Icon of="bookmark" size={19} filled={saved} /> {t('jg_save')}
         </button>
       </div>
+      <TourHint placeId={place.id} />
       {row && (
         <button type="button" className="link-btn jg-pin" aria-pressed={row.pinned} onClick={() => setPinned(row, !row.pinned)}>
           <Icon of={row.pinned ? PinOff : Pin} size={18} /> {t(row.pinned ? 'unpin' : 'pin')}

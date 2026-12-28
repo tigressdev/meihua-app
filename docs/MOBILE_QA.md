@@ -53,6 +53,16 @@ Precisa de um endereço `https` (uma prévia da Vercel, por exemplo). Reserve 20
 - [ ] Na música, tocar, trocar de idioma e voltar de uma palavra ao mesmo verso.
 - [ ] Aumentar o texto do iPhone em Ajustes, Tela e Brilho, e rever a ficha de uma palavra.
 
+### Primeira visita
+
+Use uma aba privada do Safari ou apague os dados do site antes: o convite só aparece para quem nunca usou o app.
+
+- [ ] O convite da Xiaomei aparece sozinho sobre o Dicionário, inteiro, sem cortar o cabelo nem a flor.
+- [ ] Passar pelos quatro passos, ouvir 梅花 e trocar o idioma no meio: o passo não muda.
+- [ ] Fechar o app no meio do passeio e abrir de novo: o Dicionário oferece Continuar o passeio.
+- [ ] Em Explorar a colina, a ficha 梅花山 abre com as duas dicas. O gesto de voltar do iPhone não deixa a tela presa.
+- [ ] Com VoiceOver, o título de cada passo é lido ao avançar.
+
 ### Jornada
 
 Use a viagem de exemplo `src/journeyGuide/test/trip.json` se for fotografar a tela.

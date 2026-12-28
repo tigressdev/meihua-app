@@ -9,6 +9,7 @@ import { ScrollToTop } from './components/ScrollToTop';
 import { Dictionary } from './routes/Dictionary';
 import * as Page from './routes/pages';
 import { JOURNEY_GUIDE } from './journeyGuide/flag';
+import { TourHost } from './tour/TourHost';
 
 /** A page and the content it cannot do without; extras are asked for inside the page. */
 const needs = (page: ReactNode, ...domains: Domain[]) => <Need domains={domains}>{page}</Need>;
@@ -85,6 +86,7 @@ export default function App() {
         <BrowserRouter>
           <ScrollToTop />
           <AppRoutes />
+          <TourHost />
         </BrowserRouter>
       </LocaleProvider>
     </ContentProvider>

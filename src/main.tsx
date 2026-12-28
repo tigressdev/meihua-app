@@ -18,6 +18,7 @@ import './styles/lexeme.css';
 import './styles/journey.css';
 import './journeyGuide/ui/portal.css';
 import './styles/v5.css';
+import './styles/tour.css';
 import App from './App';
 import { appStore } from './content/ContentProvider';
 import { domainsForPath } from './content/domains';

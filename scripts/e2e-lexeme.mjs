@@ -6,6 +6,7 @@ import { AxeBuilder } from '@axe-core/playwright';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
@@ -20,7 +21,7 @@ const check = (name, ok, detail = '') => {
 };
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (path, { width = 440, height = 956, ...extra } = {}) => {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', hasTouch: width < 1000, isMobile: width < 1000, ...extra });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', hasTouch: width < 1000, isMobile: width < 1000, ...extra }));
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -419,7 +420,7 @@ await part('offline', async () => {
   // 6. Its own server, so that it can be taken away.
   const { startServer } = await import('./serve.mjs');
   const server = await startServer({ dir: join(root, 'dist'), port: 0 });
-  const ctx = await browser.newContext({ viewport: { width: 440, height: 956 }, locale: 'pt-BR', hasTouch: true, isMobile: true });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport: { width: 440, height: 956 }, locale: 'pt-BR', hasTouch: true, isMobile: true }));
   const page = await ctx.newPage();
   await page.goto(`${server.url}/offline`);
   await page.locator('.app-state[data-state="ready"]').waitFor({ timeout: 40000 });

@@ -40,6 +40,7 @@ npm run e2e
 | `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião; situações: filtro por sinal, treino de escuta, retorno, os 47 sinais nas duas telas, resposta em áudio, as três línguas e a busca |
 | `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200%; grade de caracteres e radicais; três velocidades |
 | `journey` | o guia da jornada: as 11 cidades e as 61 fichas, arquivos bons e ruins, calendário, meia-noite na China, hospedagens, ponto de retorno, toque e foco, sete tamanhos e zoom, letras em dobro, três idiomas, Axe, o que sai do aparelho, modo avião, banco da versão anterior e o app com o guia desligado |
+| `tour` | a primeira visita com a Xiaomei: quem recebe o convite e quem não recebe, os quatro passos nos quatro idiomas, oito tamanhos e letras em dobro, sair, retomar e rever, chegada à colina e ao verbete, viagem sem Nanjing, som, armazenamento bloqueado, conexão lenta e modo avião |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
 Rodar só uma parte:
@@ -81,9 +82,9 @@ $env:SONG_FILE = "D:\musica\song.mp3"; node scripts/e2e-all.mjs --suites=song
 `.github/workflows/quality.yml` roda a cada push em `main` e em cada pull request:
 
 1. **checks**: instalação pelo lockfile, integridade, auditorias, manifestos de áudio e imagem, tipos, lint, testes, build.
-2. **browser**: as suítes `regression`, `offline`, `mobile`, `flows`, `scenes`, `lexeme` e `journey`, cada uma em sua máquina.
+2. **browser**: as suítes `regression`, `offline`, `mobile`, `flows`, `scenes`, `lexeme`, `journey` e `tour`, cada uma em sua máquina.
 
-Não usa credencial, não gera mídia, não chama serviço pago e compila como versão pública, sem a gravação. Os mesmos passos foram ensaiados em uma cópia limpa do projeto, com as quebras de linha do Linux. A primeira execução no GitHub ainda não aconteceu.
+Não usa credencial, não gera mídia, não chama serviço pago e compila como versão pública, sem a gravação. Os mesmos passos foram ensaiados em uma cópia limpa do projeto, com as quebras de linha do Linux. Roda no GitHub desde a Jornada v4.
 
 ## Desempenho
 
@@ -98,6 +99,7 @@ Mede tempo até a página ficar utilizável, pedidos, bytes, memória e deslocam
 - "No Chrome found": informe `CHROME_PATH`.
 - Conferência do kit falha em outro computador: veja se `.gitattributes` está presente e refaça o checkout.
 - `UnicodeDecodeError` ao rodar um script Python de `kit/` direto: use `npm run validate:kit`, que já define a codificação.
+- Uma verificação falha só no GitHub: lá a máquina é mais lenta. No Windows, `cmd /c start /b /wait /affinity 3 node scripts/e2e-all.mjs --suites=journey --jobs=3` repete a suíte com dois processadores.
 - Uma verificação falha só às vezes: rode a parte sozinha com `--parts`. Se passar sempre, é disputa de tempo na verificação, e ela precisa esperar por um estado da tela, não por um intervalo.
 
 ## Fotografar as telas

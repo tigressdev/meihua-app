@@ -1,5 +1,5 @@
 import { ListFilter } from 'lucide-react';
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Icon } from '../components/Icon';
 import { IconButton } from '../components/IconButton';
@@ -10,6 +10,7 @@ import type { Entry } from '../content/schemas';
 import { isAutoHidden, kindOf, type EntryKind } from '../content/store';
 import { useLocale } from '../i18n/locale';
 import { ensureGlyphs } from '../styles/fullFonts';
+import { TourResume } from '../tour/parts';
 
 const PAGE = 80;
 const KINDS: { kind: EntryKind; key: string }[] = [
@@ -31,6 +32,9 @@ export function Dictionary() {
   const asked = KINDS.find((k) => k.kind === params.get('kind'))?.kind;
   const kind: EntryKind | null = asked ?? (q ? null : 'word');
   const topic = params.get('topic') ?? '';
+  /** A word somebody was sent here to see: open, and brought into view once. */
+  const wanted = params.get('open');
+  const page = useRef<HTMLDivElement>(null);
   const [limit, setLimit] = useState(PAGE);
   const [filters, setFilters] = useState(false);
   const [full, setFull] = useState(false);
@@ -39,6 +43,15 @@ export function Dictionary() {
   const withRadicals = useSoft(...(q ? (['KNOWLEDGE'] as const) : []));
   useEffect(() => void ensureGlyphs(q).catch(() => {}), [q]);
   useEffect(() => setLimit(PAGE), [q, kind, topic]);
+  useEffect(() => {
+    if (!wanted) return;
+    const frame = requestAnimationFrame(() => {
+      const word = page.current?.querySelector<HTMLElement>(`.lexeme[data-id="${CSS.escape(wanted)}"] .lexeme-word`);
+      word?.scrollIntoView({ block: 'center', behavior: 'instant' });
+      word?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [wanted]);
 
   const base = useMemo<Entry[]>(() => (kind === null ? [...c.entries.values()] : kind === 'character' ? c.characters : kind === 'word' ? c.words : c.expressions), [c, kind]);
   const topics = useMemo(() => [...new Set(base.map((e) => e.topic))], [base]);
@@ -61,7 +74,8 @@ export function Dictionary() {
   };
 
   return (
-    <div className="page dict">
+    <div className="page dict" ref={page}>
+      <TourResume />
       <h1 lang={locale}>{label ? pick(label) : t('dictionary')}</h1>
       <div className="dict-bar">
         <div className="segments" role="group" aria-label={t('filter')}>
@@ -102,7 +116,7 @@ export function Dictionary() {
         )}
       </p>
       {full && <p className="muted small">{t('lx_studyHint')}</p>}
-      {list.length === 0 ? <p>{t('noResults')}</p> : <LexemeList items={list.slice(0, limit)} className="results" study={full ? 'on' : 'off'} />}
+      {list.length === 0 ? <p>{t('noResults')}</p> : <LexemeList key={wanted} items={list.slice(0, limit)} first={wanted ?? undefined} className="results" study={full ? 'on' : 'off'} />}
       {list.length > limit && (
         <button type="button" className="btn" onClick={() => setLimit((l) => l + PAGE)}>
           {t('more')}

@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startServer } from './serve.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -41,7 +42,7 @@ const browser = await chromium.launch({ executablePath: chrome, args: ['--autopl
 /** A new visitor. `at` sets the clock, which then runs on; `lang` is the language of the interface. */
 const start = async ({ w = 390, h = 844, lang = 'pt-BR', at = null, base = BASE, from = browser, ...extra } = {}) => {
   const phone = Math.min(w, h) < 600;
-  const ctx = await from.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, ...extra });
+  const ctx = await knowsXiaomei(await from.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, ...extra }));
   await ctx.addInitScript((l) => localStorage.getItem('meihua.locale.v1') ?? localStorage.setItem('meihua.locale.v1', JSON.stringify({ locale: l, zhHelp: 'pt-BR' })), lang);
   const page = await ctx.newPage();
   page.setDefaultTimeout(8000);

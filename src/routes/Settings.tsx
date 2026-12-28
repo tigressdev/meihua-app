@@ -11,6 +11,7 @@ import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 import { useConnectionLine } from '../offline/status';
 import { currentData, exportBackup, importBackup, preview, readBackup, undoImport, type Backup, type PreviewRow } from '../persistence/backup';
 import { isDurable } from '../persistence/db';
+import { TourSetting } from '../tour/parts';
 
 const icon = { size: 20, strokeWidth: 1.7, 'aria-hidden': true } as const;
 const LICENCES = [
@@ -63,6 +64,7 @@ export function SettingsPage() {
             <CloudDownload {...icon} /> {t('packs')}
           </Link>
         </div>
+        <TourSetting />
       </div>
       <BackupSection contentVersion={c.version.content} durable={durable} />
       <section aria-labelledby="about-h" className="settings-about">

@@ -7,8 +7,7 @@ O que ainda não foi provado, o que depende de uma decisão e o que foi deixado 
 | O quê | Situação | Como provar |
 | --- | --- | --- |
 | iPhone real | Nenhum teste em aparelho. O código evita recursos que o Safari não tem e responde a pedidos `Range`, de que ele precisa para tocar áudio | Roteiro de [MOBILE_QA.md](MOBILE_QA.md) |
-| Safari e outros navegadores | Todas as verificações automáticas rodam no Chrome | O mesmo roteiro |
-| Integração contínua | O fluxo foi ensaiado em uma cópia limpa, nunca no GitHub | Primeiro push autorizado |
+| Safari e outros navegadores | As verificações automáticas rodam no Chrome. Só o passeio da primeira visita foi conferido também no motor do Safari, no computador | O mesmo roteiro |
 | Publicação | Configuração pronta, nada publicado | [VERCEL.md](VERCEL.md) |
 | Acesso na China continental | Endereços `.vercel.app` podem ser bloqueados. O app instalado e baixado não depende do site | Instalar e ensaiar antes de embarcar |
 
@@ -17,6 +16,7 @@ O que ainda não foi provado, o que depende de uma decisão e o que foi deixado 
 - Nenhum navegador garante guardar arquivos para sempre. Com pouco espaço, o iPhone pode apagar os pacotes. O progresso também fica no navegador: salve uma cópia de segurança fora do aparelho.
 - O app instalado pelo ícone e o Safari têm espaços separados. O que foi baixado em um não aparece no outro.
 - Em janela privada, o app funciona, mas o progresso some ao fechar.
+- Num aparelho lento, o armazenamento abre um instante depois de a página aparecer. Um toque em Salvar nesse instante se perde se a página for fechada na mesma hora.
 
 ## Depende de decisão editorial
 
@@ -48,6 +48,11 @@ O conteúdo entregue em `extension/` está marcado como rascunho editorial e ain
 - **Data das fotos:** várias têm mais de dez anos. Elas ajudam a reconhecer o lugar, não provam como a entrada está hoje.
 - **Legendas das fotos:** só em português. Em inglês o app as marca como português; em chinês usa o nome do lugar.
 - **Horários, preços e reservas** dos lugares não são verificados pelo app. As fontes ficam em cada ficha.
+
+## Primeira visita
+
+- **iPhone e VoiceOver:** o passeio foi conferido no Chrome e no motor do Safari no computador, não em aparelho.
+- **Rótulos à espera de revisão:** os nomes para leitor de tela e as duas dicas em chinês e em russo (`src/tour/copy.ts`) não vieram no pacote.
 
 ## Sem fotografia
 

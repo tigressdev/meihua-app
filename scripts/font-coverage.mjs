@@ -18,7 +18,7 @@ export function contentGlyphs() {
   if (existsSync(content)) for (const f of readdirSync(content, { recursive: true })) if (f.endsWith('.json') && !/^(audio|art-candidates|strokes)/.test(f)) files.push(join(content, f));
   const song = join(root, 'public/media/song');
   if (existsSync(song)) for (const f of readdirSync(song)) if (/\.(json|lrc)$/.test(f)) files.push(join(song, f));
-  for (const d of ['src/i18n', 'src/meihuaUX', 'src/data', 'src/learning', 'src/practice', 'src/knowledge', 'src/editorial', 'src/routes', 'src/components', 'src/offline', 'src/pocket', 'src/audio', 'src/journeyGuide', 'src/journeyGuide/data', 'src/journeyGuide/core', 'src/journeyGuide/ui'])
+  for (const d of ['src/i18n', 'src/meihuaUX', 'src/data', 'src/learning', 'src/practice', 'src/knowledge', 'src/editorial', 'src/routes', 'src/components', 'src/offline', 'src/pocket', 'src/audio', 'src/journeyGuide', 'src/journeyGuide/data', 'src/journeyGuide/core', 'src/journeyGuide/ui', 'src/tour'])
     if (existsSync(join(root, d))) for (const f of readdirSync(join(root, d))) if (/\.(tsx?|json)$/.test(f) && !/audio-manifest|\.test\./.test(f)) files.push(join(root, d, f));
   const set = new Set();
   for (const f of files) for (const ch of readFileSync(f, 'utf8').replace(/"fontGap":"[^"]*"/, '')) if (wanted(ch.codePointAt(0))) set.add(ch);

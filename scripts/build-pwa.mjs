@@ -55,6 +55,8 @@ const appFiles = [
   ...APP_CONTENT.map((f) => `/content/${f}`),
   ...SONG_SYNC.map((f) => `/media/song/${f}`),
   ...[...files.keys()].filter((u) => u.startsWith('/icons/')),
+  // The three drawings of the first visit with Xiaomei, which may be the first thing opened without a network.
+  ...['tour-xiaomei', 'hero', 'city-02'].map((f) => `/art/${f}.webp`),
   '/favicon.svg',
   '/manifest.webmanifest',
 ];

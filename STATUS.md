@@ -271,3 +271,11 @@ Fases 4.5, 5, 5.1, 6 e 6.1. Os detalhes estão em `docs/`; aqui fica o resumo.
 Done: new gate and lighter veil, icons, brush-marked titles; one-touch bookmarks, saved filter, drawn and dated stamps; Portuguese, English and Russian across the interface, guide, lexicon and culture; five landscapes, a free photograph for Impression Liu Sanjie, a photo viewer with zoom; 46 new recordings of place names and a playing indicator.
 
 Waiting on Helen: nine place names to hear (`reports/v5/audio/ouvir-9-nomes.html`), Chinese wording still shown in English, free photographs for W0011-poi-06 and W0011-poi-07, test on a real iPhone. Report: `reports/v5/RELATORIO.md`. Checkpoints: `reports/v5/00-checkpoint/`.
+
+## Primeira visita com a Xiaomei (2026-12-28, branch `feature/meihua-tour`)
+
+Um passeio de quatro passos para quem abre o app pela primeira vez, nos quatro idiomas, com a arte e os textos entregues por Helen. Quem já usa o app não é interrompido e encontra o passeio em Preferências. Como funciona e o que ele nunca muda: `docs/TOUR.md`.
+
+- O teste da Jornada que falhou no GitHub (v4 e v5) media a página antes de ela parar em computadores lentos. A correção é só do teste.
+- O app não abria com o armazenamento do navegador bloqueado (`src/audio/speed.ts`). Corrigido.
+- Falta: iPhone real, e a revisão dos rótulos acessíveis em chinês e em russo.
