@@ -294,6 +294,7 @@ O Dicionário vira um fichário com abas por tema, seis frases abrem em blocos, 
 A identidade visual das três pranchas entregues por Helen: 24 ícones próprios, os carimbos ilustrados das onze cidades com o especial 梅花, a cidade e a atração redesenhadas e as palavras de cada um dos 61 lugares, com volta à mesma ficha. Como funciona: `docs/IDENTITY.md`. Relatório: `reports/v7/RELATORIO.md`.
 
 - O que não mudou: áudios, fonética, tour, favoritos, datas, ordem das cidades e o formato da cópia de segurança. O carimbo especial é calculado na hora e não é guardado.
+- O pacote de cada cidade ganhou o som das palavras dos lugares dela (de 0,1 a 0,9 MB). Quem já tinha a cidade baixada vê "Atualização disponível" e baixa só o que falta.
 - Falta: a decisão sobre a v6, que é a base deste ramo. O que mudar lá precisa passar para cá.
 - Falta: nove nomes de lugares ainda sem gravação aprovada. Depois da escuta, `node tools/media/voice_waves.mjs` desenha o som deles.
 - Falta: iPhone real e VoiceOver.

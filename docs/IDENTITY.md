@@ -39,6 +39,7 @@ A identidade visual da versão 7: um conjunto próprio de ícones, os carimbos i
 - A lista começa com tudo, inclusive caracteres e frases, na ordem do pacote. Tipo, tema e busca só estreitam essa lista. "Ver todo o dicionário" tira o lugar e mantém a pergunta.
 - São sugestões de vocabulário. Não dizem nada sobre horário, preço ou permissão.
 - O nome toca a gravação dele. Nome sem gravação diz isso, sem botão.
+- O pacote da cidade leva o som de todas as palavras dos lugares dela: com só a cidade baixada, a página inteira toca sem internet. `src/offline/offline.test.ts` confere os 61.
 - **Voltar** usa o histórico do navegador só quando o passo anterior é a ficha daquele mesmo lugar. Senão, abre a ficha no lugar desta página, sem formar um círculo. Filtro, dia, altura e foco ficam na sessão do navegador, lidos uma vez, e nunca são um endereço.
 
 ## Quando algo mudar
