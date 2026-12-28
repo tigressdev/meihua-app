@@ -223,6 +223,8 @@ await part('album', async () => {
   await page.waitForURL('**/culture/poetry');
   const read = page.locator('.mh-atlas details[data-topic=poetry][open]');
   await read.waitFor();
+  // The new page is drawn first and goes to its top right after.
+  await page.waitForFunction(() => scrollY === 0, null, { timeout: 2000 }).catch(() => {});
   const poem = await at();
   check('its link leads to the poem of 王安石, open at its four verses', poem.open.join() === 'poetry 梅花' && (await read.locator('.mh-verses > li').count()) === 4 && (await read.locator('small').innerText()).startsWith('王安石') && poem.y === 0, JSON.stringify(poem));
   // What was folded there by hand stays folded when she comes back to it.

@@ -221,9 +221,10 @@ for (const width of [390, 1366].filter((w) => on(String(w)))) {
     const txt = await page.locator('main').innerText();
     check(`search "${q}" ${tag}`, txt.includes(expect));
   }
-  await page.goto(`${BASE}/search?q=xue3`, { waitUntil: 'networkidle' });
-  await page.locator('main h1').waitFor({ state: 'attached' });
-  check(`search ignores pinyin ${tag}`, (await page.locator('main').innerText()).includes('Nenhum resultado'));
+  // Asked in the page that has just found a radical: all that could answer is already there, so nothing found is the last word.
+  await page.locator('#q').fill('xue3');
+  await page.locator('main', { hasText: 'Nenhum resultado' }).waitFor({ timeout: 5000 }).catch(() => {});
+  check(`search ignores pinyin ${tag}`, (await page.locator('main').innerText()).includes('Nenhum resultado'), page.url());
 
   // Keyboard: skip link then main focus.
   await page.goto(`${BASE}/dictionary`);

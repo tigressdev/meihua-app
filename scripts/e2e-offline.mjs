@@ -2,7 +2,7 @@
 // Each part has its own server and its own browser profile. Run through scripts/e2e-all.mjs (suite "offline").
 //   E2E_ONLY=install,resume,update   E2E_JSON=<file>   SHOTS=<folder>   CHROME_PATH=<chrome>
 import { chromium } from 'playwright-core';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -69,11 +69,17 @@ if (only.includes('install')) {
   await page.waitForURL('**/dictionary');
   await page.locator('.results li').first().waitFor();
   check('first visit: the service worker takes over', await ready(page));
-  // Only the drawings of the app itself: three of the first visit with Xiaomei, and the twelve stamps, which one page shows together.
+  // Only the drawings of the app itself: three of the first visit with Xiaomei, the twelve stamps, which one page shows together,
+  // and those of the readings of Culture, which come with their words.
   const stamps = packs.files.filter(([u]) => u.startsWith('/meihua/stamps/'));
-  const heavy = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path) && !stamps.some(([u]) => u === r.path));
-  check('first visit downloads no sound or picture on its own', heavy.length <= 3, heavy.map((r) => r.path).join(', '));
+  const ink = readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.webp')).map((f) => [`/assets/${f}`, statSync(join(dist, 'assets', f)).size]);
+  const own = new Set([...stamps, ...ink].map(([u]) => u));
+  const pictures = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path)).map((r) => r.path);
+  const heavy = pictures.filter((p) => !own.has(p));
+  check('first visit downloads no sound or picture on its own', heavy.length <= 3, heavy.join(', '));
   check('the twelve stamps weigh less than half a megabyte', stamps.length === 12 && stamps.reduce((n, [, bytes]) => n + bytes, 0) < 500 * 1024, stamps.join(' '));
+  const weight = ink.reduce((n, [, bytes]) => n + bytes, 0);
+  check('the 25 drawings of Culture come once and weigh less than a megabyte', ink.length === 25 && weight < 1024 * 1024 && ink.every(([u]) => pictures.filter((p) => p === u).length === 1), `${ink.length} files, ${weight} bytes`);
 
   const manifest = await page.evaluate(async () => (await fetch(document.querySelector('link[rel=manifest]').href)).json());
   check('manifest: name, start and colours', manifest.name === 'Meihua' && manifest.start_url === '/dictionary' && manifest.display === 'standalone' && manifest.theme_color === '#F7F6F2' && manifest.background_color === '#F7F6F2' && manifest.lang === 'pt-BR', JSON.stringify(manifest));
