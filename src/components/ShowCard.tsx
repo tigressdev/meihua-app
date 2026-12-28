@@ -107,7 +107,7 @@ export function ShowCard({ cards, start, onClose }: { cards: Entry[]; start: str
 }
 
 /** As large as the space allows, measured again when the phone turns. */
-function Sentence({ zh }: { zh: string }) {
+export function Sentence({ zh, name }: { zh: string; name?: boolean }) {
   const box = useRef<HTMLDivElement>(null);
   const [room, setRoom] = useState({ width: 350, height: 420 });
   useLayoutEffect(() => {
@@ -119,7 +119,7 @@ function Sentence({ zh }: { zh: string }) {
     watch?.observe(el);
     return () => watch?.disconnect();
   }, []);
-  const { lines, fontSize } = layoutCard(zh, room.width, room.height);
+  const { lines, fontSize } = layoutCard(zh, room.width, room.height, name);
   return (
     <div ref={box} className="showcard-room">
       <Zh as="p" className="showcard-zh">

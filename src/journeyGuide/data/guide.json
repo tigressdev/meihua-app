@@ -1,0 +1,1687 @@
+{
+  "schema": "meihua.guide/1",
+  "revision": "4.0",
+  "language": "pt-BR",
+  "moods": [
+    {
+      "id": "history",
+      "label": {
+        "pt-BR": "História",
+        "en": "History",
+        "zh-CN": "历史"
+      },
+      "icon": "temple"
+    },
+    {
+      "id": "design",
+      "label": {
+        "pt-BR": "Arquitetura",
+        "en": "Architecture",
+        "zh-CN": "建筑"
+      },
+      "icon": "gate"
+    },
+    {
+      "id": "nature",
+      "label": {
+        "pt-BR": "Natureza",
+        "en": "Nature",
+        "zh-CN": "自然"
+      },
+      "icon": "peaks"
+    },
+    {
+      "id": "tech",
+      "label": {
+        "pt-BR": "Tecnologia",
+        "en": "Technology",
+        "zh-CN": "科技"
+      },
+      "icon": "chip"
+    },
+    {
+      "id": "taste",
+      "label": {
+        "pt-BR": "Sabores",
+        "en": "Food",
+        "zh-CN": "美食"
+      },
+      "icon": "tea"
+    },
+    {
+      "id": "slow",
+      "label": {
+        "pt-BR": "Sem pressa",
+        "en": "Slow day",
+        "zh-CN": "慢游"
+      },
+      "icon": "leaf"
+    },
+    {
+      "id": "photo",
+      "label": {
+        "pt-BR": "Fotografia",
+        "en": "Photography",
+        "zh-CN": "摄影"
+      },
+      "icon": "camera"
+    }
+  ],
+  "cities": [
+    {
+      "cityId": "W0001",
+      "city": "Pequim",
+      "searchArea": "北京",
+      "theme": "A praça de rituais e o eixo dos imperadores",
+      "places": [
+        {
+          "id": "W0001-poi-01",
+          "name": {
+            "pt-BR": "Templo do Céu",
+            "zh-CN": "天坛公园"
+          },
+          "queryZh": "北京 天坛公园",
+          "visitNotePt": "Comece pelo Salão de Orações pelas Boas Colheitas. Compare os anéis azuis do telhado com as plataformas brancas e siga até o Altar Circular. Procure 圆, círculo, nas placas.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Confira se o bilhete inclui os edifícios internos.",
+          "durationLabelPt": "2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.visitbeijing.com.cn/article/47OLO7CGY6F",
+            "https://english.visitbeijing.com.cn/article/47muUHIDs4M"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "nature"
+          ],
+          "contextPt": "O círculo domina a cobertura do salão ritual. Olhe de baixo para cima e conte as camadas de telhas azuis antes de procurar os detalhes dourados.",
+          "relatedHighlightId": "heaven"
+        },
+        {
+          "id": "W0001-poi-05",
+          "name": {
+            "pt-BR": "Hutongs de Shichahai",
+            "zh-CN": "什刹海银锭桥"
+          },
+          "queryZh": "北京 什刹海银锭桥",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Parta da ponte Yinding, procure os reflexos nos lagos e entre na rua Yandai Xiejie. Dedique parte da caminhada a observar portas, soleiras e a transição entre pátios e vielas.",
+          "planningTipPt": "Prefira a luz do fim da tarde se ainda houver energia.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://r.visitbeijing.com.cn/line/40"
+          ],
+          "moods": [
+            "slow",
+            "nature",
+            "photo"
+          ],
+          "contextPt": "Na ponte Yinding, a água abre uma pausa entre as vielas. Observe a mudança de escala entre a avenida, o hutong e a porta de uma casa.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0001-poi-02",
+          "name": {
+            "pt-BR": "Cidade Proibida · entrada",
+            "zh-CN": "故宫博物院午门"
+          },
+          "queryZh": "北京 故宫博物院午门",
+          "visitNotePt": "Entre pelo Portão Meridiano. Atravesse os pátios cerimoniais e depois procure o jardim imperial. Compare a escala do espaço público com a das residências internas.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Reserve pelo canal oficial. Confira o acesso ao portão 午门 e a documentação antes de sair.",
+          "durationLabelPt": "3–4 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://intl.dpm.org.cn/visit",
+            "https://english.beijing.gov.cn/travellinginbeijing/citytours/202006/t20200607_1918914.html"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "photo"
+          ],
+          "contextPt": "O eixo cerimonial começava antes da sala do trono. Atravesse o Portão Meridiano e repare como a sucessão de pátios controla o que você consegue ver.",
+          "relatedHighlightId": "forbidden"
+        },
+        {
+          "id": "W0001-poi-03",
+          "name": {
+            "pt-BR": "Parque Jingshan · portão sul",
+            "zh-CN": "景山公园南门"
+          },
+          "queryZh": "北京 景山公园南门",
+          "visitNotePt": "Saia pelo norte do palácio, procure o portão sul do parque e suba ao pavilhão Wanchun. Tente reconstruir, do alto, o eixo que acabou de percorrer.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Se o céu estiver encoberto, faça apenas a volta baixa do parque.",
+          "durationLabelPt": "45–75 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562541.html"
+          ],
+          "moods": [
+            "slow",
+            "nature",
+            "history"
+          ],
+          "contextPt": "Do alto de Jingshan, procure a linha reta que o percurso entre os palácios só deixa perceber aos poucos.",
+          "relatedHighlightId": "forbidden"
+        },
+        {
+          "id": "W0001-poi-04",
+          "name": {
+            "pt-BR": "Grande Muralha · Mutianyu",
+            "zh-CN": "慕田峪长城游客服务中心"
+          },
+          "queryZh": "北京 慕田峪长城游客服务中心",
+          "visitNotePt": "Escolha o teleférico fechado do lado oeste. A partir da torre 14, caminhe em direção à 17 e volte pelo mesmo caminho. Se o piso estiver bom e sobrar tempo, avalie seguir até a 19.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Não dependa do tobogã. Ele fica em outro setor. Confirme a volta e as condições de inverno.",
+          "durationLabelPt": "dia inteiro",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://en.mutianyugreatwall.com/article/4GUFeYKhPVz"
+          ],
+          "moods": [
+            "nature",
+            "history",
+            "photo"
+          ],
+          "contextPt": "As torres acompanham a crista da serra. De uma janela, tente identificar a próxima torre e o trecho que desaparece atrás da encosta.",
+          "relatedHighlightId": "great-wall"
+        },
+        {
+          "id": "W0001-poi-06",
+          "name": {
+            "pt-BR": "Palácio de Verão",
+            "zh-CN": "颐和园"
+          },
+          "queryZh": "北京 颐和园",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se preferir jardins ao Templo do Céu, caminhe pelo Longo Corredor, olhe as pinturas das vigas e termine junto ao Barco de Mármore, na margem do lago Kunming.",
+          "planningTipPt": "Substitui o programa principal. Não conte com barco no inverno.",
+          "durationLabelPt": "meio dia",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://english.visitbeijing.com.cn/article/4GqJuRsOloD"
+          ],
+          "moods": [
+            "design",
+            "nature",
+            "slow"
+          ],
+          "contextPt": "Lago, colina e corredores cobertos oferecem três maneiras de enquadrar a paisagem de um jardim imperial.",
+          "relatedHighlightId": null
+        }
+      ],
+      "artId": "city-01",
+      "highlightIds": [
+        "forbidden",
+        "heaven",
+        "great-wall"
+      ]
+    },
+    {
+      "cityId": "W0002",
+      "city": "Nanjing",
+      "searchArea": "南京",
+      "theme": "Lanternas na água e flores na encosta",
+      "places": [
+        {
+          "id": "W0002-poi-01",
+          "name": {
+            "pt-BR": "Xinjiekou",
+            "zh-CN": "新街口"
+          },
+          "queryZh": "南京 新街口",
+          "visitNotePt": "Faça uma volta curta pelo centro e identifique a saída do metrô para o hotel. Escolha uma casa de macarrão ou experimente a sopa de aletria com pato, 鸭血粉丝汤, se gostar de miúdos.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Aproveite a noite para verificar onde deixar as malas no dia seguinte.",
+          "durationLabelPt": "45–90 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.nanjing.gov.cn/LINKS/ServiceGuideforForeigners/202405/P020241213555830235764.pdf#page=32",
+            "https://english.nanjing.gov.cn/LINKS/ServiceGuideforForeigners/202405/P020241213555830235764.pdf#page=25"
+          ],
+          "moods": [
+            "slow",
+            "tech"
+          ],
+          "contextPt": "O centro comercial dá uma boa primeira aula de orientação. Escolha uma saída de metrô e memorize o prédio que a identifica.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0002-poi-02",
+          "name": {
+            "pt-BR": "Porta Zhonghua",
+            "zh-CN": "中华门瓮城"
+          },
+          "queryZh": "南京 中华门瓮城",
+          "visitNotePt": "Percorra os pátios defensivos da barbacã e imagine a sequência de portões que um invasor enfrentaria. Se sobrar tempo, espreite o Museu da Muralha, a leste do acesso.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Deixe as malas antes. Em caso de atraso, priorize a área das lanternas.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://wb.nanjing.gov.cn/link/poni/202206/t20220624_3554092.html"
+          ],
+          "moods": [
+            "history",
+            "design"
+          ],
+          "contextPt": "A barbacã forma recintos sucessivos. Procure as mudanças de direção que impediam uma entrada direta pela muralha.",
+          "relatedHighlightId": "ming-wall"
+        },
+        {
+          "id": "W0002-poi-07",
+          "name": {
+            "pt-BR": "Laomendong",
+            "zh-CN": "老门东"
+          },
+          "queryZh": "南京 老门东",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Entre pelas ruas de comércio tradicional e procure as armações das lanternas ainda com luz. Compare tecidos, formas de animais e recortes de papel.",
+          "planningTipPt": "Verifique o perímetro da edição de 2027. Se estiver lotado, escolha apenas um núcleo.",
+          "durationLabelPt": "45–75 min",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/mtbd/202601/t20260120_5772896.html"
+          ],
+          "moods": [
+            "design",
+            "taste",
+            "photo"
+          ],
+          "contextPt": "Procure o contraste entre paredes claras e telhas escuras nas ruas comerciais ao sul da antiga cidade.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0002-poi-03",
+          "name": {
+            "pt-BR": "Templo de Confúcio",
+            "zh-CN": "夫子庙"
+          },
+          "queryZh": "南京 夫子庙",
+          "visitNotePt": "Chegue a Fuzimiao antes de escurecer. Observe a margem primeiro à luz do dia e espere o acendimento das lanternas. Procure 灯, luz, e 灯会, festival de lanternas.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "A data lunar é conhecida. A programação, os horários e as reservas locais de 2027 ainda precisam de confirmação.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/mtbd/202601/t20260120_5772896.html",
+            "https://www.hko.gov.hk/en/gts/astron2027/files/2027cal02.pdf#page=1"
+          ],
+          "moods": [
+            "history",
+            "photo",
+            "slow"
+          ],
+          "contextPt": "O culto a Confúcio e a vida de comerciantes e estudantes se encontraram às margens do Qinhuai. Compare os pátios com as ruas iluminadas.",
+          "relatedHighlightId": "qinhuai"
+        },
+        {
+          "id": "W0002-poi-04",
+          "name": {
+            "pt-BR": "Rio Qinhuai · ponte Wende",
+            "zh-CN": "文德桥"
+          },
+          "queryZh": "南京 文德桥",
+          "visitNotePt": "Procure uma vista da ponte Wende a partir da margem. Fotografe primeiro as fachadas e depois apenas o reflexo das luzes na água.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Siga o fluxo sinalizado. A ponte é referência visual e pode ter acesso controlado.",
+          "durationLabelPt": "30–60 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/mtbd/202601/t20260120_5772896.html"
+          ],
+          "moods": [
+            "slow",
+            "photo"
+          ],
+          "contextPt": "Uma mesma lanterna aparece duas vezes, como objeto e reflexo. Fotografe primeiro a margem e depois só a água.",
+          "relatedHighlightId": "qinhuai"
+        },
+        {
+          "id": "W0002-poi-05",
+          "name": {
+            "pt-BR": "Colina das Ameixeiras",
+            "zh-CN": "梅花山"
+          },
+          "queryZh": "南京 梅花山",
+          "visitNotePt": "Procure botões vinho, flores claras e galhos escuros. Escolha três enquadramentos com bastante céu vazio para usar como referências do Meihua. Observe 梅 em 梅花山.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "A floração varia. Mesmo sem o auge, combine com o caminho de pedra do mausoléu.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://zschina.nanjing.gov.cn/zszx/zsdt/202502/t20250221_5080513.html"
+          ],
+          "moods": [
+            "nature",
+            "photo",
+            "slow"
+          ],
+          "contextPt": "A flor que dá nome ao Meihua aparece aqui em diferentes estágios. Procure um botão, uma flor aberta e um galho ainda nu.",
+          "relatedHighlightId": "plum-festival"
+        },
+        {
+          "id": "W0002-poi-06",
+          "name": {
+            "pt-BR": "Mausoléu Ming Xiaoling",
+            "zh-CN": "明孝陵"
+          },
+          "queryZh": "南京 明孝陵",
+          "visitNotePt": "Caminhe pela Via dos Elefantes de Pedra. Procure pares em pé e ajoelhados e siga a mudança de direção da via cerimonial em meio às árvores.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Planeje com a Colina das Ameixeiras no mesmo passeio, sem voltar ao centro entre as duas.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.travelchinaguide.com/attraction/jiangsu/nanjing/ming_xiaoling.htm"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "nature"
+          ],
+          "contextPt": "Na via cerimonial do mausoléu, animais de pedra marcam a passagem para o conjunto funerário. Compare os elefantes de pé e ajoelhados.",
+          "relatedHighlightId": "ming-wall"
+        }
+      ],
+      "artId": "city-02",
+      "highlightIds": [
+        "ming-wall",
+        "qinhuai",
+        "plum-festival"
+      ]
+    },
+    {
+      "cityId": "W0004",
+      "city": "Zhangjiajie",
+      "searchArea": "张家界",
+      "theme": "Um rio subterrâneo, os pilares e o Portão do Céu",
+      "places": [
+        {
+          "id": "W0004-poi-03",
+          "name": {
+            "pt-BR": "Caverna do Dragão Amarelo",
+            "zh-CN": "武陵源黄龙洞景区"
+          },
+          "queryZh": "张家界 武陵源黄龙洞景区",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Entre nos salões iluminados, siga a pé até o cais e embarque pelo rio subterrâneo. Depois do trecho curto de barco, procure a formação fina chamada 定海神针 e a cachoeira interna.",
+          "planningTipPt": "É uma atração separada em Wulingyuan. Confirme o barco e a última entrada. Há muitas escadas. Some a ida e a volta desde o hotel, além da visita.",
+          "durationLabelPt": "2–3 h no local",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://whhlyt.hunan.gov.cn/whhlyt/wldhjqjd/202208/t20220816_27583725.html",
+            "https://www.travelchinaguide.com/attraction/hunan/zhangjiajie/yellow-dragon-cave.htm"
+          ],
+          "moods": [
+            "nature",
+            "slow"
+          ],
+          "contextPt": "A água dissolve a rocha e também deposita minerais. Procure as formações que crescem do chão e as que descem do teto durante o percurso a pé e de barco.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0004-poi-02",
+          "name": {
+            "pt-BR": "Wulingyuan · portão leste",
+            "zh-CN": "武陵源标志门"
+          },
+          "queryZh": "张家界 武陵源标志门",
+          "visitNotePt": "Use o portão leste como ponto de partida candidato. Vá primeiro a Yuanjiajie. Organize os ônibus internos e a descida antes de acrescentar Tianzi.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "O dia inclui as três fichas seguintes. Confirme a entrada, o horário e os bilhetes de transporte.",
+          "durationLabelPt": "dia inteiro",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/yuanjiajie.html",
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/hiking.html"
+          ],
+          "moods": [
+            "nature",
+            "photo"
+          ],
+          "contextPt": "Os pilares de arenito de Wulingyuan pertencem a uma paisagem diferente das cavernas calcárias. O portão é o começo do circuito, não uma visita de dia inteiro adicional.",
+          "relatedHighlightId": "wulingyuan"
+        },
+        {
+          "id": "W0004-poi-04",
+          "name": {
+            "pt-BR": "Elevador Bailong",
+            "zh-CN": "百龙天梯"
+          },
+          "queryZh": "张家界 百龙天梯",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se estiver operando, use o elevador para ganhar altitude e observe a abertura da vista sobre os pilares pela cabine envidraçada.",
+          "planningTipPt": "Pode ter fila e tarifa separada. Evite sacrificar o tempo nos mirantes.",
+          "durationLabelPt": "parte do parque",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/hiking.html"
+          ],
+          "moods": [
+            "tech",
+            "nature"
+          ],
+          "contextPt": "A estrutura vertical acompanha o paredão. Observe a mudança de escala no instante em que a cabine se abre para a paisagem.",
+          "relatedHighlightId": "wulingyuan",
+          "partOf": "W0004-poi-02"
+        },
+        {
+          "id": "W0004-poi-05",
+          "name": {
+            "pt-BR": "Yuanjiajie · montanhas de Avatar",
+            "zh-CN": "袁家界景区"
+          },
+          "queryZh": "张家界 袁家界景区",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Procure o pilar conhecido como Avatar Hallelujah Mountain, 乾坤柱, e siga para a Primeira Ponte sob o Céu, 天下第一桥. Compare as silhuetas vistas de frente e de lado.",
+          "planningTipPt": "Se a neblina abrir, aproveite os mirantes antes de mudar de setor.",
+          "durationLabelPt": "2–3 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/yuanjiajie.html",
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/hiking.html"
+          ],
+          "moods": [
+            "nature",
+            "photo"
+          ],
+          "contextPt": "A névoa entre os pilares separa os planos como o papel em branco numa pintura chinesa. Procure a ponte natural antes de seguir.",
+          "relatedHighlightId": "mountain-ink",
+          "partOf": "W0004-poi-02"
+        },
+        {
+          "id": "W0004-poi-06",
+          "name": {
+            "pt-BR": "Montanha Tianzi",
+            "zh-CN": "天子山风景区"
+          },
+          "queryZh": "张家界 天子山风景区",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se houver tempo de transferir e descer, busque uma vista mais ampla sobre os conjuntos de picos. Caso contrário, fique em Yuanjiajie.",
+          "planningTipPt": "Confirme a última descida e o ônibus de retorno. Não some a caverna a este dia cheio.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.chinadiscovery.com/hunan/zhangjiajie/hiking.html"
+          ],
+          "moods": [
+            "nature",
+            "slow"
+          ],
+          "contextPt": "Deste setor, procure grupos de picos em vez de um pilar isolado. Com pouca visibilidade, o desvio perde parte do sentido.",
+          "relatedHighlightId": "mountain-ink",
+          "partOf": "W0004-poi-02"
+        },
+        {
+          "id": "W0004-poi-01",
+          "name": {
+            "pt-BR": "Tianmen · estação inferior",
+            "zh-CN": "天门山索道下站"
+          },
+          "queryZh": "张家界 天门山索道下站",
+          "visitNotePt": "O grande arco natural é o objetivo. Se a linha C continuar em vigor, procure o ônibus até o portão da montanha, o teleférico expresso e as escadas rolantes internas até o alto.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "A estação urbana pode servir só de conexão. Obras suspenderam o teleférico longo a partir de 13/10/2026. Reconfirme a rota do bilhete e as passarelas de vidro em fevereiro.",
+          "durationLabelPt": "meio dia a dia inteiro",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://weibo.com/ttarticle/p/show?id=2309405352419973529669",
+            "https://www.zhangjiajieprivateguide.com/blog/tianmen-mountain-in-winter/"
+          ],
+          "moods": [
+            "nature",
+            "tech"
+          ],
+          "contextPt": "O grande arco é uma abertura natural na montanha. Este acesso fica em outro circuito, separado dos pilares de Wulingyuan.",
+          "relatedHighlightId": null
+        }
+      ],
+      "artId": "city-03",
+      "highlightIds": [
+        "wulingyuan",
+        "mountain-ink"
+      ]
+    },
+    {
+      "cityId": "W0005",
+      "city": "Furong",
+      "searchArea": "芙蓉镇",
+      "theme": "Uma vila em dois níveis",
+      "places": [
+        {
+          "id": "W0005-poi-01",
+          "name": {
+            "pt-BR": "Vila antiga",
+            "zh-CN": "芙蓉镇景区"
+          },
+          "queryZh": "芙蓉镇 芙蓉镇景区",
+          "visitNotePt": "Siga pela rua de pedra Wuli, 五里石板街, e prove o 米豆腐, uma especialidade feita de arroz. Procure as casas tujia que avançam sobre o desnível da encosta.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Faça a parte mais íngreme enquanto houver luz.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://zhuanti.mct.gov.cn/dhxlsfn2022/hunan/detail/2378.html",
+            "https://www.travelchinaguide.com/cityguides/hunan/xiangxi/furong-ancient-town.htm",
+            "https://yptimes.shyp.gov.cn/html/2019-04/02/content_8_3.htm"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "taste"
+          ],
+          "contextPt": "A rua de pedra conecta o comércio às casas de madeira. Observe como os pisos se ajustam ao terreno enquanto você desce.",
+          "relatedHighlightId": "furong-lanes"
+        },
+        {
+          "id": "W0005-poi-02",
+          "name": {
+            "pt-BR": "Cachoeira",
+            "zh-CN": "芙蓉镇大瀑布"
+          },
+          "queryZh": "芙蓉镇 芙蓉镇大瀑布",
+          "visitNotePt": "Primeiro veja a queda de frente. Se a passagem estiver aberta, faça o caminho por trás da cortina de água. Volte a um mirante externo para ver a vila iluminada.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Confirme acesso e reentrada. Evite o caminho molhado se houver gelo ou interdição.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.zhangjiajieguide.com/attractions/furong-town/"
+          ],
+          "moods": [
+            "nature",
+            "photo"
+          ],
+          "contextPt": "Veja a relação entre a borda da queda e as casas suspensas. A passagem atrás da água só entra no roteiro quando liberada.",
+          "relatedHighlightId": "furong-waterfall"
+        }
+      ],
+      "artId": "city-04",
+      "highlightIds": [
+        "furong-waterfall",
+        "furong-lanes"
+      ]
+    },
+    {
+      "cityId": "W0006",
+      "city": "Fenghuang",
+      "searchArea": "凤凰县",
+      "theme": "A cidade vista da água",
+      "places": [
+        {
+          "id": "W0006-poi-01",
+          "name": {
+            "pt-BR": "Ponte Hongqiao",
+            "zh-CN": "凤凰古城虹桥"
+          },
+          "queryZh": "凤凰县 凤凰古城虹桥",
+          "visitNotePt": "Atravesse a ponte coberta e depois afaste-se pela margem para fotografar a ponte inteira. Procure os pilares das casas sobre estacas em Huilongge.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Marque o acesso ao hotel no mesmo lado do rio antes de escurecer.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://whhlyt.hunan.gov.cn/whhlyt/english/Tourism/Recommendations/202205/t20220523_24628092.html",
+            "https://www.chinadiscovery.com/hunan/fenghuang-ancient-town/tuojiang-river-cruise.html"
+          ],
+          "moods": [
+            "design",
+            "photo"
+          ],
+          "contextPt": "A cobertura transforma a ponte em uma rua sobre o rio. Afaste-se pela margem para enxergar o desenho dos arcos.",
+          "relatedHighlightId": "tuojiang"
+        },
+        {
+          "id": "W0006-poi-02",
+          "name": {
+            "pt-BR": "Rio Tuojiang",
+            "zh-CN": "凤凰古城沱江跳岩"
+          },
+          "queryZh": "凤凰县 凤凰古城沱江跳岩",
+          "visitNotePt": "Vá cedo à região das pedras de travessia, 跳岩. Observe a linha dos telhados e a circulação entre as margens antes do movimento mais intenso.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Você consegue ver as pedras da margem sem precisar atravessá-las.",
+          "durationLabelPt": "45–75 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://whhlyt.hunan.gov.cn/whhlyt/english/Tourism/Recommendations/202205/t20220523_24628092.html",
+            "https://www.chinadiscovery.com/hunan/fenghuang-ancient-town/tuojiang-river-cruise.html"
+          ],
+          "moods": [
+            "slow",
+            "design",
+            "nature"
+          ],
+          "contextPt": "As casas sobre pilares avançam sobre o Tuojiang. Observe as estacas da margem sem precisar cruzar as pedras molhadas.",
+          "relatedHighlightId": "tuojiang"
+        },
+        {
+          "id": "W0006-poi-03",
+          "name": {
+            "pt-BR": "Barco no Tuojiang",
+            "zh-CN": "凤凰古城北门码头"
+          },
+          "queryZh": "凤凰县 凤凰古城北门码头",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Veja os fundos das casas diretamente do rio. Compare o passeio diurno, melhor para enxergar a madeira, com a opção noturna de reflexos e luzes.",
+          "planningTipPt": "O cais do Portão Norte é uma referência. Confirme o embarque e o desembarque da sua modalidade.",
+          "durationLabelPt": "1 h com espera",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.chinadiscovery.com/hunan/fenghuang-ancient-town/tuojiang-river-cruise.html"
+          ],
+          "moods": [
+            "nature",
+            "slow"
+          ],
+          "contextPt": "Do barco, procure o piso inferior das casas e acompanhe como a fachada que parecia plana ganha profundidade.",
+          "relatedHighlightId": "tuojiang"
+        }
+      ],
+      "artId": "city-05",
+      "highlightIds": [
+        "tuojiang",
+        "fenghuang-name"
+      ]
+    },
+    {
+      "cityId": "W0007",
+      "city": "Guilin",
+      "searchArea": "桂林",
+      "theme": "Uma pausa curta, se a conexão permitir",
+      "places": [
+        {
+          "id": "W0007-poi-01",
+          "name": {
+            "pt-BR": "Colina da Tromba de Elefante",
+            "zh-CN": "象鼻山景区"
+          },
+          "queryZh": "桂林 象鼻山景区",
+          "visitNotePt": "Procure o arco da Caverna da Lua na Água, 水月洞. Caminhe até um ponto lateral de onde se reconheça a forma de uma tromba sobre o rio.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Considere o tempo real da estação até o parque, guarda-volumes e transporte até a pousada.",
+          "durationLabelPt": "1–1h30",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://www.travelchinaguide.com/attraction/guangxi/guilin/elephant.htm"
+          ],
+          "moods": [
+            "nature",
+            "photo"
+          ],
+          "contextPt": "O arco entre a pedra e a água desenha a tromba que dá nome ao morro. Mude de posição até conseguir separar as duas formas.",
+          "relatedHighlightId": "li-river"
+        },
+        {
+          "id": "W0007-poi-02",
+          "name": {
+            "pt-BR": "Pagodes do Sol e da Lua",
+            "zh-CN": "杉湖日月双塔"
+          },
+          "queryZh": "桂林 杉湖日月双塔",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Passeie pela margem do lago Shan e compare os dois pagodes refletidos. Basta vê-los por fora.",
+          "planningTipPt": "Só inclua se já estiver no centro e sobrar tempo. Não espere anoitecer se isso atrasar Yangshuo.",
+          "durationLabelPt": "40–60 min",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.china-wayfarer.com/en/guides/guilin/guilin-two-rivers-four-lakes-guide"
+          ],
+          "moods": [
+            "slow",
+            "design",
+            "photo"
+          ],
+          "contextPt": "Observe os telhados sobrepostos dos dois pagodes e compare a silhueta com o reflexo na água.",
+          "relatedHighlightId": "guilin-painting"
+        }
+      ],
+      "artId": "city-06",
+      "highlightIds": [
+        "li-river",
+        "guilin-painting"
+      ]
+    },
+    {
+      "cityId": "W0008",
+      "city": "Yangshuo",
+      "searchArea": "阳朔县",
+      "theme": "Uma manhã de jangada sem correria",
+      "places": [
+        {
+          "id": "W0008-poi-03",
+          "name": {
+            "pt-BR": "Jangada longa · Jima",
+            "zh-CN": "遇龙河骥马码头"
+          },
+          "queryZh": "阳朔县 遇龙河骥马码头",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Minha escolha para seu único dia inteiro. Peça o trecho 骥马 → 综合 e acompanhe a passagem entre os picos e pequenas barragens com o barqueiro conduzindo a jangada.",
+          "planningTipPt": "Confirme operação, nível da água, reserva e como voltar do desembarque. Se preferir algo curto, use a próxima ficha.",
+          "durationLabelPt": "manhã",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.travelpalpal.com/city-guides/guilin/yangshuo-and-yulong-river",
+            "https://goasia.cc/en/article/yulong-river-yangshuo"
+          ],
+          "moods": [
+            "nature",
+            "slow"
+          ],
+          "contextPt": "A jangada aproxima você da superfície do Yulong. Escolha este trecho para uma experiência mais longa entre barragens baixas e campos.",
+          "relatedHighlightId": "raft",
+          "chooseOne": "raft"
+        },
+        {
+          "id": "W0008-poi-04",
+          "name": {
+            "pt-BR": "Jangada curta · Shuiedi",
+            "zh-CN": "遇龙河水厄底码头"
+          },
+          "queryZh": "阳朔县 遇龙河水厄底码头",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Procure 水厄底 → 综合. É a opção para deixar mais tempo para caminhar ou pedalar perto dos campos.",
+          "planningTipPt": "Escolha esta ou Jima. Confirme o trecho efetivamente vendido no dia.",
+          "durationLabelPt": "manhã",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://www.travelpalpal.com/city-guides/guilin/yangshuo-and-yulong-river"
+          ],
+          "moods": [
+            "slow",
+            "nature"
+          ],
+          "contextPt": "O percurso curto permite combinar a travessia com uma tarde de bicicleta. Este cais substitui a saída de Jima.",
+          "relatedHighlightId": "raft",
+          "chooseOne": "raft"
+        },
+        {
+          "id": "W0008-poi-01",
+          "name": {
+            "pt-BR": "Rio Yulong · ponte Gongnong",
+            "zh-CN": "工农桥"
+          },
+          "queryZh": "阳朔县 工农桥",
+          "visitNotePt": "Vá à margem perto da ponte Gongnong para observar as jangadas e fotografar as camadas de montanhas. Oriente-se pelo cais de chegada escolhido.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "A ponte é um marco visual. O embarque depende do bilhete.",
+          "durationLabelPt": "30 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://goasia.cc/en/article/yulong-river-yangshuo"
+          ],
+          "moods": [
+            "slow",
+            "photo"
+          ],
+          "contextPt": "Da ponte, procure a linha de jangadas entre os picos. É um bom ponto de observação mesmo quando não há passeio disponível.",
+          "relatedHighlightId": "yulong-river"
+        },
+        {
+          "id": "W0008-poi-02",
+          "name": {
+            "pt-BR": "Galeria das Dez Milhas",
+            "zh-CN": "十里画廊"
+          },
+          "queryZh": "阳朔县 十里画廊",
+          "visitNotePt": "Percorra apenas uma parte da Galeria das Dez Milhas de bicicleta ou a pé. Pare onde os picos aparecem por trás das plantações e repita o enquadramento em outra curva.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Combine o retorno com a pousada antes de sair.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://goasia.cc/en/article/yulong-river-yangshuo",
+            "https://www.travelpalpal.com/city-guides/guilin/yangshuo-and-yulong-river"
+          ],
+          "moods": [
+            "nature",
+            "photo"
+          ],
+          "contextPt": "A galeria é uma sequência de paisagens ao longo do caminho. Escolha um trecho curto e repare como o contorno das montanhas muda.",
+          "relatedHighlightId": "yulong-river"
+        },
+        {
+          "id": "W0008-poi-05",
+          "name": {
+            "pt-BR": "Espetáculo Impression Liu Sanjie",
+            "zh-CN": "印象刘三姐山水实景演出"
+          },
+          "queryZh": "阳朔县 印象刘三姐山水实景演出",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se houver sessão, veja o rio Li usado como palco a céu aberto, com luz, barcos e as montanhas como cenário.",
+          "planningTipPt": "Confirme calendário de inverno, chuva e transporte de volta à pousada.",
+          "durationLabelPt": "noite",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.impressionsanjieliu.com/"
+          ],
+          "moods": [
+            "photo",
+            "design"
+          ],
+          "contextPt": "O espetáculo usa o próprio relevo como cenário. Chegue com tempo para distinguir os contornos antes da iluminação.",
+          "relatedHighlightId": null
+        }
+      ],
+      "artId": "city-07",
+      "highlightIds": [
+        "yulong-river",
+        "raft"
+      ]
+    },
+    {
+      "cityId": "W0009",
+      "city": "Guangzhou",
+      "searchArea": "广州",
+      "theme": "Sabores e ofícios de Cantão",
+      "places": [
+        {
+          "id": "W0009-poi-01",
+          "name": {
+            "pt-BR": "Ilha Shamian",
+            "zh-CN": "沙面岛"
+          },
+          "queryZh": "广州 沙面岛",
+          "visitNotePt": "Percorra as alamedas de Shamian. Compare varandas, arcadas e jardins das antigas concessões com as ruas de Xiguan que verá depois.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Se chegar tarde, escolha Shamian ou Yongqing Fang.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.gz.gov.cn/zt/jrshts/2026n/nwzgz/nwgz/content/post_10686807.html",
+            "https://www.gz.gov.cn/attachment/7/7792/7792046/10199330.pdf#page=24"
+          ],
+          "moods": [
+            "design",
+            "history",
+            "slow"
+          ],
+          "contextPt": "Na antiga área de concessões estrangeiras, compare os pórticos e varandas das fachadas com as ruas comerciais de Liwan.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0009-poi-04",
+          "name": {
+            "pt-BR": "Yongqing Fang",
+            "zh-CN": "永庆坊"
+          },
+          "queryZh": "广州 永庆坊",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Caminhe pela Enning Road sob as arcadas. Se estiver aberto, entre no Museu de Arte da Ópera Cantonesa, 粤剧艺术博物馆, para ver o jardim e os figurinos.",
+          "planningTipPt": "Passeio bom para observar o encontro entre comércio e casas tradicionais. Confira o horário do museu.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.gz.gov.cn/zt/jrshts/2026n/nwzgz/nwgz/content/post_10686807.html"
+          ],
+          "moods": [
+            "design",
+            "taste",
+            "history"
+          ],
+          "contextPt": "Procure as galerias cobertas da Enning Road. A relação entre rua e loja ajuda a ler a arquitetura comercial cantonesa.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0009-poi-05",
+          "name": {
+            "pt-BR": "Chá da manhã cantonês",
+            "zh-CN": "广州酒家文昌总店"
+          },
+          "queryZh": "广州 广州酒家文昌总店",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Comece com chá e duas cestinhas de dim sum. Peça 虾饺, bolinho de camarão, e 叉烧包, pão no vapor com porco assado. Procure 茶位费, a taxa de chá por pessoa.",
+          "planningTipPt": "Confirme a filial da Wenchang e o serviço matinal. Se houver fila, escolha outra casa de chá de Liwan.",
+          "durationLabelPt": "1–1h30",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://wglj.gz.gov.cn/ztmb/gzhyn/whgz/content/post_8832957.html"
+          ],
+          "moods": [
+            "taste",
+            "slow"
+          ],
+          "contextPt": "O chá da manhã cantonês reúne conversa, chá e pequenas porções compartilhadas. Peça uma cesta por vez e compare massas translúcidas e fofas.",
+          "relatedHighlightId": "morning-tea"
+        },
+        {
+          "id": "W0009-poi-02",
+          "name": {
+            "pt-BR": "Academia do Clã Chen",
+            "zh-CN": "陈家祠"
+          },
+          "queryZh": "广州 陈家祠",
+          "visitNotePt": "Antes de entrar, dê zoom nos telhados para encontrar pequenas cenas com personagens. Nos pátios, compare entalhes em madeira, pedra e tijolo.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Verifique o dia de funcionamento do museu de artes populares.",
+          "durationLabelPt": "1–1h30",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/4a/content/post_9773088.html"
+          ],
+          "moods": [
+            "history",
+            "design"
+          ],
+          "contextPt": "A antiga academia do clã Chen reúne esculturas em madeira, pedra e cerâmica. Comece pelos relevos dos telhados e termine nos detalhes das portas.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0009-poi-03",
+          "name": {
+            "pt-BR": "Praça Huacheng",
+            "zh-CN": "花城广场"
+          },
+          "queryZh": "广州 花城广场",
+          "visitNotePt": "Percorra o eixo da praça até a vista de 广州塔. Fotografe o perfil retorcido da torre da margem oposta e espere acender a iluminação urbana.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Eu guardaria o ingresso de mirante para Xangai. Não é preciso atravessar o rio para esse enquadramento.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.gz.gov.cn/attachment/7/7792/7792046/10199330.pdf#page=13",
+            "https://wglj.gz.gov.cn/attachment/7/7769/7769298/10143362.pdf#page=37"
+          ],
+          "moods": [
+            "photo",
+            "design",
+            "tech"
+          ],
+          "contextPt": "A praça enquadra a torre na margem oposta. Procure o estreitamento no meio da estrutura e acompanhe a mudança das luzes.",
+          "relatedHighlightId": "canton-tower"
+        }
+      ],
+      "artId": "city-08",
+      "highlightIds": [
+        "canton-tower",
+        "morning-tea"
+      ]
+    },
+    {
+      "cityId": "W0010",
+      "city": "Conghua",
+      "searchArea": "广州市从化区",
+      "theme": "Um dia sem agenda cheia",
+      "places": [
+        {
+          "id": "W0010-poi-01",
+          "name": {
+            "pt-BR": "Zona de águas termais",
+            "zh-CN": "从化温泉镇"
+          },
+          "queryZh": "广州市从化区 从化温泉镇",
+          "visitNotePt": "A vila termal é uma opção para comparar hotéis e banhos. Procure uma estrutura com piscinas externas e confira se o ingresso inclui toalha e armário.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Não use o nome genérico da vila como destino do motorista. Bishuiwan fica em outra localidade, Liangkou.",
+          "durationLabelPt": "bate-volta",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://wglj.gz.gov.cn/attachment/7/7610/7610803/9675148.pdf#page=33",
+            "https://www.bishuiwanresort.cn/Contact.html"
+          ],
+          "moods": [
+            "slow",
+            "nature"
+          ],
+          "contextPt": "A tradição termal ajuda a entender a vocação de descanso da região. Use a vila como alternativa a um resort específico.",
+          "relatedHighlightId": "hot-springs",
+          "chooseOne": "spa"
+        },
+        {
+          "id": "W0010-poi-02",
+          "name": {
+            "pt-BR": "Bishuiwan Hot Spring Resort",
+            "zh-CN": "从化碧水湾温泉度假村"
+          },
+          "queryZh": "广州市从化区 从化碧水湾温泉度假村",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Minha primeira consulta seria a este complexo junto ao rio Liuxi. Escolha os banhos externos e, se interessar, consulte os valores do escalda-pés e da massagem.",
+          "planningTipPt": "Localize 良口镇. Pergunte se há ingresso de um dia, o que inclui e se existe transporte de retorno. Não há reserva efetuada.",
+          "durationLabelPt": "3–4 h no local",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.bishuiwanresort.cn/Contact.html"
+          ],
+          "moods": [
+            "slow",
+            "nature"
+          ],
+          "contextPt": "O banho é a atividade principal. Reserve tempo para os intervalos entre piscinas e confirme a modalidade de acesso diário.",
+          "relatedHighlightId": "hot-springs",
+          "chooseOne": "spa"
+        }
+      ],
+      "artId": "city-09",
+      "highlightIds": [
+        "hot-springs",
+        "lychee"
+      ]
+    },
+    {
+      "cityId": "W0011",
+      "city": "Shenzhen",
+      "searchArea": "深圳",
+      "theme": "Shenzhen por dentro da tecnologia",
+      "places": [
+        {
+          "id": "W0011-poi-01",
+          "name": {
+            "pt-BR": "Nantou",
+            "zh-CN": "南头古城"
+          },
+          "queryZh": "深圳 南头古城",
+          "visitNotePt": "Percorra Nantou no fim da tarde. Busque os vestígios da antiga cidade murada entre fachadas comerciais e intervenções contemporâneas.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Se o hotel ficar longe ou a chegada atrasar, corte esta etapa.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_11857077.html"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "taste"
+          ],
+          "contextPt": "Nantou conserva vestígios urbanos anteriores à transformação econômica de Shenzhen. Compare um portão antigo com as novas lojas.",
+          "relatedHighlightId": "sez"
+        },
+        {
+          "id": "W0011-poi-04",
+          "name": {
+            "pt-BR": "Entrega por drone · Beiwan Lugang",
+            "zh-CN": "深圳湾公园北湾鹭港"
+          },
+          "queryZh": "深圳 深圳湾公园北湾鹭港",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Procure o armário identificado com 美团无人机 e confirme no Meituan a entrega aérea para este ponto. Se estiver disponível, peça uma bebida. Observe a aproximação, o depósito e a retirada por código.",
+          "planningTipPt": "Requer internet e pagamento compatível para pedir. Confira o armário exato antes de pagar. Se o voo estiver suspenso, não espere indefinidamente.",
+          "durationLabelPt": "1–1h30",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/LowAltitudeEconomy/Areasofapplication/logistics/content/post_11419746.html",
+            "https://cgj.sz.gov.cn/xsmh/gysz/gydt/content/post_11582922.html",
+            "https://www.cnaiplus.com/a/drone/4525596.html"
+          ],
+          "moods": [
+            "tech",
+            "photo"
+          ],
+          "contextPt": "Siga a cadeia de entrega de uma bebida, do pedido ao armário de retirada. Identifique onde termina o voo e começa a automação em terra.",
+          "relatedHighlightId": "digital",
+          "chooseOne": "drone"
+        },
+        {
+          "id": "W0011-poi-02",
+          "name": {
+            "pt-BR": "Parque da Baía de Shenzhen",
+            "zh-CN": "深圳湾公园"
+          },
+          "queryZh": "深圳 深圳湾公园",
+          "visitNotePt": "Já na baía, caminhe pela orla a partir do ponto de entrega. Observe a sinalização e como a estação de retirada se encaixa no parque.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Este é o parque do cartão anterior. Não trace uma segunda viagem para o centro genérico do parque.",
+          "durationLabelPt": "45 min",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_11857053.html"
+          ],
+          "moods": [
+            "slow",
+            "nature"
+          ],
+          "contextPt": "A orla reúne lazer e paisagem costeira. Uma pausa aqui permite observar a cidade em escala humana entre as demonstrações de tecnologia.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0011-poi-05",
+          "name": {
+            "pt-BR": "Talent Park · segunda chance",
+            "zh-CN": "深圳人才公园"
+          },
+          "queryZh": "深圳 深圳人才公园",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Procure outro ponto de entrega aérea e explore as instalações inteligentes que encontrar no parque. Use o horizonte dos edifícios de Nanshan como cenário.",
+          "planningTipPt": "É plano B para uma rota indisponível, sem garantia de voos em caso de mau tempo.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/APEC2026/about/whatson/content/post_12978643.html",
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_11857043.html"
+          ],
+          "moods": [
+            "tech",
+            "slow"
+          ],
+          "contextPt": "Use o parque como segunda tentativa para observar entregas aéreas. A disponibilidade deve ser conferida no próprio dia.",
+          "relatedHighlightId": "digital",
+          "chooseOne": "drone"
+        },
+        {
+          "id": "W0011-poi-06",
+          "name": {
+            "pt-BR": "Demonstrações de robôs em equipe",
+            "zh-CN": "深圳南山区李宁中心 机器人全场景应用展示中心"
+          },
+          "queryZh": "深圳 深圳南山区李宁中心 机器人全场景应用展示中心",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "O centro apresentou robôs de entrega entre andares e cães-robôs coordenados com robôs de limpeza. Pergunte por uma demonstração de cooperação entre máquinas.",
+          "planningTipPt": "Somente se confirmarem visita individual, horário e demonstração. Se não houver resposta, fique na baía. O centro pode atender grupos agendados.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12685334.html"
+          ],
+          "moods": [
+            "tech",
+            "design"
+          ],
+          "contextPt": "O que acontece quando um robô precisa entrar num elevador? Procure a comunicação entre máquinas e edifício se a visita for autorizada.",
+          "relatedHighlightId": "digital"
+        },
+        {
+          "id": "W0011-poi-07",
+          "name": {
+            "pt-BR": "Robot Avenue e lojas 6S",
+            "zh-CN": "坂田星河WORLD机器人6S店"
+          },
+          "queryZh": "深圳 坂田星河WORLD机器人6S店",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Procure a loja de robótica e a de IA. Pergunte pela garra robótica, pelo café preparado por robô e pelo jogo de corrida controlado por sinais cerebrais. Observe como o manipulador identifica, segura e solta os objetos.",
+          "planningTipPt": "Referência 五和大道与雅南路交汇处, Bantian, Longgang. Confirme abertura de domingo e demonstrações. Se só houver atendimento sábado, inverta os dias 6 e 7.",
+          "durationLabelPt": "2–3 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Events/Whatshappening/content/post_12953812.html",
+            "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tpxw/content/post_12300365.html"
+          ],
+          "moods": [
+            "tech",
+            "photo"
+          ],
+          "contextPt": "Compare uma demonstração com roteiro fixo e uma tarefa que exige adaptação ao ambiente. Pergunte quais sensores recebem os dados.",
+          "relatedHighlightId": "digital"
+        },
+        {
+          "id": "W0011-poi-03",
+          "name": {
+            "pt-BR": "Huaqiangbei",
+            "zh-CN": "华强北"
+          },
+          "queryZh": "深圳 华强北",
+          "visitNotePt": "Comece em 赛格广场, SEG Plaza, e passe por 华强电子世界. Compare uma placa de desenvolvimento e seus sensores com os produtos acabados. Peça uma demonstração dos óculos de IA com tradução.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Separe tempo para o deslocamento desde Bantian. Confirme o funcionamento das lojas no domingo. O objetivo é experimentar, sem obrigação de comprar.",
+          "durationLabelPt": "2–3 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/CitywalkRoutes/CyberSZ/content/post_11893874.html",
+            "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/NewsPolicies/Latestnews/content/post_13038758.html"
+          ],
+          "moods": [
+            "tech",
+            "taste"
+          ],
+          "contextPt": "Em Huaqiangbei, acompanhe um produto de trás para a frente. Compare óculos inteligentes prontos com câmeras, baterias e sensores avulsos.",
+          "relatedHighlightId": "sez"
+        },
+        {
+          "id": "W0011-poi-08",
+          "name": {
+            "pt-BR": "Parque Central de Shenzhen",
+            "zh-CN": "深圳中心公园"
+          },
+          "queryZh": "深圳 深圳中心公园",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se ainda não viu uma entrega, tente localizar a estação ativa do parque de Futian depois de Huaqiangbei.",
+          "planningTipPt": "Consulte o serviço antes de ir. Evite a viagem se já tiver visto o drone em Nanshan.",
+          "durationLabelPt": "45 min",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://www.sz.gov.cn/en_szgov/news/infocus/APEC2026/about/whatson/content/post_12978643.html",
+            "https://cgj.sz.gov.cn/xsmh/gysz/gydt/content/post_11582922.html"
+          ],
+          "moods": [
+            "slow",
+            "nature"
+          ],
+          "contextPt": "Um intervalo entre os prédios de Futian. Escolha um caminho curto se a visita aos mercados consumir a tarde.",
+          "relatedHighlightId": null
+        }
+      ],
+      "artId": "city-10",
+      "highlightIds": [
+        "sez",
+        "digital"
+      ]
+    },
+    {
+      "cityId": "W0003",
+      "city": "Xangai",
+      "searchArea": "上海",
+      "theme": "Duas margens e a cidade vertical",
+      "places": [
+        {
+          "id": "W0003-poi-01",
+          "name": {
+            "pt-BR": "Bund",
+            "zh-CN": "外滩"
+          },
+          "queryZh": "上海 外滩",
+          "visitNotePt": "Caminhe junto ao rio. Compare os edifícios históricos do Bund com as torres de Pudong e identifique três formas distintas no horizonte, a esfera, o topo vazado e a torre torcida.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Guarde um enquadramento para repetir da margem oposta.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/584672cc6d044eabb5f7f6fc9049a19f.html",
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html"
+          ],
+          "moods": [
+            "design",
+            "history",
+            "photo"
+          ],
+          "contextPt": "Na antiga frente comercial do rio, compare as cúpulas e colunas do Bund com a linha de torres da margem oposta.",
+          "relatedHighlightId": "bund-huangpu"
+        },
+        {
+          "id": "W0003-poi-02",
+          "name": {
+            "pt-BR": "Jardim Yu",
+            "zh-CN": "豫园"
+          },
+          "queryZh": "上海 豫园",
+          "visitNotePt": "No Jardim Yu, observe o jardim de pedras, os lagos e os recortes de parede. Experimente fotografar um pavilhão através de uma abertura como se fosse uma pintura.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Confira se o dia de visita está aberto e se o ingresso se refere ao jardim interno.",
+          "durationLabelPt": "1–2 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ShanghaiMust-Visit/20261211/5cffe2a6dd6b4af3898c032af9229b37.html"
+          ],
+          "moods": [
+            "design",
+            "history",
+            "slow"
+          ],
+          "contextPt": "O jardim clássico revela a paisagem em partes. Procure uma abertura na parede que funcione como moldura para o pavilhão seguinte.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0003-poi-03",
+          "name": {
+            "pt-BR": "Cidade antiga",
+            "zh-CN": "城隍庙旅游区"
+          },
+          "queryZh": "上海 城隍庙旅游区",
+          "visitNotePt": "Saia para as ruas em volta do Templo do Deus da Cidade e procure uma casa de 小笼包, os bolinhos recheados com caldo. Compare as lojas movimentadas com o interior do jardim.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Evite passar a manhã inteira em filas se quiser explorar a cidade antiga.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/assets/Download/Top%20Shanghai%20picks%20for%20foreign%20tourists%20%282%20MB%29.pdf#page=4"
+          ],
+          "moods": [
+            "taste",
+            "history"
+          ],
+          "contextPt": "Os mercados nos arredores do templo misturam devoção, comércio e comida. Procure uma casa de bolinhos com caldo.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0003-poi-04",
+          "name": {
+            "pt-BR": "Rua Wukang",
+            "zh-CN": "武康路"
+          },
+          "queryZh": "上海 武康路",
+          "visitNotePt": "Comece no Wukang Mansion, 武康大楼, de formato triangular. Procure varandas curvas, tijolos aparentes e entradas discretas das antigas residências.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Observe as casas privadas da rua, sem entrar nos pátios.",
+          "durationLabelPt": "1h30",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20231218/596192f5f59048bbbc3fa54d92304e93.html"
+          ],
+          "moods": [
+            "design",
+            "history",
+            "photo"
+          ],
+          "contextPt": "A planta triangular do Wukang Mansion responde ao cruzamento. Siga a fachada até a ponta e compare a largura das janelas.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0003-poi-05",
+          "name": {
+            "pt-BR": "Rua Anfu",
+            "zh-CN": "安福路"
+          },
+          "queryZh": "上海 安福路",
+          "visitNotePt": "Complete a caminhada com uma pausa em Anfu. Faça uma pequena coleção fotográfica de vitrines, portas e fachadas residenciais.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Combine com Wukang no mesmo passeio.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "base",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20231218/596192f5f59048bbbc3fa54d92304e93.html"
+          ],
+          "moods": [
+            "slow",
+            "design",
+            "taste"
+          ],
+          "contextPt": "Repare em como cafés e pequenas lojas ocupam a frente de uma rua residencial. Compare portas antigas e novas vitrines.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0003-poi-12",
+          "name": {
+            "pt-BR": "Museu de Xangai · sede leste",
+            "zh-CN": "上海博物馆东馆"
+          },
+          "queryZh": "上海 上海博物馆东馆",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Comece pelos selos, siga para caligrafia e termine na pintura chinesa. Observe o vermelho dos carimbos, as pinceladas secas e os espaços vazios. Procure 梅 nos títulos das obras em exposição.",
+          "planningTipPt": "Confira a rotação de obras e as salas abertas. Não há garantia de uma pintura específica de ameixeira. Leve o passaporte.",
+          "durationLabelPt": "3–4 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ArtCulture-Venues/20261218/c22d5e38c144414092e621cf1143cde4.html",
+            "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east"
+          ],
+          "moods": [
+            "history",
+            "design",
+            "slow"
+          ],
+          "contextPt": "Nos rolos chineses, selos de artistas e colecionadores registram a circulação das obras. Procure diferentes marcas vermelhas no mesmo papel.",
+          "relatedHighlightId": null,
+          "chooseOne": "museum"
+        },
+        {
+          "id": "W0003-poi-06",
+          "name": {
+            "pt-BR": "Museu de Xangai · Praça do Povo",
+            "zh-CN": "上海博物馆人民广场馆"
+          },
+          "queryZh": "上海 上海博物馆人民广场馆",
+          "visitNotePt": "Mantenha a unidade da Praça do Povo se houver ali uma exposição temporária que você prefira. Compare a programação das duas sedes.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Para seu interesse em tinta e caligrafia, priorize a sede leste. Não atravesse a cidade para encaixar as duas no mesmo dia.",
+          "durationLabelPt": "meio dia",
+          "priorityPt": "alternativa",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ArtCulture-Venues/20261218/c22d5e38c144414092e621cf1143cde4.html"
+          ],
+          "moods": [
+            "history",
+            "design"
+          ],
+          "contextPt": "Use esta sede para uma exposição específica. Compare a forma do edifício com as formas dos objetos que encontrar no acervo.",
+          "relatedHighlightId": null,
+          "chooseOne": "museum"
+        },
+        {
+          "id": "W0003-poi-13",
+          "name": {
+            "pt-BR": "Shanghai Tower · Top of Shanghai",
+            "zh-CN": "上海中心大厦 上海之巅观光厅"
+          },
+          "queryZh": "上海 上海中心大厦 上海之巅观光厅",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Suba ao 118º andar, a 546 m. Dê uma volta completa, encontre a Pérola Oriental abaixo de você e siga a curva do Huangpu até o Bund. Tente chegar ao mirante com luz para ver a transição para a noite.",
+          "planningTipPt": "Endereço 上海市浦东新区陆家嘴环路479号. Consulte o horário de entrada e a visibilidade antes de comprar. A altura total do edifício é 632 m.",
+          "durationLabelPt": "1h30–2 h",
+          "priorityPt": "prioridade",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html",
+            "https://english.shanghai.gov.cn/en-SightseeingSpotlights-Videos-WhatsNew/20260522/85e9679e0c4f45a29508d952d74308a5.html",
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html"
+          ],
+          "moods": [
+            "tech",
+            "design",
+            "photo"
+          ],
+          "contextPt": "Procure a torção da fachada antes de entrar. Lá em cima, acompanhe a curva do Huangpu para localizar os dois lados da cidade.",
+          "relatedHighlightId": "oriental-pearl"
+        },
+        {
+          "id": "W0003-poi-14",
+          "name": {
+            "pt-BR": "SKY632 · amortecedor da torre",
+            "zh-CN": "上海中心大厦 SKY632"
+          },
+          "queryZh": "上海 上海中心大厦 SKY632",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Nos andares 125 e 126, a experiência multimídia combina projeção, música e luz ao redor do sistema de amortecimento do edifício. Procure como a massa suspensa se relaciona com o movimento da torre.",
+          "planningTipPt": "Confirme a sessão e a modalidade de ingresso. Não presuma que o bilhete do 118º inclua o espetáculo.",
+          "durationLabelPt": "mesma torre",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html"
+          ],
+          "moods": [
+            "tech",
+            "design"
+          ],
+          "contextPt": "O amortecedor reduz a oscilação da estrutura. A instalação transforma uma peça de engenharia geralmente escondida em parte da visita.",
+          "relatedHighlightId": null,
+          "partOf": "W0003-poi-13"
+        },
+        {
+          "id": "W0003-poi-07",
+          "name": {
+            "pt-BR": "Zhujiajiao · opcional",
+            "zh-CN": "朱家角古镇"
+          },
+          "queryZh": "上海 朱家角古镇",
+          "visitNotePt": "Comece pela ponte Fangsheng, caminhe pelas ruelas e compare as margens com Fenghuang. Se os barcos estiverem operando, pergunte onde termina o passeio antes de comprar.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "É uma saída do centro. Se já estiver satisfeita com as vilas de Hunan, preserve o dia de descanso.",
+          "durationLabelPt": "meio dia longo",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-HeritageZones/20240827/66903de4b44047a5aeb1284a2148fc09.html",
+            "https://english.shanghai.gov.cn/assets/Download/Top%20Shanghai%20picks%20for%20foreign%20tourists%20%282%20MB%29.pdf#page=4"
+          ],
+          "moods": [
+            "slow",
+            "design",
+            "nature"
+          ],
+          "contextPt": "Na vila de canais, observe como a altura das pontes permite a passagem de embarcações. Compare a paisagem com as casas suspensas de Hunan.",
+          "relatedHighlightId": null
+        },
+        {
+          "id": "W0003-poi-08",
+          "name": {
+            "pt-BR": "Lujiazui",
+            "zh-CN": "陆家嘴"
+          },
+          "queryZh": "上海 陆家嘴",
+          "visitNotePt": "Depois do check-in, se tiver vontade, caminhe pelas passarelas de Lujiazui e compare as silhuetas das três torres.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Volte quando quiser para curtir a vista do quarto.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html"
+          ],
+          "moods": [
+            "design",
+            "tech"
+          ],
+          "contextPt": "Cada torre resolve a altura de um jeito. Procure os degraus da Jin Mao, o recorte do World Financial Center e a espiral da Shanghai Tower.",
+          "relatedHighlightId": "oriental-pearl"
+        },
+        {
+          "id": "W0003-poi-09",
+          "name": {
+            "pt-BR": "Torre Pérola Oriental",
+            "zh-CN": "东方明珠广播电视塔"
+          },
+          "queryZh": "上海 东方明珠广播电视塔",
+          "visitNotePt": "Reserve a Pérola Oriental para a foto clássica de Xangai. Se quiser entrar, pesquise a passarela de vidro e a exposição histórica. É uma experiência separada da Shanghai Tower.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "A foto da margem pode bastar para esta tarde.",
+          "durationLabelPt": "45 min por fora",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html"
+          ],
+          "moods": [
+            "photo",
+            "design",
+            "tech"
+          ],
+          "contextPt": "As esferas tornam a torre de televisão reconhecível de longe. Tente enquadrá-las entre os prédios a partir da passarela.",
+          "relatedHighlightId": "oriental-pearl"
+        },
+        {
+          "id": "W0003-poi-10",
+          "name": {
+            "pt-BR": "Passeio à margem de Pudong",
+            "zh-CN": "滨江大道陆家嘴段"
+          },
+          "queryZh": "上海 滨江大道陆家嘴段",
+          "visitNotePt": "Se quiser sair, fotografe o Bund da margem de Pudong e compare com a foto da margem oposta.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Mantenha a noite leve. Pule a caminhada se houver chuva.",
+          "durationLabelPt": "45–60 min",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/584672cc6d044eabb5f7f6fc9049a19f.html",
+            "https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/474fc35ff5a54d51aeeb68b2cb981088.html"
+          ],
+          "moods": [
+            "slow",
+            "photo"
+          ],
+          "contextPt": "Reconheça os prédios que você viu de perto no Bund. Desta margem, o conjunto histórico forma uma linha quase contínua.",
+          "relatedHighlightId": "bund-huangpu"
+        },
+        {
+          "id": "W0003-poi-15",
+          "name": {
+            "pt-BR": "Balsa urbana pelo Huangpu",
+            "zh-CN": "东昌路渡口"
+          },
+          "queryZh": "上海 东昌路渡口",
+          "coordinates": null,
+          "verification": "search-only",
+          "visitNotePt": "Se quiser terminar no Bund, procure a linha 东金线 entre Dongchang Road e Jinling East Road. Veja a cidade da altura da água depois de observá-la do alto.",
+          "planningTipPt": "Confirme horários e sentido. Se estiver hospedada em Pudong, faça o passeio em outro dia ou planeje a volta.",
+          "durationLabelPt": "30–60 min",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261120/9bc15216333f460ea070fdc0720c8724.html",
+            "https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/474fc35ff5a54d51aeeb68b2cb981088.html"
+          ],
+          "moods": [
+            "slow",
+            "photo"
+          ],
+          "contextPt": "A balsa faz parte do transporte urbano. No meio da travessia, compare a altura aparente dos edifícios nas duas margens.",
+          "relatedHighlightId": "bund-huangpu"
+        },
+        {
+          "id": "W0003-poi-11",
+          "name": {
+            "pt-BR": "Jing’an · opcional",
+            "zh-CN": "静安寺"
+          },
+          "queryZh": "上海 静安寺",
+          "visitNotePt": "Se tiver tempo, visite os pátios de Jing’an e observe como as coberturas do templo se destacam entre os prédios comerciais.",
+          "coordinates": null,
+          "verification": "search-only",
+          "planningTipPt": "Só se a hospedagem, a arrumação das malas e o voo permitirem.",
+          "durationLabelPt": "1 h",
+          "priorityPt": "extra",
+          "sourceUrls": [
+            "https://english.shanghai.gov.cn/en-240-hourtransfer-stayinShanghai/20240104/3b5c92d3c61a4cdc9aa65e1c970ed9a8.html"
+          ],
+          "moods": [
+            "history",
+            "slow"
+          ],
+          "contextPt": "As coberturas do templo criam um horizonte baixo em meio às torres comerciais. Observe o contraste a partir da calçada.",
+          "relatedHighlightId": null
+        }
+      ],
+      "artId": "city-11",
+      "highlightIds": [
+        "oriental-pearl",
+        "bund-huangpu"
+      ]
+    }
+  ]
+}

@@ -23,6 +23,8 @@ import {
   Phonetics,
   Radicals,
   Scenes,
+  SceneSigns,
+  Situations,
   SongIndex,
   Sources,
   Strokes,
@@ -46,6 +48,8 @@ import {
   type Radical,
   type Scene,
   type SceneExtension,
+  type SceneSign,
+  type Situation,
   type SongVerse,
   type Source,
   type StrokeData,
@@ -100,6 +104,10 @@ export interface Content {
   scenes: Scene[];
   sceneExt: Map<string, SceneExtension>;
   dialogues: Dialogue[];
+  /* SITUATIONS: study situations, each in one scene and some cities. */
+  situations: Situation[];
+  /** What each sign suggests, by `sceneId signId`. */
+  sceneSigns: Map<string, SceneSign>;
   /* JOURNEY and CULTURE: joined by cityId and topicKey. */
   cityExt: Map<string, CityExtension>;
   culture: CultureTopic[];
@@ -167,6 +175,8 @@ export const FILES = {
   cultureExt: ['culture-extension.json', CultureExtension],
   periods: ['periods.json', Periods],
   dialogues: ['dialogue-extension.json', DialogueExtension],
+  situations: ['situations.json', Situations],
+  sceneSigns: ['scene-signs.json', SceneSigns],
   sources: ['sources.json', Sources],
   media: ['media.json', MediaRefs],
   localMedia: ['media-local.json', LocalMediaList],
@@ -259,6 +269,8 @@ export const PARTS = {
   scenes: (r: Raw['scenes']) => ({ scenes: r }),
   travelExt: (r: Raw['travelExt']) => ({ sceneExt: new Map(r.map((x) => [x.sceneId, x])) }),
   dialogues: (r: Raw['dialogues']) => ({ dialogues: r }),
+  situations: (r: Raw['situations']) => ({ situations: r }),
+  sceneSigns: (r: Raw['sceneSigns']) => ({ sceneSigns: new Map(r.map((x) => [`${x.sceneId} ${x.signId}`, x])) }),
   journeyExt: (r: Raw['journeyExt']) => ({ cityExt: new Map(r.map((x) => [x.cityId, x])) }),
   culture: (r: Raw['culture']) => ({ culture: byOrder(r) }),
   cultureExt: (r: Raw['cultureExt']) => {
@@ -287,7 +299,7 @@ export const FIELD_FILE: Record<Exclude<keyof Content, 'review'>, PartKey> = {
   entries: 'dictionary', characters: 'dictionary', words: 'dictionary', expressions: 'dictionary', byGlyph: 'dictionary', lessonsByRadical: 'dictionary', otherGlyphs: 'dictionary',
   audio: 'audioIndex',
   radicals: 'radicals', radicalList: 'radicals', graph: 'graph', notes: 'notes', variants: 'variants',
-  scenes: 'scenes', sceneExt: 'travelExt', dialogues: 'dialogues',
+  scenes: 'scenes', sceneExt: 'travelExt', dialogues: 'dialogues', situations: 'situations', sceneSigns: 'sceneSigns',
   cityExt: 'journeyExt', culture: 'culture', articles: 'cultureExt', articlesByTopic: 'cultureExt', periods: 'periods', sources: 'sources', media: 'media', localMedia: 'localMedia',
   music: 'music', songVerses: 'songIndex', tones: 'tones', syllables: 'syllables', reference: 'phonetics', writing: 'writing', strokes: 'strokes',
 };
@@ -338,6 +350,8 @@ export function buildContent(raw: FullRaw): Content {
     ...PARTS.scenes(raw.scenes),
     ...PARTS.travelExt(raw.travelExt),
     ...PARTS.dialogues(raw.dialogues),
+    ...PARTS.situations(raw.situations),
+    ...PARTS.sceneSigns(raw.sceneSigns),
     ...PARTS.journeyExt(raw.journeyExt),
     ...PARTS.culture(raw.culture),
     ...PARTS.cultureExt(raw.cultureExt),
@@ -416,6 +430,15 @@ export function reviewOf(c: Omit<Content, 'review'>, audio: { total: number; ver
     refs(`dialogue ${d.id}`, [d.sceneId], sceneIds, 'scene');
     check(`dialogue ${d.id}`, d.turns.map((t) => t.ref));
   }
+  for (const s of c.situations) {
+    refs(`situation ${s.id}`, [s.sceneId], sceneIds, 'scene');
+    refs(`situation ${s.id}`, s.cityIds, c.cityIds, 'city');
+    check(`situation ${s.id}`, [...s.entryIds, ...s.exchanges.flatMap((x) => [x.traveller, x.reply])]);
+  }
+  for (const s of c.sceneSigns.values()) {
+    refs(`sign ${s.signId}`, [s.sceneId], sceneIds, 'scene');
+    check(`sign ${s.signId}`, [s.signId, ...s.phrases]);
+  }
   for (const [id] of c.media) if (!c.localMedia.has(id)) review.push({ area: 'image', ref: id, detail: 'not saved in the app; Meihua illustration shown instead' });
   return review;
 }
@@ -457,6 +480,9 @@ export function pathsThrough(c: Pick<Content, 'graph'>, id: string): { path: num
 export function isAutoHidden(e: Entry): boolean {
   return ('neverAutoShow' in e && !!e.neverAutoShow) || ('personalExample' in e && !!e.personalExample);
 }
+
+/** Something the reader may hear in a study situation: listed and searchable, but not a phrase of their own. */
+export const isHeard = (e: Entry): boolean => 'heard' in e && !!e.heard;
 
 export function occurrencesOf(c: Pick<Content, 'graph' | 'entries'>, glyph: string, excludeId?: string): Entry[] {
   return (c.graph.occurrences[glyph] ?? [])

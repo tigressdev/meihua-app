@@ -3,6 +3,7 @@ import { deleteDB } from 'idb';
 import { beforeEach, describe, expect, it } from 'vitest';
 import type { Content } from '../content/store';
 import { bookmarks, favorites, recentEntries, travelPocket } from '../persistence/collection';
+import { placeNames } from '../journeyGuide/names';
 import { closeDb, DB_NAME } from '../persistence/db';
 import { realStore } from '../test/content';
 import { cardPieces, hangs, layoutCard, splitInto } from '../components/cardLines';
@@ -34,6 +35,15 @@ describe('saved things are references', () => {
     expect(seen('song:v03')).toEqual(['一剪梅', '/song?verse=v03', 'music']);
     const d = c.dialogues[0]!;
     expect(seen(`dialogue:${d.id}`)?.[1]).toBe(`/travel/${d.sceneId}#${d.id}`);
+  });
+  it('names a place of the guide once its names have arrived, in the only language they have', () => {
+    expect(parseSaved('poi:W0003-poi-13')).toEqual({ kind: 'poi', ref: 'W0003-poi-13' });
+    expect(viewOf(c, 'poi:W0003-poi-13')).toBeNull();
+    const v = viewOf({ ...c, places: placeNames }, 'poi:W0003-poi-13')!;
+    expect([v.zh, v.to, v.groups.join(), v.lang, v.entry]).toEqual([placeNames.get('W0003-poi-13')!.zh, '/journey/W0003?poi=W0003-poi-13', 'travel', 'pt-BR', undefined]);
+    expect(v.text['pt-BR']).toBe(placeNames.get('W0003-poi-13')!.pt);
+    expect(placeNames.size).toBe(61);
+    expect(viewOf({ ...c, places: placeNames }, 'poi:W0003-poi-99')).toBeNull();
   });
   it('drops what the content does not have, and waits for what has not loaded', () => {
     for (const id of ['entry:W9999', 'city:W0304', 'landmark:none', 'song:x', 'nonsense', 'entry:', ':W0001', 'other:W0001']) expect(viewOf(c, id), id).toBeNull();

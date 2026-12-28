@@ -43,20 +43,26 @@ Os corpos de artigos longos ficam em arquivos próprios (`public/content/article
 
 ## Fontes chinesas
 
-As famílias completas somam mais de quinhentos arquivos. O app carrega três subconjuntos (`src/assets/fonts`) com os caracteres que o acervo usa: 1.619 em cada peso da Noto Sans SC e 1.147 na LXGW WenKai. As famílias completas continuam em `dist/assets` e só são pedidas, em fatias, quando aparece um caractere fora do subconjunto, por exemplo algo digitado na busca. `scripts/font-coverage.mjs` roda antes de cada build e avisa se um conteúdo novo pede atualizar os subconjuntos.
+As famílias completas somam mais de quinhentos arquivos. O app carrega três subconjuntos (`src/assets/fonts`) com os caracteres que o acervo usa: 1.672 em cada peso da Noto Sans SC e 1.191 na LXGW WenKai. As famílias completas continuam em `dist/assets` e só são pedidas, em fatias, quando aparece um caractere fora do subconjunto, por exemplo algo digitado na busca. `scripts/font-coverage.mjs` roda antes de cada build e avisa se um conteúdo novo pede atualizar os subconjuntos.
 
 ## Dados da leitora
 
-`src/persistence` usa IndexedDB (banco `meihua`, versão 1), com uma tabela por assunto: `settings`, `progress`, `learningEvents`, `learningState`, `sessions`, `favorites`, `travelPocket`, `recentEntries`, `bookmarks`, `downloadPackages`, `assetMetadata`, `contentVersions` e `backups`.
+`src/persistence` usa IndexedDB (banco `meihua`, versão 2), com uma tabela por assunto: `settings`, `progress`, `learningEvents`, `learningState`, `sessions`, `favorites`, `travelPocket`, `recentEntries`, `bookmarks`, `downloadPackages`, `assetMetadata`, `contentVersions`, `backups` e, desde a versão 2, `journeyPlans`, `journeyVisits` e `journeyPins`.
 
 - Na primeira abertura, o progresso antigo do `localStorage` é validado, copiado e guardado também como estava. Repetir a migração não muda nada.
 - Preferências pequenas (idioma, velocidade, menu) continuam também no `localStorage`, porque precisam existir antes do primeiro quadro da tela.
 - Sem IndexedDB (algumas janelas privadas) o app funciona em memória e avisa que nada ficará guardado.
 - Backup e restauração ficam em Preferências: arquivo `meihua-backup-AAAA-MM-DD.json`, com prévia, escolha entre juntar e substituir, e opção de desfazer.
+- Calendário, hospedagens, visitas e pontos de retorno ficam fora desse backup. Eles têm uma cópia própria, pedida em Minha viagem ([JOURNEY.md](JOURNEY.md)).
+- Se outra janela ainda segura o banco da versão anterior, a página da viagem avisa e continua sozinha quando ela fecha.
 
 ## Offline
 
 Service worker próprio (`src/sw`), sem Workbox: precisávamos responder a pedidos `Range` a partir do cache, conferir cada arquivo por hash e nunca entregar HTML no lugar de um áudio ou imagem que falta. Os detalhes estão em [OFFLINE.md](OFFLINE.md).
+
+## Guia da jornada
+
+Os 61 lugares, o plano da viagem e o ponto de retorno ficam em `src/journeyGuide`: regras puras em `core`, armazenamento em `store`, telas em `ui`. O guia só é pedido ao abrir uma página da Jornada, e o dicionário não o carrega. `VITE_JOURNEY_GUIDE=off` gera um app sem essa parte. Formato do arquivo, regras e volta atrás estão em [JOURNEY.md](JOURNEY.md).
 
 ## Navegação
 
@@ -74,6 +80,7 @@ Toda ida a uma ficha leva um bilhete de volta em `?ret=` (por exemplo `ret=song:
 | Exemplos pessoais não aparecem em listas | `personalExample` e `neverAutoShow`, em `src/content/store.ts` |
 | Um áudio de cada vez | `src/audio/clips.ts` |
 | Nenhum download grande sem um toque | só `src/offline/packManager.ts` baixa pacotes |
+| Nenhuma posição lida sem um toque, nenhum hotel fora do aparelho | `src/journeyGuide/core`, regras em [JOURNEY.md](JOURNEY.md) |
 
 ## Dependências
 
@@ -85,4 +92,5 @@ Em uso: React, React Router, Zod, Lucide, `idb` (acesso ao IndexedDB, cerca de 1
 - Novo tipo de exercício: um gerador em `src/learning/generators` e uma linha em `eligibility.ts`.
 - Nova relação: uma regra em `src/knowledge/provenance.ts` e uma família em `edges.ts`.
 - Novo pacote offline: uma lista em `scripts/pwa-packs.mjs`.
+- Novo lugar no guia: uma ficha em `src/journeyGuide/data/guide.json`, conferida por `npm run validate:guide`.
 - Funções desligadas por opção: `flags` em `navigation.json` do acervo, como `writingEnabled`.

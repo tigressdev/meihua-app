@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RECORDS = ROOT / "src" / "meihuaUX" / "media.json"
 EXTRA_RECORDS = ROOT / "src" / "data" / "media-extra.json"
 PACKS = ROOT / "editorial" / "packs"
+PLACE_PHOTOS = ROOT / "src" / "journeyGuide" / "data" / "photos.json"
 RELATIONS = ROOT / "src" / "meihuaUX" / "relations.json"
 MANIFEST = ROOT / "src" / "data" / "media-manifest.json"
 CREDITS = ROOT / "public" / "culture" / "credits.json"

@@ -1,0 +1,110 @@
+/* The photograph of a place inside a paifang gate: ink eaves, wine posts, fading to the card on the right and below. */
+.jg-place-btn:has(.mh-portal) {
+  grid-template-columns: auto minmax(0, 1fr) 20px;
+  gap: 8px;
+  min-height: 94px;
+  padding: 3px 12px 3px 5px;
+}
+.mh-portal {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: clamp(94px, 32vw, 128px);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  pointer-events: none;
+}
+.mh-portal > img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+.mh-portal-photo {
+  left: 12%;
+  top: 20%;
+  width: 74%;
+  height: 79%;
+  object-fit: cover;
+  filter: saturate(0.82);
+}
+.mh-portal::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset: 19% 13% 0 11%;
+  background: linear-gradient(90deg, transparent 54%, rgb(255 255 255 / 0.84) 88%, #fff), linear-gradient(transparent 66%, #fff);
+}
+.mh-portal-frame {
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* A place without a photograph keeps its icon, and its name starts where the others do. */
+.jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
+  grid-template-columns: clamp(94px, 32vw, 128px) minmax(0, 1fr) 20px;
+  gap: 8px;
+  padding: 12px 12px 12px 5px;
+}
+.jg-places:has(.mh-portal) .jg-place-btn > .jg-place-ic {
+  place-self: center;
+}
+/* Narrow phones and large letters: the words keep the room. */
+@media (max-width: 365px), (max-width: 24em) {
+  .jg-place-btn:has(.mh-portal) {
+    gap: 6px;
+    padding-right: 8px;
+  }
+  .jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
+    grid-template-columns: 94px minmax(0, 1fr) 20px;
+    gap: 6px;
+    padding-right: 8px;
+  }
+  .mh-portal {
+    width: 94px;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .mh-portal-photo {
+    transition: filter 0.17s ease;
+  }
+  .jg-place-btn:hover .mh-portal-photo {
+    filter: none;
+  }
+}
+
+/* The same photograph at full size once the place is open, whole and with its credit. */
+/* A panorama scrolls inside the card. It never decides how wide the card is. */
+.jg-photo {
+  contain: inline-size;
+  min-width: 0;
+  margin: 14px 0 0;
+}
+.jg-photo > img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 56vh;
+  max-height: 56svh;
+  border-radius: 14px;
+  background: var(--opal);
+}
+.jg-photo figcaption {
+  margin-top: 6px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.jg-photo figcaption > span {
+  display: block;
+}
+.jg-photo-credit {
+  color: var(--ink-2);
+  font-size: 0.86rem;
+}
+.jg-photo-credit a {
+  display: inline-block;
+  padding-block: 4px;
+  color: var(--interact);
+}

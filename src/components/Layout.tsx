@@ -12,6 +12,7 @@ import { useConnectionLine } from '../offline/status';
 import { PageGuard } from './PageGuard';
 import { Toaster } from './Toaster';
 import { UpdateBar } from './UpdateBar';
+import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 
 /** Rail order: Dictionary, Music, My journey, Culture (Helen's UX kit). */
 const RAIL = ['dictionary', 'music', 'journey', 'culture'] as const;
@@ -145,7 +146,7 @@ export function Layout() {
         <Rail locale={locale} paths={railPaths} active={railActive} />
         <main id="main" ref={main} tabIndex={-1}>
           {activeMacro && tabs.length > 1 && (
-            <nav ref={tabBar} className={`subnav ${location.pathname.startsWith(`${travel.route}/`) ? 'subnav-scene' : ''} ${tabs.length > 3 ? 'subnav-many' : ''}`} aria-label={pick(activeMacro.label)}>
+            <nav ref={tabBar} className={`subnav ${location.pathname.startsWith(`${travel.route}/`) || (JOURNEY_GUIDE && location.pathname.startsWith('/journey/')) ? 'subnav-scene' : ''} ${tabs.length > 3 ? 'subnav-many' : ''}`} aria-label={pick(activeMacro.label)}>
               <ul>
                 {tabs.map((ch) => (
                   <li key={ch.route}>

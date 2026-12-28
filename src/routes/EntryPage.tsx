@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, Presentation } from 'lucide-react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { Need } from '../content/Need';
-import { componentsOf, glyphsOf, isAutoHidden, kindOf, notesFor, occurrencesOf, pathsThrough, variantFor } from '../content/store';
+import { componentsOf, glyphsOf, isAutoHidden, isHeard, kindOf, notesFor, occurrencesOf, pathsThrough, variantFor } from '../content/store';
 import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { Reading } from '../components/Reading';
@@ -100,6 +100,7 @@ function EntryHeader({ entry }: { entry: Entry }) {
           </p>
         )}
         <CategoryBadge entry={entry} />
+        {isHeard(entry) && <p className="muted small">{t('travelStaff')}</p>}
         {phone && <PhoneActions entry={entry} />}
         <EntryActions entry={entry} />
         {isShortThirdPair(entry.tone) && kind === 'word' && (

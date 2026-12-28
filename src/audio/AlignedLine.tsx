@@ -1,5 +1,5 @@
 import { X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { useLocale } from '../i18n/locale';
@@ -19,24 +19,27 @@ export function loadView(): View {
   try {
     const v = JSON.parse(localStorage.getItem(KEY) ?? '{}') as { reading?: string; tr?: string };
     return {
-      reading: v.reading === 'customPt' ? 'customPt' : 'pinyin',
+      // Her own phonetics until a layer is chosen; a choice that was saved is kept.
+      reading: v.reading === 'pinyin' ? 'pinyin' : 'customPt',
       tr: (['en', 'pt-BR', 'ru', 'off'] as const).find((x) => x === v.tr) ?? 'en',
     };
   } catch {
-    return { reading: 'pinyin', tr: 'en' };
+    return { reading: 'customPt', tr: 'en' };
   }
 }
 
 /** Discreet selectors for the reading layer and the translation language, remembered locally. */
 export function LayerControls({ view, setView }: { view: View; setView: (v: View) => void }) {
   const { t } = useLocale();
-  useEffect(() => {
+  // Written only when somebody chooses: opening the page is not a choice.
+  const choose = (v: View) => {
+    setView(v);
     try {
-      localStorage.setItem(KEY, JSON.stringify(view));
+      localStorage.setItem(KEY, JSON.stringify(v));
     } catch {
       /* keep in memory */
     }
-  }, [view]);
+  };
   const LANGS: { v: Tr; label: string }[] = [
     { v: 'en', label: 'English' },
     { v: 'pt-BR', label: `Português (${t('draft')})` },
@@ -47,14 +50,14 @@ export function LayerControls({ view, setView }: { view: View; setView: (v: View
     <div className="aligned-controls">
       <label>
         <span className="sr-only">{t('readingLayer')}</span>
-        <select value={view.reading} onChange={(e) => setView({ ...view, reading: e.target.value as Reading })}>
+        <select value={view.reading} onChange={(e) => choose({ ...view, reading: e.target.value as Reading })}>
           <option value="pinyin">Pinyin</option>
           <option value="customPt">{t('customPhonetic')}</option>
         </select>
       </label>
       <label>
         <span className="sr-only">{t('translationLayer')}</span>
-        <select value={view.tr} onChange={(e) => setView({ ...view, tr: e.target.value as Tr })}>
+        <select value={view.tr} onChange={(e) => choose({ ...view, tr: e.target.value as Tr })}>
           {LANGS.map((l) => (
             <option key={l.v} value={l.v}>
               {l.label}

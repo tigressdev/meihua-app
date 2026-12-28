@@ -15,6 +15,8 @@ export const DOMAINS = {
   KNOWLEDGE: ['radicals', 'graph', 'notes', 'variants'],
   /** Scenes, phrase cards and sample dialogues. */
   TRAVEL: ['scenes', 'travelExt', 'dialogues'],
+  /** Study situations and the phrases each sign suggests: asked for by a scene, a chosen city or a search among the scenes. Pages work without them. */
+  SITUATIONS: ['situations', 'sceneSigns'],
   /** City pages: sights, credits, and the names of the scenes and topics they link to. */
   JOURNEY: ['journeyExt', 'scenes', 'culture', 'sources', 'media', 'localMedia'],
   /** Topics, articles, sources and pictures. */
@@ -67,7 +69,8 @@ export function domainsForPath(pathname: string, search = ''): Domain[] {
     case 'pronunciation':
       return ['DICTIONARY', 'KNOWLEDGE', 'PRONUNCIATION'];
     case 'journey':
-      return b ? ['DICTIONARY', 'JOURNEY'] : ['DICTIONARY'];
+      // The calendar and the preparation only need the names of the cities.
+      return b && b !== 'plan' && b !== 'prepare' ? ['DICTIONARY', 'JOURNEY'] : ['DICTIONARY'];
     case 'travel':
     case 'pocket':
       return ['DICTIONARY', 'TRAVEL'];

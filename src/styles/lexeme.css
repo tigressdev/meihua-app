@@ -120,11 +120,13 @@
   margin: 0;
 }
 
-/* ---- single characters, side by side ---- */
+/* ---- single characters, side by side ----
+   The answer takes a line of its own under the row of the open cell, so that its neighbours stay as they are. The
+   list, the word and the answer share one grid: li and .lexeme draw nothing themselves. */
 .lexemes-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
-  align-items: start;
+  grid-auto-flow: row dense;
   gap: 8px;
   max-width: none;
   overflow: visible;
@@ -134,20 +136,36 @@
   box-shadow: none;
 }
 .lexemes-grid > li,
-.lexemes-grid > li + li {
-  border: 1px solid var(--edge);
+.lexemes-grid .lexeme {
+  display: contents;
+}
+.lexemes-grid .lexeme-panel:not([data-open]) {
+  display: none;
+}
+.lexemes-grid .lexeme-panel {
+  grid-column: 1 / -1;
   border-radius: 18px;
-  background: var(--card);
-  overflow: hidden;
+  background: var(--tint);
 }
 .lexemes-grid .lexeme-word {
   position: relative;
   flex-direction: column;
   justify-content: center;
   gap: 0;
+  min-width: 0;
   min-height: 98px;
   padding: 10px 4px 6px;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: var(--card);
   text-align: center;
+}
+.lexemes-grid .lexeme[data-open] .lexeme-word {
+  border-color: var(--wine);
+  background: var(--tint);
+}
+.lexemes-grid .lexeme-word:focus-visible {
+  border-radius: 18px;
 }
 .lexemes-grid .lexeme-text {
   flex: none;
@@ -165,15 +183,7 @@
   overflow-wrap: anywhere;
 }
 .lexemes-grid .lexeme-answer {
-  flex-direction: column;
-  padding: 0 6px 10px;
-  text-align: center;
-}
-.lexemes-grid .lexeme-gloss {
-  flex: none;
-  max-width: 100%;
-  font-size: 0.92rem;
-  line-height: 1.25;
+  padding: 8px 16px 8px 10px;
 }
 
 /* ---- the examples of a syllable ---- */

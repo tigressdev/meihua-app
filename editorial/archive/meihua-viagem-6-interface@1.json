@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "packId": "meihua-viagem-6-interface",
+  "version": 1,
+  "title": "Viagem 6 • chinês da interface",
+  "createdAt": "2026-12-24",
+  "mode": "incremental",
+  "replaces": [],
+  "ui": {
+    "lx_study": {
+      "zh-CN": "查看完整词条"
+    },
+    "lx_quick": {
+      "zh-CN": "返回快速查词"
+    },
+    "lx_studyHint": {
+      "zh-CN": "点按词语，查看完整词条。"
+    },
+    "sc_reply": {
+      "zh-CN": "对方可能怎么说？"
+    },
+    "sc_reveal": {
+      "zh-CN": "显示回答"
+    },
+    "sc_allPhrases": {
+      "zh-CN": "全部短语"
+    }
+  }
+}

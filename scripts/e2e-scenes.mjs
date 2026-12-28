@@ -11,7 +11,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? 'e2e-shots';
 mkdirSync(SHOTS, { recursive: true });
-const only = (process.env.E2E_ONLY ?? 'sizes,use,return,every-320,every-390,reading,offline').split(',');
+const only = (process.env.E2E_ONLY ?? 'sizes,use,situations,signs,languages,return,every-320,every-390,reading,offline').split(',');
 const chrome = process.env.CHROME_PATH ?? ['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', '/usr/bin/google-chrome'].find((p) => existsSync(p));
 const results = [];
 const check = (name, ok, detail = '') => {
@@ -20,7 +20,13 @@ const check = (name, ok, detail = '') => {
 };
 const json = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const EXT = json('extension/data/travel-extension.json');
+const SITUATIONS = json('public/content/situations.json');
+const SIGNS = json('public/content/scene-signs.json');
+const inScene = (id) => SITUATIONS.filter((s) => s.sceneId === id);
 const AIR = '/travel/scene-airport';
+/** The phrases of the arrival as supplied: the scene's own, then what the traveller says in its situations. */
+const AIR_GROUPS = [...EXT.find((x) => x.sceneId === 'scene-airport').groups, ...inScene('scene-airport').flatMap((s) => s.groups)];
+const AIR_ROWS = AIR_GROUPS.flatMap((g) => g.expressionIds).length;
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (w, h, path, extra = {}, base = BASE) => {
   const phone = w <= 760;
@@ -62,7 +68,8 @@ const faults = (page) =>
       if (!r.width || b.closest('details:not([open])')) continue;
       const name = (b.innerText || b.getAttribute('aria-label') || '').slice(0, 20);
       if (r.width < 43.5 || r.height < 43.5) out.push(`small ${name} ${Math.round(r.width)}x${Math.round(r.height)}`);
-      if (r.left < -1 || r.right > vw + 1) out.push(`outside ${name}`);
+      // The strip that narrows the phrases slides sideways on purpose.
+      if (!b.closest('.narrow') && (r.left < -1 || r.right > vw + 1)) out.push(`outside ${name}`);
     }
     for (const z of document.querySelectorAll('.signs-zh')) {
       const range = document.createRange();
@@ -236,13 +243,13 @@ await part('use', async () => {
   await sheet.waitFor();
   const groups = await sheet.locator('.phrase-group').count();
   const rows = await sheet.locator('.phrase-row').count();
-  check('all phrases: groups and phrases are complete', groups === EXT.find((x) => x.sceneId === 'scene-airport').groups.length && rows === 10, `${groups} ${rows}`);
+  check('all phrases: groups and phrases are complete', groups === AIR_GROUPS.length && rows === AIR_ROWS, `${groups} ${rows}`);
   await axe(page, 'all phrases');
   for (const [q, want] of [['护照', 1], ['passaporte', 1], ['hu djau', 1], ['xyzxyz', 0]]) {
     await page.locator('#scene-q').fill(q);
     await page.waitForTimeout(80);
     const n = await sheet.locator('.phrase-row').count();
-    check(`all phrases: search for "${q}"`, want ? n >= want && n < 10 : n === 0 && (await sheet.innerText()).includes('Nenhum'), n);
+    check(`all phrases: search for "${q}"`, want ? n >= want && n < AIR_ROWS : n === 0 && (await sheet.innerText()).includes('Nenhum'), n);
   }
   // The first Escape may only empty the search field, as in any browser.
   for (let i = 0; i < 2 && (await sheet.count()); i++) {
@@ -253,6 +260,212 @@ await part('use', async () => {
   check('all phrases: closing gives the focus back', await page.locator('.sec-link').evaluate((b) => b === document.activeElement));
   check('use: no errors', !errors.length, errors.join(' | '));
   await ctx.close();
+});
+
+await part('situations', async () => {
+  const dictionary = json('public/content/dictionary.json');
+  const zh = new Map(Object.values(dictionary).flat().map((e) => [e.id, e.text['zh-CN']]));
+  const first = inScene('scene-airport')[0];
+  const { ctx, page, errors } = await open(390, 844, AIR);
+  await page.locator('.narrow').waitFor();
+  const total = async () => Number(/(\d+)$/.exec(await page.locator('.deck-count .sr-only').textContent())?.[1]);
+  const steps = () => page.evaluate(() => [location.href, history.length].join());
+  const chip = (name) => page.locator('.narrow button', { hasText: name });
+  const at = await steps();
+  const all = await total();
+  // A sign narrows the phrases to those supplied for it, in that order; the first tap on "all" brings the rest back.
+  const sign = page.locator('.signs-row button', { hasText: '护照' });
+  await sign.click();
+  await chip('护照').waitFor();
+  const n = await total();
+  const seen = [];
+  for (let i = 0; i < n; i++) { seen.push(await phrase(page)); await page.getByRole('button', { name: 'Próxima frase' }).click(); }
+  const suggested = (scene, id) => SIGNS.find((x) => x.sceneId === scene && x.signId === id).phrases;
+  const passport = suggested('scene-airport', await sign.getAttribute('data-id')).map((id) => zh.get(id));
+  check('sign: the phrases supplied for it, in order', n < all && seen.join() === passport.join(), seen.join());
+  check('sign: its answer still has only the sound and the translation', (await page.locator('.signs-answer :is(button, a)').count()) === 1);
+  await chip('Todas as frases').click();
+  check('clear: every phrase is back and the sign stays open', (await total()) === all && (await sign.getAttribute('aria-expanded')) === 'true');
+  // A sign without phrases keeps the whole set and claims nothing.
+  for (const b of await page.locator('.signs-row button').all()) {
+    const word = await b.locator('.signs-zh').textContent();
+    const linked = suggested('scene-airport', await b.getAttribute('data-id')).length;
+    if ((await b.getAttribute('aria-expanded')) === 'true') await b.click();
+    await b.click();
+    check(`sign ${word}: ${linked || 'no'} linked phrases`, linked ? (await total().catch(() => 1) || 1) === linked : (await total()) === all && !(await chip(word).count()), await page.locator('.narrow').innerText());
+  }
+  check('no address and no history step was made', (await steps()) === at);
+  // Listening first.
+  await chip(first.title['pt-BR']).click();
+  await page.evaluate(() => (window.__all = [], HTMLMediaElement.prototype.play = ((p) => function () { if (!window.__all.includes(this)) window.__all.push(this); return p.call(this); })(HTMLMediaElement.prototype.play)));
+  const sounds = () => page.evaluate(() => window.__all.map((a) => ({ file: a.src.split('/').pop(), on: !a.paused && !a.ended, seconds: a.duration })));
+  const INDEX = json('public/content/audio-index.json').clips;
+  const fileOf = (id) => `${INDEX.find((c) => c[3].includes(id))?.[0]}.mp3`;
+  const { traveller, reply: said } = first.exchanges[0];
+  // The phrase first, then its answer: the second sound ends the first.
+  await page.locator('.deck .acts').first().locator('.audio-btn').click();
+  await page.waitForFunction(() => window.__all[0]?.currentTime > 0.1);
+  const ask = page.getByRole('button', { name: 'O que posso ouvir?', exact: true });
+  await ask.click();
+  await page.waitForFunction(() => window.__all[1]?.currentTime > 0.1);
+  const two = await sounds();
+  check('training: the tap plays the answer, decoded, and ends the phrase', two.length === 2 && two[0].file === fileOf(traveller) && !two[0].on && two[1].file === fileOf(said) && two[1].on && two[1].seconds > 1, JSON.stringify(two));
+  const box = page.locator('.reply');
+  const answer = zh.get(first.exchanges[0].reply);
+  check('training: opens without the writing of the answer', !(await text(box)).includes(answer));
+  await axe(page, 'training, closed answer');
+  await box.getByRole('button', { name: 'Revelar resposta' }).click();
+  check('training: the writing comes with its translation', (await text(box)).includes(answer) && (await box.locator('.reply-gloss').count()) === 1);
+  await axe(page, 'training, all shown');
+  check('training: nothing of the answer can be shown or saved', !(await box.locator('.ib-mark, [aria-haspopup]').count()) && (await phrase(page)) === zh.get(first.exchanges[0].traveller));
+  await page.locator('.deck .acts').first().locator('.act:not(.audio-btn)').click();
+  await page.locator('dialog.showcard').waitFor();
+  check('card: the traveller\'s phrase', (await page.locator('dialog.showcard').getAttribute('aria-label')) === zh.get(first.exchanges[0].traveller));
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Próxima frase' }).click();
+  check('training: the next phrase starts closed and in silence', !(await page.locator('.reply-box:visible').count()) && (await sounds()).every((x) => !x.on));
+  // Away to a full page and back: the same sign, the same narrowing, the same phrase.
+  await sign.click();
+  await chip('护照').waitFor();
+  await page.getByRole('button', { name: 'Próxima frase' }).click();
+  const before = await phrase(page);
+  await page.getByRole('button', { name: /Sobre/ }).click();
+  await page.locator('dialog.sheet').getByRole('button', { name: 'Abrir fichas completas' }).click();
+  await page.locator('dialog.sheet a.lexeme-word').first().click();
+  await page.waitForURL(/\/e\//);
+  await page.goBack();
+  await page.locator('dialog.sheet').waitFor();
+  await page.keyboard.press('Escape');
+  await chip('护照').waitFor();
+  check('back: sign, narrowing and phrase are as they were', (await sign.getAttribute('aria-expanded')) === 'true' && (await chip('护照').getAttribute('aria-pressed')) === 'true' && (await phrase(page)) === before, `${before} ${await phrase(page)}`);
+  check('situations: no errors', !errors.length, errors.join(' | '));
+  await ctx.close();
+  // Every situation opens from its link, with its two phrases and four words.
+  const tour = await open(390, 844, '/travel');
+  const bad = [];
+  for (const s of SITUATIONS) {
+    await tour.page.goto(`${BASE}/travel/${s.sceneId}?s=${s.id}`);
+    await tour.page.locator('.narrow [aria-pressed=true]', { hasText: s.title['pt-BR'] }).waitFor().catch(() => bad.push(`${s.id} not chosen`));
+    const got = await tour.page.evaluate(() => ({ words: [...document.querySelectorAll('.scene-phone > .lexemes .lexeme')].map((e) => e.dataset.id).join(), wide: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+    if (got.words !== s.entryIds.join() || got.wide > 1) bad.push(`${s.id} ${JSON.stringify(got)}`);
+    for (const x of s.exchanges) {
+      if ((await phrase(tour.page)) !== zh.get(x.traveller)) bad.push(`${s.id} ${await phrase(tour.page)}`);
+      await tour.page.locator('.reply-ask').click();
+      await tour.page.locator('.reply-box .act').last().click();
+      if (!(await text(tour.page.locator('.reply-text'))).includes(zh.get(x.reply))) bad.push(`${x.traveller} answered by ${await text(tour.page.locator('.reply-text'))}`);
+      await tour.page.getByRole('button', { name: 'Próxima frase' }).click();
+    }
+  }
+  check(`all ${SITUATIONS.length} situations: chosen by their link, right words, phrases and answers`, !bad.length && !tour.errors.length, [...bad, ...tour.errors].slice(0, 5).join(' | '));
+  await tour.ctx.close();
+  for (const w of [320, 375, 390, 430, 440]) {
+    const v = await open(w, w === 320 ? 568 : 844, `${AIR}?s=${first.id}`);
+    await v.page.locator('.reply-ask').click();
+    await v.page.locator('.reply-box .act').last().click();
+    const wrong = await faults(v.page);
+    check(`training ${w}: nothing cut or too small to touch`, !wrong.length, wrong.join(' | '));
+    await v.page.addStyleTag({ content: 'html{font-size:212.5%!important}' });
+    await v.page.waitForTimeout(200);
+    const over = await v.page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    check(`training ${w} with text at 200%: no sideways scroll`, over <= 1, over);
+    await v.ctx.close();
+  }
+  // The wide page shows the same situations under their headings.
+  const wide = await open(1366, 768, `${AIR}?s=${first.id}`);
+  await wide.page.locator(`#g-${first.groups[0].id}`).waitFor();
+  await wide.page.waitForTimeout(300);
+  check('wide page: opens at the situation of the link, with its answers on request', await wide.page.locator(`#g-${first.groups[0].id}`).evaluate((e) => { const t = e.getBoundingClientRect().top; return t >= 0 && t < innerHeight; }) && (await wide.page.locator('.reply-ask').count()) === inScene('scene-airport').flatMap((s) => s.exchanges).length);
+  await axe(wide.page, 'wide page with situations');
+  await wide.ctx.close();
+});
+
+await part('signs', async () => {
+  const zh = new Map(Object.values(json('public/content/dictionary.json')).flat().map((e) => [e.id, e.text['zh-CN']]));
+  // Every sign of every scene, on the phone and on the wide page.
+  for (const w of [390, 1366]) {
+    const { ctx, page, errors } = await open(w, 844, AIR);
+    const bad = [];
+    const cards = () => (w < 760 ? page.locator('.deck-count .sr-only').textContent({ timeout: 300 }).then((x) => Number(/(\d+)$/.exec(x)[1]), () => 1) : page.locator('.phrase-row').count());
+    const lead = () => (w < 760 ? phrase(page) : text(page.locator('.phrase-row .syllables').first()));
+    for (const { sceneId } of EXT) {
+      await page.goto(`${BASE}/travel/${sceneId}`);
+      await page.locator(w < 760 ? '.narrow' : `#g-${inScene(sceneId)[0].groups[0].id}`).waitFor();
+      const [all, start, url] = [await cards(), await lead(), await page.evaluate(() => [location.href, history.length].join())];
+      for (const s of SIGNS.filter((x) => x.sceneId === sceneId)) {
+        const b = w < 760 ? page.locator(`.signs-row [data-id="${s.signId}"]`) : page.locator(`section[aria-labelledby=signs] .lexeme[data-id="${s.signId}"] .lexeme-word`);
+        // Away from the edge: near it, opening an answer scrolls just enough to show it.
+        await b.evaluate((e) => e.scrollIntoView({ block: 'center' }));
+        const y = await b.evaluate((e) => e.getBoundingClientRect().top);
+        await b.click();
+        const [n, one, moved, claims] = [await cards(), await lead(), Math.abs((await b.evaluate((e) => e.getBoundingClientRect().top)) - y), await page.locator('.narrow button', { hasText: zh.get(s.signId) }).count()];
+        const ok = s.phrases.length ? n === s.phrases.length && one.replace(/\s/g, '') === zh.get(s.phrases[0]).replace(/\s/g, '') && claims === 1 : n === all && one === start && !claims;
+        if (!ok || moved > 1.5) bad.push(`${sceneId} ${zh.get(s.signId)}: ${n} ${one} ${claims} moved ${moved}`);
+        await b.click();
+        if ((await cards()) !== all || (await lead()) !== start) bad.push(`${sceneId} ${zh.get(s.signId)}: not back to ${start}`);
+      }
+      if ((await page.evaluate(() => [location.href, history.length].join())) !== url) bad.push(`${sceneId}: address or history changed`);
+    }
+    check(`all ${SIGNS.length} signs ${w}: their phrases in order or all of them, and back again without a jump`, !bad.length && !errors.length, [...bad, ...errors].slice(0, 5).join(' | '));
+    await ctx.close();
+  }
+  // The two routes of the acceptance list, from the sign to the answer.
+  for (const [scene, sign, ask, reply] of [['airport', '护照', 'E0233', 'E0234'], ['hotel', '窗户', 'E0257', 'E0258']]) {
+    const { ctx, page } = await open(390, 844, `/travel/scene-${scene}`);
+    await page.locator('.narrow').waitFor();
+    await page.locator('.signs-row button', { hasText: sign }).click();
+    for (let i = 0; i < 6 && (await phrase(page)) !== zh.get(ask); i++) await page.getByRole('button', { name: 'Próxima frase' }).click();
+    await page.locator('.reply-ask').click();
+    await page.locator('.reply-box .act').last().click();
+    check(`${sign}: ${ask} leads to ${reply}`, (await phrase(page)) === zh.get(ask) && (await text(page.locator('.reply-text'))).includes(zh.get(reply)));
+    await ctx.close();
+  }
+  // Searched by an answer: the way leads to the traveller's phrase, and the browser's Back returns to the list.
+  const { ctx, page } = await open(390, 844, '/travel');
+  await page.locator('#travel-q').fill('subsolo');
+  const link = page.locator('.task-list .situations a').first();
+  await link.click();
+  await page.locator('.deck').waitFor();
+  const by = SITUATIONS.flatMap((s) => s.exchanges);
+  const shown = by.find((x) => x.traveller === 'E0253' || x.reply === 'E0253' || x.reply === 'E0254');
+  check('search "subsolo": opens at the phrase of the traveller', (await phrase(page)) === zh.get(shown.traveller), await phrase(page));
+  await page.goBack();
+  await page.locator('#travel-q').waitFor();
+  check('search: one step back is the list', new URL(page.url()).pathname === '/travel');
+  await ctx.close();
+});
+
+await part('languages', async () => {
+  const first = inScene('scene-airport')[0];
+  const all = Object.values(json('public/content/dictionary.json')).flat();
+  const by = new Map(all.map((e) => [e.id, e]));
+  const reply = by.get(first.exchanges[0].reply);
+  const found = { janela: ['W1047', 'W1048', 'W1049'], subsolo: ['E0253', 'E0254'], 'cobrança duplicada': ['W1060'], teleférico: ['W1082'], jangada: ['W1019', 'E0216'], 'segunda mala': ['E0319'], 护照: ['W0268', 'E0233'], 行李: ['W0275', 'W1032'] };
+  for (const [name, locale, zhHelp] of [['Portuguese', 'pt-BR', 'none'], ['English', 'en', 'none'], ['Chinese with help in Portuguese', 'zh-CN', 'pt-BR'], ['Chinese with help in English', 'zh-CN', 'en'], ['Chinese without help', 'zh-CN', 'none']]) {
+    const { ctx, page, errors } = await open(390, 844, '/offline');
+    await page.evaluate((v) => localStorage.setItem('meihua.locale.v1', JSON.stringify(v)), { locale, zhHelp });
+    await page.goto(`${BASE}${AIR}?s=${first.id}`);
+    await page.locator('.reply-ask').click();
+    const early = await page.locator('.reply-gloss').count();
+    await page.locator('.reply-box .act').last().click();
+    const box = page.locator('.reply-text');
+    const guide = zhHelp !== 'none' ? zhHelp : locale === 'zh-CN' ? null : locale;
+    const read = box.locator('.reading-guide');
+    const lead = (await read.count()) ? await read.textContent() : null;
+    const said = await page.locator('.reply-gloss').textContent();
+    const want = reply.text[guide ?? 'pt-BR'];
+    check(`${name}: the answer, its reading and its translation in the right language`, !early && lead === (guide ? reply.guide[guide] : null) && said === want, JSON.stringify({ lead, said, want }));
+    const missing = [];
+    for (const [q, ids] of Object.entries(found)) {
+      await page.goto(`${BASE}/dictionary?q=${encodeURIComponent(q)}`);
+      await page.locator('.results .lexeme').first().waitFor({ timeout: 6000 }).catch(() => {});
+      const got = await page.locator('.results .lexeme').evaluateAll((l) => l.map((e) => e.dataset.id));
+      const lost = ids.filter((id) => !got.includes(id));
+      if (lost.length) missing.push(`${q}: ${lost} not in ${got.slice(0, 8)}`);
+    }
+    check(`${name}: the eight searches find their entries`, !missing.length, missing.join(' | '));
+    check(`${name}: no errors`, !errors.length, errors.join(' | '));
+    await ctx.close();
+  }
 });
 
 await part('return', async () => {
@@ -345,12 +558,14 @@ for (const w of [320, 390])
     for (const x of EXT) {
       await page.goto(`${BASE}/travel/${x.sceneId}`);
       await page.locator('.deck').waitFor();
+      // The situations join the phrases when their file arrives.
+      await page.locator('.narrow').waitFor();
       await drawn(page);
       const bad = await faults(page);
       const title = await page.locator('h1').innerText();
       check(`${title} ${w}: nothing cut, squeezed or too small`, !bad.length, bad.join(' | '));
       check(`${title} ${w}: no empty frame, signs complete`, (await page.locator('.art-placeholder').count()) === 0 && (await page.locator('.signs-row button').count()) === x.entryIds.length);
-      const want = [...new Set(x.groups.flatMap((g) => g.expressionIds))].filter((id) => by.get(id)?.speaker !== 'staff' && !by.get(id)?.neverAutoShow && !by.get(id)?.personalExample);
+      const want = [...new Set([...x.groups, ...inScene(x.sceneId).flatMap((s) => s.groups)].flatMap((g) => g.expressionIds))].filter((id) => by.get(id)?.speaker !== 'staff' && !by.get(id)?.neverAutoShow && !by.get(id)?.personalExample);
       const seen = [];
       const wrong = [];
       await page.locator('.deck [aria-label="Próxima frase"]').focus();
@@ -434,7 +649,7 @@ await part('reading', async () => {
     await page.waitForTimeout(250);
     const r = await page.evaluate(() => {
       const vw = document.documentElement.clientWidth;
-      const cut = [...document.querySelectorAll('.scene-phone :is(h1,h2,p,span,button,a)')].filter((e) => { const b = e.getBoundingClientRect(); return b.width > 2 && !e.closest('.sr-only') && !e.closest('details:not([open])') && (b.right > vw + 1 || b.left < -1 || (e.closest('.sh-text') && b.bottom > document.querySelector('.signs').getBoundingClientRect().top + 1)); }).map((e) => e.textContent.slice(0, 20));
+      const cut = [...document.querySelectorAll('.scene-phone :is(h1,h2,p,span,button,a)')].filter((e) => { const b = e.getBoundingClientRect(); return b.width > 2 && !e.closest('.sr-only') && !e.closest('details:not([open])') && !e.closest('.narrow') && (b.right > vw + 1 || b.left < -1 || (e.closest('.sh-text') && b.bottom > document.querySelector('.signs').getBoundingClientRect().top + 1)); }).map((e) => e.textContent.slice(0, 20));
       return { page: document.documentElement.scrollWidth - vw, cut };
     });
     await page.screenshot({ path: `${SHOTS}/scene-text200-${w}.png` });
@@ -465,7 +680,7 @@ await part('reading', async () => {
     check('motion: between 160 and 220 ms', ms.every((d) => d >= 0.16 && d <= 0.22), ms.join());
     // What a screen reader is told.
     const tree = await page.locator('main').ariaSnapshot();
-    const names = ['heading "入境"', 'button /Aeroporto.*mudar de cena/', 'list "Reconheça os sinais"', 'region "Frases úteis"', 'Frase 1 de 10', 'button "Próxima frase"', 'Adicionar ao bolso'];
+    const names = ['heading "入境"', 'button /Aeroporto.*mudar de cena/', 'list "Reconheça os sinais"', 'region "Frases úteis"', `Frase 1 de ${AIR_ROWS}`, 'button "Próxima frase"', 'Adicionar ao bolso'];
     const missing = names.filter((n) => { const m = /^(\w+) \/(.*)\/$/.exec(n); return m ? !new RegExp(`${m[1]} ".*${m[2]}.*"`).test(tree) : !tree.includes(n); });
     check('screen reader: title, place, signs, position and actions have names', !missing.length, `${missing.join(' | ')} in ${tree.slice(0, 500)}`);
     const unnamed = await page.evaluate(() => [...document.querySelectorAll('.scene-phone svg, .mh-rail svg')].filter((s) => s.getAttribute('aria-hidden') !== 'true').length);
@@ -518,6 +733,11 @@ await part('offline', async () => {
   check('flight mode: the pocket accepts it', await page.locator('.deck .ib-mark[aria-pressed=true]').waitFor().then(() => true, () => false));
   await page.locator('.signs-row button').nth(1).click();
   check('flight mode: a sign opens', await page.locator('.signs-answer .lexeme-gloss').waitFor().then(() => true, () => false));
+  await page.goto(`${server.url}${AIR}?s=v6-01`);
+  await page.locator('.reply-ask').click();
+  check('flight mode: the answer plays', await page.locator('.reply .audio-btn[data-state=playing]').waitFor().then(() => true, () => false));
+  await page.locator('.reply-box .act').last().click();
+  check('flight mode: a situation opens and its answer can be read', (await text(page.locator('.reply-text'))).length > 3);
   await page.goto(`${server.url}/travel/scene-rail`);
   await page.locator('.deck').waitFor();
   check('flight mode: another scene opens', (await page.locator('.signs-row button').count()) === 4);

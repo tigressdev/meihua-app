@@ -18,6 +18,10 @@ interface LocaleState {
   pick: (tri: Trilingual) => string;
 }
 
+/** Strings that travel with the pages that use them (journeyGuide/strings.ts), instead of with the start of the app. */
+const later: Record<string, NewString> = {};
+export const addStrings = (table: Record<string, NewString>) => void Object.assign(later, table);
+
 const LocaleContext = createContext<LocaleState | null>(null);
 const KEY = 'meihua.locale.v1';
 
@@ -49,7 +53,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   const { ui, chinese } = content;
   const t = useCallback(
     (key: string, values?: Record<string, string | number>) => {
-      const tri = (NEW_STRINGS as Record<string, NewString>)[key] ?? ui[key] ?? (APP_STRINGS as Record<string, Trilingual>)[key];
+      const tri = (NEW_STRINGS as Record<string, NewString>)[key] ?? later[key] ?? ui[key] ?? (APP_STRINGS as Record<string, Trilingual>)[key];
       if (!tri) return key;
       // New strings may still wait for an approved Chinese version: use the reader's help language.
       const text = tri[locale] || (locale === 'zh-CN' && chinese[key]) || tri[zhHelp === 'en' ? 'en' : 'pt-BR'];

@@ -1,0 +1,269 @@
+{
+  "W0001-poi-01": {
+    "media": "journey-w0001-poi-01",
+    "use": "subject",
+    "focus": "50% 60%"
+  },
+  "W0001-poi-05": {
+    "media": "journey-w0001-poi-05",
+    "use": "subject",
+    "focus": "50% 45%"
+  },
+  "W0001-poi-02": {
+    "media": "photo-beijing",
+    "use": "subject"
+  },
+  "W0001-poi-03": {
+    "media": "journey-w0001-poi-03",
+    "use": "subject",
+    "focus": "50% 65%"
+  },
+  "W0001-poi-04": {
+    "media": "journey-w0001-poi-04b",
+    "use": "subject"
+  },
+  "W0001-poi-06": {
+    "media": "journey-w0001-poi-06",
+    "use": "subject",
+    "focus": "40% 62%"
+  },
+  "W0002-poi-01": {
+    "media": "journey-w0002-poi-01",
+    "use": "subject"
+  },
+  "W0002-poi-02": {
+    "media": "journey-w0002-poi-02",
+    "use": "subject"
+  },
+  "W0002-poi-07": {
+    "media": "journey-w0002-poi-07",
+    "use": "subject"
+  },
+  "W0002-poi-03": {
+    "media": "journey-w0002-poi-03",
+    "use": "subject",
+    "focus": "50% 20%"
+  },
+  "W0002-poi-04": {
+    "media": "journey-w0002-poi-04",
+    "use": "subject",
+    "focus": "60% 40%"
+  },
+  "W0002-poi-05": {
+    "media": "journey-w0002-poi-05",
+    "use": "subject"
+  },
+  "W0002-poi-06": {
+    "media": "journey-w0002-poi-06",
+    "use": "subject",
+    "focus": "45% 50%"
+  },
+  "W0004-poi-03": {
+    "media": "journey-w0004-poi-03",
+    "use": "subject",
+    "focus": "42% 50%"
+  },
+  "W0004-poi-02": {
+    "media": "journey-w0004-poi-02",
+    "use": "subject"
+  },
+  "W0004-poi-04": {
+    "media": "journey-w0004-poi-04",
+    "use": "subject",
+    "focus": "50% 22%"
+  },
+  "W0004-poi-05": {
+    "media": "journey-w0004-poi-05",
+    "use": "subject",
+    "focus": "85% 50%"
+  },
+  "W0004-poi-06": {
+    "media": "journey-w0004-poi-06",
+    "use": "subject",
+    "focus": "50% 72%"
+  },
+  "W0004-poi-01": {
+    "media": "journey-w0004-poi-01b",
+    "use": "context",
+    "note": "Mostra o teleférico sobre a cidade, não a estação inferior."
+  },
+  "W0005-poi-01": {
+    "media": "journey-w0005-poi-01",
+    "use": "subject",
+    "focus": "50% 22%"
+  },
+  "W0005-poi-02": {
+    "media": "photo-furong",
+    "use": "context",
+    "caption": "Vila de Furong",
+    "note": "Mostra a vila de Furong. A cachoeira não aparece."
+  },
+  "W0006-poi-01": {
+    "media": "journey-w0006-poi-01",
+    "use": "subject"
+  },
+  "W0006-poi-02": {
+    "media": "journey-w0006-poi-02",
+    "use": "subject"
+  },
+  "W0006-poi-03": {
+    "media": "photo-feng",
+    "use": "context",
+    "caption": "Casas sobre palafitas no rio Tuojiang",
+    "note": "Mostra as casas à beira do rio, não o cais Norte."
+  },
+  "W0007-poi-01": {
+    "media": "journey-w0007-poi-01",
+    "use": "subject"
+  },
+  "W0007-poi-02": {
+    "media": "journey-w0007-poi-02",
+    "use": "subject",
+    "focus": "20% 50%"
+  },
+  "W0008-poi-03": {
+    "media": "photo-yulong",
+    "use": "context",
+    "note": "Mostra o rio Yulong, sem identificar o cais Jima."
+  },
+  "W0008-poi-04": {
+    "media": "journey-w0008-poi-04",
+    "use": "context",
+    "note": "Mostra o rio Yulong, sem identificar o cais Shuiedi."
+  },
+  "W0008-poi-01": {
+    "media": "journey-w0008-poi-01",
+    "use": "subject"
+  },
+  "W0008-poi-02": {
+    "media": "journey-w0008-poi-02",
+    "use": "subject"
+  },
+  "W0009-poi-01": {
+    "media": "journey-w0009-poi-01",
+    "use": "subject"
+  },
+  "W0009-poi-04": {
+    "media": "journey-w0009-poi-04",
+    "use": "subject",
+    "focus": "50% 16%"
+  },
+  "W0009-poi-05": {
+    "media": "journey-w0009-poi-05",
+    "use": "subject",
+    "focus": "40% 42%"
+  },
+  "W0009-poi-02": {
+    "media": "journey-w0009-poi-02",
+    "use": "subject"
+  },
+  "W0009-poi-03": {
+    "media": "journey-w0009-poi-03",
+    "use": "subject"
+  },
+  "W0010-poi-01": {
+    "media": "photo-conghua",
+    "use": "context",
+    "note": "Mostra a paisagem termal, não uma piscina específica."
+  },
+  "W0010-poi-02": {
+    "media": "journey-w0010-poi-02",
+    "use": "subject"
+  },
+  "W0011-poi-01": {
+    "media": "journey-w0011-poi-01",
+    "use": "subject"
+  },
+  "W0011-poi-04": {
+    "media": "journey-w0011-poi-02",
+    "use": "context",
+    "note": "Mostra o mesmo parque, não o drone nem o terminal Beiwan Lugang."
+  },
+  "W0011-poi-02": {
+    "media": "journey-w0011-poi-02",
+    "use": "subject"
+  },
+  "W0011-poi-05": {
+    "media": "journey-w0011-poi-05",
+    "use": "subject"
+  },
+  "W0011-poi-03": {
+    "media": "journey-w0011-poi-03",
+    "use": "subject",
+    "focus": "50% 34%"
+  },
+  "W0011-poi-08": {
+    "media": "journey-w0011-poi-08",
+    "use": "subject"
+  },
+  "W0003-poi-01": {
+    "media": "journey-w0003-poi-01b",
+    "use": "subject",
+    "focus": "20% 50%"
+  },
+  "W0003-poi-02": {
+    "media": "journey-w0003-poi-02",
+    "use": "subject",
+    "focus": "50% 45%"
+  },
+  "W0003-poi-03": {
+    "media": "journey-w0003-poi-03",
+    "use": "subject"
+  },
+  "W0003-poi-04": {
+    "media": "journey-w0003-poi-04",
+    "use": "subject",
+    "focus": "50% 42%"
+  },
+  "W0003-poi-05": {
+    "media": "journey-w0003-poi-05",
+    "use": "subject",
+    "focus": "50% 62%"
+  },
+  "W0003-poi-12": {
+    "media": "journey-w0003-poi-12",
+    "use": "subject"
+  },
+  "W0003-poi-06": {
+    "media": "journey-w0003-poi-06",
+    "use": "subject"
+  },
+  "W0003-poi-13": {
+    "media": "journey-w0003-poi-13",
+    "use": "subject",
+    "focus": "85% 50%"
+  },
+  "W0003-poi-14": {
+    "media": "journey-w0003-poi-14",
+    "use": "context",
+    "note": "Mostra o amortecedor da torre, sem confirmar que é a sala do SKY632."
+  },
+  "W0003-poi-07": {
+    "media": "journey-w0003-poi-07",
+    "use": "subject"
+  },
+  "W0003-poi-08": {
+    "media": "journey-w0003-poi-08",
+    "use": "subject",
+    "focus": "25% 42%"
+  },
+  "W0003-poi-09": {
+    "media": "photo-pearl",
+    "use": "subject",
+    "focus": "40% 65%"
+  },
+  "W0003-poi-10": {
+    "media": "journey-w0003-poi-10b",
+    "use": "context",
+    "note": "Mostra a margem em Pudong, sem confirmar o trecho exato."
+  },
+  "W0003-poi-15": {
+    "media": "journey-w0003-poi-15",
+    "use": "subject"
+  },
+  "W0003-poi-11": {
+    "media": "journey-w0003-poi-11",
+    "use": "subject",
+    "focus": "25% 45%"
+  }
+}

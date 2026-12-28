@@ -7,7 +7,8 @@
       "landmark:forbidden",
       "city:W0001",
       "cultureArticle:north-south",
-      "cultureArticle:gates"
+      "cultureArticle:gates",
+      "poi:W0001-poi-02"
     ],
     "caption": {
       "pt-BR": "Portão Meridiano da Cidade Proibida",
@@ -185,7 +186,8 @@
     "entityIds": [
       "landmark:tuojiang",
       "city:W0006",
-      "cultureArticle:stilt"
+      "cultureArticle:stilt",
+      "poi:W0006-poi-03"
     ],
     "caption": {
       "pt-BR": "Casas de madeira às margens do Tuojiang",
@@ -304,7 +306,8 @@
       "landmark:yulong-river",
       "city:W0008",
       "landmark:raft",
-      "cultureArticle:three-rivers"
+      "cultureArticle:three-rivers",
+      "poi:W0008-poi-03"
     ],
     "caption": {
       "pt-BR": "Jangadas no rio Yulong",
@@ -481,7 +484,8 @@
     "entityIds": [
       "landmark:oriental-pearl",
       "city:W0003",
-      "landmark:bund-huangpu"
+      "landmark:bund-huangpu",
+      "poi:W0003-poi-09"
     ],
     "caption": {
       "pt-BR": "Torre Pérola Oriental",
@@ -962,7 +966,8 @@
     "origin": "commons",
     "entityIds": [
       "landmark:furong-waterfall",
-      "city:W0005"
+      "city:W0005",
+      "poi:W0005-poi-02"
     ],
     "caption": {
       "pt-BR": "Cachoeira de Furong em 2012",
@@ -1020,7 +1025,8 @@
     "origin": "commons",
     "entityIds": [
       "landmark:hot-springs",
-      "city:W0010"
+      "city:W0010",
+      "poi:W0010-poi-01"
     ],
     "caption": {
       "pt-BR": "Rio Liuxi na região termal de Conghua",
@@ -1069,6 +1075,2812 @@
         "height": 810,
         "bytes": 141546,
         "sha256": "5afac42fb86b4f6c43322417a972f0a508248c4c549cff43771f2fcb7345cdc4"
+      }
+    }
+  },
+  {
+    "id": "journey-w0001-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0001-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Salão de Orações pelas Boas Colheitas no Templo do Céu"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TempleofHeaven-HallofPrayer.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/f/f3/TempleofHeaven-HallofPrayer.jpg",
+    "author": "Saad Akhtar from New Delhi, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "1a886c6d177779de8b814e8f8d9e40e776645f924cd62948fa6cf2c73e1fab0e",
+    "width": 1440,
+    "height": 1069,
+    "bytes": 124762,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1880,
+      "height": 1395,
+      "bytes": 769581
+    },
+    "localSrc": "/culture/journey-w0001-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0001-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0001-poi-01.webp",
+    "readingSrc": "/culture/journey-w0001-poi-01.webp",
+    "tint": "#8392a8",
+    "status": "local",
+    "attribution": "TempleofHeaven-HallofPrayer.jpg · Saad Akhtar from New Delhi, India · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 356,
+        "bytes": 22926,
+        "sha256": "716d5ea2631cc2c132893258a3f220be064f91c6007cc3272c095a1daa27e93b"
+      },
+      "card": {
+        "width": 800,
+        "height": 594,
+        "bytes": 53322,
+        "sha256": "ed288f1d80889cb543351e8bd01d721ca619bea95e377cde1eb9f969ecc16df9"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1069,
+        "bytes": 124762,
+        "sha256": "7c6ed7826fc1ae0cba4a3c53c8bf95929ba3f203d9959de9db689a31c0151022"
+      }
+    }
+  },
+  {
+    "id": "journey-w0001-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0001-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Ponte Yinding em Shichahai"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yinding_Bridge.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/77/Yinding_Bridge.jpg",
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:20:01Z",
+    "sha256": "1c3d93eda960d9c8ed9e76a6b137dcfb19a83d6a5a5083b5a774fd1a1d0746c8",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 237792,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 1250963
+    },
+    "localSrc": "/culture/journey-w0001-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0001-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0001-poi-05.webp",
+    "readingSrc": "/culture/journey-w0001-poi-05.webp",
+    "tint": "#7d7a76",
+    "status": "local",
+    "attribution": "Yinding Bridge.jpg · PQ77wd · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 29668,
+        "sha256": "8c6d3e37fa59eae584fcf3ed47f2a3c142be7cff146f510a8c1f2f044c7b3625"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 74468,
+        "sha256": "ca19770895e03d6a2ed45ef52486f1eee8a56c2245096409c24aeed3df3db293"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 237792,
+        "sha256": "52939056cbe01c2b5228d29ba23548eec04969fa4c76d86d693bb0e7d216d353"
+      }
+    }
+  },
+  {
+    "id": "journey-w0001-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0001-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Entrada sul do Parque Jingshan"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jingshan_Park_1.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jingshan_Park_1.jpg",
+    "author": "EditQ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "443163659d38ea5cf11b5b41bb96beecdece800fd0dfef5e3a7e749cc9402f76",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 219850,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 9158648
+    },
+    "localSrc": "/culture/journey-w0001-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0001-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0001-poi-03.webp",
+    "readingSrc": "/culture/journey-w0001-poi-03.webp",
+    "tint": "#67839f",
+    "status": "local",
+    "attribution": "Jingshan Park 1.jpg · EditQ · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 21560,
+        "sha256": "d72611cfb226476ccb09191cce3976c06f6cabab70763a6b05cfc9e2c0d6bb88"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 66120,
+        "sha256": "2a6d19ada425d659f24ed1c0bf7223a8e20ea6fbb7e370b0aea1565991aebbd9"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 219850,
+        "sha256": "fb307fce3a24f490ca6e1b04b17e6636a06122020087f5f056b5af79a7f94825"
+      }
+    }
+  },
+  {
+    "id": "journey-w0001-poi-04b",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0001-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Muralha de Mutianyu entre as torres de vigia"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:67016-The-Great-Wall%2C_Mutianyu.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/4/43/67016-The-Great-Wall%2C_Mutianyu.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-28T00:25:35Z",
+    "sha256": "b7d3ac82b7e33a9f4a17140294aa341a2f5f1b94d0cf83bc7b31f9f26be0ce58",
+    "width": 1440,
+    "height": 962,
+    "bytes": 445372,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1282,
+      "bytes": 971452
+    },
+    "localSrc": "/culture/journey-w0001-poi-04b.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0001-poi-04b.webp",
+    "cardSrc": "/culture/card/journey-w0001-poi-04b.webp",
+    "readingSrc": "/culture/journey-w0001-poi-04b.webp",
+    "tint": "#757a73",
+    "status": "local",
+    "attribution": "67016-The-Great-Wall, Mutianyu.jpg · xiquinhosilva · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 321,
+        "bytes": 46432,
+        "sha256": "930dfead0c263a0510df5ed5cdf68c3e26b1e21bc182ea4ac798bd7152c43669"
+      },
+      "card": {
+        "width": 800,
+        "height": 534,
+        "bytes": 137498,
+        "sha256": "60da3551453a5d28cd04c527db065d57f33143d445446a6fb4cb04e8deff49fa"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 962,
+        "bytes": 445372,
+        "sha256": "a15599f01aa89e26d91e0cd5f033fa411931d8af432f2ed8037fde773d67411a"
+      }
+    }
+  },
+  {
+    "id": "journey-w0001-poi-06",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0001-poi-06"
+    ],
+    "caption": {
+      "pt-BR": "Barco-dragão no lago Kunming, no Palácio de Verão"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Summer_Palace%2C_Beijing.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Summer_Palace%2C_Beijing.jpg",
+    "author": "Ashish Yadav",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "cae0f998a682544e995247bcea6abe37cac1e9366adad1248fd9bdca4a980d89",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 133448,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3024,
+      "height": 4032,
+      "bytes": 2195089
+    },
+    "localSrc": "/culture/journey-w0001-poi-06.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0001-poi-06.webp",
+    "cardSrc": "/culture/card/journey-w0001-poi-06.webp",
+    "readingSrc": "/culture/journey-w0001-poi-06.webp",
+    "tint": "#786855",
+    "status": "local",
+    "attribution": "The Summer Palace, Beijing.jpg · Ashish Yadav · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 22946,
+        "sha256": "17cf4f597c1fc7decd94eded9464a864862ded39afb0bddc78992a3623807e06"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 51698,
+        "sha256": "1c7ac65906f758f923ea87bec5a4e3bef26965007434b161e5629e83c7bfb942"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 133448,
+        "sha256": "12b83219b940b110e3c014e524fb3acbe1ce39784698f576f78a5646d73ebab4"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Xinjiekou em Nanjing"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Xinjiekou%2C_Nanjing.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/1/19/Xinjiekou%2C_Nanjing.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "c3f1a43b7ce4295d4eed91f8d6d9390d5e4796421db041d7b9e4d4a42e774c31",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 250918,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 4775787
+    },
+    "localSrc": "/culture/journey-w0002-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-01.webp",
+    "readingSrc": "/culture/journey-w0002-poi-01.webp",
+    "tint": "#6c82a0",
+    "status": "local",
+    "attribution": "Xinjiekou, Nanjing.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 35356,
+        "sha256": "3b5f515fc945c7f6ddf01abb555ac44159cd46ee3fcacb9c394b2aef55dc32aa"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 87392,
+        "sha256": "edd344ebd79441e12963ea804637a36ee83540401f420124453898d449951bfe"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 250918,
+        "sha256": "ba78d95ec2a4799a0d3809270b663b9e8a51c574d828b9107de9fdf61b50ca57"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Porta Zhonghua da muralha de Nanjing"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2004_0928_Nanjing_ZhongHuaGate.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/4/4a/2004_0928_Nanjing_ZhongHuaGate.jpg",
+    "author": "Kanga35 at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:20:06Z",
+    "sha256": "08dabf2ea6ebf6f199ca1550d308643c8ac59de1b5301f720df0bab6c33696d4",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 361762,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 839394
+    },
+    "localSrc": "/culture/journey-w0002-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-02.webp",
+    "readingSrc": "/culture/journey-w0002-poi-02.webp",
+    "tint": "#8a857d",
+    "status": "local",
+    "attribution": "2004 0928 Nanjing ZhongHuaGate.jpg · Kanga35 at English Wikipedia · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 47266,
+        "sha256": "da188024c3daf583ea7c537ec187fe6030a88ce4702eff3e1109b91f296599a9"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 128396,
+        "sha256": "9c1ee8d26c4384c4a77bae7a0224a84bc76931225a7266c225872d25fe4f8109"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 361762,
+        "sha256": "3141ea554e5cb938611d47311264e109df74be1868cb78c0bf12982aee722e0c"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-07",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-07"
+    ],
+    "caption": {
+      "pt-BR": "Rua do bairro histórico de Laomendong"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Laomendong%2C_Nanjing.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Laomendong%2C_Nanjing.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "838d1d0f9f0f3d35107eddb298e305943ca15af6f37e5b09ad15ea6d8aa7a646",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 455426,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 5001695
+    },
+    "localSrc": "/culture/journey-w0002-poi-07.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-07.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-07.webp",
+    "readingSrc": "/culture/journey-w0002-poi-07.webp",
+    "tint": "#75736c",
+    "status": "local",
+    "attribution": "Laomendong, Nanjing.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 55266,
+        "sha256": "d2a5695e68ae47fea4d27068ef66fa9ffb179ae88eda1c6892e8ea67798f0cca"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 149360,
+        "sha256": "2a187ead7b5a1b1004b16cb0f8062199b5bcaaa3b5247333d2fb8a22c8104eb6"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 455426,
+        "sha256": "3bdd84ac3e97f3fea887dd6fc10017bba6952635e71af19bee01dceaf2ab063d"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Entrada do Templo de Confúcio em Nanjing"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:FuziMiao.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/91/FuziMiao.jpg",
+    "author": "Fanghong",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "975d302a73693e44afb428ab1defdd347576f05a30e86c852e0896d13e7b5686",
+    "width": 1245,
+    "height": 1440,
+    "bytes": 175338,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1660,
+      "height": 1920,
+      "bytes": 158160
+    },
+    "localSrc": "/culture/journey-w0002-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-03.webp",
+    "readingSrc": "/culture/journey-w0002-poi-03.webp",
+    "tint": "#836b6c",
+    "status": "local",
+    "attribution": "FuziMiao.jpg · Fanghong · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 415,
+        "height": 480,
+        "bytes": 33652,
+        "sha256": "24bed7a18536bf71e7e1823898d72dd456d7d62468d9d4559181c488383e7c22"
+      },
+      "card": {
+        "width": 692,
+        "height": 800,
+        "bytes": 75892,
+        "sha256": "3fea98a0291aa1ee1174900409084cf1ffaa62738d675c122170f0864055511f"
+      },
+      "reading": {
+        "width": 1245,
+        "height": 1440,
+        "bytes": 175338,
+        "sha256": "cca26292b233571ed7549874677d0d3c0911381f1f9bd0a73d972ce6f96d2c4d"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-04",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Ponte Wende sobre o Qinhuai"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E6%B7%AE%E6%B2%B3%E6%96%87%E5%BE%B7%E6%A1%A5_-_panoramio.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E7%A7%A6%E6%B7%AE%E6%B2%B3%E6%96%87%E5%BE%B7%E6%A1%A5_-_panoramio.jpg",
+    "author": "gdczjkk",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-28T00:20:11Z",
+    "sha256": "141b74651f942c60f46013dda9d5116ce199d1ef30c8b6ac793fd878abb83ecf",
+    "width": 1440,
+    "height": 1089,
+    "bytes": 281202,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1452,
+      "bytes": 740597
+    },
+    "localSrc": "/culture/journey-w0002-poi-04.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-04.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-04.webp",
+    "readingSrc": "/culture/journey-w0002-poi-04.webp",
+    "tint": "#7a7c7d",
+    "status": "local",
+    "attribution": "秦淮河文德桥 - panoramio.jpg · gdczjkk · Wikimedia Commons · CC BY 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 363,
+        "bytes": 32710,
+        "sha256": "181a8f0be47432c87bbb3048e4e8cc31c480380098bade517274abdb022f67fb"
+      },
+      "card": {
+        "width": 800,
+        "height": 605,
+        "bytes": 84774,
+        "sha256": "34265ff6bc1744254e1e9d71f46abc2edd43a1291fce254c0c71adddd1e18a71"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1089,
+        "bytes": 281202,
+        "sha256": "893ebe227c1d37d671b0d448f9de560e054ecdbf2b93db36e528ef5bb55b78e1"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Gramado na Colina Meihua, em Nanjing"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B102.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B102.jpg",
+    "author": "西安兵马俑",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:20:17Z",
+    "sha256": "af32bf438811f2112e9f8ae695423ff9317cc3d1c7402b7ec47920968f19bd41",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 364200,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 907137
+    },
+    "localSrc": "/culture/journey-w0002-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-05.webp",
+    "readingSrc": "/culture/journey-w0002-poi-05.webp",
+    "tint": "#737f6f",
+    "status": "local",
+    "attribution": "2019南京梅花山02.jpg · 西安兵马俑 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 30978,
+        "sha256": "6513a731284c98d12db0b0ad4db5751569810a6895807ef26c87c62ea121aa1a"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 98822,
+        "sha256": "6a8f849277d0dbcc490b07a1443c6476ffcbb4952dc0cf680b228f2738200957"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 364200,
+        "sha256": "2e091b9a7b8a9c19bcb005e032304c4a204ba64bb398e0a1dc9e80efcbb66faf"
+      }
+    }
+  },
+  {
+    "id": "journey-w0002-poi-06",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0002-poi-06"
+    ],
+    "caption": {
+      "pt-BR": "Elefante de pedra no caminho do mausoléu Ming Xiaoling"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:MingXiaoling_Animal_Elephant_01.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/8/89/MingXiaoling_Animal_Elephant_01.jpg",
+    "author": "Farm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "08425a94004443fddf84303cee7e76c729652707ce07e5dfae8eed89d47d1656",
+    "width": 1440,
+    "height": 960,
+    "bytes": 287700,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1752,
+      "height": 1168,
+      "bytes": 535229
+    },
+    "localSrc": "/culture/journey-w0002-poi-06.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0002-poi-06.webp",
+    "cardSrc": "/culture/card/journey-w0002-poi-06.webp",
+    "readingSrc": "/culture/journey-w0002-poi-06.webp",
+    "tint": "#616851",
+    "status": "local",
+    "attribution": "MingXiaoling Animal Elephant 01.jpg · Farm · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 41476,
+        "sha256": "39134361022350ce7398e7507c2356d2bcb6b91df93b539c45b5350050c4703c"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 106212,
+        "sha256": "6142b6c1e2e11e9bf5ed15d6ca33117b0c8d58b0f7514c9aa5aadf5a1acaae7a"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 287700,
+        "sha256": "684525e2cf4f5adb383529b744fec8f4ca21fffe24ac449e1717b2f223d31e1b"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Interior da Caverna do Dragão Amarelo em Zhangjiajie"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20120410_YD_cave_0001_09.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/a/af/20120410_YD_cave_0001_09.jpg",
+    "author": "Dimain69",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:20:22Z",
+    "sha256": "ccbd8c4e6e855a4f139d2ac2de94265392667b58930c58e7993a721c4637e10a",
+    "width": 1400,
+    "height": 672,
+    "bytes": 88634,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1400,
+      "height": 672,
+      "bytes": 700641
+    },
+    "localSrc": "/culture/journey-w0004-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-03.webp",
+    "readingSrc": "/culture/journey-w0004-poi-03.webp",
+    "tint": "#352025",
+    "status": "local",
+    "attribution": "20120410 YD cave 0001 09.jpg · Dimain69 · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 230,
+        "bytes": 11746,
+        "sha256": "81ef924f6bec0f0e02ef4b01aca56206d6cd44dee4fdb997d61a72c6c36ea024"
+      },
+      "card": {
+        "width": 800,
+        "height": 384,
+        "bytes": 29806,
+        "sha256": "98bab5be55284a6757cd44a8dae61593d7d972e03533a7201a765daf8a47f0f4"
+      },
+      "reading": {
+        "width": 1400,
+        "height": 672,
+        "bytes": 88634,
+        "sha256": "b056d377919a06305d7c53112fe4be9f2f68bb815547835a676c196efb3cc217"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Portão da área cênica de Wulingyuan"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Entrance_to_Wulingyuan_Scenic_and_Historic_Interest_Area_%2853962313797%29.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/32/Entrance_to_Wulingyuan_Scenic_and_Historic_Interest_Area_%2853962313797%29.jpg",
+    "author": "Scott Edmunds",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-28T00:20:27Z",
+    "sha256": "863fc73c149a0d6a48dce28b4d1edac62af50d812b5295258cf1abe9879a311e",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 303650,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 787043
+    },
+    "localSrc": "/culture/journey-w0004-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-02.webp",
+    "readingSrc": "/culture/journey-w0004-poi-02.webp",
+    "tint": "#8d9490",
+    "status": "local",
+    "attribution": "Entrance to Wulingyuan Scenic and Historic Interest Area (53962313797).jpg · Scott Edmunds · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 34046,
+        "sha256": "afef883f19692bd83d822b42a0336b677d282d795f1e60aefe22db1b9da3957f"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 92226,
+        "sha256": "1f0a6f492dda5848037302e1cb3fef5dca8b150f0dea66eec4d017de48012a12"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 303650,
+        "sha256": "0a781feae4f359ec9dc07050916bfa18be61d96187572c7d6297993ddfc59d27"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-04",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Elevador Bailong junto ao paredão de arenito"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bailong_Elevator.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bailong_Elevator.jpg",
+    "author": "Ivan Dubya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:27:27Z",
+    "sha256": "fda4acaa8d61f31985e57554bb8c02cb7c859d0bd251c9fe1e7fc304238f37bb",
+    "width": 300,
+    "height": 400,
+    "bytes": 28114,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 300,
+      "height": 400,
+      "bytes": 41877
+    },
+    "localSrc": "/culture/journey-w0004-poi-04.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-04.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-04.webp",
+    "readingSrc": "/culture/journey-w0004-poi-04.webp",
+    "tint": "#737873",
+    "status": "local",
+    "attribution": "Bailong Elevator.jpg · Ivan Dubya · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 300,
+        "height": 400,
+        "bytes": 28114,
+        "sha256": "be325927293806c2c7dc9c00a9e6c7d8e7333d2a527b247126cf01e05abefa75"
+      },
+      "card": {
+        "width": 300,
+        "height": 400,
+        "bytes": 28114,
+        "sha256": "be325927293806c2c7dc9c00a9e6c7d8e7333d2a527b247126cf01e05abefa75"
+      },
+      "reading": {
+        "width": 300,
+        "height": 400,
+        "bytes": 28114,
+        "sha256": "be325927293806c2c7dc9c00a9e6c7d8e7333d2a527b247126cf01e05abefa75"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Formações rochosas de Yuanjiajie perto do elevador Bailong"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stunning_rock_formations_in_Bailong_%28%E7%99%BD%E9%BE%99%EF%BC%89Yuanjiajie_%EF%BC%88%E8%A2%81%E5%AE%B6%E7%95%8C%EF%BC%89scenic_area.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/94/Stunning_rock_formations_in_Bailong_%28%E7%99%BD%E9%BE%99%EF%BC%89Yuanjiajie_%EF%BC%88%E8%A2%81%E5%AE%B6%E7%95%8C%EF%BC%89scenic_area.jpg",
+    "author": "Rocio Gil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:20:32Z",
+    "sha256": "bc6a30e7fe2cd79dda6bfbfeeab7197e4f88f6e46e406e5d69407c7251d94d8d",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 162644,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 530766
+    },
+    "localSrc": "/culture/journey-w0004-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-05.webp",
+    "readingSrc": "/culture/journey-w0004-poi-05.webp",
+    "tint": "#646a71",
+    "status": "local",
+    "attribution": "Stunning rock formations in Bailong (白龙）Yuanjiajie （袁家界）scenic area.jpg · Rocio Gil · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 16266,
+        "sha256": "eb34e7a87745912bb6b7a281ede52395f20dda7e29c43da03d21eb3951f67b29"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 45972,
+        "sha256": "ce3e63f2394f4ce9459510a1702a90b3f15f57bb6fd5c91607a9767f46957582"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 162644,
+        "sha256": "22cf0d4ca1f690a810a8981283f91de57a26b6b0d377f937c3e0bf5efb0787ab"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-06",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-06"
+    ],
+    "caption": {
+      "pt-BR": "Paisagem da montanha Tianzi"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tianzi_Mountain%28%E5%A4%A9%E5%AD%90%E5%B1%B1%EF%BC%89from_the_top_of_the_cable_car.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tianzi_Mountain%28%E5%A4%A9%E5%AD%90%E5%B1%B1%EF%BC%89from_the_top_of_the_cable_car.jpg",
+    "author": "Rocio Gil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:20:38Z",
+    "sha256": "971ccb87d2c57b7e05a9fdf79b8fb34f794874ba10be979eb1c364bdc40aea8c",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 148990,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 786002
+    },
+    "localSrc": "/culture/journey-w0004-poi-06.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-06.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-06.webp",
+    "readingSrc": "/culture/journey-w0004-poi-06.webp",
+    "tint": "#7b7f7a",
+    "status": "local",
+    "attribution": "Tianzi Mountain(天子山）from the top of the cable car.jpg · Rocio Gil · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 22960,
+        "sha256": "773d82079f426d69dd9aafee7e6b4210cc9a36c861048e42b89989bc5555cf18"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 55494,
+        "sha256": "19ad6f46f2ef5540bfa9c12711b0ce531aa520e5cf1444cb5b9f1b30a7d13c26"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 148990,
+        "sha256": "ccb7d3c62873fe203091282a87592c3436d2753085c149552c4d44ecb8645cc5"
+      }
+    }
+  },
+  {
+    "id": "journey-w0004-poi-01b",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0004-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Teleférico de Tianmen sobre a cidade"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tienmen_Cablecar_-_panoramio.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tienmen_Cablecar_-_panoramio.jpg",
+    "author": "Raki_Man",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-28T00:25:56Z",
+    "sha256": "18f79ab3e17e461481956eaa08445a3150a70e22617569d41fc996a787f64bf8",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 99288,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1200,
+      "height": 1600,
+      "bytes": 825473
+    },
+    "localSrc": "/culture/journey-w0004-poi-01b.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0004-poi-01b.webp",
+    "cardSrc": "/culture/card/journey-w0004-poi-01b.webp",
+    "readingSrc": "/culture/journey-w0004-poi-01b.webp",
+    "tint": "#74797c",
+    "status": "local",
+    "attribution": "Tienmen Cablecar - panoramio.jpg · Raki_Man · Wikimedia Commons · CC BY 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 17696,
+        "sha256": "85d00dd83f93b119e7582c2478b4ce3707af90804fbf8a1da1fbec250903ad19"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 44020,
+        "sha256": "c53e00a68a1592a39043b8555a072f873941033f62e7c50764d0cbb507b78529"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 99288,
+        "sha256": "53cecd02bcc11c81f339e2d718260a6fe1d7dbc7491f54ce8a4e2da166a6168c"
+      }
+    }
+  },
+  {
+    "id": "journey-w0005-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0005-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Vila de Furong à noite"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Furongzhen_nuit.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Furongzhen_nuit.jpg",
+    "author": "Popolon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:20:48Z",
+    "sha256": "11b4d66d6140b34dc41e77c5d2b35fb6e355c2bc71056930644e811d9657c1df",
+    "width": 810,
+    "height": 1440,
+    "bytes": 233924,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 3413,
+      "bytes": 1575798
+    },
+    "localSrc": "/culture/journey-w0005-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0005-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0005-poi-01.webp",
+    "readingSrc": "/culture/journey-w0005-poi-01.webp",
+    "tint": "#72542b",
+    "status": "local",
+    "attribution": "Furongzhen nuit.jpg · Popolon · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 270,
+        "height": 480,
+        "bytes": 29754,
+        "sha256": "365956901e2e881cd05218e56cbc0f6c37a0f9ff527ee779a896803ce970ad09"
+      },
+      "card": {
+        "width": 450,
+        "height": 800,
+        "bytes": 79164,
+        "sha256": "17e63baca510cebc0b46d63a019b1c9922af03011a4299dea7bb6949c5eb3e65"
+      },
+      "reading": {
+        "width": 810,
+        "height": 1440,
+        "bytes": 233924,
+        "sha256": "c2ce555309c1e99911ce025435da24edfe0e95ffaf505ae0970ecec536820cae"
+      }
+    }
+  },
+  {
+    "id": "journey-w0006-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0006-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Ponte coberta Hongqiao em Fenghuang"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hongqiao_in_Fenghuang.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/93/Hongqiao_in_Fenghuang.jpg",
+    "author": "Zhangmoon618",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hongqiao_in_Fenghuang.jpg",
+    "retrievedAt": "2026-12-28T00:20:53Z",
+    "sha256": "62b2b7fae841d6cee68be2940f8bcb59c122909d27e81cfaa0c79e95f3ca4269",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 303706,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 777763
+    },
+    "localSrc": "/culture/journey-w0006-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0006-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0006-poi-01.webp",
+    "readingSrc": "/culture/journey-w0006-poi-01.webp",
+    "tint": "#4e5857",
+    "status": "local",
+    "attribution": "Hongqiao in Fenghuang.jpg · Zhangmoon618 · Wikimedia Commons · Public domain",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 34706,
+        "sha256": "ea2ae6e0f876229a449407dfef2f914af705226f74d640b5d55d8b4f33118c94"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 93492,
+        "sha256": "4a0068550fcff14da45e716db8ba4a463bbcccfe98412fa1e704ac84d7101646"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 303706,
+        "sha256": "ab47a0f9f951d4b5ed5e5cc5ab9171b4db990a4a667e95d9f7631c35055db045"
+      }
+    }
+  },
+  {
+    "id": "journey-w0006-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0006-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Rio Tuojiang no centro antigo de Fenghuang"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tuojiang_in_fenghuang.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tuojiang_in_fenghuang.jpg",
+    "author": "张韡武",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:20:59Z",
+    "sha256": "f10e203c5d1f1baf60330827b2612745e70bbc9b9f5e568966d474e28207b31e",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 293620,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 777252
+    },
+    "localSrc": "/culture/journey-w0006-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0006-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0006-poi-02.webp",
+    "readingSrc": "/culture/journey-w0006-poi-02.webp",
+    "tint": "#777e81",
+    "status": "local",
+    "attribution": "Tuojiang in fenghuang.jpg · 张韡武 · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 30240,
+        "sha256": "2f8410a46bcfe9956e78bbd0decb63cea18ec5ea700169476b2c51b9ae9ecdad"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 87986,
+        "sha256": "4cdf9f7540f5e66979168c552e77a823f79c708e5162659dbbfdfce9e2e9d719"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 293620,
+        "sha256": "adefe71948c27b3a88986cad2db94586dce06fbc4d022eaf426fc4664c0360a3"
+      }
+    }
+  },
+  {
+    "id": "journey-w0007-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0007-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Colina da Tromba de Elefante em Guilin"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill%2C_Guilin.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/98/Elephant_Trunk_Hill%2C_Guilin.jpg",
+    "author": "螺钉",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:21:10Z",
+    "sha256": "15c7fa1fb7be409d6ab21bb9e08e3ff83d80ffeacdfdd4833496aa98adeeed48",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 125118,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 408834
+    },
+    "localSrc": "/culture/journey-w0007-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0007-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0007-poi-01.webp",
+    "readingSrc": "/culture/journey-w0007-poi-01.webp",
+    "tint": "#a5a09d",
+    "status": "local",
+    "attribution": "Elephant Trunk Hill, Guilin.jpg · 螺钉 · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 18960,
+        "sha256": "6bcee4133e907bee76d7429fdc2de2c7f8ce7d9b3d6b32d70c1e4ddd0fc66cbc"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 47154,
+        "sha256": "78977e3c27350acac024f8885e85d53dd0bebd4a6672d1878111c3fa248a394b"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 125118,
+        "sha256": "bbd064427806619814f0a99aca77e70d6bbfd85887512e7d10f3c28512e32eff"
+      }
+    }
+  },
+  {
+    "id": "journey-w0007-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0007-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Pagodes do Sol e da Lua no lago Shanhu"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sun_and_Moon_Pagodas_Guilin_November_2017_HDR.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sun_and_Moon_Pagodas_Guilin_November_2017_HDR.jpg",
+    "author": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:21:15Z",
+    "sha256": "02dd992972c8f7a3b0370490ba5032381d005b00df4d2b50e7914648d515a677",
+    "width": 1440,
+    "height": 962,
+    "bytes": 146214,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1282,
+      "bytes": 447114
+    },
+    "localSrc": "/culture/journey-w0007-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0007-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0007-poi-02.webp",
+    "readingSrc": "/culture/journey-w0007-poi-02.webp",
+    "tint": "#2e2c19",
+    "status": "local",
+    "attribution": "Sun and Moon Pagodas Guilin November 2017 HDR.jpg · King of Hearts · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 321,
+        "bytes": 17158,
+        "sha256": "99417a14d0eecfb393ba552ee38856f85bbec153693af1d37567171e40e51b9b"
+      },
+      "card": {
+        "width": 800,
+        "height": 534,
+        "bytes": 44748,
+        "sha256": "4833e6d322b510ab2c8985d76720107860e0f5135ee17b0d4fcdfe3b930513f7"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 962,
+        "bytes": 146214,
+        "sha256": "1c377d6d928a227a313ae2d01bbdd85e4a87f55895d9ccd19938ef22b937835b"
+      }
+    }
+  },
+  {
+    "id": "journey-w0008-poi-04",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0008-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Passeio de jangada pelo Yulong"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2014-10-04_Raft_chasing.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2014-10-04_Raft_chasing.jpg",
+    "author": "Scott Edmunds",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-28T00:21:29Z",
+    "sha256": "7cf90701f04e26ad75db1587860a98c6bcc7fcd1409fd1aae6befa0138b75fd5",
+    "width": 1440,
+    "height": 956,
+    "bytes": 188096,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1275,
+      "bytes": 515793
+    },
+    "localSrc": "/culture/journey-w0008-poi-04.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0008-poi-04.webp",
+    "cardSrc": "/culture/card/journey-w0008-poi-04.webp",
+    "readingSrc": "/culture/journey-w0008-poi-04.webp",
+    "tint": "#797772",
+    "status": "local",
+    "attribution": "2014-10-04 Raft chasing.jpg · Scott Edmunds · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 319,
+        "bytes": 22786,
+        "sha256": "a745a6b88b9a5d2d2747f7bab8012c33cd670673bbbee860808f2aeaeca8f179"
+      },
+      "card": {
+        "width": 800,
+        "height": 531,
+        "bytes": 61330,
+        "sha256": "6e6fbf61c5d6cb143908243fbb00a628f48f2c8a9243d50080a2842808c500e9"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 956,
+        "bytes": 188096,
+        "sha256": "dabbf73ed114e11bfb2bb428a1b4bebb639d3fab3f31f3e4e6fc904417d3d815"
+      }
+    }
+  },
+  {
+    "id": "journey-w0008-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0008-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Vista do Yulong a partir da ponte Gongnong"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yangshuo_Yulong_He_2012.09.30_09-10-15.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Yangshuo_Yulong_He_2012.09.30_09-10-15.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:21:34Z",
+    "sha256": "5ffa057a5b32e6207668e82e64dae4655f63d8afe7a72e8865f7fc7f3b9a7130",
+    "width": 1440,
+    "height": 960,
+    "bytes": 152620,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 491261
+    },
+    "localSrc": "/culture/journey-w0008-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0008-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0008-poi-01.webp",
+    "readingSrc": "/culture/journey-w0008-poi-01.webp",
+    "tint": "#777f7f",
+    "status": "local",
+    "attribution": "Yangshuo Yulong He 2012.09.30 09-10-15.jpg · Zhangzhugang · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 17472,
+        "sha256": "0436c42a4f194d6bd886e594b950dbf9e8a94520b7eed2a7774b9b8ea703aac7"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 47876,
+        "sha256": "9aa336228af9e3be12d40f89a02f9598157bed49c45ffca96b0099e6e6b83d2d"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 152620,
+        "sha256": "6f65250e3eaae0570f23ea35cee6bab15051c69112412cfff501d063f47b2899"
+      }
+    }
+  },
+  {
+    "id": "journey-w0008-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0008-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Trecho da Galeria das Dez Milhas em Yangshuo"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yangshuo_Shili_Hualang_2012.09.30_08-58-11.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/77/Yangshuo_Shili_Hualang_2012.09.30_08-58-11.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:21:39Z",
+    "sha256": "f0f3bd5171817fbe658df538d68d7262826b74e6cd2781a0ce93a1a1f6c7b5a6",
+    "width": 1440,
+    "height": 960,
+    "bytes": 260762,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 707258
+    },
+    "localSrc": "/culture/journey-w0008-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0008-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0008-poi-02.webp",
+    "readingSrc": "/culture/journey-w0008-poi-02.webp",
+    "tint": "#556982",
+    "status": "local",
+    "attribution": "Yangshuo Shili Hualang 2012.09.30 08-58-11.jpg · Zhangzhugang · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 29322,
+        "sha256": "19c1758830ff9bb98e05dee9022d571c2db0f98cc8924ca89228c90eba519643"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 81400,
+        "sha256": "e8c6557cd46d70e218b43705c3fe53166af2acdf7505619697c3942c70d98952"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 260762,
+        "sha256": "9a09aaba7c3cfc3ab86eb7c863b6a642f79a523c0049c1a57f53fe61249e2bdc"
+      }
+    }
+  },
+  {
+    "id": "journey-w0009-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0009-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Capela de Nossa Senhora de Lourdes, em Shamian"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shamian_island.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Shamian_island.jpg",
+    "author": "Rc1959",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:21:45Z",
+    "sha256": "ed5ec7f1cd9b285a5f1195043a951329b99897bc66321445d683b1d51bc2d1c0",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 356386,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 916441
+    },
+    "localSrc": "/culture/journey-w0009-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0009-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0009-poi-01.webp",
+    "readingSrc": "/culture/journey-w0009-poi-01.webp",
+    "tint": "#77746f",
+    "status": "local",
+    "attribution": "Shamian island.jpg · Rc1959 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 38022,
+        "sha256": "e218f6a6d1bc9b30ae86244c3aee55a1258014d3df23aa13503e32b0e81bdcdb"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 104170,
+        "sha256": "5519c4381c610ffde2f45b145498afd9c1ce8ff32e14be099e4752eef1b4c11d"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 356386,
+        "sha256": "b4216d7e7f5d33819d8a293fe4ae283262a43cb7e58ecb75c3893b1f0f83ddf1"
+      }
+    }
+  },
+  {
+    "id": "journey-w0009-poi-04",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0009-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Entrada de Yongqing Fang"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gate_of_Yongqingfang.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gate_of_Yongqingfang.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:21:50Z",
+    "sha256": "90768f08bead2537c7018d338df3c22cb0a47462ed45d69cb0f0cd03598ec719",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 369910,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 1530106
+    },
+    "localSrc": "/culture/journey-w0009-poi-04.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0009-poi-04.webp",
+    "cardSrc": "/culture/card/journey-w0009-poi-04.webp",
+    "readingSrc": "/culture/journey-w0009-poi-04.webp",
+    "tint": "#797778",
+    "status": "local",
+    "attribution": "Gate of Yongqingfang.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 42458,
+        "sha256": "51ddad630af1a59f1a75784dfe49df173ee3445c84262ae33093aea5c883602d"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 114934,
+        "sha256": "37b46ba44eda1ff96d860d09801f057f52d6040d13dc3996ad9e36ceca5f1132"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 369910,
+        "sha256": "92502cf5571fe48a155556dcc940a16aa01bb284cc400d33da908502d15ddee5"
+      }
+    }
+  },
+  {
+    "id": "journey-w0009-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0009-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Unidade principal do Guangzhou Restaurant"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:GZ_jiujia.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/70/GZ_jiujia.jpg",
+    "author": "Dzb0715",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "retrievedAt": "2026-12-28T00:21:55Z",
+    "sha256": "7dab75a34d996c8585ad9121f5c665656b1a40fe98a202b925837e4b6eeb980d",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 107258,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1200,
+      "height": 1600,
+      "bytes": 316009
+    },
+    "localSrc": "/culture/journey-w0009-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0009-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0009-poi-05.webp",
+    "readingSrc": "/culture/journey-w0009-poi-05.webp",
+    "tint": "#6e635f",
+    "status": "local",
+    "attribution": "GZ jiujia.jpg · Dzb0715 · Wikimedia Commons · CC BY-SA 2.5",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 26400,
+        "sha256": "6426550c713b2465db08ce72b2c22794844009bd608da25a3d71b0e2506ad669"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 52000,
+        "sha256": "9b70751dfd802bdd8f98c7876174f95978a93c9c1f1778a6ca93219e240fa63c"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 107258,
+        "sha256": "3423472d1a142d25e6e20150848d3380b4da65e716673dc306f21386085ea797"
+      }
+    }
+  },
+  {
+    "id": "journey-w0009-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0009-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Academia do Clã Chen em Guangzhou"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Academy.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Chen_Clan_Academy.jpg",
+    "author": "Chinatravelsavvy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:22:00Z",
+    "sha256": "13f65b02dbe9fc708165b9e167cc86defad7e68f065f2582bf2c4d474af55e9d",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 242442,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 620887
+    },
+    "localSrc": "/culture/journey-w0009-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0009-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0009-poi-02.webp",
+    "readingSrc": "/culture/journey-w0009-poi-02.webp",
+    "tint": "#787d78",
+    "status": "local",
+    "attribution": "Chen Clan Academy.jpg · Chinatravelsavvy · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 39936,
+        "sha256": "66388038da3038e8bffa091ec18f17207731e3f5b0be1e3270981d7a6b93d975"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 97038,
+        "sha256": "b0845a67996bb3e5004dab0d08c91bb4c1504ac5825bd04e1dd3b6f4ffd550d7"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 242442,
+        "sha256": "e8309e714c90e4dbd3955f85d19e82f0ab7bc98a048d0751b23b1a3c8622dab7"
+      }
+    }
+  },
+  {
+    "id": "journey-w0009-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0009-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Praça Huacheng em Guangzhou"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Huacheng_Square_Guangzhou.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Huacheng_Square_Guangzhou.jpg",
+    "author": "Zhou Guanhuai",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:22:05Z",
+    "sha256": "d4ca07b1e80805bd7d27c21e65c36a0298845ff79d39c79087ef9c688f709f03",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 84124,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 380370
+    },
+    "localSrc": "/culture/journey-w0009-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0009-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0009-poi-03.webp",
+    "readingSrc": "/culture/journey-w0009-poi-03.webp",
+    "tint": "#919092",
+    "status": "local",
+    "attribution": "Huacheng Square Guangzhou.jpg · Zhou Guanhuai · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 11712,
+        "sha256": "839b94ea2c1701c935b35740be9b12d09b43d104abe4482545849b103dff0cf6"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 29710,
+        "sha256": "d3676a887dc2d64f6e050b4c5fb10bf93a07e9fb9cf13bea5aaa7237eca692ce"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 84124,
+        "sha256": "c9d00afc4fa6fe4d89afe2d4ce0143ddb97e3d87874fb359b0aeec2f1a87f21b"
+      }
+    }
+  },
+  {
+    "id": "journey-w0010-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0010-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Bishuiwan Hot Spring Resort"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:BISHUIWAN_HOT_SPRING_RESORT.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/f/f9/BISHUIWAN_HOT_SPRING_RESORT.jpg",
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:22:10Z",
+    "sha256": "932ff79a6c062eda46b22a54a42f783d78aaa36f68c8bd0ee8dabf153d26c62f",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 235766,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 659639
+    },
+    "localSrc": "/culture/journey-w0010-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0010-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0010-poi-02.webp",
+    "readingSrc": "/culture/journey-w0010-poi-02.webp",
+    "tint": "#706e68",
+    "status": "local",
+    "attribution": "BISHUIWAN HOT SPRING RESORT.jpg · PQ77wd · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 29112,
+        "sha256": "9ededc930d2a12fe03aa12c3cd6e609caeb759eb8c8a2bf4803054c0a513133f"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 76710,
+        "sha256": "51f6cd7f472ac3c38005888585cb2765c450e3a46672602d92e143203eb146db"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 235766,
+        "sha256": "2c8e54fa7e3f845ddcc5381505a93c9a336db633fc0c0ddbfd5c374bc3f97b53"
+      }
+    }
+  },
+  {
+    "id": "journey-w0011-poi-01",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0011-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Portão sul da cidade antiga de Nantou"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A8.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A8.jpg",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:22:15Z",
+    "sha256": "fe078a97d1483ceb743eed5dde2d07d389c71b2b70d0ab9d65301520cf5976e4",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 415014,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 1009609
+    },
+    "localSrc": "/culture/journey-w0011-poi-01.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0011-poi-01.webp",
+    "cardSrc": "/culture/card/journey-w0011-poi-01.webp",
+    "readingSrc": "/culture/journey-w0011-poi-01.webp",
+    "tint": "#72706c",
+    "status": "local",
+    "attribution": "南头古城南门.jpg · Mx. Granger · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 40004,
+        "sha256": "e12d2fb9e9f105c115af4aa3bfa2f19abac98f0244927179624cb2609c7f978b"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 117890,
+        "sha256": "bd98d274a14ca10f5bb77dcdb678ed18ed771d0931d73848292dc0ac6cfc6a90"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 415014,
+        "sha256": "1b7d4062ed177ea497225decc84246c5b8d491f59354d94e4ddb9e6335d882e0"
+      }
+    }
+  },
+  {
+    "id": "journey-w0011-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0011-poi-04",
+      "poi:W0011-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Parque da Baía de Shenzhen"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shenzhen_Bay_Park_-_2019-12-09_-_4.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/4/44/Shenzhen_Bay_Park_-_2019-12-09_-_4.jpg",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:22:29Z",
+    "sha256": "aadb3b255dd61caf2a425f9c0ae12c9e68930c186e3dc511f0090d4b21237178",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 88396,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 344907
+    },
+    "localSrc": "/culture/journey-w0011-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0011-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0011-poi-02.webp",
+    "readingSrc": "/culture/journey-w0011-poi-02.webp",
+    "tint": "#85929c",
+    "status": "local",
+    "attribution": "Shenzhen Bay Park - 2019-12-09 - 4.jpg · Mx. Granger · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 11196,
+        "sha256": "49cb852f6989101edc85a3cd276df8676e5360488f53774d1f30eb01524752fb"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 27678,
+        "sha256": "3d2f434d762750d2e191c30763d39403ff1b351ffff2f07c0d64f1c7f8a33746"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 88396,
+        "sha256": "878f77863dc9b1af18699cc05a6f6f0f97b53b0e0cab22703991b85352f46bfc"
+      }
+    }
+  },
+  {
+    "id": "journey-w0011-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0011-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Parque de Talentos de Shenzhen"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shenzhen_Talents_Park.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/28/Shenzhen_Talents_Park.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:22:34Z",
+    "sha256": "2ad17a41aa02a7d1835250ed015b0ec73ab575ecb438238df3329e992c6abfdf",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 302218,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 863617
+    },
+    "localSrc": "/culture/journey-w0011-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0011-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0011-poi-05.webp",
+    "readingSrc": "/culture/journey-w0011-poi-05.webp",
+    "tint": "#9ea39d",
+    "status": "local",
+    "attribution": "Shenzhen Talents Park.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 22106,
+        "sha256": "83fc595a88cc7398c9ca0e97e2e928d1bcf194795dde030675ac9bb77ce42344"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 71346,
+        "sha256": "cc3ff147454828d5f51ec2754a631068763f18b8981f617917588f9444a3c6c4"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 302218,
+        "sha256": "d383645d08ecbc816205286f380eafb0d7d7238dc8ca3cac8da7a3dd8e4aebfe"
+      }
+    }
+  },
+  {
+    "id": "journey-w0011-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0011-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Edifício SEG Plaza em Huaqiangbei"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SEG_Plaza_Shenzhen.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/0/04/SEG_Plaza_Shenzhen.jpg",
+    "author": "Charlie fong",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:22:39Z",
+    "sha256": "4bb888f4e04c9cf940faef2a28720558fd1d1512defbc5461b08b3dc03a6dcb3",
+    "width": 811,
+    "height": 1440,
+    "bytes": 131678,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1746,
+      "height": 3102,
+      "bytes": 1146315
+    },
+    "localSrc": "/culture/journey-w0011-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0011-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0011-poi-03.webp",
+    "readingSrc": "/culture/journey-w0011-poi-03.webp",
+    "tint": "#8b9db0",
+    "status": "local",
+    "attribution": "SEG Plaza Shenzhen.jpg · Charlie fong · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 270,
+        "height": 480,
+        "bytes": 22340,
+        "sha256": "94b9a380d9211d103c5abaa5580c23437bc5f36caa863776133c4be9054287d7"
+      },
+      "card": {
+        "width": 450,
+        "height": 800,
+        "bytes": 52108,
+        "sha256": "54c506895c1f0289404b8281087413cb527b94dbe714d97cc3c4660f0c4e3c2c"
+      },
+      "reading": {
+        "width": 811,
+        "height": 1440,
+        "bytes": 131678,
+        "sha256": "8f6bd46836ec47f06e93f49e2696b07902940c55ea7d474e539f6341404bb8f5"
+      }
+    }
+  },
+  {
+    "id": "journey-w0011-poi-08",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0011-poi-08"
+    ],
+    "caption": {
+      "pt-BR": "Entrada do Parque Central de Shenzhen"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_%E6%B7%B1%E5%9C%B3%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Shenzhen_Central_Park_April_2024_R12S_100.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_%E6%B7%B1%E5%9C%B3%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Shenzhen_Central_Park_April_2024_R12S_100.jpg",
+    "author": "VISCAPHMA 852 FaNAO",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:22:45Z",
+    "sha256": "70eb78e45d5f2cf9dce20eb76beaddccbaec20913a7667a620dcaec85e8c3b45",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 517082,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 1212484
+    },
+    "localSrc": "/culture/journey-w0011-poi-08.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0011-poi-08.webp",
+    "cardSrc": "/culture/card/journey-w0011-poi-08.webp",
+    "readingSrc": "/culture/journey-w0011-poi-08.webp",
+    "tint": "#696a62",
+    "status": "local",
+    "attribution": "SZ 深圳 Shenzhen 福田區 Futian 深圳中心公園 Shenzhen Central Park April 2024 R12S 100.jpg · VISCAPHMA 852 FaNAO · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 49136,
+        "sha256": "e32c0a90e65d484316da80f74eaef64dbb1e494091b64b042394fb13fb1fa278"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 144764,
+        "sha256": "c1f839c0dae23dc0dbb30d90e718168c9642f028648608744314a91b9600234c"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 517082,
+        "sha256": "96be521bd81f85efe07d08cedd720f57e2ed5f8e3298af6d6ee3eca614d2d298"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-01b",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Calçadão do Bund, com o edifício da Alfândega"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Bund_2.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Bund_2.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:25:40Z",
+    "sha256": "6ba38adeda6f5c266961afed6c2d63f92a15a4f7a39440116fbdee7204519b11",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 202670,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 601073
+    },
+    "localSrc": "/culture/journey-w0003-poi-01b.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-01b.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-01b.webp",
+    "readingSrc": "/culture/journey-w0003-poi-01b.webp",
+    "tint": "#6c8cad",
+    "status": "local",
+    "attribution": "The Bund 2.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 21810,
+        "sha256": "41a8a1f99ed7e3ab8234cb07be089645d584fd1e74aa371d14f08395d3722a20"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 60084,
+        "sha256": "d13e155dd9bf85f75f9d1bab646bfff497813dc1d41f0d52f44b05b2bdcdf03d"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 202670,
+        "sha256": "08fdd209ba26da7a3fc1bd6beb7e0a203bfbe36db6d7c819513501b06d8a9978"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-02",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Jardim Yu em Xangai"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yuyuan_Garden.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Yuyuan_Garden.jpg",
+    "author": "Brandon Fick",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "retrievedAt": "2026-12-28T00:22:55Z",
+    "sha256": "af9a12768fc3baf88318404f3c7d2d39562499c356f6eb49ed8396cd2dc0f1e7",
+    "width": 1212,
+    "height": 1440,
+    "bytes": 500068,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2282,
+      "bytes": 1570765
+    },
+    "localSrc": "/culture/journey-w0003-poi-02.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-02.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-02.webp",
+    "readingSrc": "/culture/journey-w0003-poi-02.webp",
+    "tint": "#494e33",
+    "status": "local",
+    "attribution": "Yuyuan Garden.jpg · Brandon Fick · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 404,
+        "height": 480,
+        "bytes": 62680,
+        "sha256": "7ecaa52db025a02ea6e83ff11067bf0d5ae533924f63d1512c7b99b9515974bb"
+      },
+      "card": {
+        "width": 673,
+        "height": 800,
+        "bytes": 163878,
+        "sha256": "beb4f2892e545aa709a36aa067a4b3c4af98a22ad5d125d04e05af0baed4225b"
+      },
+      "reading": {
+        "width": 1212,
+        "height": 1440,
+        "bytes": 500068,
+        "sha256": "d198f4e023cd4e34b6f56a2709b9f9e3170ef66aae3a678c79f3a638271ff07f"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-03",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Templo do Deus da Cidade em Xangai"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_City_God_Temple_01.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Shanghai_City_God_Temple_01.jpg",
+    "author": "KQuhen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:23:00Z",
+    "sha256": "21f8feb1b2ac5d87b03612824252fa81cb99316aba0215dd8b9b90d0d59aa2b2",
+    "width": 1440,
+    "height": 960,
+    "bytes": 280984,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 715304
+    },
+    "localSrc": "/culture/journey-w0003-poi-03.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-03.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-03.webp",
+    "readingSrc": "/culture/journey-w0003-poi-03.webp",
+    "tint": "#777379",
+    "status": "local",
+    "attribution": "Shanghai City God Temple 01.jpg · KQuhen · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 33276,
+        "sha256": "d0817f4da6a0c7d3f87569cec7a03ab71e989b1ff467f27533b243fc9eabe0a2"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 90236,
+        "sha256": "c6f73401a3e9026b57c18fba8e131a7122f25c6c69fc1d438b864f94a195e751"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 280984,
+        "sha256": "ace261c6202373910f6981d03fcbecb218ffdc15f749d94fc52a59b1b297c592"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-04",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Edifício Wukang Mansion"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wukang_Mansion.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/8/81/Wukang_Mansion.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:23:05Z",
+    "sha256": "4470f0aec8139123a956536cec804df13d9267c8fab2ae87ef26fcf13dfb10c3",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 264452,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 1217007
+    },
+    "localSrc": "/culture/journey-w0003-poi-04.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-04.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-04.webp",
+    "readingSrc": "/culture/journey-w0003-poi-04.webp",
+    "tint": "#797c82",
+    "status": "local",
+    "attribution": "Wukang Mansion.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 31582,
+        "sha256": "a28bca107b87f0b7420969619f847563dfc799d9fc5897277abe5f7b8f99a4ca"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 82084,
+        "sha256": "9aff2f2ad580e6b8b4ac1da703e81bb73a100e44f6e1490797f763dbd2bc3e92"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 264452,
+        "sha256": "33b8539e486cd934c0a2a816dce91bca1c00827a66e7268cd55923cb052b30ec"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Café na rua Anfu"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_brunch_spot_at_Anfu_Rd.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/8/8d/A_brunch_spot_at_Anfu_Rd.jpg",
+    "author": "RunningTurtle8964",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:23:10Z",
+    "sha256": "cf9061099893e401a6ed688ecf9d7ac3788e0be48d13f899f4a0c6b65f3b7297",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 103466,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2560,
+      "bytes": 754036
+    },
+    "localSrc": "/culture/journey-w0003-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-05.webp",
+    "readingSrc": "/culture/journey-w0003-poi-05.webp",
+    "tint": "#4c4645",
+    "status": "local",
+    "attribution": "A brunch spot at Anfu Rd.jpg · RunningTurtle8964 · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 20284,
+        "sha256": "be682deb3b51b3ef176ac736115149d7970c486f65c5e28385b4530be980e9c6"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 42860,
+        "sha256": "d12e69ab32818efe050b13995e08a306d79df54b489d71fc5ba4c116da619f7b"
+      },
+      "reading": {
+        "width": 1080,
+        "height": 1440,
+        "bytes": 103466,
+        "sha256": "d689503b56218cae3acfc8c685a4dfe0f141128a1e215e7c63108f0d625c6ef4"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-12",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-12"
+    ],
+    "caption": {
+      "pt-BR": "Sede leste do Museu de Xangai em Pudong"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_East.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanghai_Museum_East.jpg",
+    "author": "Alexey Yakovlev",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:23:16Z",
+    "sha256": "fb37f645aa642eccb986753ac949dea5319d6fdba399ca04e58052231c9a2cfd",
+    "width": 1440,
+    "height": 960,
+    "bytes": 195460,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 549075
+    },
+    "localSrc": "/culture/journey-w0003-poi-12.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-12.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-12.webp",
+    "readingSrc": "/culture/journey-w0003-poi-12.webp",
+    "tint": "#9ba0a4",
+    "status": "local",
+    "attribution": "Shanghai Museum East.jpg · Alexey Yakovlev · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 28308,
+        "sha256": "4ac9ab0fbd5142799e27e50ca1d17fabe93ea8d5eeb5e8183329b5fe285a8b15"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 70246,
+        "sha256": "d274409d9e314819e864de0cd41fcde9940c3bbd5f785ae29ce9358ee789479f"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 195460,
+        "sha256": "789a00fdb7a2beae0e35b0edda98c5d739e992f1876f2d753353af6a556dd34c"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-06",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-06"
+    ],
+    "caption": {
+      "pt-BR": "Museu de Xangai na Praça do Povo"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Museum.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/2010_Shanghai_Museum.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "retrievedAt": "2026-12-28T00:23:29Z",
+    "sha256": "3f8a20a03428802d7053fdf7f0e0fedb2c2d8b16129e85354d8216b92a01e956",
+    "width": 1440,
+    "height": 960,
+    "bytes": 114288,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 401316
+    },
+    "localSrc": "/culture/journey-w0003-poi-06.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-06.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-06.webp",
+    "readingSrc": "/culture/journey-w0003-poi-06.webp",
+    "tint": "#868785",
+    "status": "local",
+    "attribution": "2010 Shanghai Museum.jpg · Gary Todd · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 19890,
+        "sha256": "1cb2ac5f23f05f57a775171bb03d8231ca36829f9fc22de126e707bcd0a0f223"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 45666,
+        "sha256": "da4ffe2a819c7152ab571882124fbc40630c7ee131701262758b4e487d741196"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 114288,
+        "sha256": "9514346b98b61aca541dd9bdf55eb4577802ccd2c2f9ba304d9a62b606e3fb7d"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-13",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-13"
+    ],
+    "caption": {
+      "pt-BR": "Vista do mirante da Shanghai Tower"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Shanghai_Tower_Observation_Deck.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/e/e4/View_from_Shanghai_Tower_Observation_Deck.jpg",
+    "author": "Cotopaxi5897",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:23:34Z",
+    "sha256": "f3e60753aac64f37dea0b48d51b55b9c3098f3ba511078706834d037a10a712d",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 211612,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 648786
+    },
+    "localSrc": "/culture/journey-w0003-poi-13.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-13.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-13.webp",
+    "readingSrc": "/culture/journey-w0003-poi-13.webp",
+    "tint": "#8797a3",
+    "status": "local",
+    "attribution": "View from Shanghai Tower Observation Deck.jpg · Cotopaxi5897 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 24916,
+        "sha256": "5d0398e3b6393016fa9ec9b02c09c0a5e5881632c4d6171909408997e4c8662f"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 66140,
+        "sha256": "3b6def3a328951968aed7a0616a8c550cd5e15e66453007947e0548bbf2384a8"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 211612,
+        "sha256": "ede4a66ee0564ca0f58b2881e660a9528bfd94183b0f8c280683e6957356865a"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-14",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-14"
+    ],
+    "caption": {
+      "pt-BR": "Amortecedor de massa da Shanghai Tower"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/8/83/20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+    "author": "MasaneMiyaPA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:23:39Z",
+    "sha256": "440abdc0b85a9e378fa87de797e434752dc1cadef999bd51f7b4b0ca21af03aa",
+    "width": 1440,
+    "height": 997,
+    "bytes": 199582,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1329,
+      "bytes": 685146
+    },
+    "localSrc": "/culture/journey-w0003-poi-14.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-14.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-14.webp",
+    "readingSrc": "/culture/journey-w0003-poi-14.webp",
+    "tint": "#574b3a",
+    "status": "local",
+    "attribution": "20191222上海中心阻尼器.jpg · MasaneMiyaPA · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 332,
+        "bytes": 23202,
+        "sha256": "1a09acf3c14fbdd76e456a14b788ddb1e9f257d9834b55aab0d93de07a84a8d8"
+      },
+      "card": {
+        "width": 800,
+        "height": 554,
+        "bytes": 58214,
+        "sha256": "e6b091826e9614c20492961e725868ade411a2b31ce4527a43c58610a39c5806"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 997,
+        "bytes": 199582,
+        "sha256": "ba79bc2f79907b385103a429640c345dc99df0b8d631432325c279c0c979117e"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-07",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-07"
+    ],
+    "caption": {
+      "pt-BR": "Ponte Fangsheng em Zhujiajiao"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_Zhujiajiao_Fangsheng_Bridge_01.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Shanghai_Zhujiajiao_Fangsheng_Bridge_01.jpg",
+    "author": "KQuhen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:23:45Z",
+    "sha256": "4856cc5ccf7d2f7950a350eebee63ceb64acc1d94ca663001052ba698ba81df5",
+    "width": 1440,
+    "height": 960,
+    "bytes": 199076,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1280,
+      "bytes": 551504
+    },
+    "localSrc": "/culture/journey-w0003-poi-07.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-07.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-07.webp",
+    "readingSrc": "/culture/journey-w0003-poi-07.webp",
+    "tint": "#777a76",
+    "status": "local",
+    "attribution": "Shanghai Zhujiajiao Fangsheng Bridge 01.jpg · KQuhen · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 22286,
+        "sha256": "7706c412482706b2000bc5e2a12e3d18045944d4a4d61d6ed8cd4920a9e9cb59"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 60040,
+        "sha256": "f83b6f9e7e5a00992bcbe710b5759c0073672d0e350bd83d18010749f1732a2b"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 199076,
+        "sha256": "61a51f338a100b629dbc8ec7a1fd54612cecc6cc943048b2870302b8776935ff"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-08",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-08"
+    ],
+    "caption": {
+      "pt-BR": "Passarela circular de Lujiazui"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Walkway_over_Lujiazui_central_roundabout.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/27/Walkway_over_Lujiazui_central_roundabout.jpg",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:23:50Z",
+    "sha256": "bbc92583db01236464fd75c3d5157ac93631a40c774891849ea3f052d6f5a425",
+    "width": 1152,
+    "height": 1440,
+    "bytes": 215862,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 2399,
+      "bytes": 1047268
+    },
+    "localSrc": "/culture/journey-w0003-poi-08.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-08.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-08.webp",
+    "readingSrc": "/culture/journey-w0003-poi-08.webp",
+    "tint": "#808b8a",
+    "status": "local",
+    "attribution": "Walkway over Lujiazui central roundabout.jpg · Daniel Case · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 384,
+        "height": 480,
+        "bytes": 29694,
+        "sha256": "55576183059db2bc24af57be479958a2684d030ef79e3a143d0c7f7031235240"
+      },
+      "card": {
+        "width": 640,
+        "height": 800,
+        "bytes": 74512,
+        "sha256": "c72a941b884ce9bec3952263c39dc654f0791f3274881b1dada0b023f790f836"
+      },
+      "reading": {
+        "width": 1152,
+        "height": 1440,
+        "bytes": 215862,
+        "sha256": "c4d55818cdfe72401025a6953746733c046a3e228d6e05bed5ae0cfd7e936e4a"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-10b",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-10"
+    ],
+    "caption": {
+      "pt-BR": "Margem do rio em Pudong, com as torres de Lujiazui"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China%2C_December_2015_-_081.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/77/Shanghai%2C_China%2C_December_2015_-_081.JPG",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:25:51Z",
+    "sha256": "13fb20926b9400160ba2f10b0c22eb432e717687d4fc8e52f59677123baf4caa",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 96488,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 390807
+    },
+    "localSrc": "/culture/journey-w0003-poi-10b.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-10b.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-10b.webp",
+    "readingSrc": "/culture/journey-w0003-poi-10b.webp",
+    "tint": "#7e8385",
+    "status": "local",
+    "attribution": "Shanghai, China, December 2015 - 081.JPG · Another Believer · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 15686,
+        "sha256": "e06e8896b3a3320ad88a8c34ea76ac17b053bb6af7d1add800abbb4a89e7cd76"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 36674,
+        "sha256": "2374d5984014aa3286f2e416b4d8a5f21b6d4283fbc2fa40bb1a936861a3ef33"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 96488,
+        "sha256": "9027cdc721e261d39fefc6704dde11ddd1ad261c705915e676bd406b92f9a891"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-15",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-15"
+    ],
+    "caption": {
+      "pt-BR": "Terminal da balsa de Dongchang Road"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E5%AE%B6%E5%98%B4%E4%B8%9C%E6%98%8C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E9%99%86%E5%AE%B6%E5%98%B4%E4%B8%9C%E6%98%8C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T00:24:00Z",
+    "sha256": "568106ea391cabbd96e8fc376e35f192192ed7132257c2845400d78881da018a",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 301822,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 818049
+    },
+    "localSrc": "/culture/journey-w0003-poi-15.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-15.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-15.webp",
+    "readingSrc": "/culture/journey-w0003-poi-15.webp",
+    "tint": "#7f7e80",
+    "status": "local",
+    "attribution": "陆家嘴东昌路渡口.jpg · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 37200,
+        "sha256": "bb707b3e329caca1ad7ffddcb5a4fb2d2459eceafc6d9ea1dd504cb212babe5c"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 100344,
+        "sha256": "6c4b61c319e8ab06b5b4ef8095092b73c5c719e39f0d7143a0572fea4472c3dc"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 301822,
+        "sha256": "489bb48257be58c81b994e93f58034b1c69918f20763e64df2dd89d2519871a5"
+      }
+    }
+  },
+  {
+    "id": "journey-w0003-poi-11",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0003-poi-11"
+    ],
+    "caption": {
+      "pt-BR": "Templo Jing’an em Xangai"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jing%27an_Temple%2CShanghai.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/74/Jing%27an_Temple%2CShanghai.JPG",
+    "author": "螺钉",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T00:24:05Z",
+    "sha256": "e8126b4df0335504ffe101532a4d30ad4d5398c2093774e98389e878f59cf0c8",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 245432,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1440,
+      "bytes": 663790
+    },
+    "localSrc": "/culture/journey-w0003-poi-11.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0003-poi-11.webp",
+    "cardSrc": "/culture/card/journey-w0003-poi-11.webp",
+    "readingSrc": "/culture/journey-w0003-poi-11.webp",
+    "tint": "#97877d",
+    "status": "local",
+    "attribution": "Jing'an Temple,Shanghai.JPG · 螺钉 · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 42844,
+        "sha256": "dd4bd4eaf7cb479ec17ab3020c36c6490f62f2358ce5f7bcebe0334e301ca74d"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 99390,
+        "sha256": "5b9d511c76109670d85b203c04cf2dbe82c2e8e4f1ad29e72ba28b3461b4bae9"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 245432,
+        "sha256": "5efb5fe6791e3526efc14a6c09f13b66c3838bc66f7b08dc5e1aa57f42aa633c"
       }
     }
   }

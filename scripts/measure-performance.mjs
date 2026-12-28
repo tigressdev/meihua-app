@@ -25,11 +25,12 @@ const ROUTES = {
   '/song': '.lyric-lines .lyric, .aligned-lines li, .song [lang="zh-CN"]',
   '/travel': '.task-list a',
   '/journey': 'main a[href^="/journey/"]',
+  '/journey/W0003': 'main :is(.jg-place, article.highlight)',
   '/culture': 'main a[href^="/culture/"]',
   '/e/W0001': 'main h1',
 };
-/** The slow profile takes seconds per load, so it covers the opening page and the two pages used on the road. */
-const PHONE_ROUTES = ['/dictionary', '/travel', '/song'];
+/** The slow profile takes seconds per load, so it covers the opening page and the pages used on the road. */
+const PHONE_ROUTES = ['/dictionary', '/travel', '/journey/W0003', '/song'];
 const PROFILES = {
   desktop: null,
   phone: { cpu: 4, net: { offline: false, latency: 150, downloadThroughput: (1.6 * 1024 * 1024) / 8, uploadThroughput: (750 * 1024) / 8 } },

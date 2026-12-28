@@ -1,0 +1,21 @@
+{
+  "schema": "meihua.trip/1",
+  "timeZone": "Asia/Shanghai",
+  "days": [
+    { "date": "2031-05-02", "ids": ["W0004-poi-03"], "note": "Dia de exemplo" },
+    { "date": "2031-05-03", "ids": ["W0004-poi-02", "W0004-poi-04", "W0004-poi-05", "W0004-poi-06"] },
+    { "date": "2031-05-04", "ids": [] },
+    { "date": "2031-05-05", "ids": ["W0008-poi-03", "W0008-poi-04", "W0008-poi-01"] },
+    { "date": "2031-05-06", "ids": [] },
+    { "date": "2031-05-07", "ids": ["W0003-poi-01", "W0003-poi-02", "W0003-poi-03"] },
+    { "date": "2031-05-08", "ids": ["W0003-poi-12", "W0003-poi-06", "W0003-poi-13", "W0003-poi-14"] },
+    { "date": "2031-05-09", "ids": ["W0003-poi-10", "W0003-poi-15"], "note": "Sem compromisso marcado" },
+    { "date": "2031-05-10", "ids": ["W0003-poi-04", "W0003-poi-07"] },
+    { "date": "2031-05-11", "ids": [] }
+  ],
+  "stays": [
+    { "cityId": "W0004", "start": "2031-05-02", "end": "2031-05-05", "title": "Hotel Exemplo Montanha", "zh": "示例山景酒店", "address": "示例路1号", "status": "review" },
+    { "cityId": "W0008", "start": "2031-05-05", "end": "2031-05-07", "title": "Pousada Exemplo Rio", "zh": "示例河畔客栈", "address": "示例街22号", "status": "confirmed" },
+    { "cityId": "W0003", "start": "2031-05-07", "end": "2031-05-11", "title": "Hotel Exemplo Cidade", "zh": "示例江景酒店", "address": null, "status": "tentative" }
+  ]
+}

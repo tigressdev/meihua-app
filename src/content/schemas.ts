@@ -53,6 +53,8 @@ export const ExpressionEntry = Reading.extend({
   fusion: z.array(z.number().int()).optional(),
   personalExample: z.boolean().optional(),
   neverAutoShow: z.boolean().optional(),
+  /** Said by somebody else in a study situation: to be understood, never offered as the reader's own phrase. */
+  heard: z.boolean().optional(),
 }).refine(refine, 'tone/syllable length mismatch');
 
 export const Dictionary = z.object({
@@ -254,6 +256,28 @@ export const SceneExtension = z.object({
 });
 export const TravelExtension = z.array(SceneExtension);
 export type SceneExtension = z.infer<typeof SceneExtension>;
+
+/**
+ * situations.json: small study situations inside the scenes (scripts/lib/travel-modules.mjs). `groups` holds only what
+ * the traveller says; each `reply` is an example of what may be heard. `links` are the literal ones, term in phrase.
+ */
+export const Situation = z.object({
+  id: z.string(),
+  sceneId: z.string(),
+  cityIds: Ids,
+  title: Trilingual,
+  entryIds: Ids,
+  groups: z.array(SceneGroup),
+  exchanges: z.array(z.object({ traveller: z.string(), reply: z.string() })),
+  links: z.array(z.object({ term: z.string(), phrase: z.string(), role: z.enum(['traveller', 'reply']) })),
+});
+export const Situations = z.array(Situation);
+
+/** scene-signs.json: the phrases each sign of a scene suggests, in order. `literal`: those in which it is written. */
+export const SceneSign = z.object({ sceneId: z.string(), signId: z.string(), phrases: Ids, literal: Ids });
+export const SceneSigns = z.array(SceneSign);
+export type SceneSign = z.infer<typeof SceneSign>;
+export type Situation = z.infer<typeof Situation>;
 
 export const Dialogue = z.object({
   id: z.string(),

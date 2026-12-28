@@ -5,11 +5,13 @@
 // No source is modified. Merges follow extension/docs/CONTRATO.md and docs/EDITORIAL_IMPORT.md.
 // Internal pinyin and syllable keys are removed from every public file.
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { missingGlyphs } from './font-coverage.mjs';
 import { installedPacks, overlay } from './lib/editorial.mjs';
+import { clipProblem, planProblems, VOICE_FILE } from './lib/voice.mjs';
+import { problemsOf, readComplements, signsOf, situationsOf } from './lib/travel-modules.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const kit = join(root, 'kit');
@@ -52,13 +54,22 @@ const strip = (v) => {
   return v;
 };
 
-rmSync(out, { recursive: true, force: true });
+// Only what changed is written, and the folder itself stays: on Windows, a dev server that is watching it never
+// stops spinning once the folder has been taken away. Whatever this run did not produce is removed at the end.
 mkdirSync(out, { recursive: true });
+const made = new Set();
+const put = (file, text) => {
+  const path = join(out, file);
+  made.add(path);
+  if (existsSync(path) && readFileSync(path, 'utf8') === text) return;
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, text);
+};
 const digest = createHash('sha256');
 const write = (name, obj) => {
   const text = JSON.stringify(obj);
   digest.update(name).update(text);
-  writeFileSync(join(out, name), text);
+  put(name, text);
 };
 
 // --- What the editorial packs add to topics, articles, sources, pictures and words.
@@ -78,6 +89,24 @@ for (const add of [...(hasExt ? [xd('dictionary-extension')] : []), editorial.di
     dictionary[k] = [...dictionary[k], ...list];
   }
 }
+
+// --- Study situations of the travel mode, supplied beside an editorial pack. Checked against everything above.
+const complements = readComplements(join(root, 'editorial', 'complements'));
+const known = {
+  entries: new Map(Object.values(dictionary).flat().map((e) => [e.id, e])),
+  sceneIds: new Set(kd('scenes').map((s) => s.id)),
+  cityIds: new Set(kd('journey').map((s) => s.city)),
+  scenes: new Map((hasExt ? xd('travel-extension') : []).map((s) => [s.sceneId, { signs: s.entryIds, phrases: s.groups.flatMap((g) => g.expressionIds) }])),
+  shown: new Set([...kd('scenes').map((s) => s.showCard), ...(hasExt ? xd('travel-extension').flatMap((s) => s.groups.flatMap((g) => g.expressionIds)) : [])]),
+};
+const wrong = complements.flatMap((x) => problemsOf(x, { ...known, pack: packs.find((p) => p.packId === x.packId) }));
+if (wrong.length) throw new Error(`Travel situations: ${wrong.length} problem(s)\n${wrong.join('\n')}`);
+const situations = situationsOf(complements);
+write('situations.json', situations);
+write('scene-signs.json', signsOf(complements));
+// What somebody else answers is never offered as the traveller's own phrase, on any page.
+const heard = new Set(situations.flatMap((s) => s.exchanges.map((x) => x.reply)));
+dictionary.expressions = dictionary.expressions.map((e) => (heard.has(e.id) ? { ...e, heard: true } : e));
 write('dictionary.json', strip(dictionary));
 
 // --- Audio plan: same hash and metadata required to merge refs.
@@ -90,6 +119,12 @@ if (hasExt) {
       base.refs = [...new Set([...base.refs, ...job.refs])];
     } else audio[key] = job;
   }
+}
+// Clips planned by the editorial complements join the plan here, before approvals and the manifest are read.
+for (const { packId, audioPlan } of complements) {
+  const bad = planProblems(audioPlan, { audio, entries: known.entries });
+  if (bad.length) throw new Error(`${packId}: ${bad.length} problem(s) in its audio plan\n${bad.join('\n')}`);
+  Object.assign(audio, structuredClone(audioPlan));
 }
 // Approval lives in app-root audio/approved.csv (file,approved,notes), like art: a clip is
 // "verified" only after a human listened to it and the MP3 is in public/audio. Planned != ready.
@@ -133,7 +168,13 @@ try {
     const job = audio[id];
     if (!job || !item.file || rejected.has(id)) continue;
     const path = `public/${item.file}`;
-    if (!/^public\/audio\/zh-CN\/[a-z-]+\/[0-9a-f]{16}\.mp3$/.test(path) || !existsSync(join(root, path))) continue;
+    if (!VOICE_FILE.test(item.file) || !existsSync(join(root, path))) continue;
+    // Clips made outside the Azure batch carry their origin and hash: only the exact recording of the plan is offered.
+    const why = item.provider && clipProblem(item, job, readFileSync(join(root, path)));
+    if (why) {
+      console.warn(`audio-manifest.json: ${id} left out, ${why}`);
+      continue;
+    }
     job.path = path;
     job.status = 'verified';
   }
@@ -179,8 +220,7 @@ const MERGED = { 'culture-extension': editorial.articles, sources: editorial.sou
 if (hasExt) for (const n of EXT_FILES) write(`${n}.json`, MERGED[n] ?? xd(n));
 for (const [file, text] of editorial.bodies) {
   digest.update(file).update(text);
-  mkdirSync(dirname(join(out, file)), { recursive: true });
-  writeFileSync(join(out, file), text);
+  put(file, text);
 }
 
 // --- Art: manifest from the kit, approvals from art/approved.csv (outside the locked kit).
@@ -308,7 +348,7 @@ for (const [from, to] of [
 // Leak guard: no tone-numbered syllable may reach a public file.
 const LEAK = /"(?:[bpmfdtnlgkhjqxzcsrwy]|zh|ch|sh)?[aeiouv]{1,3}(?:ng|n|r)?[1-5]"/;
 for (const [file, text] of editorial.bodies) if (LEAK.test(text)) throw new Error(`Pinyin leaked into ${file}`);
-for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'periods', 'scenes', 'journey', 'notes', 'graph', 'ui', 'audio-index', 'song-index', 'media-local', ...(hasExt ? EXT_FILES : []), null]) {
+for (const n of ['dictionary', 'radicals', 'music', 'tones', 'syllables', 'phonetics', 'culture', 'periods', 'scenes', 'journey', 'notes', 'graph', 'ui', 'audio-index', 'song-index', 'media-local', 'situations', ...(hasExt ? EXT_FILES : []), null]) {
   const m = (n ? readFileSync(join(out, `${n}.json`), 'utf8') : JSON.stringify(core)).match(LEAK);
   if (m) throw new Error(`Pinyin leaked into ${n ?? 'core'}.json: ${m[0]}`);
 }
@@ -318,6 +358,10 @@ if (core.fontGap) console.warn(`Fonts: ${[...core.fontGap].length} character(s) 
 digest.update('core.json').update(JSON.stringify(core));
 const content = digest.digest('hex').slice(0, 16);
 const version = { kit: kitManifest.version, extension: extManifest?.version ?? null, status: extManifest?.status ?? kitManifest.status, content, audio: audioCounts, ...(packs.length ? { packs: packs.map((p) => `${p.packId}@${p.version}`) } : {}) };
-writeFileSync(join(out, 'version.json'), JSON.stringify(version));
-writeFileSync(join(out, 'core.json'), JSON.stringify({ version, ...core }));
+put('version.json', JSON.stringify(version));
+put('core.json', JSON.stringify({ version, ...core }));
+for (const e of readdirSync(out, { recursive: true, withFileTypes: true })) {
+  const path = join(e.parentPath, e.name);
+  if (e.isFile() && !made.has(path)) rmSync(path);
+}
 console.log(`Kit ${kitManifest.version}${extManifest ? ` + extension ${extManifest.version}` : ''} verified${packs.length ? `, ${packs.length} editorial pack(s)` : ''}. Content ${content}.`);

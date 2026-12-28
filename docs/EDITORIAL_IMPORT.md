@@ -117,6 +117,23 @@ Avisos comuns: a imagem ainda não foi baixada (rode as ferramentas de [MEDIA_PI
 
 `characters`, `words` e `expressions` usam o formato de [CONTENT_MODEL.md](CONTENT_MODEL.md), com a fonética personalizada escrita por você em `guide`. O importador confere a forma, nunca a leitura. Um verbete novo aparece sem áudio, porque o app não gera voz.
 
+## Situações de viagem
+
+As situações (quatro palavras, duas duplas de fala, cidades) não são um pacote. Ficam em `editorial/complements/<kit>/`, com `viagem.json`, `ocorrencias.json`, `sinais.json` e `audio-plan.json` como foram entregues e um `index.json` com o hash de cada um. O build confere tudo em `scripts/lib/travel-modules.mjs`, para se algo não fecha e escreve `public/content/situations.json`, carregado só quando uma tela de viagem precisa.
+
+- A fala da viajante entra em Frases úteis. A resposta só aparece em "O que posso ouvir?": sem cartão, sem bolso e fora das listas automáticas.
+- `ocorrencias.json` liga uma palavra a uma frase só quando está escrita nela. `sinais.json` diz quais frases cada sinal de cena sugere, e em que ordem. Um sinal sem frases deixa todas à vista.
+
+## Áudio de um kit
+
+O áudio é gerado fora do app. `audio-plan.json` diz o que está planejado, e o build só oferece um MP3 que confere com o plano em texto, voz, velocidade, caminho e hash. Para trazer os arquivos:
+
+```powershell
+node scripts/import-voice.mjs <pasta-saida-do-kit> --dry-run
+```
+
+Sem `--dry-run`, copia os arquivos conferidos e registra a origem em `src/data/audio-manifest.json`. Nunca troca nem apaga um arquivo. Depois rode `npm run build`, que refaz os pacotes offline.
+
 ## Depois de instalar
 
 | Quero | Comando |

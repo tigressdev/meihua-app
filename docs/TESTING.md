@@ -21,6 +21,7 @@ npm run e2e
 | Camada | Onde | O que cobre |
 | --- | --- | --- |
 | Integridade do acervo | `npm run validate:kit`, `npm run validate:extension` | nenhum arquivo entregue mudou um byte |
+| Guia da jornada | `npm run validate:guide` | o guia é o entregue, e tudo o que ele cita existe no conteúdo |
 | Conteúdo | `scripts/audit-content.mjs` | códigos repetidos, referências quebradas, leituras e traduções ausentes |
 | Mídia | `scripts/audit-audio.mjs`, `npm run validate:media`, `tools/media/test_media.py` | arquivos existem, tocam, têm crédito e licença |
 | Relações | `scripts/graph-report.mjs` | nenhum nó ou relação sem referência; os cinco percursos pedidos |
@@ -36,8 +37,9 @@ npm run e2e
 | `mobile` | 26 páginas em 13 tamanhos: sem rolagem lateral, texto cortado, alvo pequeno, chinês minúsculo ou campo que faça o iPhone ampliar a página; teclado, foco e cartão em tela cheia |
 | `offline` | servidor desligado de verdade: recarga, rota interna, reabertura, busca, áudio e salto, fotos, exercícios, retomada, atualização, falha de atualização, falta de espaço |
 | `flows` | Conexões, prática completa por toque e por teclado, os quatro percursos do pedido e um artigo longo em blocos |
-| `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião |
-| `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200% |
+| `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião; situações: filtro por sinal, treino de escuta, retorno, os 47 sinais nas duas telas, resposta em áudio, as três línguas e a busca |
+| `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200%; grade de caracteres e radicais; três velocidades |
+| `journey` | o guia da jornada: as 11 cidades e as 61 fichas, arquivos bons e ruins, calendário, meia-noite na China, hospedagens, ponto de retorno, toque e foco, sete tamanhos e zoom, letras em dobro, três idiomas, Axe, o que sai do aparelho, modo avião, banco da versão anterior e o app com o guia desligado |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
 Rodar só uma parte:
@@ -79,7 +81,7 @@ $env:SONG_FILE = "D:\musica\song.mp3"; node scripts/e2e-all.mjs --suites=song
 `.github/workflows/quality.yml` roda a cada push em `main` e em cada pull request:
 
 1. **checks**: instalação pelo lockfile, integridade, auditorias, manifestos de áudio e imagem, tipos, lint, testes, build.
-2. **browser**: as suítes `regression`, `offline`, `mobile` e `flows`, cada uma em sua máquina.
+2. **browser**: as suítes `regression`, `offline`, `mobile`, `flows`, `scenes`, `lexeme` e `journey`, cada uma em sua máquina.
 
 Não usa credencial, não gera mídia, não chama serviço pago e compila como versão pública, sem a gravação. Os mesmos passos foram ensaiados em uma cópia limpa do projeto, com as quebras de linha do Linux. A primeira execução no GitHub ainda não aconteceu.
 

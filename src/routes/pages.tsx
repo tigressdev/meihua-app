@@ -23,6 +23,9 @@ const song = () => import('./Song');
 const routes = () => import('./RoutesPage');
 const hanzi = () => import('./HanziLab');
 const journey = () => import('./Journey');
+// journeyGuide/flag.ts, spelled out here: only then does a build leave out the page it will never ask for.
+const city = () => (import.meta.env.VITE_JOURNEY_GUIDE === 'off' ? import('./CityClassic') : import('./City'));
+const trip = () => (import.meta.env.VITE_JOURNEY_GUIDE === 'off' ? Promise.reject(new Error('This build has no travel guide.')) : import('./Trip'));
 const travel = () => import('./Travel');
 const culture = () => import('./Culture');
 const radicals = () => import('./Radicals');
@@ -40,7 +43,9 @@ export const Song = page(song, (m) => m.Song);
 export const RoutesPage = page(routes, (m) => m.RoutesPage);
 export const HanziLab = page(hanzi, (m) => m.HanziLab);
 export const Journey = page(journey, (m) => m.Journey);
-export const City = page(journey, (m) => m.City);
+export const City = page(city, (m) => m.City);
+export const PlanPage = page(trip, (m) => m.PlanPage);
+export const PreparePage = page(trip, (m) => m.PreparePage);
 export const Passport = page(journey, (m) => m.Passport);
 export const Travel = page(travel, (m) => m.Travel);
 export const SceneView = page(travel, (m) => m.SceneView);
@@ -78,5 +83,7 @@ const FIRST: Record<string, Page> = {
 
 /** Starts downloading the code of a path. Silent: the page itself reports a failure if it is really opened. */
 export function preloadPage(pathname: string) {
-  void FIRST[pathname.split('/')[1] ?? '']?.preload().catch(() => {});
+  const [, a = '', b] = pathname.split('/');
+  const inside = a === 'journey' && b ? (b === 'plan' || b === 'prepare' ? PlanPage : City) : undefined;
+  void (inside ?? FIRST[a])?.preload().catch(() => {});
 }

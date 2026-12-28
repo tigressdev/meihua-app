@@ -8,6 +8,7 @@ O fluxo tem quatro passos. Cada um pode ser repetido sem refazer o que já está
 
 ```text
 src/meihuaUX/media.json            registro: página de origem, autor, licença, legenda
+   + src/data/media-extra.json  fotos dos lugares da jornada, com legenda em português
    + "media" dos pacotes editoriais instalados
         ↓ fetch_media.py            original em media-work/originals (fora do git)
         ↓ optimize_media.py         WebP em public/culture/{thumb,card,} (480, 800 e 1440 px)
@@ -64,6 +65,22 @@ O app mostra um crédito compacto que abre com autor, licença, página de orige
 ### Trazer uma foto nova
 
 Use um pacote editorial com a seção `media` ([EDITORIAL_IMPORT.md](EDITORIAL_IMPORT.md)). Depois de instalar o pacote, rode os quatro passos. Se o registro aponta para uma imagem recusada, escolha outra página de origem com licença livre: a ferramenta não troca a foto sozinha.
+
+### Fotos dos lugares da jornada
+
+`src/journeyGuide/data/photos.json` liga o `id` do lugar a uma foto registrada. Um lugar tem uma foto, e a mesma foto pode servir a dois.
+
+| Campo | O que diz |
+| --- | --- |
+| `media` | `id` da foto no manifesto |
+| `use` | `subject`: mostra o próprio lugar e entra no pórtico. `context`: mostra a região, aparece só na ficha aberta |
+| `focus` | parte da foto que fica visível no pórtico, como `50% 20%` |
+| `caption` | legenda para este lugar, quando a da foto fala de outra coisa |
+| `note` | o que a foto não mostra. Obrigatória em `context` |
+
+Para trazer uma foto: registre em `media-extra.json` (página de origem, autor, licença, legenda), rode os quatro passos, **olhe a foto**, ligue em `photos.json` e rode `npm run validate:guide`. O build para se a foto não existir, se a nota faltar ou se a mesma miniatura aparecer duas vezes seguidas. Sem foto, o lugar fica com o ícone.
+
+As fotos CC BY-SA continuam sob a licença delas, também nas versões redimensionadas. A licença do código não se aplica a elas.
 
 ## Ilustrações Meihua
 

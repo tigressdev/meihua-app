@@ -28,9 +28,10 @@ export function sources() {
   };
   const packs = installedPacks(join(process.cwd(), 'editorial'));
   const all = overlay(packs, base);
-  const dictionary = [read('kit/data/dictionary.json'), read('extension/data/dictionary-extension.json'), all.dictionary] as { words: object[] }[];
+  const dictionary = [read('kit/data/dictionary.json'), read('extension/data/dictionary-extension.json'), all.dictionary] as { words: object[]; expressions?: object[] }[];
   const words = dictionary.reduce((n, d) => n + d.words.length, 0);
-  return { ...all, words, base };
+  const expressions = dictionary.reduce((n, d) => n + (d.expressions?.length ?? 0), 0);
+  return { ...all, words, expressions, base };
 }
 
 /** What the app uses: domains on demand, here reading public/content from disk. */

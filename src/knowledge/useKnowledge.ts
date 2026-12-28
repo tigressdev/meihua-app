@@ -12,4 +12,4 @@ export function useKnowledge(...more: Domain[]): Knowledge {
 }
 
 /** Everything a "where does it appear?" question may need. */
-export const PLACES: Domain[] = ['TRAVEL', 'JOURNEY', 'CULTURE', 'MUSIC'];
+export const PLACES: Domain[] = ['TRAVEL', 'SITUATIONS', 'JOURNEY', 'CULTURE', 'MUSIC'];

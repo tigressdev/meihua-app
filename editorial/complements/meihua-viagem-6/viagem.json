@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "v6-01",
+    "sceneId": "scene-airport",
+    "cityIds": [
+      "W0001"
+    ],
+    "title": {
+      "pt-BR": "Controle de entrada",
+      "en": "Border control",
+      "zh-CN": "入境检查"
+    },
+    "entryIds": [
+      "W1028",
+      "W1029",
+      "W1030",
+      "W1031"
+    ],
+    "groups": [
+      {
+        "id": "v6-01-ask",
+        "title": {
+          "pt-BR": "Controle de entrada",
+          "en": "Border control",
+          "zh-CN": "入境检查"
+        },
+        "expressionIds": [
+          "E0233",
+          "E0235"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0233",
+        "reply": "E0234"
+      },
+      {
+        "traveller": "E0235",
+        "reply": "E0236"
+      }
+    ]
+  },
+  {
+    "id": "v6-02",
+    "sceneId": "scene-airport",
+    "cityIds": [
+      "W0001"
+    ],
+    "title": {
+      "pt-BR": "Mala que não chegou",
+      "en": "Missing bag",
+      "zh-CN": "行李查询"
+    },
+    "entryIds": [
+      "W1032",
+      "W1033",
+      "W1034",
+      "W1035"
+    ],
+    "groups": [
+      {
+        "id": "v6-02-ask",
+        "title": {
+          "pt-BR": "Mala que não chegou",
+          "en": "Missing bag",
+          "zh-CN": "行李查询"
+        },
+        "expressionIds": [
+          "E0237",
+          "E0239"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0237",
+        "reply": "E0238"
+      },
+      {
+        "traveller": "E0239",
+        "reply": "E0240"
+      }
+    ]
+  },
+  {
+    "id": "v6-03",
+    "sceneId": "scene-rail",
+    "cityIds": [
+      "W0001",
+      "W0002"
+    ],
+    "title": {
+      "pt-BR": "Documento e embarque",
+      "en": "Boarding with a passport",
+      "zh-CN": "护照检票"
+    },
+    "entryIds": [
+      "W0330",
+      "W1036",
+      "W0327",
+      "W0335"
+    ],
+    "groups": [
+      {
+        "id": "v6-03-ask",
+        "title": {
+          "pt-BR": "Documento e embarque",
+          "en": "Boarding with a passport",
+          "zh-CN": "护照检票"
+        },
+        "expressionIds": [
+          "E0241",
+          "E0243"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0241",
+        "reply": "E0242"
+      },
+      {
+        "traveller": "E0243",
+        "reply": "E0244"
+      }
+    ]
+  },
+  {
+    "id": "v6-04",
+    "sceneId": "scene-rail",
+    "cityIds": [
+      "W0004",
+      "W0005",
+      "W0006"
+    ],
+    "title": {
+      "pt-BR": "Conexão curta",
+      "en": "Short connection",
+      "zh-CN": "站内换乘"
+    },
+    "entryIds": [
+      "W1037",
+      "W1038",
+      "W0332",
+      "W1039"
+    ],
+    "groups": [
+      {
+        "id": "v6-04-ask",
+        "title": {
+          "pt-BR": "Conexão curta",
+          "en": "Short connection",
+          "zh-CN": "站内换乘"
+        },
+        "expressionIds": [
+          "E0245",
+          "E0247"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0245",
+        "reply": "E0246"
+      },
+      {
+        "traveller": "E0247",
+        "reply": "E0248"
+      }
+    ]
+  },
+  {
+    "id": "v6-05",
+    "sceneId": "scene-metro",
+    "cityIds": [
+      "W0011",
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Saída com elevador",
+      "en": "Step-free exit",
+      "zh-CN": "无障碍出口"
+    },
+    "entryIds": [
+      "W1040",
+      "W1041",
+      "W1042",
+      "W1043"
+    ],
+    "groups": [
+      {
+        "id": "v6-05-ask",
+        "title": {
+          "pt-BR": "Saída com elevador",
+          "en": "Step-free exit",
+          "zh-CN": "无障碍出口"
+        },
+        "expressionIds": [
+          "E0249",
+          "E0251"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0249",
+        "reply": "E0250"
+      },
+      {
+        "traveller": "E0251",
+        "reply": "E0252"
+      }
+    ]
+  },
+  {
+    "id": "v6-06",
+    "sceneId": "scene-ride",
+    "cityIds": [
+      "W0001",
+      "W0011"
+    ],
+    "title": {
+      "pt-BR": "Encontrar o motorista",
+      "en": "Finding the driver",
+      "zh-CN": "上车地点"
+    },
+    "entryIds": [
+      "W1044",
+      "W1045",
+      "W0383",
+      "W1046"
+    ],
+    "groups": [
+      {
+        "id": "v6-06-ask",
+        "title": {
+          "pt-BR": "Encontrar o motorista",
+          "en": "Finding the driver",
+          "zh-CN": "上车地点"
+        },
+        "expressionIds": [
+          "E0253",
+          "E0255"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0253",
+        "reply": "E0254"
+      },
+      {
+        "traveller": "E0255",
+        "reply": "E0256"
+      }
+    ]
+  },
+  {
+    "id": "v6-07",
+    "sceneId": "scene-hotel",
+    "cityIds": [
+      "W0001",
+      "W0002",
+      "W0011"
+    ],
+    "title": {
+      "pt-BR": "Quarto de verdade",
+      "en": "Room details",
+      "zh-CN": "房间条件"
+    },
+    "entryIds": [
+      "W1047",
+      "W1048",
+      "W1049",
+      "W1050"
+    ],
+    "groups": [
+      {
+        "id": "v6-07-ask",
+        "title": {
+          "pt-BR": "Quarto de verdade",
+          "en": "Room details",
+          "zh-CN": "房间条件"
+        },
+        "expressionIds": [
+          "E0257",
+          "E0259"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0257",
+        "reply": "E0258"
+      },
+      {
+        "traveller": "E0259",
+        "reply": "E0260"
+      }
+    ]
+  },
+  {
+    "id": "v6-08",
+    "sceneId": "scene-hotel",
+    "cityIds": [
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Vista para o rio",
+      "en": "River view",
+      "zh-CN": "江景"
+    },
+    "entryIds": [
+      "W1051",
+      "W1052",
+      "W1053",
+      "W1054"
+    ],
+    "groups": [
+      {
+        "id": "v6-08-ask",
+        "title": {
+          "pt-BR": "Vista para o rio",
+          "en": "River view",
+          "zh-CN": "江景"
+        },
+        "expressionIds": [
+          "E0261",
+          "E0263"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0261",
+        "reply": "E0262"
+      },
+      {
+        "traveller": "E0263",
+        "reply": "E0264"
+      }
+    ]
+  },
+  {
+    "id": "v6-09",
+    "sceneId": "scene-hotel",
+    "cityIds": [
+      "W0005",
+      "W0006"
+    ],
+    "title": {
+      "pt-BR": "Malas na cidade antiga",
+      "en": "Bags in the old town",
+      "zh-CN": "古城行李"
+    },
+    "entryIds": [
+      "W1055",
+      "W1056",
+      "W1057",
+      "W0442"
+    ],
+    "groups": [
+      {
+        "id": "v6-09-ask",
+        "title": {
+          "pt-BR": "Malas na cidade antiga",
+          "en": "Bags in the old town",
+          "zh-CN": "古城行李"
+        },
+        "expressionIds": [
+          "E0265",
+          "E0267"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0265",
+        "reply": "E0266"
+      },
+      {
+        "traveller": "E0267",
+        "reply": "E0268"
+      }
+    ]
+  },
+  {
+    "id": "v6-10",
+    "sceneId": "scene-pay",
+    "cityIds": [
+      "W0011",
+      "W0009"
+    ],
+    "title": {
+      "pt-BR": "Pagamento recusado",
+      "en": "Declined payment",
+      "zh-CN": "付款失败"
+    },
+    "entryIds": [
+      "W0692",
+      "W1058",
+      "W1059",
+      "W1060"
+    ],
+    "groups": [
+      {
+        "id": "v6-10-ask",
+        "title": {
+          "pt-BR": "Pagamento recusado",
+          "en": "Declined payment",
+          "zh-CN": "付款失败"
+        },
+        "expressionIds": [
+          "E0269",
+          "E0271"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0269",
+        "reply": "E0270"
+      },
+      {
+        "traveller": "E0271",
+        "reply": "E0272"
+      }
+    ]
+  },
+  {
+    "id": "v6-11",
+    "sceneId": "scene-public",
+    "cityIds": [
+      "W0011",
+      "W0001"
+    ],
+    "title": {
+      "pt-BR": "Internet e mensagens",
+      "en": "Data and messages",
+      "zh-CN": "手机上网"
+    },
+    "entryIds": [
+      "W0722",
+      "W1061",
+      "W0706",
+      "W1062"
+    ],
+    "groups": [
+      {
+        "id": "v6-11-ask",
+        "title": {
+          "pt-BR": "Internet e mensagens",
+          "en": "Data and messages",
+          "zh-CN": "手机上网"
+        },
+        "expressionIds": [
+          "E0273",
+          "E0275"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0273",
+        "reply": "E0274"
+      },
+      {
+        "traveller": "E0275",
+        "reply": "E0276"
+      }
+    ]
+  },
+  {
+    "id": "v6-12",
+    "sceneId": "scene-food",
+    "cityIds": [
+      "W0004",
+      "W0005",
+      "W0006"
+    ],
+    "title": {
+      "pt-BR": "Pimenta e ingredientes",
+      "en": "Chilli and ingredients",
+      "zh-CN": "口味和配料"
+    },
+    "entryIds": [
+      "W1063",
+      "W1064",
+      "W0529",
+      "W1065"
+    ],
+    "groups": [
+      {
+        "id": "v6-12-ask",
+        "title": {
+          "pt-BR": "Pimenta e ingredientes",
+          "en": "Chilli and ingredients",
+          "zh-CN": "口味和配料"
+        },
+        "expressionIds": [
+          "E0277",
+          "E0279"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0277",
+        "reply": "E0278"
+      },
+      {
+        "traveller": "E0279",
+        "reply": "E0280"
+      }
+    ]
+  },
+  {
+    "id": "v6-13",
+    "sceneId": "scene-food",
+    "cityIds": [
+      "W0009"
+    ],
+    "title": {
+      "pt-BR": "Chá da manhã em Guangzhou",
+      "en": "Morning tea in Guangzhou",
+      "zh-CN": "广州早茶"
+    },
+    "entryIds": [
+      "W0589",
+      "W0591",
+      "W0590",
+      "W1066"
+    ],
+    "groups": [
+      {
+        "id": "v6-13-ask",
+        "title": {
+          "pt-BR": "Chá da manhã em Guangzhou",
+          "en": "Morning tea in Guangzhou",
+          "zh-CN": "广州早茶"
+        },
+        "expressionIds": [
+          "E0281",
+          "E0283"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0281",
+        "reply": "E0282"
+      },
+      {
+        "traveller": "E0283",
+        "reply": "E0284"
+      }
+    ]
+  },
+  {
+    "id": "v6-14",
+    "sceneId": "scene-market",
+    "cityIds": [
+      "W0002",
+      "W0009"
+    ],
+    "title": {
+      "pt-BR": "Preço por peso",
+      "en": "Prices by weight",
+      "zh-CN": "称重"
+    },
+    "entryIds": [
+      "W1067",
+      "W1068",
+      "W1069",
+      "W1070"
+    ],
+    "groups": [
+      {
+        "id": "v6-14-ask",
+        "title": {
+          "pt-BR": "Preço por peso",
+          "en": "Prices by weight",
+          "zh-CN": "称重"
+        },
+        "expressionIds": [
+          "E0285",
+          "E0287"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0285",
+        "reply": "E0286"
+      },
+      {
+        "traveller": "E0287",
+        "reply": "E0288"
+      }
+    ]
+  },
+  {
+    "id": "v6-15",
+    "sceneId": "scene-shopping",
+    "cityIds": [
+      "W0003",
+      "W0011"
+    ],
+    "title": {
+      "pt-BR": "Trocar uma compra",
+      "en": "Exchanging a purchase",
+      "zh-CN": "换货"
+    },
+    "entryIds": [
+      "W1071",
+      "W1072",
+      "W1073",
+      "W0653"
+    ],
+    "groups": [
+      {
+        "id": "v6-15-ask",
+        "title": {
+          "pt-BR": "Trocar uma compra",
+          "en": "Exchanging a purchase",
+          "zh-CN": "换货"
+        },
+        "expressionIds": [
+          "E0289",
+          "E0291"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0289",
+        "reply": "E0290"
+      },
+      {
+        "traveller": "E0291",
+        "reply": "E0292"
+      }
+    ]
+  },
+  {
+    "id": "v6-16",
+    "sceneId": "scene-care",
+    "cityIds": [
+      "W0001",
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Pedir ajuda para se comunicar",
+      "en": "Asking for language assistance",
+      "zh-CN": "沟通帮助"
+    },
+    "entryIds": [
+      "W1074",
+      "W1075",
+      "W1076",
+      "W1077"
+    ],
+    "groups": [
+      {
+        "id": "v6-16-ask",
+        "title": {
+          "pt-BR": "Pedir ajuda para se comunicar",
+          "en": "Asking for language assistance",
+          "zh-CN": "沟通帮助"
+        },
+        "expressionIds": [
+          "E0293",
+          "E0295"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0293",
+        "reply": "E0294"
+      },
+      {
+        "traveller": "E0295",
+        "reply": "E0296"
+      }
+    ]
+  },
+  {
+    "id": "v6-17",
+    "sceneId": "scene-tour",
+    "cityIds": [
+      "W0001",
+      "W0002"
+    ],
+    "title": {
+      "pt-BR": "Ingresso com hora marcada",
+      "en": "Timed entry",
+      "zh-CN": "分时预约"
+    },
+    "entryIds": [
+      "W1078",
+      "W1079",
+      "W1080",
+      "W1081"
+    ],
+    "groups": [
+      {
+        "id": "v6-17-ask",
+        "title": {
+          "pt-BR": "Ingresso com hora marcada",
+          "en": "Timed entry",
+          "zh-CN": "分时预约"
+        },
+        "expressionIds": [
+          "E0297",
+          "E0299"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0297",
+        "reply": "E0298"
+      },
+      {
+        "traveller": "E0299",
+        "reply": "E0300"
+      }
+    ]
+  },
+  {
+    "id": "v6-18",
+    "sceneId": "scene-tour",
+    "cityIds": [
+      "W0004"
+    ],
+    "title": {
+      "pt-BR": "Neblina e teleférico",
+      "en": "Fog and cable cars",
+      "zh-CN": "山上有雾"
+    },
+    "entryIds": [
+      "W1082",
+      "W1083",
+      "W1084",
+      "W1085"
+    ],
+    "groups": [
+      {
+        "id": "v6-18-ask",
+        "title": {
+          "pt-BR": "Neblina e teleférico",
+          "en": "Fog and cable cars",
+          "zh-CN": "山上有雾"
+        },
+        "expressionIds": [
+          "E0301",
+          "E0303"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0301",
+        "reply": "E0302"
+      },
+      {
+        "traveller": "E0303",
+        "reply": "E0304"
+      }
+    ]
+  },
+  {
+    "id": "v6-19",
+    "sceneId": "scene-tour",
+    "cityIds": [
+      "W0007",
+      "W0008"
+    ],
+    "title": {
+      "pt-BR": "Cais e jangada no Yulong",
+      "en": "Yulong raft and pier",
+      "zh-CN": "遇龙河漂流"
+    },
+    "entryIds": [
+      "W1086",
+      "W1087",
+      "W1088",
+      "W1089"
+    ],
+    "groups": [
+      {
+        "id": "v6-19-ask",
+        "title": {
+          "pt-BR": "Cais e jangada no Yulong",
+          "en": "Yulong raft and pier",
+          "zh-CN": "遇龙河漂流"
+        },
+        "expressionIds": [
+          "E0305",
+          "E0307"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0305",
+        "reply": "E0306"
+      },
+      {
+        "traveller": "E0307",
+        "reply": "E0308"
+      }
+    ]
+  },
+  {
+    "id": "v6-20",
+    "sceneId": "scene-spa",
+    "cityIds": [
+      "W0010"
+    ],
+    "title": {
+      "pt-BR": "Termas de Conghua",
+      "en": "Conghua hot springs",
+      "zh-CN": "从化温泉"
+    },
+    "entryIds": [
+      "W1090",
+      "W0483",
+      "W1091",
+      "W0452"
+    ],
+    "groups": [
+      {
+        "id": "v6-20-ask",
+        "title": {
+          "pt-BR": "Termas de Conghua",
+          "en": "Conghua hot springs",
+          "zh-CN": "从化温泉"
+        },
+        "expressionIds": [
+          "E0309",
+          "E0311"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0309",
+        "reply": "E0310"
+      },
+      {
+        "traveller": "E0311",
+        "reply": "E0312"
+      }
+    ]
+  },
+  {
+    "id": "v6-21",
+    "sceneId": "scene-tea",
+    "cityIds": [
+      "W0002",
+      "W0009"
+    ],
+    "title": {
+      "pt-BR": "Escolher e provar chá",
+      "en": "Choosing and tasting tea",
+      "zh-CN": "品茶"
+    },
+    "entryIds": [
+      "W1092",
+      "W1093",
+      "W1094",
+      "W1095"
+    ],
+    "groups": [
+      {
+        "id": "v6-21-ask",
+        "title": {
+          "pt-BR": "Escolher e provar chá",
+          "en": "Choosing and tasting tea",
+          "zh-CN": "品茶"
+        },
+        "expressionIds": [
+          "E0313",
+          "E0315"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0313",
+        "reply": "E0314"
+      },
+      {
+        "traveller": "E0315",
+        "reply": "E0316"
+      }
+    ]
+  },
+  {
+    "id": "v6-22",
+    "sceneId": "scene-return",
+    "cityIds": [
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Duas malas na volta",
+      "en": "Two bags on the way home",
+      "zh-CN": "两件行李"
+    },
+    "entryIds": [
+      "W1096",
+      "W1097",
+      "W1098",
+      "W1099"
+    ],
+    "groups": [
+      {
+        "id": "v6-22-ask",
+        "title": {
+          "pt-BR": "Duas malas na volta",
+          "en": "Two bags on the way home",
+          "zh-CN": "两件行李"
+        },
+        "expressionIds": [
+          "E0317",
+          "E0319"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0317",
+        "reply": "E0318"
+      },
+      {
+        "traveller": "E0319",
+        "reply": "E0320"
+      }
+    ]
+  },
+  {
+    "id": "v6-23",
+    "sceneId": "scene-return",
+    "cityIds": [
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Conexão internacional",
+      "en": "International connection",
+      "zh-CN": "国际转机"
+    },
+    "entryIds": [
+      "W1100",
+      "W1101",
+      "W1102",
+      "W1103"
+    ],
+    "groups": [
+      {
+        "id": "v6-23-ask",
+        "title": {
+          "pt-BR": "Conexão internacional",
+          "en": "International connection",
+          "zh-CN": "国际转机"
+        },
+        "expressionIds": [
+          "E0321",
+          "E0323"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0321",
+        "reply": "E0322"
+      },
+      {
+        "traveller": "E0323",
+        "reply": "E0324"
+      }
+    ]
+  },
+  {
+    "id": "v6-24",
+    "sceneId": "scene-public",
+    "cityIds": [
+      "W0001",
+      "W0002",
+      "W0004",
+      "W0005",
+      "W0006",
+      "W0007",
+      "W0008",
+      "W0009",
+      "W0010",
+      "W0011",
+      "W0003"
+    ],
+    "title": {
+      "pt-BR": "Quando não entendi",
+      "en": "When I didn't understand",
+      "zh-CN": "没听懂"
+    },
+    "entryIds": [
+      "W1104",
+      "W1105",
+      "W1106",
+      "W1107"
+    ],
+    "groups": [
+      {
+        "id": "v6-24-ask",
+        "title": {
+          "pt-BR": "Quando não entendi",
+          "en": "When I didn't understand",
+          "zh-CN": "没听懂"
+        },
+        "expressionIds": [
+          "E0325",
+          "E0327"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "traveller": "E0325",
+        "reply": "E0326"
+      },
+      {
+        "traveller": "E0327",
+        "reply": "E0328"
+      }
+    ]
+  }
+]

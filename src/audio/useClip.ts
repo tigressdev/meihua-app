@@ -65,5 +65,7 @@ export function useClip(refId: string, voice = DEFAULT_VOICE) {
     });
   };
 
-  return { known, url, state, toggle };
+  const stop = () => el.current?.pause();
+
+  return { known, url, state, toggle, stop };
 }

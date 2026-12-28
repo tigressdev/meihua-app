@@ -1,22 +1,26 @@
 import { MessagesSquare } from 'lucide-react';
 import { AudioButton } from '../audio/AudioButton';
-import { studyPath } from '../components/InlineLexeme';
+import { LexemeList, studyPath } from '../components/InlineLexeme';
 import { Reading } from '../components/Reading';
 import { useContent } from '../content/ContentProvider';
 import type { Dialogue, Trilingual } from '../content/schemas';
-import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
-import { savedIdOf } from '../pocket/items';
+import { canShow, savedIdOf } from '../pocket/items';
 import { ItemMenu, PocketMenuItem, SaveButton, SaveMenuItem, StudyMenuItem } from '../pocket/SaveButton';
+import { ReplyTraining } from './ReplyTraining';
+import type { Replies } from './situations';
 
 export interface PhraseGroup {
   id: string;
   title: Trilingual;
   expressionIds: string[];
+  /** Words of a study situation, listed under its heading. */
+  terms?: string[];
+  situation?: string;
 }
 
-/** The phrases of a scene under their headings, each with its sound, its card and its menu. */
-export function PhraseGroups({ groups, sceneId, onShow }: { groups: PhraseGroup[]; sceneId: string; onShow: (id: string) => void }) {
+/** The phrases of a scene under their headings, each with its sound, its card, its menu and what may be answered. */
+export function PhraseGroups({ groups, sceneId, onShow, replies }: { groups: PhraseGroup[]; sceneId: string; onShow: (id: string) => void; replies?: Replies }) {
   const c = useContent();
   const { t, pick, locale } = useLocale();
   return (
@@ -26,10 +30,12 @@ export function PhraseGroups({ groups, sceneId, onShow }: { groups: PhraseGroup[
           <h3 id={`g-${g.id}`} lang={locale}>
             {pick(g.title)}
           </h3>
+          {g.terms && <LexemeList ids={g.terms} label={`${t('words')}: ${pick(g.title)}`} ret={`scene:${sceneId}`} />}
           <ul className="phrase-list">
             {g.expressionIds.map((eid) => {
               const e = c.entries.get(eid);
-              if (!e || isAutoHidden(e)) return null;
+              if (!canShow(e)) return null;
+              const reply = replies?.get(eid);
               return (
                 <li key={eid} className="phrase-row">
                   <div className="phrase-text">
@@ -56,6 +62,7 @@ export function PhraseGroups({ groups, sceneId, onShow }: { groups: PhraseGroup[
                       )}
                     </ItemMenu>
                   </span>
+                  {reply && <ReplyTraining reply={reply} />}
                 </li>
               );
             })}

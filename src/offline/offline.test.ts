@@ -81,7 +81,7 @@ describe('ranges, for seeking in stored audio', () => {
 
 describe('packs', () => {
   const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, 'utf8'));
-  const content = { ...Object.fromEntries(APP_CONTENT.map((f) => [f.replace('.json', ''), read(f)])), song: JSON.parse(readFileSync('public/media/song/pinyin.json', 'utf8')), relations: JSON.parse(readFileSync('src/meihuaUX/relations.json', 'utf8')) } as Record<string, unknown>;
+  const content = { ...Object.fromEntries(APP_CONTENT.map((f) => [f.replace('.json', ''), read(f)])), song: JSON.parse(readFileSync('public/media/song/pinyin.json', 'utf8')), relations: JSON.parse(readFileSync('src/meihuaUX/relations.json', 'utf8')), guide: JSON.parse(readFileSync('src/journeyGuide/data/guide.json', 'utf8')), placePhotos: JSON.parse(readFileSync('src/journeyGuide/data/photos.json', 'utf8')) } as Record<string, unknown>;
   const clips = read('audio-index.json') as { folders: string[]; clips: [string, number, number, string[]][] };
   const files = new Map<string, { bytes: number; hash: string }>();
   for (const [id, f] of clips.clips) files.set(`/${clips.folders[f]!.replace('public/', '')}${id}.mp3`, { bytes: 1000, hash: hash(id) });
@@ -105,13 +105,41 @@ describe('packs', () => {
     }
     const all = new Set(list.packs.find((p) => p.packageId === 'all')!.files.map((f) => f.url));
     for (const p of list.packs) if (p.kind !== 'app') for (const f of p.files) expect(all.has(f.url), f.url).toBe(true);
-    expect(list.packs.find((p) => p.packageId === 'audio')!.files).toHaveLength(1605);
+    expect(list.packs.find((p) => p.packageId === 'audio')!.files).toHaveLength((JSON.parse(readFileSync('src/data/audio-manifest.json', 'utf8')) as { meta: { withAudio: number } }).meta.withAudio);
   });
   it('has a voice for every travel phrase that has audio', () => {
     const list = make();
     const travel = new Set(list.packs.find((p) => p.packageId === 'travel')!.files.map((i) => list.files[i]![0]));
     const wanted = refsIn([read('scenes.json'), read('travel-extension.json')]);
     for (const [id, f, , refs] of clips.clips) if (refs.some((r) => wanted.has(r))) expect(travel.has(`/${clips.folders[f]!.replace('public/', '')}${id}.mp3`), refs.join()).toBe(true);
+  });
+  it('takes the recordings the guide offers beside a place, with the city and with the journey', () => {
+    const list = make();
+    const inside = (id: string) => new Set(list.packs.find((p) => p.packageId === id)!.files.map((i) => list.files[i]![0]));
+    const words = new Map((read('dictionary.json') as { words: { id: string; text: { 'zh-CN': string } }[] }).words.map((e) => [e.text['zh-CN'], e.id]));
+    const guide = content.guide as { cities: { cityId: string; places: { id: string; name: { 'zh-CN': string } }[] }[] };
+    const heard: string[] = [];
+    for (const city of guide.cities)
+      for (const p of city.places) {
+        const clip = clips.clips.find(([, , , refs]) => refs.includes(words.get(p.name['zh-CN']) ?? 'none'));
+        if (!clip) continue;
+        const url = `/${clips.folders[clip[1]]!.replace('public/', '')}${clip[0]}.mp3`;
+        for (const pack of [`city-${city.cityId}`, 'journey']) expect(inside(pack).has(url), `${p.id} in ${pack}`).toBe(true);
+        heard.push(p.id);
+      }
+    expect(heard.sort()).toEqual(['W0001-poi-06', 'W0002-poi-03', 'W0002-poi-07', 'W0003-poi-01', 'W0003-poi-02', 'W0003-poi-08']);
+  });
+  it('takes the photographs of the places, with the city and with the journey', () => {
+    const list = make();
+    const inside = (id: string) => new Set(list.packs.find((p) => p.packageId === id)!.files.map((i) => list.files[i]![0]));
+    const journey = inside('journey');
+    const photos = Object.entries(content.placePhotos as Record<string, { media: string }>);
+    expect(photos).toHaveLength(58);
+    for (const [place, { media }] of photos)
+      for (const url of [`/culture/thumb/${media}.webp`, `/culture/card/${media}.webp`, `/culture/${media}.webp`]) {
+        expect(journey.has(url), url).toBe(true);
+        expect(inside(`city-${place.slice(0, 5)}`).has(url), `${url} in ${place}`).toBe(true);
+      }
   });
   it('changes only the packs a changed file belongs to', () => {
     const before = make();
