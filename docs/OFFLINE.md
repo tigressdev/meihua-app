@@ -20,7 +20,7 @@ Repita o ensaio na véspera. Nenhum navegador promete guardar arquivos para semp
 
 | Cache | Conteúdo | Quem apaga |
 | --- | --- | --- |
-| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios e o guia da jornada (cerca de 2,7 MB) | a versão seguinte, depois de instalada por completo |
+| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios e o guia da jornada e os carimbos (cerca de 4 MB) | a versão seguinte, depois de instalada por completo |
 | `meihua-packs-v1` | arquivos dos pacotes baixados | o botão Remover |
 | `meihua-seen-v1` | até 300 áudios e fotos vistos com internet | os mais antigos saem sozinhos |
 | `meihua-personal-v1` | a gravação que a pessoa trouxe do aparelho | o botão Apagar a gravação daqui |

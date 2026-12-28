@@ -26,7 +26,7 @@ O Dicionário como uma caixa de fichas: abas por tema, fichas que abrem no lugar
 
 ## Um lugar aberto
 
-Mostrar, Ouvir, Mapa e Visitei dividem uma linha só. Quando falta espaço, Ouvir e Mapa viram ícones e o nome continua para o leitor de tela. Salvar existe em um lugar só, o marcador do alto. Autor e licença da foto ficam sempre à vista; página de origem e alterações abrem em um toque.
+Mostrar em chinês, Ouvir e Mapa são três botões iguais em uma linha, e só se empilham quando a letra não cabe. Visitado fica no alto, abaixo do marcador, que é o único lugar para salvar. Autor e licença da foto ficam sempre à vista; página de origem e alterações abrem em um toque.
 
 ## Instalar as gravações
 

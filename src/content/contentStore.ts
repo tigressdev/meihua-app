@@ -116,6 +116,9 @@ export class ContentStore {
           // Hidden from Object.keys, so that inspecting the object (dev tools, test output) loads nothing.
           enumerable: false,
           get: () => {
+            // An older object, read after the file came. React does that while developing, to say what changed between two renders.
+            const late = this.#parts.get(file);
+            if (late) return late[field];
             const domain = domainOf(file);
             throw this.#errors.get(domain) ?? this.load(domain);
           },

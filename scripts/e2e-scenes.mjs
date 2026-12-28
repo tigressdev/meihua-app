@@ -673,7 +673,9 @@ await part('reading', async () => {
     const cdp = await ctx.newCDPSession(page);
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-transparency', value: 'reduce' }] });
     const solid = await look();
-    check('reduced transparency: solid surfaces without blur', solid.every((x) => x.bg === 'rgb(255, 255, 255)' && x.blur === 'none'), JSON.stringify(solid));
+    // The bar at the bottom is of the same paper as the page, always.
+    const paper = 'rgb(247, 246, 242)';
+    check('reduced transparency: solid surfaces without blur', solid.every((x, i) => x.bg === (i === 1 ? paper : 'rgb(255, 255, 255)') && x.blur === 'none'), JSON.stringify(solid));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
     check('reduced motion: no transitions', await page.evaluate(() => [...document.querySelectorAll('.ib,.act,.signs-row button')].every((e) => getComputedStyle(e).transitionDuration.split(',').every((d) => parseFloat(d) < 0.02))));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });

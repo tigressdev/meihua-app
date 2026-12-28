@@ -397,7 +397,7 @@ await part('city', async () => {
   await s.ctx.close();
 });
 
-// ------------------------------------------------------------------ an open place: one row, one way to save, the credit in sight
+// ------------------------------------------------------------------ an open place: three equal actions, one way to save, the credit in sight
 for (const lang of LANGS)
   await part(`row-${lang}`, async () => {
     const bad = [];
@@ -423,15 +423,20 @@ for (const lang of LANGS)
           }
           const x = await s.page.evaluate(() => {
             const card = document.querySelector('.jg-place[data-open]').getBoundingClientRect();
-            const all = [...document.querySelectorAll('.mh-actions :is(.act, .act-none, .mh-seen)')];
+            const all = [...document.querySelectorAll('.jg-place[data-open] .mh-seen, .mh-actions :is(.act, .act-none)')];
             const at = all.map((e) => e.getBoundingClientRect());
+            // Line by line, how many buttons stand beside each other under the name.
+            const lines = new Map();
+            all.forEach((e, i) => e.matches('.act') && lines.set(Math.round(at[i].top), (lines.get(Math.round(at[i].top)) ?? 0) + 1));
+            const note = document.querySelector('.mh-actions .act-none')?.getBoundingClientRect();
             const name = (e) => (e.getAttribute('aria-label') || e.textContent).replace(/\s+/g, ' ').trim();
             return {
               n: all.length,
-              rows: new Set(at.map((r) => Math.round(r.top + r.height / 2))).size,
+              lines: [...lines.entries()].sort((a, b) => a[0] - b[0]).map((x) => x[1]).join('+'),
+              note: !note || (note.top >= Math.max(...all.filter((e) => e.matches('.act')).map((e) => e.getBoundingClientRect().bottom)) - 1 && note.height < 40),
               small: all.filter((e, i) => e.tagName === 'BUTTON' && (at[i].width < 43.5 || at[i].height < 43.5)).length,
               out: at.filter((r) => r.left < card.left || r.right > card.right).length,
-              over: at.some((r, i) => i && r.left < at[i - 1].right - 1),
+              over: at.some((r, i) => at.some((q, j) => j > i && r.left < q.right - 1 && q.left < r.right - 1 && r.top < q.bottom - 1 && q.top < r.bottom - 1)),
               // Words that give way to their sign stay for screen readers, out of sight and out of the way.
               cut: all.filter((e, i) =>
                 [...e.children].some((x) => {
@@ -460,7 +465,9 @@ for (const lang of LANGS)
             };
           });
           words.push(`${w}:${x.words}`);
-          if (x.n !== 4 || x.rows !== 1 || x.small || x.out || x.over || x.cut || x.tight || x.nameless || x.nested || x.saves !== 1) bad.push(`${id} ${w} ${seen ? 'seen' : ''} ${JSON.stringify(x)}`);
+          // Never a last one alone: where three do not fit, the first takes a line and the two others share the next.
+          const fits = id === 'W0001-poi-04' ? ['2'] : w >= 375 ? ['3'] : ['3', '1+2'];
+          if (x.n !== 4 || !fits.includes(x.lines) || !x.note || x.small || x.out || x.over || x.cut || x.tight || x.nameless || x.nested || x.saves !== 1) bad.push(`${id} ${w} ${seen ? 'seen' : ''} ${JSON.stringify(x)}`);
         }
         if (id === 'W0001-poi-01') {
           const c = await s.page.evaluate(() => {
@@ -479,9 +486,8 @@ for (const lang of LANGS)
       if (s.errors.length) bad.push(s.errors.join(' | '));
       await s.ctx.close();
     }
-    check(`${lang} ${sizes.map((x) => x[0]).join(', ')}: show, listen, map and visited share one row; one way to save; author and licence in sight, source inside`, !bad.length, bad.join(' | '));
-    // Portuguese and Chinese have short words: on the largest phones they stay beside their signs.
-    if (lang === 'pt-BR' || lang === 'zh-CN') check(`${lang}: the words stay where there is room for them`, words.includes('440:2') && words.includes('320:0'), words.join(' '));
+    check(`${lang} ${sizes.map((x) => x[0]).join(', ')}: show, listen and map side by side, visited under the name; one way to save; author and licence in sight, source inside`, !bad.length, bad.join(' | '));
+    check(`${lang}: each keeps its word beside its sign, on every phone`, words.every((x) => x.endsWith(':2')), words.join(' '));
   });
 
 // ------------------------------------------------------------------ the dictionary on every screen

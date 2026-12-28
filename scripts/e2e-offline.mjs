@@ -69,8 +69,11 @@ if (only.includes('install')) {
   await page.waitForURL('**/dictionary');
   await page.locator('.results li').first().waitFor();
   check('first visit: the service worker takes over', await ready(page));
-  const heavy = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path));
+  // Only the drawings of the app itself: three of the first visit with Xiaomei, and the twelve stamps, which one page shows together.
+  const stamps = packs.files.filter(([u]) => u.startsWith('/meihua/stamps/'));
+  const heavy = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path) && !stamps.some(([u]) => u === r.path));
   check('first visit downloads no sound or picture on its own', heavy.length <= 3, heavy.map((r) => r.path).join(', '));
+  check('the twelve stamps weigh less than half a megabyte', stamps.length === 12 && stamps.reduce((n, [, bytes]) => n + bytes, 0) < 500 * 1024, stamps.join(' '));
 
   const manifest = await page.evaluate(async () => (await fetch(document.querySelector('link[rel=manifest]').href)).json());
   check('manifest: name, start and colours', manifest.name === 'Meihua' && manifest.start_url === '/dictionary' && manifest.display === 'standalone' && manifest.theme_color === '#F7F6F2' && manifest.background_color === '#F7F6F2' && manifest.lang === 'pt-BR', JSON.stringify(manifest));

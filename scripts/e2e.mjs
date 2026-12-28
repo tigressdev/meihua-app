@@ -306,7 +306,7 @@ for (const width of [390, 1366].filter((w) => on(String(w)))) {
   check(`order resets ${tag}`, (await page.locator('.stops li .stop-zh').first().innerText()) === '北京');
   await page.goto(`${BASE}/journey/W0007`);
   await page.locator('.stamp-box').waitFor();
-  check(`no stamp before explicit action ${tag}`, (await page.locator('.pstamp-faded').count()) === 1);
+  check(`no stamp before explicit action ${tag}`, (await page.locator('.stamp-set .mh-ink-stamp[data-earned=false]').count()) === 1);
   await page.getByRole('button', { name: /Carimbar visita/ }).click();
   check(`stamp state announced ${tag}`, /^Visita registrada, \d{1,2} de \S+ de 20\d\d$/.test(await page.locator('.stamp-state').innerText()));
   await page.goto(`${BASE}/passport`);
@@ -545,7 +545,7 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683].filter((w) => on(`swee
     return { bottom: Math.round(r.bottom), left: r.left, w: r.width, h: r.height, n: links.length, minH: Math.min(...links.map((b) => b.height)), minW: Math.min(...links.map((b) => b.width)) };
   });
   const vh = await page.evaluate(() => innerHeight);
-  if (width <= 760) check(`bottom bar with four destinations ${tag}`, rail.n === 4 && vh - rail.bottom >= 8 && vh - rail.bottom <= 12 && rail.minH >= 44 && rail.minW >= 44 && (await page.locator('.mh-rail > button').isVisible()) === false, JSON.stringify(rail));
+  if (width <= 760) check(`bottom bar with four destinations ${tag}`, rail.n === 4 && vh - rail.bottom === 0 && rail.left === 0 && rail.w === width && rail.minH >= 44 && rail.minW >= 44 && (await page.locator('.mh-rail > button').isVisible()) === false, JSON.stringify(rail));
   else check(`side rail at the left ${tag}`, rail.n === 4 && rail.left === 0 && rail.h > rail.w, JSON.stringify(rail));
   check(`rail targets at least 44 px ${tag}`, rail.minH >= 44 && rail.minW >= 44, JSON.stringify(rail));
   check(`only one navigation bar ${tag}`, (await page.locator('#sidenav, .nav-toggle').count()) === 0);

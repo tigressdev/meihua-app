@@ -288,3 +288,12 @@ O Dicionário vira um fichário com abas por tema, seis frases abrem em blocos, 
 - Falta: Helen ouvir as 42 gravações novas (`reports/fichas/audio/ouvir-42-audios.html`) antes de instalar. Até lá os 42 verbetes mostram o alto-falante riscado.
 - Falta: decidir a transliteração. O pacote escreve algumas sílabas de um jeito diferente do resto do app. A lista está no relatório.
 - Falta: iPhone real e VoiceOver.
+
+## Meihua v7 (2026-12-28, ramo local `feature/meihua-v7`, sobre o Fichário v6)
+
+A identidade visual das três pranchas entregues por Helen: 24 ícones próprios, os carimbos ilustrados das onze cidades com o especial 梅花, a cidade e a atração redesenhadas e as palavras de cada um dos 61 lugares, com volta à mesma ficha. Como funciona: `docs/IDENTITY.md`. Relatório: `reports/v7/RELATORIO.md`.
+
+- O que não mudou: áudios, fonética, tour, favoritos, datas, ordem das cidades e o formato da cópia de segurança. O carimbo especial é calculado na hora e não é guardado.
+- Falta: a decisão sobre a v6, que é a base deste ramo. O que mudar lá precisa passar para cá.
+- Falta: nove nomes de lugares ainda sem gravação aprovada. Depois da escuta, `node tools/media/voice_waves.mjs` desenha o som deles.
+- Falta: iPhone real e VoiceOver.

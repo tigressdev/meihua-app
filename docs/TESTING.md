@@ -42,6 +42,7 @@ npm run e2e
 | `journey` | o guia da jornada: as 11 cidades e as 61 fichas, arquivos bons e ruins, calendário, meia-noite na China, hospedagens, ponto de retorno, toque e foco, sete tamanhos e zoom, letras em dobro, três idiomas, Axe, o que sai do aparelho, modo avião, banco da versão anterior e o app com o guia desligado |
 | `cards` | o fichário: abas nos quatro idiomas, tema mantido na troca, frases reservadas, blocos inteiros até com letras em dobro, voz das respostas de atendente, cidade sem plano, com plano e em pausa, a linha de ações de 320 a 440 px, dez tamanhos, Axe e modo avião |
 | `tour` | a primeira visita com a Xiaomei: quem recebe o convite e quem não recebe, os quatro passos nos quatro idiomas, oito tamanhos e letras em dobro, sair, retomar e rever, chegada à colina e ao verbete, viagem sem Nanjing, som, armazenamento bloqueado, conexão lenta e modo avião |
+| `learn` | do lugar às palavras dele e de volta à mesma ficha (filtro, dia, altura e foco), os 61 lugares, endereço direto e inventado, o que cada toque faz soar, os carimbos com 0, 10 e 11 cidades, cópia em outro aparelho, ícones, seis páginas em dez telas e quatro idiomas, teclado, leitor de tela e modo avião |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
 Rodar só uma parte:
@@ -85,7 +86,7 @@ $env:SONG_FILE = "D:\musica\song.mp3"; node scripts/e2e-all.mjs --suites=song
 `.github/workflows/quality.yml` roda a cada push em `main` e em cada pull request:
 
 1. **checks**: instalação pelo lockfile, integridade, auditorias, manifestos de áudio e imagem, tipos, lint, testes, build.
-2. **browser**: as suítes `regression`, `offline`, `mobile`, `flows`, `scenes`, `lexeme`, `journey` e `tour`, cada uma em sua máquina.
+2. **browser**: as suítes `regression`, `offline`, `mobile`, `flows`, `scenes`, `lexeme`, `journey`, `cards`, `tour` e `learn`, cada uma em sua máquina.
 
 Não usa credencial, não gera mídia, não chama serviço pago e compila como versão pública, sem a gravação. Os mesmos passos foram ensaiados em uma cópia limpa do projeto, com as quebras de linha do Linux. Roda no GitHub desde a Jornada v4.
 

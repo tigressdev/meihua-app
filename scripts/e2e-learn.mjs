@@ -15,7 +15,7 @@ const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? join(root, 'e2e-shots');
 mkdirSync(SHOTS, { recursive: true });
 const LANGS = ['pt-BR', 'en', 'ru', 'zh-CN'];
-const ALL = ['round', 'day', 'direct', 'narrow', 'places-1', 'places-2', 'sound', 'stamps', 'kept', 'icons', ...LANGS.map((l) => `sizes-${l}`), 'axe', 'keys', 'offline'];
+const ALL = ['round', 'day', 'direct', 'narrow', 'places-1', 'places-2', 'sound', 'stamps', 'kept', 'icons', 'bar', ...LANGS.map((l) => `sizes-${l}`), 'axe', 'keys', 'offline'];
 const only = (process.env.E2E_ONLY ?? ALL.join(',')).split(',');
 const chrome = process.env.CHROME_PATH ?? ['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', '/usr/bin/google-chrome'].find((p) => existsSync(p));
 const results = [];
@@ -640,6 +640,45 @@ for (const lang of LANGS)
     check(`${lang}: six pages on ${SCREENS.length} screens, with letters at 100, 150 and 200%: nothing sticks out, is cut, too small or covered`, !bad.length, bad.join(' | '));
   });
 
+// ------------------------------------------------------------------ what rests on the bar at the bottom
+await part('bar', async () => {
+  const off = [];
+  const held = new Set();
+  for (const [w, h] of [[320, 568], [390, 844], [440, 956]]) {
+    // 62 and 34 are what an iPhone 17 Pro Max keeps for itself, as far as Chrome can stand for it.
+    for (const bottom of process.env.ENGINE === 'webkit' ? [0] : [0, 34]) {
+      const { ctx, page, go } = await start({ w, h });
+      if (bottom) await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 62, bottom, left: 0, right: 0 } });
+      const tag = `${w} px, ${bottom} kept`;
+      await go(words(HILL), '.mh-file-art');
+      await settle(page, () => document.querySelector('.mh-file-art').naturalWidth > 0);
+      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+      const end = await page.evaluate(() => ({ rail: document.querySelector('.mh-rail').getBoundingClientRect().top, art: document.querySelector('.mh-file-art').getBoundingClientRect().bottom, vh: innerHeight, foot: document.querySelector('.mh-rail').getBoundingClientRect().bottom }));
+      if (end.foot !== end.vh || end.art < end.rail || end.art > end.rail + 8) off.push(`${tag}: drawing ${JSON.stringify(end)}`);
+      await go('/dictionary/review', '.px-main');
+      await page.locator('.px-main').getByRole('button', { name: 'Começar' }).click();
+      await page.locator('.px-session').waitFor();
+      // Whatever kind of question comes first, it can be given up.
+      if (!(await page.locator('.px-next .btn').count())) await page.getByRole('button', { name: 'Não sei, mostre' }).click();
+      await page.locator('.px-next .btn').waitFor();
+      const next = await page.evaluate(() => {
+        const rail = document.querySelector('.mh-rail').getBoundingClientRect().top;
+        const next = document.querySelector('.px-next');
+        const at = next.getBoundingClientRect().bottom;
+        const button = next.querySelector('.btn').getBoundingClientRect().bottom;
+        // Held above the bar only while the page goes on below it.
+        next.style.position = 'static';
+        const held = next.getBoundingClientRect().bottom > at + 1;
+        return { held, gap: rail - at, under: rail - button };
+      });
+      if (next.held) held.add(w);
+      if (next.held && (next.gap > 0.5 || next.under < 8)) off.push(`${tag}: next ${JSON.stringify(next)}`);
+      await ctx.close();
+    }
+  }
+  check('the drawing of a place and the button of the practice end on the bar, with and without the margins of an iPhone', !off.length && held.has(320), off.join(' | ') || [...held].join());
+});
+
 // ------------------------------------------------------------------ readers and rules
 await part('axe', async () => {
   for (const [lang, w] of [
@@ -708,7 +747,7 @@ await part('offline', async () => {
   // Never opened before: the code of the page, the stamps and the letters came with the app itself.
   await go('/passport', '.passport-grid .mh-ink-stamp');
   await page.locator('.stamp-award').scrollIntoViewIfNeeded();
-  const drawn = await page.waitForFunction(() => { const l = [...document.querySelectorAll('.mh-ink-stamp')]; return l.length === 12 && l.every((i) => i.complete && i.naturalWidth === i.naturalHeight && i.naturalWidth > 100); }).then(() => true, () => false);
+  const drawn = await page.waitForFunction(() => { const l = [...document.querySelectorAll('.mh-ink-stamp')]; return l.length === 12 && l.every((i) => i.complete && i.naturalWidth > 100); }).then(() => true, () => false);
   check('flight mode: the twelve stamps are drawn', drawn, JSON.stringify(await passport(page)));
   await go(words(HILL), '.lexemes-told .lexeme');
   check('flight mode: the words of the hill are there', (await told(page)).length === 7 && (await page.locator('.mh-file h2').innerText()) === '梅花山');

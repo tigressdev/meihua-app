@@ -7,7 +7,7 @@ O que ainda não foi provado, o que depende de uma decisão e o que foi deixado 
 | O quê | Situação | Como provar |
 | --- | --- | --- |
 | iPhone real | Nenhum teste em aparelho. O código evita recursos que o Safari não tem e responde a pedidos `Range`, de que ele precisa para tocar áudio | Roteiro de [MOBILE_QA.md](MOBILE_QA.md) |
-| Safari e outros navegadores | As verificações automáticas rodam no Chrome. Só o passeio da primeira visita foi conferido também no motor do Safari, no computador | O mesmo roteiro |
+| Safari e outros navegadores | As verificações automáticas rodam no Chrome. O passeio da primeira visita, o Fichário e a ida e volta entre a jornada e o Dicionário foram conferidos também no motor do Safari, no computador | O mesmo roteiro |
 | Publicação | Configuração pronta, nada publicado | [VERCEL.md](VERCEL.md) |
 | Acesso na China continental | Endereços `.vercel.app` podem ser bloqueados. O app instalado e baixado não depende do site | Instalar e ensaiar antes de embarcar |
 
@@ -42,8 +42,9 @@ O conteúdo entregue em `extension/` está marcado como rascunho editorial e ain
 - **Só linha reta:** o app não mostra rota, direção, tempo a pé nem chegada. A distância existe só até um ponto que a pessoa marcou.
 - **Sem conversão de mapas:** o aparelho usa WGS‑84 e os mapas chineses usam GCJ‑02. Por isso os links levam nome e cidade, nunca coordenadas.
 - **Mapas de fora:** o Amap e o Apple Maps precisam dos próprios downloads e, em geral, de rede. O link do Apple Maps usa a forma `?q=`, que a Apple mantém na documentação antiga; confira no aparelho.
-- **Áudio:** 6 dos 61 lugares têm o nome exato gravado. Os outros não mostram o botão Ouvir.
-- **Idioma:** as notas dos 61 lugares existem só em português e aparecem assim, com aviso, na interface em inglês e em chinês.
+- **Áudio:** 52 dos 61 nomes têm gravação. Os outros nove esperam a escuta da autora do projeto e dizem que ainda não há áudio.
+- **Idioma:** as notas dos 61 lugares existem em português, inglês e russo. Na interface em chinês aparecem em inglês, marcadas como inglês.
+- **Palavras de cada lugar:** são sugestões de vocabulário escolhidas à mão. O app não sabe se há uma bilheteria, uma saída ou permissão para fotografar.
 - **Fotos:** 49 lugares têm foto própria no pórtico, 9 mostram só a região e 3 ficam com o ícone (o espetáculo Impression Liu Sanjie, o centro de robôs no Li Ning Center e a loja 6S). Procedência em `docs/MEDIA_PIPELINE.md`.
 - **Data das fotos:** várias têm mais de dez anos. Elas ajudam a reconhecer o lugar, não provam como a entrada está hoje.
 - **Legendas das fotos:** só em português. Em inglês o app as marca como português; em chinês usa o nome do lugar.

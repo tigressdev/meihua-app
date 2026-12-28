@@ -30,11 +30,15 @@
   .topbar .travel-shortcut[aria-current='page'] {
     background: var(--tint);
   }
+  .shell-body {
+    /* Under the words of the bar: a little less than the phone asks for, so that they sit where its own bars have them. */
+    --under-rail: max(3px, calc(env(safe-area-inset-bottom, 0px) - 8px));
+  }
   .shell-body > .mh-rail {
     right: 0;
     bottom: 0;
     left: 0;
-    padding: 3px max(6px, env(safe-area-inset-right, 0px)) max(3px, calc(env(safe-area-inset-bottom, 0px) - 8px)) max(6px, env(safe-area-inset-left, 0px));
+    padding: 3px max(6px, env(safe-area-inset-right, 0px)) var(--under-rail) max(6px, env(safe-area-inset-left, 0px));
     border: 0;
     border-top: 1px solid var(--line);
     border-radius: 0;
@@ -49,6 +53,11 @@
   }
   .shell-body::after {
     display: none;
+  }
+  /* It rests on the bar, with nothing passing between the two. */
+  .px-next {
+    bottom: calc(57px + var(--under-rail));
+    padding-bottom: 16px;
   }
 }
 
@@ -150,6 +159,7 @@
 }
 .jg-cover-foot {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -159,7 +169,7 @@
   display: none;
 }
 .jg-cover-foot .jg-theme {
-  flex: 1 1 auto;
+  flex: 1 1 9rem;
 }
 .jg-cover-foot .jg-pack {
   margin: 4px 0;
@@ -171,14 +181,13 @@
 .jg-moods {
   gap: 7px;
 }
-.jg-moods button,
-.mh-folders button {
+:is(.jg-moods, .mh-folders, .narrow) button {
   border: 1px solid #ecd9df;
   border-radius: 14px;
   background: var(--tint);
   color: var(--interact);
 }
-:is(.jg-moods, .mh-folders) button[aria-pressed='true'] {
+:is(.jg-moods, .mh-folders, .narrow) button[aria-pressed='true'] {
   border-color: var(--wine);
   background: var(--wine);
   color: #fff;
@@ -294,8 +303,15 @@
   color: var(--interact);
   font: 500 0.9rem/1.2 var(--f-ui);
 }
+/* Nothing to hear yet: the two that are left share the row, and the reason stands under them. */
 .mh-actions .act-none {
-  border-color: transparent;
+  order: 1;
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  min-height: 0;
+  padding: 1px 4px;
+  border: 0;
   background: none;
   color: var(--ink-2);
   font-weight: 400;
@@ -319,7 +335,7 @@
 }
 /* One wide and two beside each other, before a word would break. */
 @container (max-width: 19.9rem) {
-  .mh-actions .act:first-child {
+  .mh-actions .acts:not(:has(.act-none)) .act:first-child {
     flex-basis: 100%;
   }
 }
@@ -414,6 +430,7 @@
   font-weight: 700;
   line-height: 1.2;
   overflow-wrap: anywhere;
+  text-wrap: pretty;
 }
 .mh-file-name h2[data-long] {
   font-size: clamp(1.5rem, 7vw, 2rem);
@@ -682,8 +699,8 @@ p.mh-voice {
   .page.dict:has(.mh-file) h1 {
     position: static;
   }
-  body:has(.mh-file) main {
-    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+  .shell-body > main:has(.mh-file) {
+    padding-bottom: calc(53px + var(--under-rail));
   }
 }
 

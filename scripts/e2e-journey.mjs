@@ -1197,9 +1197,15 @@ await part('languages', async () => {
     check(`${lang}: the notes in Portuguese are marked as Portuguese`, !plain.length, [...new Set(plain)].slice(0, 8).join(' | '));
     await s.go('/journey/W0003?poi=W0003-poi-01');
     await page.locator('.jg-place[data-open]').waitFor();
+    // What to look at comes first, in the language of the page: the city guide has it in all of them.
+    const look = page.locator('.jg-place[data-open] .jg-place-in h4 + p').first();
+    const bund = PLACES.find((p) => p.id === 'W0003-poi-01').relatedHighlightId;
+    const observe = json('public/content/journey-extension.json').flatMap((x) => x.highlights).find((x) => x.id === bund).observe[lang];
+    check(`${lang}: what to look at is in the language of the page`, (await look.getAttribute('lang')) === lang && (await look.innerText()) === observe, await look.innerText());
     // The long texts have an English version, which readers of Chinese get as well, marked as English.
-    const note = page.locator('.jg-place[data-open] .jg-place-in h4 + p').first();
-    check(`${lang}: the notes are in English and say so`, (await note.getAttribute('lang')) === 'en' && (await note.innerText()) === WORDS['W0003-poi-01'].en.visit && (await page.locator('main').innerText()).includes(city), await note.innerText());
+    const notes = await page.locator('.jg-place[data-open] .jg-place-in h4 + p').evaluateAll((l) => l.map((e) => [e.innerText, e.lang]));
+    const { visit, tip, context } = WORDS['W0003-poi-01'].en;
+    check(`${lang}: the notes are in English and say so`, [visit, tip, context].every((x) => notes.some(([text, l]) => text === x && l === 'en')) && (await page.locator('main').innerText()).includes(city), JSON.stringify(notes));
     const bad = await faults(page);
     check(`${lang}: nothing is cut`, !bad.length, bad.slice(0, 5).join(' | '));
     check(`${lang}: no page errors`, !clean(s.errors).length, s.errors.join(' | '));

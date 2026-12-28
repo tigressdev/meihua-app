@@ -54,6 +54,16 @@ describe('content by domain', () => {
     expect(DOMAINS.JOURNEY.filter((f) => (DOMAINS.CULTURE as readonly string[]).includes(f)).length).toBeGreaterThan(2);
   });
 
+  it('reads from an older object what came after it, and still waits for what did not', async () => {
+    const s = realStore();
+    await s.load('CORE');
+    const older = s.snapshot;
+    expect(() => older.words).toThrow();
+    await s.load('DICTIONARY');
+    expect(older.words).toBe(s.snapshot.words);
+    expect(() => older.articles).toThrow();
+  });
+
   it('keeps the dictionary working when culture fails, and recovers on retry', async () => {
     let down = true;
     const s = realStore((u) => (down && file(u) === 'culture-extension.json' ? Promise.resolve(new Response('', { status: 503 })) : fsFetcher(u)));

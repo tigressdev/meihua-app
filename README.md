@@ -80,6 +80,7 @@ scripts/, tools/     Geração de conteúdo, auditorias, testes no navegador e f
 | [Grafo de conhecimento](docs/KNOWLEDGE_GRAPH.md) | Tipos de relação, origem e regras |
 | [Motor de aprendizagem](docs/LEARNING_ENGINE.md) | Exercícios, evidências e calendário de revisão |
 | [Fichário](docs/CARDS.md) | Abas do Dicionário, frases em blocos, linha de ações e gravações novas |
+| [Ícones, carimbos e palavras de cada lugar](docs/IDENTITY.md) | A identidade visual da versão 7 e a ida e volta entre a jornada e o Dicionário |
 | [Guia da jornada](docs/JOURNEY.md) | Lugares, arquivo da viagem, posição, mapas e como desligar |
 | [Uso offline](docs/OFFLINE.md) | Instalar no iPhone, baixar pacotes e preparar a viagem |
 | [Imagens, áudios e fontes](docs/MEDIA_PIPELINE.md) | Trazer e conferir mídia |
