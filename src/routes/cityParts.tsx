@@ -1,17 +1,20 @@
 import { Signpost, Stamp } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { LexemeList } from '../components/InlineLexeme';
 import { PassportStamp } from '../components/PassportStamp';
 import { MediaCredits, SourceList } from '../components/Refs';
+import { say } from '../components/Toaster';
 import { Zh } from '../components/Zh';
 import { useContent, useSoft } from '../content/ContentProvider';
 import type { JourneyStop } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
+import { dayLabel } from '../journeyGuide/core/chinaTime';
 import { MediaVisuals, cityArt } from '../meihuaUX/integration';
 import { SaveButton } from '../pocket/SaveButton';
 import { PracticeLink } from '../practice/PracticeLink';
 import { SituationLinks } from '../scenes/SituationLinks';
-import { updateProgress, useProgress } from '../state/progress';
+import { updateProgress, useProgress, withStamp } from '../state/progress';
 
 /** What to read about a city: its introduction, sights, words, scenes and topics. `ways` adds the ways on to practice and to travel mode. */
 export function CityReading({ stop, ways = false }: { stop: JourneyStop; ways?: boolean }) {
@@ -115,16 +118,28 @@ export function CityReading({ stop, ways = false }: { stop: JourneyStop; ways?: 
 
 /** The stamp of a city: only ever pressed by the reader. */
 export function StampControl({ stop }: { stop: JourneyStop }) {
-  const { t } = useLocale();
-  const stamped = useProgress().stamps.includes(stop.city);
+  const { t, locale } = useLocale();
+  const progress = useProgress();
+  const stamped = progress.stamps.includes(stop.city);
+  const day = progress.stampedOn?.[stop.city];
+  // Pressed just now, on this page: only then does the stamp come down on the paper.
+  const [fresh, setFresh] = useState(false);
+  const press = () => {
+    setFresh(!stamped);
+    updateProgress((q) => withStamp(q, stop.city, !stamped));
+    // Taking a stamp back would lose its day: it can be put back as it was.
+    if (stamped) say(t('tripNotVisited'), { label: t('undo'), run: () => updateProgress((q) => withStamp(q, stop.city, true, day)) });
+  };
   return (
     <>
-      <PassportStamp text={stop.stamp} faded={!stamped} />
-      <p className="stamp-state">{stamped ? t('tripStamped') : t('tripNotVisited')}</p>
+      <PassportStamp text={stop.stamp} city={stop.city} day={day} faded={!stamped} fresh={fresh && stamped} />
+      <p className="stamp-state">{stamped ? t('tripStamped') : t('tripNotVisited')}
+        {stamped && day && `, ${dayLabel(day, locale, { day: 'numeric', month: 'long', year: 'numeric' })}`}
+      </p>
       <button
         type="button"
         className={`btn ${stamped ? '' : 'btn-primary'}`}
-        onClick={() => updateProgress((q) => ({ ...q, stamps: stamped ? q.stamps.filter((s) => s !== stop.city) : [...q.stamps, stop.city] }))}
+        onClick={press}
       >
         <Stamp size={24} strokeWidth={1.7} aria-hidden="true" /> {stamped ? t('tripUnstamp') : t('tripStamp')}
       </button>

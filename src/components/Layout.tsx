@@ -3,8 +3,8 @@ import { Suspense, useEffect, useRef, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { activeChild, macroFor, visibleChildren } from '../content/nav';
-import { LOCALES, type Locale } from '../content/schemas';
-import { useLocale, type ReadingHelp } from '../i18n/locale';
+import { useLocale, type ReadingHelp, type UiLocale } from '../i18n/locale';
+import { UI_LOCALES, type LocaleMode } from '../i18n/preferences';
 import { SearchField } from './SearchField';
 import { Seal } from './Seal';
 import { Rail } from '../meihuaUX/Context';
@@ -17,15 +17,16 @@ import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 /** Rail order: Dictionary, Music, My journey, Culture (Helen's UX kit). */
 const RAIL = ['dictionary', 'music', 'journey', 'culture'] as const;
 
-export const LOCALE_NAMES: Record<Locale, string> = {
+export const LOCALE_NAMES: Record<UiLocale, string> = {
   'pt-BR': 'Português',
   en: 'English',
-  'zh-CN': '中文',
+  ru: 'Русский',
+  'zh-CN': '简体中文',
 };
 
 export function Layout() {
   const c = useContent();
-  const { t, pick, locale, setLocale, zhHelp, setZhHelp } = useLocale();
+  const { t, pick, locale, readingHelp, setReadingHelp } = useLocale();
   const [prefsOpen, setPrefsOpen] = useState(false);
   const location = useLocation();
   const main = useRef<HTMLElement>(null);
@@ -96,14 +97,8 @@ export function Layout() {
           <label htmlFor="lang" className="sr-only">
             {t('lang')}
           </label>
-          <select id="lang" value={locale} onChange={(e) => setLocale(e.target.value as Locale)}>
-            {LOCALES.map((l) => (
-              <option key={l} value={l} lang={l}>
-                {LOCALE_NAMES[l]}
-              </option>
-            ))}
-          </select>
-          {locale === 'zh-CN' && <HelpSelect id="help" value={zhHelp} onChange={setZhHelp} t={t} />}
+          <LocaleSelect id="lang" />
+          {locale === 'zh-CN' && <HelpSelect id="help" value={readingHelp} onChange={setReadingHelp} t={t} />}
         </div>
         <button ref={toggle} type="button" className="icon-btn prefs-toggle" aria-expanded={prefsOpen} aria-controls="prefs" onClick={() => setPrefsOpen((o) => !o)}>
           <Settings2 {...icon} />
@@ -119,14 +114,8 @@ export function Layout() {
           <label htmlFor="lang-nav" className="sr-only">
             {t('lang')}
           </label>
-          <select id="lang-nav" value={locale} onChange={(e) => setLocale(e.target.value as Locale)}>
-            {LOCALES.map((l) => (
-              <option key={l} value={l} lang={l}>
-                {LOCALE_NAMES[l]}
-              </option>
-            ))}
-          </select>
-          {locale === 'zh-CN' && <HelpSelect id="help-nav" value={zhHelp} onChange={setZhHelp} t={t} />}
+          <LocaleSelect id="lang-nav" />
+          {(locale === 'zh-CN' || locale === 'ru') && <HelpSelect id="help-nav" value={readingHelp} onChange={setReadingHelp} t={t} />}
         </div>
         <nav aria-label={t('menuMore')} className="prefs-links">
           <Link to="/pocket">
@@ -188,6 +177,24 @@ export function Layout() {
       </div>
       <Toaster />
     </div>
+  );
+}
+
+/** The language of the interface. The first choice follows the device, and says which language that is now. */
+export function LocaleSelect({ id }: { id: string }) {
+  const { t, locale, mode, setLocale } = useLocale();
+  return (
+    <select id={id} value={mode} onChange={(e) => setLocale(e.target.value as LocaleMode)}>
+      <option value="auto">
+        {t('langAuto')}
+        {mode === 'auto' && ` (${LOCALE_NAMES[locale]})`}
+      </option>
+      {UI_LOCALES.map((l) => (
+        <option key={l} value={l} lang={l}>
+          {LOCALE_NAMES[l]}
+        </option>
+      ))}
+    </select>
   );
 }
 

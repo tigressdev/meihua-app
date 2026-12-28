@@ -12,6 +12,7 @@ import type { Dialogue, Entry, Scene, SceneExtension, Situation } from '../conte
 import { fold } from '../content/search';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
+import { allTexts } from '../i18n/russian';
 import { practicePath } from '../practice/PracticeLink';
 import { artUrl } from '../meihuaUX/integration';
 import { lookOf } from './look';
@@ -236,7 +237,7 @@ function AllPhrases({ groups, sceneId, onShow, replies, onClose }: { groups: Phr
       terms: f ? undefined : g.terms,
       expressionIds: g.expressionIds.filter((id) => {
         const e = c.entries.get(id);
-        return !!e && !isAutoHidden(e) && (!f || fold([e.text['zh-CN'], e.text['pt-BR'], e.text.en, e.guide['pt-BR'], e.guide.en].join(' ')).includes(f));
+        return !!e && !isAutoHidden(e) && (!f || fold([...allTexts(e.text), e.guide['pt-BR'], e.guide.en].join(' ')).includes(f));
       }),
     }))
     .filter((g) => g.expressionIds.length);

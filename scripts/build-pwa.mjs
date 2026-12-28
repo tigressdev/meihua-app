@@ -55,6 +55,8 @@ const appFiles = [
   ...APP_CONTENT.map((f) => `/content/${f}`),
   ...SONG_SYNC.map((f) => `/media/song/${f}`),
   ...[...files.keys()].filter((u) => u.startsWith('/icons/')),
+  // The three drawings of the first visit with Xiaomei, which may be the first thing opened without a network.
+  ...['tour-xiaomei', 'hero', 'city-02'].map((f) => `/art/${f}.webp`),
   '/favicon.svg',
   '/manifest.webmanifest',
 ];
@@ -72,6 +74,7 @@ content.song = json(join(dist, 'media/song/pinyin.json'));
 content.relations = json(join(root, 'src/meihuaUX/relations.json'));
 content.guide = json(join(root, 'src/journeyGuide/data/guide.json'));
 content.placePhotos = json(join(root, 'src/journeyGuide/data/photos.json'));
+content.placeScenes = json(join(root, 'src/journeyGuide/data/scenic.json'));
 content.bodies = Object.fromEntries(content['culture-extension'].flatMap((a) => (a.bodySrc ? [[a.bodySrc, json(join(dist, 'content', a.bodySrc))]] : [])));
 /** The date of the source, so that building the same source twice gives the same files. */
 const createdAt = (() => {

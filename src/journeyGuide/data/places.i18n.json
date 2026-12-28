@@ -1,0 +1,1282 @@
+{
+ "places": {
+  "W0001-poi-01": {
+   "en": {
+    "name": "Temple of Heaven",
+    "duration": "2 h",
+    "visit": "Start at the Hall of Prayer for Good Harvests. Compare the blue rings of the roof with the white terraces and go on to the Circular Mound. Look for 圆, circle, on the signs.",
+    "tip": "Check that the ticket includes the inner buildings.",
+    "context": "The circle rules the roof of the ritual hall. Look from the bottom up and count the tiers of blue tiles before searching for the gilded details."
+   },
+   "ru": {
+    "name": "Храм Неба",
+    "duration": "2 ч",
+    "visit": "Начните с Зала молитвы об урожае. Сравните синие кольца крыши с белыми террасами и идите к Круглому алтарю. Ищите на табличках 圆, «круг».",
+    "tip": "Проверьте, входят ли в билет внутренние здания.",
+    "context": "В кровле ритуального зала главенствует круг. Смотрите снизу вверх и сосчитайте ярусы синей черепицы, прежде чем искать позолоченные детали."
+   }
+  },
+  "W0001-poi-05": {
+   "en": {
+    "name": "Shichahai · Yinding Bridge",
+    "duration": "1–2 h",
+    "visit": "Set out from Yinding Bridge, look for reflections in the lakes and turn into Yandai Xiejie. Spend part of the walk looking at doors, thresholds and the passage from courtyards to lanes.",
+    "tip": "Late afternoon light is best, if you still have the energy.",
+    "context": "At Yinding Bridge the water opens a pause between the lanes. Notice how the scale changes from the avenue to the hutong to the door of a house."
+   },
+   "ru": {
+    "name": "Шичахай · мост Иньдин",
+    "duration": "1–2 ч",
+    "visit": "Начните от моста Иньдин, поищите отражения в озёрах и сверните на улицу Яньдай Сецзе. Часть прогулки посвятите дверям, порогам и переходу от дворов к переулкам.",
+    "tip": "Если останутся силы, лучше всего свет в конце дня.",
+    "context": "У моста Иньдин вода открывает паузу между переулками. Обратите внимание, как меняется масштаб от проспекта к хутуну и к двери дома."
+   }
+  },
+  "W0001-poi-02": {
+   "en": {
+    "name": "Forbidden City · Meridian Gate",
+    "duration": "3–4 h",
+    "visit": "Enter through the Meridian Gate. Cross the ceremonial courtyards and then look for the imperial garden. Compare the scale of the public space with that of the inner residences.",
+    "tip": "Book through the official channel. Check the entrance at the 午门 gate and your documents before you leave.",
+    "context": "The ceremonial axis began before the throne hall. Walk through the Meridian Gate and notice how the sequence of courtyards controls what you can see."
+   },
+   "ru": {
+    "name": "Запретный город · Полуденные ворота",
+    "duration": "3–4 ч",
+    "visit": "Войдите через Полуденные ворота. Пройдите церемониальные дворы, затем найдите императорский сад. Сравните масштаб парадного пространства и внутренних покоев.",
+    "tip": "Бронируйте через официальный канал. До выхода проверьте вход через ворота 午门 и документы.",
+    "context": "Церемониальная ось начиналась ещё до тронного зала. Пройдите Полуденные ворота и заметьте, как череда дворов управляет тем, что вам видно."
+   }
+  },
+  "W0001-poi-03": {
+   "en": {
+    "name": "Jingshan Park · South Gate",
+    "duration": "45–75 min",
+    "visit": "Leave the palace by the north, look for the south gate of the park and climb to the Wanchun Pavilion. From the top, try to retrace the axis you have just walked.",
+    "tip": "If the sky is overcast, just do the lower loop of the park.",
+    "context": "From the top of Jingshan, look for the straight line that the walk between the palaces reveals only little by little."
+   },
+   "ru": {
+    "name": "Парк Цзиншань · южные ворота",
+    "duration": "45–75 мин",
+    "visit": "Выйдите из дворца с северной стороны, найдите южные ворота парка и поднимитесь к павильону Ваньчунь. Сверху попробуйте восстановить ось, которую только что прошли.",
+    "tip": "Если небо затянуто, пройдите только нижний круг по парку.",
+    "context": "С вершины Цзиншаня найдите прямую линию, которую путь между дворцами открывает лишь понемногу."
+   }
+  },
+  "W0001-poi-04": {
+   "en": {
+    "name": "Great Wall · Mutianyu",
+    "duration": "Full day",
+    "visit": "Choose the enclosed cable car on the west side. From tower 14 walk towards tower 17 and come back the same way. If the ground is good and there is time left, consider going on to tower 19.",
+    "tip": "Do not count on the toboggan. It is in another section. Confirm the way back and the winter conditions.",
+    "context": "The towers follow the crest of the hills. From a window, try to spot the next tower and the stretch that disappears behind the slope."
+   },
+   "ru": {
+    "name": "Великая стена · Мутяньюй",
+    "duration": "Весь день",
+    "visit": "Выберите закрытую канатную дорогу на западной стороне. От башни 14 идите к башне 17 и вернитесь тем же путём. Если дорога в порядке и останется время, подумайте, идти ли до 19-й.",
+    "tip": "Не рассчитывайте на тобогган: он на другом участке. Уточните обратную дорогу и зимние условия.",
+    "context": "Башни идут по гребню гор. Из окна попробуйте найти следующую башню и участок, который исчезает за склоном."
+   }
+  },
+  "W0001-poi-06": {
+   "en": {
+    "name": "Summer Palace",
+    "duration": "Half day",
+    "visit": "If you prefer gardens to the Temple of Heaven, walk the Long Corridor, look at the paintings on the beams and finish by the Marble Boat, on the shore of Kunming Lake.",
+    "tip": "It replaces the main plan. Do not count on a boat in winter.",
+    "context": "Lake, hill and covered corridors offer three ways of framing the landscape of an imperial garden."
+   },
+   "ru": {
+    "name": "Летний дворец",
+    "duration": "Полдня",
+    "visit": "Если сады вам ближе, чем Храм Неба, пройдите по Длинному коридору, рассмотрите росписи на балках и закончите у Мраморной ладьи на берегу озера Куньмин.",
+    "tip": "Это замена основной программы. Зимой не рассчитывайте на лодку.",
+    "context": "Озеро, холм и крытые галереи дают три способа обрамить пейзаж императорского сада."
+   }
+  },
+  "W0002-poi-01": {
+   "en": {
+    "name": "Xinjiekou",
+    "duration": "45–90 min",
+    "visit": "Take a short walk around the centre and find the metro exit for the hotel. Choose a noodle house, or try duck and glass noodle soup, 鸭血粉丝汤, if you like offal.",
+    "tip": "Use the evening to find out where to leave your bags the next day.",
+    "context": "The shopping district is a good first lesson in finding your way. Choose a metro exit and memorise the building that marks it."
+   },
+   "ru": {
+    "name": "Синьцзекоу",
+    "duration": "45–90 мин",
+    "visit": "Сделайте небольшой круг по центру и найдите выход метро к отелю. Выберите лапшичную или попробуйте суп с уткой и стеклянной лапшой, 鸭血粉丝汤, если любите субпродукты.",
+    "tip": "Вечером узнайте, где завтра оставить багаж.",
+    "context": "Торговый центр города — хороший первый урок ориентирования. Выберите выход метро и запомните здание, по которому его узнать."
+   }
+  },
+  "W0002-poi-02": {
+   "en": {
+    "name": "Zhonghua Gate",
+    "duration": "1–2 h",
+    "visit": "Walk through the defensive courtyards of the barbican and imagine the series of gates an invader would face. If there is time left, look into the City Wall Museum, east of the entrance.",
+    "tip": "Leave your bags first. If you are running late, give priority to the lantern area.",
+    "context": "The barbican forms one enclosure after another. Look for the changes of direction that prevented a straight way in through the wall."
+   },
+   "ru": {
+    "name": "Ворота Чжунхуа",
+    "duration": "1–2 ч",
+    "visit": "Пройдите по оборонительным дворам барбакана и представьте череду ворот, которая ждала захватчика. Если останется время, загляните в Музей городской стены к востоку от входа.",
+    "tip": "Сначала оставьте багаж. Если опаздываете, отдайте предпочтение району фонарей.",
+    "context": "Барбакан образует дворы один за другим. Найдите повороты, которые не давали пройти стену напрямую."
+   }
+  },
+  "W0002-poi-07": {
+   "en": {
+    "name": "Laomendong",
+    "duration": "45–75 min",
+    "visit": "Come in through the streets of traditional shops and look for the lantern frames while it is still light. Compare fabrics, animal shapes and paper cuttings.",
+    "tip": "Check the area of the 2027 festival. If it is crowded, choose only one part.",
+    "context": "Look for the contrast between pale walls and dark tiles in the shopping streets south of the old city."
+   },
+   "ru": {
+    "name": "Лаомэньдун",
+    "duration": "45–75 мин",
+    "visit": "Зайдите по улицам с традиционными лавками и найдите каркасы фонарей, пока светло. Сравните ткани, фигуры животных и вырезки из бумаги.",
+    "tip": "Уточните границы фестиваля 2027 года. Если многолюдно, выберите только одну часть.",
+    "context": "Поищите контраст светлых стен и тёмной черепицы на торговых улицах к югу от старого города."
+   }
+  },
+  "W0002-poi-03": {
+   "en": {
+    "name": "Confucius Temple",
+    "duration": "1–2 h",
+    "visit": "Reach Fuzimiao before dark. Look at the riverside first by daylight and wait for the lanterns to be lit. Look for 灯, light, and 灯会, lantern festival.",
+    "tip": "The lunar date is known. The programme, the opening times and the local bookings for 2027 still need confirming.",
+    "context": "The worship of Confucius and the life of merchants and students met on the banks of the Qinhuai. Compare the courtyards with the lit streets."
+   },
+   "ru": {
+    "name": "Храм Конфуция",
+    "duration": "1–2 ч",
+    "visit": "Приезжайте в Фуцзымяо до темноты. Сначала посмотрите на берег при дневном свете и дождитесь, когда зажгут фонари. Ищите 灯, «свет», и 灯会, «праздник фонарей».",
+    "tip": "Дата по лунному календарю известна. Программу, часы и местное бронирование на 2027 год ещё нужно уточнить.",
+    "context": "Почитание Конфуция и жизнь купцов и учащихся встретились на берегах Циньхуая. Сравните дворы с освещёнными улицами."
+   }
+  },
+  "W0002-poi-04": {
+   "en": {
+    "name": "Qinhuai River · Wende Bridge",
+    "duration": "30–60 min",
+    "visit": "Look for a view of Wende Bridge from the bank. Photograph the façades first and then only the reflection of the lights in the water.",
+    "tip": "Follow the signposted flow. The bridge is a landmark and access may be controlled.",
+    "context": "The same lantern appears twice, as an object and as a reflection. Photograph the bank first and then only the water."
+   },
+   "ru": {
+    "name": "Циньхуай · мост Вэньде",
+    "duration": "30–60 мин",
+    "visit": "Найдите вид на мост Вэньде с берега. Сначала снимите фасады, потом только отражение огней в воде.",
+    "tip": "Идите по указателям вместе с потоком. Мост служит ориентиром, проход на него может быть ограничен.",
+    "context": "Один и тот же фонарь виден дважды: как предмет и как отражение. Сначала снимите берег, затем одну воду."
+   }
+  },
+  "W0002-poi-05": {
+   "en": {
+    "name": "Plum Blossom Hill",
+    "duration": "1–2 h",
+    "visit": "Look for wine-coloured buds, pale flowers and dark branches. Choose three framings with plenty of empty sky to use as references for Meihua. Notice 梅 in 梅花山.",
+    "tip": "Flowering varies. Even away from the peak, combine it with the stone road of the mausoleum.",
+    "context": "The flower that gives Meihua its name appears here at different stages. Look for a bud, an open flower and a branch that is still bare."
+   },
+   "ru": {
+    "name": "Холм цветущих слив",
+    "duration": "1–2 ч",
+    "visit": "Ищите винные бутоны, светлые цветы и тёмные ветви. Выберите три кадра с большим пустым небом как образцы для Meihua. Найдите 梅 в названии 梅花山.",
+    "tip": "Время цветения меняется. Даже не в разгар совместите прогулку с каменной дорогой мавзолея.",
+    "context": "Цветок, давший имя Meihua, виден здесь на разных стадиях. Найдите бутон, раскрытый цветок и ещё голую ветвь."
+   }
+  },
+  "W0002-poi-06": {
+   "en": {
+    "name": "Ming Xiaoling Mausoleum",
+    "duration": "1–2 h",
+    "visit": "Walk along the Stone Elephant Road. Look for standing and kneeling pairs and follow the ceremonial way as it changes direction among the trees.",
+    "tip": "Plan it together with Plum Blossom Hill, without going back to the centre between the two.",
+    "context": "On the ceremonial way of the mausoleum, stone animals mark the passage to the burial complex. Compare the standing and the kneeling elephants."
+   },
+   "ru": {
+    "name": "Мавзолей Мин Сяолин",
+    "duration": "1–2 ч",
+    "visit": "Пройдите по Дороге каменных слонов. Найдите пары стоящих и коленопреклонённых фигур и проследите, как церемониальная дорога поворачивает среди деревьев.",
+    "tip": "Запланируйте вместе с холмом цветущих слив, не возвращаясь между ними в центр.",
+    "context": "На церемониальной дороге мавзолея каменные животные отмечают переход к погребальному ансамблю. Сравните стоящих и коленопреклонённых слонов."
+   }
+  },
+  "W0004-poi-03": {
+   "en": {
+    "name": "Yellow Dragon Cave",
+    "duration": "2–3 h on site",
+    "visit": "Enter the lit halls, walk to the pier and board the boat on the underground river. After the short boat ride, look for the slender formation called 定海神针 and the waterfall inside.",
+    "tip": "It is a separate attraction in Wulingyuan. Confirm the boat and the last entry. There are many stairs. Add the way there and back from the hotel to the visit itself.",
+    "context": "Water dissolves the rock and also leaves minerals behind. Look for the formations that grow from the floor and those that hang from the roof, on foot and by boat."
+   },
+   "ru": {
+    "name": "Пещера Жёлтого дракона",
+    "duration": "На месте 2–3 ч",
+    "visit": "Войдите в освещённые залы, дойдите до причала и садитесь в лодку на подземной реке. После короткой переправы найдите тонкое образование под названием 定海神针 и внутренний водопад.",
+    "tip": "Это отдельная достопримечательность в Улинъюане. Уточните лодку и последний вход. Много лестниц. К самому визиту прибавьте дорогу из отеля и обратно.",
+    "context": "Вода растворяет породу и откладывает минералы. По пути пешком и на лодке ищите образования, растущие от пола, и те, что спускаются с потолка."
+   }
+  },
+  "W0004-poi-02": {
+   "en": {
+    "name": "Wulingyuan · East Gate",
+    "duration": "Full day",
+    "visit": "Take the east gate as a possible starting point. Go to Yuanjiajie first. Sort out the park buses and the way down before adding Tianzi.",
+    "tip": "The day includes the next three cards. Confirm the entrance, the time and the transport tickets.",
+    "context": "The sandstone pillars of Wulingyuan belong to a different landscape from the limestone caves. The gate is the beginning of the circuit, not one more full-day visit."
+   },
+   "ru": {
+    "name": "Улинъюань · восточные ворота",
+    "duration": "Весь день",
+    "visit": "Считайте восточные ворота возможной отправной точкой. Сначала поезжайте в Юаньцзяцзе. Продумайте автобусы парка и спуск, прежде чем добавлять Тяньцзы.",
+    "tip": "В этот день входят три следующие карточки. Уточните вход, время и билеты на транспорт.",
+    "context": "Песчаниковые столпы Улинъюаня — иной ландшафт, чем известняковые пещеры. Ворота служат началом маршрута, а не ещё одним визитом на целый день."
+   }
+  },
+  "W0004-poi-04": {
+   "en": {
+    "name": "Bailong Elevator",
+    "duration": "Part of the park visit",
+    "visit": "If it is running, use the lift to gain height and watch the view open over the pillars through the glass cabin.",
+    "tip": "There may be a queue and a separate fare. Avoid giving up time at the viewpoints.",
+    "context": "The vertical structure follows the cliff. Notice the change of scale the moment the cabin opens onto the landscape."
+   },
+   "ru": {
+    "name": "Лифт Байлун",
+    "duration": "В рамках визита в парк",
+    "visit": "Если лифт работает, поднимитесь на нём и смотрите сквозь стеклянную кабину, как открывается вид на столпы.",
+    "tip": "Возможны очередь и отдельная плата. Не жертвуйте временем на смотровых площадках.",
+    "context": "Вертикальная конструкция идёт вдоль обрыва. Заметьте смену масштаба в тот миг, когда кабина выходит к пейзажу."
+   }
+  },
+  "W0004-poi-05": {
+   "en": {
+    "name": "Yuanjiajie · Avatar mountains",
+    "duration": "2–3 h",
+    "visit": "Look for the pillar known as Avatar Hallelujah Mountain, 乾坤柱, and go on to the First Bridge under Heaven, 天下第一桥. Compare the silhouettes from the front and from the side.",
+    "tip": "If the fog lifts, enjoy the viewpoints before moving to another area.",
+    "context": "The mist between the pillars separates the planes like blank paper in a Chinese painting. Look for the natural bridge before going on."
+   },
+   "ru": {
+    "name": "Юаньцзяцзе · горы Аватара",
+    "duration": "2–3 ч",
+    "visit": "Найдите столп, известный как гора Аватара «Аллилуйя», 乾坤柱, и идите к Первому мосту Поднебесной, 天下第一桥. Сравните силуэты спереди и сбоку.",
+    "tip": "Если туман рассеется, насладитесь смотровыми площадками, прежде чем менять сектор.",
+    "context": "Дымка между столпами разделяет планы, как чистая бумага в китайской живописи. Прежде чем идти дальше, найдите природный мост."
+   }
+  },
+  "W0004-poi-06": {
+   "en": {
+    "name": "Tianzi Mountain",
+    "duration": "1–2 h",
+    "visit": "If there is time to transfer and come down, look for a wider view over the groups of peaks. Otherwise stay in Yuanjiajie.",
+    "tip": "Confirm the last way down and the return bus. Do not add the cave to this full day.",
+    "context": "From this area, look for groups of peaks instead of a single pillar. With poor visibility the detour loses part of its point."
+   },
+   "ru": {
+    "name": "Гора Тяньцзы",
+    "duration": "1–2 ч",
+    "visit": "Если хватает времени на пересадку и спуск, ищите более широкий вид на группы вершин. Если нет, оставайтесь в Юаньцзяцзе.",
+    "tip": "Уточните последний спуск и обратный автобус. Не добавляйте пещеру к этому насыщенному дню.",
+    "context": "Отсюда ищите группы вершин, а не отдельный столп. При плохой видимости крюк отчасти теряет смысл."
+   }
+  },
+  "W0004-poi-01": {
+   "en": {
+    "name": "Tianmen Mountain · Lower station",
+    "duration": "Half to full day",
+    "visit": "The great natural arch is the goal. If line C is still in force, look for the bus to the mountain gate, the express cable car and the escalators inside the mountain up to the top.",
+    "tip": "The city station may serve only as a connection. Works suspended the long cable car from 13 October 2026. Reconfirm the route on the ticket and the glass walkways in February.",
+    "context": "The great arch is a natural opening in the mountain. This entrance is on another circuit, separate from the pillars of Wulingyuan."
+   },
+   "ru": {
+    "name": "Гора Тяньмэнь · нижняя станция",
+    "duration": "От половины дня до целого дня",
+    "visit": "Цель — большая природная арка. Если линия C ещё действует, найдите автобус до ворот горы, скоростную канатную дорогу и внутренние эскалаторы до вершины.",
+    "tip": "Городская станция может служить только для пересадки. С 13.10.2026 длинная канатная дорога закрыта на ремонт. В феврале ещё раз уточните маршрут в билете и стеклянные тропы.",
+    "context": "Большая арка — природный проём в горе. Этот вход относится к другому маршруту, отдельному от столпов Улинъюаня."
+   }
+  },
+  "W0005-poi-01": {
+   "en": {
+    "name": "Furong Old Town",
+    "duration": "1–2 h",
+    "visit": "Follow the Wuli stone street, 五里石板街, and try 米豆腐, a speciality made from rice. Look for the Tujia houses that reach out over the slope.",
+    "tip": "Do the steepest part while there is light.",
+    "context": "The stone street links the shops with the wooden houses. Notice how the floors adapt to the ground as you go down."
+   },
+   "ru": {
+    "name": "Старый город Фужун",
+    "duration": "1–2 ч",
+    "visit": "Идите по каменной улице Ули, 五里石板街, и попробуйте 米豆腐, местное блюдо из риса. Найдите дома туцзя, нависающие над склоном.",
+    "tip": "Самый крутой участок пройдите засветло.",
+    "context": "Каменная улица соединяет лавки с деревянными домами. Спускаясь, смотрите, как этажи приспособлены к рельефу."
+   }
+  },
+  "W0005-poi-02": {
+   "en": {
+    "name": "Furong Waterfall",
+    "duration": "1–2 h",
+    "visit": "See the waterfall from the front first. If the passage is open, take the path behind the curtain of water. Go back to a viewpoint outside to see the village lit up.",
+    "tip": "Confirm access and re-entry. Avoid the wet path if there is ice or it is closed off.",
+    "context": "See how the edge of the falls relates to the overhanging houses. The passage behind the water is part of the plan only when it is open."
+   },
+   "ru": {
+    "name": "Водопад Фужун",
+    "duration": "1–2 ч",
+    "visit": "Сначала посмотрите на водопад спереди. Если проход открыт, пройдите за водяной завесой. Вернитесь на внешнюю площадку, чтобы увидеть посёлок в огнях.",
+    "tip": "Уточните доступ и повторный вход. Не ходите по мокрой тропе, если там лёд или проход закрыт.",
+    "context": "Посмотрите, как край водопада соотносится с нависающими домами. Проход за водой входит в маршрут, только когда он открыт."
+   }
+  },
+  "W0006-poi-01": {
+   "en": {
+    "name": "Hongqiao Bridge",
+    "duration": "1 h",
+    "visit": "Cross the covered bridge and then move away along the bank to photograph the whole bridge. Look for the posts of the stilt houses at Huilongge.",
+    "tip": "Mark the way to the hotel on the same side of the river before dark.",
+    "context": "The roof turns the bridge into a street over the river. Move away along the bank to see the line of the arches."
+   },
+   "ru": {
+    "name": "Мост Хунцяо",
+    "duration": "1 ч",
+    "visit": "Перейдите крытый мост, затем отойдите вдоль берега, чтобы снять его целиком. Найдите сваи домов в Хуэйлунгэ.",
+    "tip": "До темноты отметьте дорогу к отелю на том же берегу.",
+    "context": "Крыша превращает мост в улицу над рекой. Отойдите вдоль берега, чтобы увидеть рисунок арок."
+   }
+  },
+  "W0006-poi-02": {
+   "en": {
+    "name": "Tuojiang River",
+    "duration": "45–75 min",
+    "visit": "Go early to the stepping stones, 跳岩. Watch the line of the roofs and people moving between the banks before the busiest hours.",
+    "tip": "You can see the stones from the bank without having to cross them.",
+    "context": "The houses on posts reach out over the Tuojiang. Look at the stilts from the bank without having to cross the wet stones."
+   },
+   "ru": {
+    "name": "Река Тоцзян",
+    "duration": "45–75 мин",
+    "visit": "Приходите рано к камням для перехода, 跳岩. До самого людного времени посмотрите на линию крыш и движение между берегами.",
+    "tip": "Камни видны с берега, переходить по ним необязательно.",
+    "context": "Дома на сваях выступают над Тоцзяном. Рассмотрите сваи с берега, не ступая на мокрые камни."
+   }
+  },
+  "W0006-poi-03": {
+   "en": {
+    "name": "Tuojiang boat ride",
+    "duration": "1 h including wait",
+    "visit": "See the backs of the houses directly from the river. Compare the daytime ride, better for seeing the wood, with the night option of reflections and lights.",
+    "tip": "The North Gate pier is a reference point. Confirm where your ride starts and ends.",
+    "context": "From the boat, look for the lower floor of the houses and watch how a façade that seemed flat gains depth."
+   },
+   "ru": {
+    "name": "Прогулка по Тоцзяну",
+    "duration": "1 ч с ожиданием",
+    "visit": "Посмотрите на дома с обратной стороны, прямо с реки. Сравните дневную прогулку, когда лучше видно дерево, с ночной, с отражениями и огнями.",
+    "tip": "Причал у Северных ворот служит ориентиром. Уточните место посадки и высадки для вашего билета.",
+    "context": "С лодки найдите нижний этаж домов и посмотрите, как фасад, казавшийся плоским, обретает глубину."
+   }
+  },
+  "W0007-poi-01": {
+   "en": {
+    "name": "Elephant Trunk Hill",
+    "duration": "1–1½ h",
+    "visit": "Look for the arch of Water Moon Cave, 水月洞. Walk to a spot at the side from which you can recognise a trunk over the river.",
+    "tip": "Allow for the real time from the station to the park, left luggage and the ride to the guesthouse.",
+    "context": "The arch between the rock and the water draws the trunk that gives the hill its name. Change position until you can separate the two shapes."
+   },
+   "ru": {
+    "name": "Холм Слоновий хобот",
+    "duration": "1–1,5 ч",
+    "visit": "Найдите арку пещеры «Луна в воде», 水月洞. Пройдите к точке сбоку, откуда над рекой узнаётся хобот.",
+    "tip": "Учтите реальное время от вокзала до парка, камеру хранения и дорогу до гостевого дома.",
+    "context": "Арка между камнем и водой рисует хобот, давший холму имя. Меняйте место, пока не сможете разделить эти две формы."
+   }
+  },
+  "W0007-poi-02": {
+   "en": {
+    "name": "Sun and Moon Pagodas",
+    "duration": "40–60 min",
+    "visit": "Walk along the shore of Shan Lake and compare the two pagodas in reflection. Seeing them from outside is enough.",
+    "tip": "Include it only if you are already in the centre and have time to spare. Do not wait for dark if that delays Yangshuo.",
+    "context": "Look at the stacked roofs of the two pagodas and compare the outline with its reflection in the water."
+   },
+   "ru": {
+    "name": "Пагоды Солнца и Луны",
+    "duration": "40–60 мин",
+    "visit": "Прогуляйтесь по берегу озера Шань и сравните отражения двух пагод. Достаточно увидеть их снаружи.",
+    "tip": "Добавляйте, только если вы уже в центре и есть время. Не ждите темноты, если это задержит поездку в Яншо.",
+    "context": "Рассмотрите многоярусные крыши двух пагод и сравните силуэт с отражением в воде."
+   }
+  },
+  "W0008-poi-03": {
+   "en": {
+    "name": "Long raft ride · Jima",
+    "duration": "Morning",
+    "visit": "My choice for your only full day. Ask for the stretch 骥马 → 综合 and watch the way between the peaks and over small weirs while the boatman steers the raft.",
+    "tip": "Confirm that it is running, the water level, the booking and how to get back from the landing. If you prefer something short, use the next card.",
+    "context": "The raft brings you close to the surface of the Yulong. Choose this stretch for a longer ride between low weirs and fields."
+   },
+   "ru": {
+    "name": "Длинный маршрут · Цзима",
+    "duration": "Утро",
+    "visit": "Мой выбор на ваш единственный полный день. Просите участок 骥马 → 综合 и смотрите, как плот под управлением лодочника проходит между вершинами и через небольшие запруды.",
+    "tip": "Уточните, работает ли маршрут, уровень воды, бронь и обратную дорогу от места высадки. Если хочется короче, смотрите следующую карточку.",
+    "context": "Плот приближает вас к самой воде Юйлуна. Выбирайте этот участок для более долгого пути между низкими запрудами и полями."
+   }
+  },
+  "W0008-poi-04": {
+   "en": {
+    "name": "Short raft ride · Shuiedi",
+    "duration": "Morning",
+    "visit": "Look for 水厄底 → 综合. It is the option that leaves more time to walk or cycle near the fields.",
+    "tip": "Choose this one or Jima. Confirm which stretch is actually sold that day.",
+    "context": "The short ride lets you combine the crossing with an afternoon on a bicycle. This pier replaces the departure from Jima."
+   },
+   "ru": {
+    "name": "Короткий маршрут · Шуйэди",
+    "duration": "Утро",
+    "visit": "Ищите 水厄底 → 综合. Этот вариант оставляет больше времени для прогулки пешком или на велосипеде у полей.",
+    "tip": "Выберите этот маршрут или Цзиму. Уточните, какой участок продают в этот день.",
+    "context": "Короткий маршрут можно совместить с велосипедом во второй половине дня. Этот причал заменяет отправление от Цзимы."
+   }
+  },
+  "W0008-poi-01": {
+   "en": {
+    "name": "Yulong River · Gongnong Bridge",
+    "duration": "30 min",
+    "visit": "Go to the bank near Gongnong Bridge to watch the rafts and photograph the layers of mountains. Take your bearings from the landing pier you have chosen.",
+    "tip": "The bridge is a landmark. Where you board depends on the ticket.",
+    "context": "From the bridge, look for the line of rafts between the peaks. It is a good place to watch from even when no ride is available."
+   },
+   "ru": {
+    "name": "Юйлун · мост Гуннун",
+    "duration": "30 мин",
+    "visit": "Выйдите на берег у моста Гуннун, чтобы посмотреть на плоты и снять слои гор. Ориентируйтесь по выбранному причалу высадки.",
+    "tip": "Мост служит ориентиром. Место посадки зависит от билета.",
+    "context": "С моста найдите вереницу плотов между вершинами. Это хорошая точка обзора, даже когда прогулок нет."
+   }
+  },
+  "W0008-poi-02": {
+   "en": {
+    "name": "Ten-Mile Gallery",
+    "duration": "1–2 h",
+    "visit": "Cover only part of the Ten-Mile Gallery, by bicycle or on foot. Stop where the peaks appear behind the fields and repeat the framing at another bend.",
+    "tip": "Arrange the way back with the guesthouse before you leave.",
+    "context": "The gallery is a sequence of landscapes along the road. Choose a short stretch and notice how the outline of the mountains changes."
+   },
+   "ru": {
+    "name": "Галерея десяти ли",
+    "duration": "1–2 ч",
+    "visit": "Пройдите или проедьте на велосипеде только часть Галереи десяти ли. Остановитесь там, где вершины видны за полями, и повторите кадр на другом повороте.",
+    "tip": "До выхода договоритесь с гостевым домом об обратной дороге.",
+    "context": "Галерея — это череда пейзажей вдоль дороги. Выберите короткий участок и следите, как меняется контур гор."
+   }
+  },
+  "W0008-poi-05": {
+   "en": {
+    "name": "Impression Liu Sanjie",
+    "duration": "Evening",
+    "visit": "If there is a performance, see the Li River used as an open-air stage, with light, boats and the mountains as scenery.",
+    "tip": "Confirm the winter calendar, the rain and the transport back to the guesthouse.",
+    "context": "The show uses the landscape itself as scenery. Arrive in time to make out the outlines before the lights come on."
+   },
+   "ru": {
+    "name": "Представление «Впечатление Лю Саньцзе»",
+    "duration": "Вечер",
+    "visit": "Если будет представление, посмотрите, как река Ли становится сценой под открытым небом: свет, лодки и горы вместо декораций.",
+    "tip": "Уточните зимнее расписание, погоду и транспорт обратно до гостевого дома.",
+    "context": "Декорацией представлению служит сам рельеф. Приезжайте заранее, чтобы различить контуры до включения света."
+   }
+  },
+  "W0009-poi-01": {
+   "en": {
+    "name": "Shamian Island",
+    "duration": "1 h",
+    "visit": "Walk the tree-lined avenues of Shamian. Compare the verandas, arcades and gardens of the old concessions with the streets of Xiguan you will see later.",
+    "tip": "If you arrive late, choose Shamian or Yongqing Fang.",
+    "context": "In the former area of foreign concessions, compare the porticoes and verandas of the façades with the shopping streets of Liwan."
+   },
+   "ru": {
+    "name": "Остров Шамянь",
+    "duration": "1 ч",
+    "visit": "Пройдите по аллеям Шамяня. Сравните веранды, аркады и сады бывших концессий с улицами Сигуаня, которые увидите позже.",
+    "tip": "Если приедете поздно, выберите Шамянь или Юнцинфан.",
+    "context": "В бывшем районе иностранных концессий сравните портики и веранды фасадов с торговыми улицами Ливаня."
+   }
+  },
+  "W0009-poi-04": {
+   "en": {
+    "name": "Yongqing Fang",
+    "duration": "1–2 h",
+    "visit": "Walk along Enning Road under the arcades. If it is open, go into the Cantonese Opera Art Museum, 粤剧艺术博物馆, to see the garden and the costumes.",
+    "tip": "A good walk for seeing shops and traditional houses side by side. Check the museum's opening times.",
+    "context": "Look for the covered galleries of Enning Road. The relation between street and shop helps to read the commercial architecture of Canton."
+   },
+   "ru": {
+    "name": "Юнцинфан",
+    "duration": "1–2 ч",
+    "visit": "Пройдите по Эньнин-роуд под аркадами. Если открыто, зайдите в Музей искусства кантонской оперы, 粤剧艺术博物馆, посмотреть сад и костюмы.",
+    "tip": "Хорошая прогулка, чтобы увидеть рядом торговлю и традиционные дома. Проверьте часы работы музея.",
+    "context": "Найдите крытые галереи Эньнин-роуд. Связь улицы и лавки помогает понять торговую архитектуру Кантона."
+   }
+  },
+  "W0009-poi-05": {
+   "en": {
+    "name": "Cantonese morning tea",
+    "duration": "1–1½ h",
+    "visit": "Start with tea and two baskets of dim sum. Ask for 虾饺, shrimp dumplings, and 叉烧包, steamed buns with barbecued pork. Look for 茶位费, the tea charge per person.",
+    "tip": "Confirm the Wenchang branch and that it serves in the morning. If there is a queue, choose another teahouse in Liwan.",
+    "context": "Cantonese morning tea brings together conversation, tea and small dishes to share. Order one basket at a time and compare the translucent and the fluffy doughs."
+   },
+   "ru": {
+    "name": "Кантонский утренний чай",
+    "duration": "1–1,5 ч",
+    "visit": "Начните с чая и двух корзинок димсамов. Закажите 虾饺, пельмени с креветками, и 叉烧包, паровые булочки со свининой чашао. Найдите 茶位费, плату за чай с человека.",
+    "tip": "Уточните филиал на Вэньчан и утреннее обслуживание. Если очередь, выберите другую чайную в Ливане.",
+    "context": "Кантонский утренний чай — это беседа, чай и маленькие блюда на всех. Заказывайте по одной корзинке и сравнивайте прозрачное и пышное тесто."
+   }
+  },
+  "W0009-poi-02": {
+   "en": {
+    "name": "Chen Clan Academy",
+    "duration": "1–1½ h",
+    "visit": "Before going in, zoom in on the roofs to find small scenes with figures. In the courtyards, compare the carvings in wood, stone and brick.",
+    "tip": "Check which days the folk arts museum is open.",
+    "context": "The old academy of the Chen clan brings together sculpture in wood, stone and ceramics. Begin with the reliefs on the roofs and end with the details of the doors."
+   },
+   "ru": {
+    "name": "Академия клана Чэнь",
+    "duration": "1–1,5 ч",
+    "visit": "До входа приблизьте камерой крыши и найдите маленькие сцены с фигурами. Во дворах сравните резьбу по дереву, камню и кирпичу.",
+    "tip": "Проверьте, в какие дни открыт музей народных искусств.",
+    "context": "В бывшей академии клана Чэнь собрана скульптура из дерева, камня и керамики. Начните с рельефов на крышах и закончите деталями дверей."
+   }
+  },
+  "W0009-poi-03": {
+   "en": {
+    "name": "Huacheng Square",
+    "duration": "1 h",
+    "visit": "Follow the axis of the square to the view of 广州塔. Photograph the twisted outline of the tower from the opposite bank and wait for the city lights to come on.",
+    "tip": "I would keep the observation deck ticket for Shanghai. You do not need to cross the river for this view.",
+    "context": "The square frames the tower on the opposite bank. Look for the narrow waist of the structure and watch the lights change."
+   },
+   "ru": {
+    "name": "Площадь Хуачэн",
+    "duration": "1 ч",
+    "visit": "Пройдите по оси площади до вида на 广州塔. Снимите закрученный силуэт башни с противоположного берега и дождитесь городских огней.",
+    "tip": "Билет на смотровую площадку стоит приберечь для Шанхая. Для этого кадра не нужно переходить реку.",
+    "context": "Площадь обрамляет башню на другом берегу. Найдите узкую «талию» конструкции и следите за сменой огней."
+   }
+  },
+  "W0010-poi-01": {
+   "en": {
+    "name": "Conghua hot springs",
+    "duration": "Day trip",
+    "visit": "The hot spring town is an option for comparing hotels and baths. Look for a place with outdoor pools and check whether the ticket includes a towel and a locker.",
+    "tip": "Do not give the driver the general name of the town as your destination. Bishuiwan is in another place, Liangkou.",
+    "context": "The hot spring tradition helps to understand why people come to this region to rest. Use the town as an alternative to one particular resort."
+   },
+   "ru": {
+    "name": "Горячие источники Цунхуа",
+    "duration": "Однодневная поездка",
+    "visit": "Термальный посёлок подойдёт, чтобы сравнить отели и купальни. Ищите место с открытыми бассейнами и проверьте, входят ли в билет полотенце и шкафчик.",
+    "tip": "Не называйте водителю просто имя посёлка. Бишуйвань находится в другом месте, в Лянкоу.",
+    "context": "Термальная традиция объясняет, почему сюда едут отдыхать. Считайте посёлок заменой конкретному курорту."
+   }
+  },
+  "W0010-poi-02": {
+   "en": {
+    "name": "Bishuiwan Hot Spring Resort",
+    "duration": "3–4 h on site",
+    "visit": "I would ask first at this complex by the Liuxi River. Choose the outdoor baths and, if you are interested, ask the price of the foot bath and the massage.",
+    "tip": "Find 良口镇. Ask whether there is a day ticket, what it includes and whether there is transport back. No booking has been made.",
+    "context": "Bathing is the main activity. Leave time for breaks between the pools and confirm how day access works."
+   },
+   "ru": {
+    "name": "Термальный курорт Бишуйвань",
+    "duration": "На месте 3–4 ч",
+    "visit": "Сначала стоит спросить в этом комплексе у реки Люси. Выберите открытые купальни и, если интересно, узнайте цены на ванну для ног и массаж.",
+    "tip": "Найдите 良口镇. Спросите, есть ли билет на день, что в него входит и есть ли транспорт обратно. Бронь не сделана.",
+    "context": "Главное здесь — купание. Оставьте время на перерывы между бассейнами и уточните условия дневного посещения."
+   }
+  },
+  "W0011-poi-01": {
+   "en": {
+    "name": "Nantou Old Town",
+    "duration": "1–2 h",
+    "visit": "Walk around Nantou in the late afternoon. Look for traces of the old walled town between shop fronts and contemporary work.",
+    "tip": "If the hotel is far away or you arrive late, leave this stop out.",
+    "context": "Nantou keeps traces of the town from before the economic transformation of Shenzhen. Compare an old gate with the new shops."
+   },
+   "ru": {
+    "name": "Старый город Наньтоу",
+    "duration": "1–2 ч",
+    "visit": "Прогуляйтесь по Наньтоу в конце дня. Ищите следы старого города за стеной среди витрин и современных вмешательств.",
+    "tip": "Если отель далеко или вы приедете поздно, пропустите эту остановку.",
+    "context": "Наньтоу хранит следы города, каким он был до экономического преображения Шэньчжэня. Сравните старые ворота с новыми магазинами."
+   }
+  },
+  "W0011-poi-04": {
+   "en": {
+    "name": "Drone delivery · Beiwan Lugang",
+    "duration": "1–1½ h",
+    "visit": "Look for the locker marked 美团无人机 and confirm in Meituan that there is air delivery to this point. If it is available, order a drink. Watch the approach, the drop and the pick-up by code.",
+    "tip": "You need internet and a payment method that works in order to buy. Check the exact locker before paying. If flights are suspended, do not wait indefinitely.",
+    "context": "Follow the delivery of a drink from the order to the pick-up locker. Identify where the flight ends and where automation on the ground begins."
+   },
+   "ru": {
+    "name": "Доставка дроном · Бэйвань Луган",
+    "duration": "1–1,5 ч",
+    "visit": "Найдите шкаф с надписью 美团无人机 и проверьте в Meituan, есть ли воздушная доставка в эту точку. Если есть, закажите напиток. Посмотрите на подлёт, сброс и выдачу по коду.",
+    "tip": "Для заказа нужны интернет и подходящая оплата. До оплаты проверьте, тот ли это шкаф. Если полёты приостановлены, не ждите бесконечно.",
+    "context": "Проследите путь напитка от заказа до шкафа выдачи. Определите, где кончается полёт и начинается автоматика на земле."
+   }
+  },
+  "W0011-poi-02": {
+   "en": {
+    "name": "Shenzhen Bay Park",
+    "duration": "45 min",
+    "visit": "Once at the bay, walk along the shore from the delivery point. Look at the signs and at how the pick-up station fits into the park.",
+    "tip": "This is the park of the previous card. Do not plan a second trip to the general centre of the park.",
+    "context": "The shore brings together leisure and coastal landscape. A pause here lets you see the city on a human scale between the technology demonstrations."
+   },
+   "ru": {
+    "name": "Парк залива Шэньчжэнь",
+    "duration": "45 мин",
+    "visit": "Раз уж вы у залива, пройдите вдоль берега от точки доставки. Посмотрите на указатели и на то, как станция выдачи вписана в парк.",
+    "tip": "Это парк из предыдущей карточки. Не прокладывайте второй маршрут к условному центру парка.",
+    "context": "На набережной встречаются отдых и прибрежный пейзаж. Пауза здесь позволяет увидеть город в человеческом масштабе между показами технологий."
+   }
+  },
+  "W0011-poi-05": {
+   "en": {
+    "name": "Talent Park",
+    "duration": "1 h",
+    "visit": "Look for another air delivery point and explore the smart installations you find in the park. Use the skyline of Nanshan as the backdrop.",
+    "tip": "It is a plan B for a route that is not available, with no guarantee of flights in bad weather.",
+    "context": "Use the park as a second try at seeing air deliveries. Check availability on the day itself."
+   },
+   "ru": {
+    "name": "Парк талантов",
+    "duration": "1 ч",
+    "visit": "Найдите другую точку воздушной доставки и осмотрите умные инсталляции в парке. Фоном послужат башни Наньшаня.",
+    "tip": "Это план Б на случай, если маршрут недоступен. В плохую погоду полёты не гарантированы.",
+    "context": "Используйте парк как вторую попытку увидеть воздушную доставку. Проверьте, работает ли она, в тот же день."
+   }
+  },
+  "W0011-poi-06": {
+   "en": {
+    "name": "Robot team demonstrations",
+    "duration": "1–2 h",
+    "visit": "The centre has shown robots that deliver between floors and robot dogs working with cleaning robots. Ask for a demonstration of machines cooperating.",
+    "tip": "Only if they confirm individual visits, the time and the demonstration. If there is no answer, stay at the bay. The centre may receive booked groups.",
+    "context": "What happens when a robot has to get into a lift? If the visit is authorised, look for how the machines and the building communicate."
+   },
+   "ru": {
+    "name": "Совместная работа роботов",
+    "duration": "1–2 ч",
+    "visit": "В центре показывали роботов, доставляющих между этажами, и собак-роботов, работающих вместе с роботами-уборщиками. Попросите показать, как машины действуют сообща.",
+    "tip": "Только если подтвердят индивидуальный визит, время и показ. Если ответа нет, оставайтесь у залива. Центр может принимать группы по записи.",
+    "context": "Что происходит, когда роботу нужно войти в лифт? Если визит разрешат, посмотрите, как машины общаются со зданием."
+   }
+  },
+  "W0011-poi-07": {
+   "en": {
+    "name": "Robot Avenue and 6S stores",
+    "duration": "2–3 h",
+    "visit": "Look for the robotics shop and the AI shop. Ask about the robotic claw, the coffee made by a robot and the racing game controlled by brain signals. Watch how the manipulator identifies, grips and releases the objects.",
+    "tip": "Reference: 五和大道与雅南路交汇处, Bantian, Longgang. Confirm Sunday opening and the demonstrations. If they only receive visitors on Saturday, swap days 6 and 7.",
+    "context": "Compare a scripted demonstration with a task that has to adapt to its surroundings. Ask which sensors receive the data."
+   },
+   "ru": {
+    "name": "Аллея роботов и центры 6S",
+    "duration": "2–3 ч",
+    "visit": "Найдите магазин робототехники и магазин ИИ. Спросите о роботизированном захвате, кофе от робота и гонке, управляемой сигналами мозга. Посмотрите, как манипулятор распознаёт, берёт и отпускает предметы.",
+    "tip": "Ориентир: 五和大道与雅南路交汇处, Баньтянь, Лунган. Уточните, открыто ли в воскресенье и будут ли показы. Если принимают только в субботу, поменяйте местами дни 6 и 7.",
+    "context": "Сравните показ по готовому сценарию и задачу, где нужно подстраиваться под обстановку. Спросите, какие датчики получают данные."
+   }
+  },
+  "W0011-poi-03": {
+   "en": {
+    "name": "Huaqiangbei electronics district",
+    "duration": "2–3 h",
+    "visit": "Start at 赛格广场, SEG Plaza, and go through 华强电子世界. Compare a development board and its sensors with finished products. Ask for a demonstration of AI glasses with translation.",
+    "tip": "Set aside time for the ride from Bantian. Confirm that the shops open on Sunday. The aim is to try things, with no obligation to buy.",
+    "context": "In Huaqiangbei, follow a product backwards. Compare finished smart glasses with loose cameras, batteries and sensors."
+   },
+   "ru": {
+    "name": "Рынки электроники Хуацянбэй",
+    "duration": "2–3 ч",
+    "visit": "Начните с 赛格广场, SEG Plaza, и пройдите через 华强电子世界. Сравните отладочную плату и её датчики с готовыми изделиями. Попросите показать очки с ИИ и переводом.",
+    "tip": "Заложите время на дорогу из Баньтяня. Уточните, работают ли магазины в воскресенье. Цель — попробовать, покупать не обязательно.",
+    "context": "В Хуацянбэе проследите изделие в обратном порядке. Сравните готовые умные очки с отдельными камерами, батареями и датчиками."
+   }
+  },
+  "W0011-poi-08": {
+   "en": {
+    "name": "Shenzhen Central Park",
+    "duration": "45 min",
+    "visit": "If you have not seen a delivery yet, try to find the active station in the Futian park after Huaqiangbei.",
+    "tip": "Check the service before going. Skip the trip if you have already seen the drone in Nanshan.",
+    "context": "A break between the buildings of Futian. Choose a short path if the markets take up the afternoon."
+   },
+   "ru": {
+    "name": "Центральный парк Шэньчжэня",
+    "duration": "45 мин",
+    "visit": "Если вы ещё не видели доставку, после Хуацянбэя попробуйте найти действующую станцию в парке Футяня.",
+    "tip": "Проверьте сервис до выхода. Не ездите, если уже видели дрон в Наньшане.",
+    "context": "Передышка между зданиями Футяня. Если рынки займут весь день, выберите короткую дорожку."
+   }
+  },
+  "W0003-poi-01": {
+   "en": {
+    "name": "The Bund",
+    "duration": "1–2 h",
+    "visit": "Walk by the river. Compare the historic buildings of the Bund with the towers of Pudong and pick out three distinct shapes on the skyline: the sphere, the open top and the twisted tower.",
+    "tip": "Keep one framing to repeat from the opposite bank.",
+    "context": "On the old commercial riverfront, compare the domes and columns of the Bund with the line of towers on the opposite bank."
+   },
+   "ru": {
+    "name": "Набережная Вайтань",
+    "duration": "1–2 ч",
+    "visit": "Пройдите вдоль реки. Сравните исторические здания Вайтаня с башнями Пудуна и найдите на горизонте три разные формы: шар, вершину с проёмом и закрученную башню.",
+    "tip": "Запомните один кадр, чтобы повторить его с другого берега.",
+    "context": "На старой торговой набережной сравните купола и колонны Вайтаня с линией башен напротив."
+   }
+  },
+  "W0003-poi-02": {
+   "en": {
+    "name": "Yu Garden",
+    "duration": "1–2 h",
+    "visit": "In the Yu Garden, look at the rockery, the ponds and the openings cut in the walls. Try photographing a pavilion through an opening as if it were a painting.",
+    "tip": "Check that it is open on the day of your visit and that the ticket is for the inner garden.",
+    "context": "The classical garden reveals its landscape in parts. Look for an opening in the wall that works as a frame for the next pavilion."
+   },
+   "ru": {
+    "name": "Сад Юйюань",
+    "duration": "1–2 ч",
+    "visit": "В саду Юйюань рассмотрите горку из камней, пруды и фигурные проёмы в стенах. Попробуйте снять павильон через проём, словно картину.",
+    "tip": "Проверьте, открыт ли сад в этот день и действует ли билет во внутренний сад.",
+    "context": "Классический сад открывает пейзаж по частям. Найдите в стене проём, который станет рамой для следующего павильона."
+   }
+  },
+  "W0003-poi-03": {
+   "en": {
+    "name": "Old City",
+    "duration": "1 h",
+    "visit": "Go out into the streets around the City God Temple and look for a place serving 小笼包, dumplings filled with broth. Compare the busy shops with the inside of the garden.",
+    "tip": "Avoid spending the whole morning in queues if you want to explore the old city.",
+    "context": "The markets around the temple mix devotion, trade and food. Look for a place that serves soup dumplings."
+   },
+   "ru": {
+    "name": "Старый город",
+    "duration": "1 ч",
+    "visit": "Выйдите на улицы вокруг храма Бога города и найдите заведение с 小笼包, пельменями с бульоном. Сравните шумные лавки с тишиной внутри сада.",
+    "tip": "Не тратьте всё утро на очереди, если хотите осмотреть старый город.",
+    "context": "Рынки вокруг храма соединяют веру, торговлю и еду. Найдите место, где подают пельмени с бульоном."
+   }
+  },
+  "W0003-poi-04": {
+   "en": {
+    "name": "Wukang Road",
+    "duration": "1½ h",
+    "visit": "Start at the Wukang Mansion, 武康大楼, with its triangular shape. Look for curved balconies, bare brick and the discreet entrances of the old residences.",
+    "tip": "Look at the private houses from the street, without going into the courtyards.",
+    "context": "The triangular plan of the Wukang Mansion answers to the crossroads. Follow the façade to its point and compare the width of the windows."
+   },
+   "ru": {
+    "name": "Улица Укан",
+    "duration": "1,5 ч",
+    "visit": "Начните с дома Укан, 武康大楼, треугольной формы. Найдите изогнутые балконы, открытый кирпич и неприметные входы старых особняков.",
+    "tip": "Смотрите на частные дома с улицы, не заходя во дворы.",
+    "context": "Треугольный план дома Укан подсказан перекрёстком. Проследите фасад до угла и сравните ширину окон."
+   }
+  },
+  "W0003-poi-05": {
+   "en": {
+    "name": "Anfu Road",
+    "duration": "1 h",
+    "visit": "Round off the walk with a break on Anfu Road. Make a small photo collection of shop windows, doors and house fronts.",
+    "tip": "Combine it with Wukang Road in the same walk.",
+    "context": "Notice how cafés and small shops take up the front of a residential street. Compare old doors and new shop windows."
+   },
+   "ru": {
+    "name": "Улица Аньфу",
+    "duration": "1 ч",
+    "visit": "Завершите прогулку паузой на Аньфу. Соберите маленькую фотоколлекцию витрин, дверей и фасадов.",
+    "tip": "Совместите с улицей Укан в одной прогулке.",
+    "context": "Заметьте, как кафе и маленькие магазины заняли первую линию жилой улицы. Сравните старые двери и новые витрины."
+   }
+  },
+  "W0003-poi-12": {
+   "en": {
+    "name": "Shanghai Museum East",
+    "duration": "3–4 h",
+    "visit": "Start with the seals, go on to calligraphy and finish with Chinese painting. Look at the red of the stamps, the dry brushstrokes and the empty spaces. Look for 梅 in the titles of the works on display.",
+    "tip": "Check which works and rooms are on show. No particular plum blossom painting is guaranteed. Take your passport.",
+    "context": "On Chinese scrolls, the seals of artists and collectors record how the works changed hands. Look for different red marks on the same paper."
+   },
+   "ru": {
+    "name": "Шанхайский музей · восточный корпус",
+    "duration": "3–4 ч",
+    "visit": "Начните с печатей, продолжите каллиграфией и закончите китайской живописью. Обратите внимание на красный цвет оттисков, сухие мазки и пустоты. Ищите 梅 в названиях выставленных работ.",
+    "tip": "Проверьте смену экспонатов и открытые залы. Увидеть определённую картину со сливой не гарантируется. Возьмите паспорт.",
+    "context": "На китайских свитках печати художников и собирателей хранят историю их владельцев. Найдите разные красные знаки на одном листе."
+   }
+  },
+  "W0003-poi-06": {
+   "en": {
+    "name": "Shanghai Museum · People’s Square",
+    "duration": "Half day",
+    "visit": "Keep the People's Square building if it has a temporary exhibition you prefer. Compare the programmes of the two sites.",
+    "tip": "For your interest in ink and calligraphy, give priority to the East building. Do not cross the city to fit both into one day.",
+    "context": "Use this building for one particular exhibition. Compare the shape of the building with the shapes of the objects you find in the collection."
+   },
+   "ru": {
+    "name": "Шанхайский музей · Народная площадь",
+    "duration": "Полдня",
+    "visit": "Оставьте здание на Народной площади, если там идёт временная выставка, которая вам интереснее. Сравните программы двух зданий.",
+    "tip": "Если вам интересны тушь и каллиграфия, выбирайте восточный корпус. Не пересекайте город, чтобы успеть оба за день.",
+    "context": "Приходите сюда ради определённой выставки. Сравните форму здания с формами предметов в собрании."
+   }
+  },
+  "W0003-poi-13": {
+   "en": {
+    "name": "Shanghai Tower · Top of Shanghai",
+    "duration": "1½–2 h",
+    "visit": "Go up to the 118th floor, at 546 m. Walk all the way round, find the Oriental Pearl below you and follow the curve of the Huangpu to the Bund. Try to reach the deck while it is light, to see day turn into night.",
+    "tip": "Address: 上海市浦东新区陆家嘴环路479号. Check the entry time and the visibility before buying. The full height of the building is 632 m.",
+    "context": "Look for the twist of the façade before you go in. At the top, follow the curve of the Huangpu to locate the two sides of the city."
+   },
+   "ru": {
+    "name": "Шанхайская башня · смотровая площадка",
+    "duration": "1,5–2 ч",
+    "visit": "Поднимитесь на 118-й этаж, на высоту 546 м. Обойдите всё по кругу, найдите внизу «Восточную жемчужину» и проследите изгиб Хуанпу до Вайтаня. Постарайтесь прийти засветло, чтобы увидеть переход к ночи.",
+    "tip": "Адрес: 上海市浦东新区陆家嘴环路479号. До покупки проверьте время входа и видимость. Полная высота здания 632 м.",
+    "context": "До входа найдите, как закручен фасад. Наверху по изгибу Хуанпу определите две стороны города."
+   }
+  },
+  "W0003-poi-14": {
+   "en": {
+    "name": "SKY632 · Tower damper",
+    "duration": "Same tower",
+    "visit": "On floors 125 and 126, the multimedia experience combines projection, music and light around the building's damping system. Look for how the suspended mass relates to the movement of the tower.",
+    "tip": "Confirm the session and the type of ticket. Do not assume that the ticket for the 118th floor includes the show.",
+    "context": "The damper reduces the sway of the structure. The installation turns a piece of engineering that is usually hidden into part of the visit."
+   },
+   "ru": {
+    "name": "SKY632 · демпфер башни",
+    "duration": "В той же башне",
+    "visit": "На 125-м и 126-м этажах мультимедийное представление соединяет проекции, музыку и свет вокруг системы гашения колебаний. Посмотрите, как подвешенная масса связана с движением башни.",
+    "tip": "Уточните сеанс и вид билета. Не считайте, что билет на 118-й этаж включает это представление.",
+    "context": "Демпфер уменьшает раскачивание конструкции. Инсталляция делает частью визита инженерный узел, который обычно скрыт."
+   }
+  },
+  "W0003-poi-07": {
+   "en": {
+    "name": "Zhujiajiao",
+    "duration": "Extended half day",
+    "visit": "Start at the Fangsheng Bridge, walk the lanes and compare the banks with Fenghuang. If the boats are running, ask where the ride ends before you buy.",
+    "tip": "It is a trip out of the centre. If the towns of Hunan were enough for you, keep the day for rest.",
+    "context": "In this canal town, notice how the height of the bridges lets boats through. Compare the landscape with the overhanging houses of Hunan."
+   },
+   "ru": {
+    "name": "Чжуцзяцзяо",
+    "duration": "Чуть больше половины дня",
+    "visit": "Начните с моста Фаншэн, пройдите по переулкам и сравните берега с Фэнхуаном. Если лодки ходят, до покупки спросите, где заканчивается прогулка.",
+    "tip": "Это поездка за пределы центра. Если городков Хунани вам хватило, сохраните день для отдыха.",
+    "context": "В городке на каналах заметьте, как высота мостов позволяет проходить лодкам. Сравните пейзаж с нависающими домами Хунани."
+   }
+  },
+  "W0003-poi-08": {
+   "en": {
+    "name": "Lujiazui",
+    "duration": "1 h",
+    "visit": "After check-in, if you feel like it, walk the raised walkways of Lujiazui and compare the outlines of the three towers.",
+    "tip": "Go back whenever you like to enjoy the view from the room.",
+    "context": "Each tower deals with height in its own way. Look for the steps of the Jin Mao, the opening of the World Financial Center and the spiral of the Shanghai Tower."
+   },
+   "ru": {
+    "name": "Луцзяцзуй",
+    "duration": "1 ч",
+    "visit": "После заселения, если захочется, пройдите по надземным переходам Луцзяцзуя и сравните силуэты трёх башен.",
+    "tip": "Возвращайтесь когда угодно, чтобы насладиться видом из номера.",
+    "context": "Каждая башня решает высоту по-своему. Найдите уступы Цзинь Мао, проём Всемирного финансового центра и спираль Шанхайской башни."
+   }
+  },
+  "W0003-poi-09": {
+   "en": {
+    "name": "Oriental Pearl Tower",
+    "duration": "45 min outside",
+    "visit": "Keep the Oriental Pearl for the classic photo of Shanghai. If you want to go in, look up the glass walkway and the history exhibition. It is a separate experience from the Shanghai Tower.",
+    "tip": "The photo from the riverside may be enough for this afternoon.",
+    "context": "The spheres make the television tower recognisable from afar. Try to frame them between the buildings from the walkway."
+   },
+   "ru": {
+    "name": "Телебашня «Восточная жемчужина»",
+    "duration": "45 мин снаружи",
+    "visit": "Оставьте «Восточную жемчужину» для классического снимка Шанхая. Если хотите войти, узнайте о стеклянной площадке и исторической выставке. Это отдельный визит, не связанный с Шанхайской башней.",
+    "tip": "Для этого дня может хватить снимка с набережной.",
+    "context": "Шары делают телебашню узнаваемой издалека. Попробуйте поймать их между зданиями с надземного перехода."
+   }
+  },
+  "W0003-poi-10": {
+   "en": {
+    "name": "Pudong riverside walk",
+    "duration": "45–60 min",
+    "visit": "If you want to go out, photograph the Bund from the Pudong side and compare it with the photo from the opposite bank.",
+    "tip": "Keep the evening light. Skip the walk if it rains.",
+    "context": "Recognise the buildings you saw up close on the Bund. From this side the historic group forms an almost continuous line."
+   },
+   "ru": {
+    "name": "Набережная Пудуна",
+    "duration": "45–60 мин",
+    "visit": "Если захотите выйти, снимите Вайтань с берега Пудуна и сравните со снимком с другого берега.",
+    "tip": "Оставьте вечер лёгким. В дождь прогулку пропустите.",
+    "context": "Узнайте здания, которые видели на Вайтане вблизи. С этого берега исторический ансамбль образует почти непрерывную линию."
+   }
+  },
+  "W0003-poi-15": {
+   "en": {
+    "name": "Huangpu city ferry",
+    "duration": "30–60 min",
+    "visit": "If you want to end at the Bund, look for the 东金线 line between Dongchang Road and Jinling East Road. See the city from water level after looking at it from above.",
+    "tip": "Confirm the times and the direction. If you are staying in Pudong, take the ride on another day or plan the way back.",
+    "context": "The ferry is part of the city's transport. In the middle of the crossing, compare how tall the buildings look on the two banks."
+   },
+   "ru": {
+    "name": "Городской паром через Хуанпу",
+    "duration": "30–60 мин",
+    "visit": "Если хотите закончить на Вайтане, найдите линию 东金线 между Дунчан-роуд и Цзиньлин-Ист-роуд. Посмотрите на город с уровня воды после вида сверху.",
+    "tip": "Уточните время и направление. Если вы живёте в Пудуне, прокатитесь в другой день или продумайте обратную дорогу.",
+    "context": "Паром — часть городского транспорта. На середине реки сравните, какими высокими кажутся здания на двух берегах."
+   }
+  },
+  "W0003-poi-11": {
+   "en": {
+    "name": "Jing’an Temple",
+    "duration": "1 h",
+    "visit": "If you have time, visit the courtyards of Jing'an and notice how the temple roofs stand out among the office buildings.",
+    "tip": "Only if the hotel, the packing and the flight allow it.",
+    "context": "The temple roofs make a low skyline among the commercial towers. Look at the contrast from the pavement."
+   },
+   "ru": {
+    "name": "Храм Цзинъань",
+    "duration": "1 ч",
+    "visit": "Если есть время, зайдите во дворы Цзинъаня и заметьте, как крыши храма выделяются среди деловых зданий.",
+    "tip": "Только если позволят отель, сборы и рейс.",
+    "context": "Крыши храма создают низкую линию горизонта среди торговых башен. Посмотрите на этот контраст с тротуара."
+   }
+  }
+ },
+ "themes": {
+  "W0001": {
+   "en": "The square of rituals and the axis of the emperors",
+   "ru": "Площадь ритуалов и ось императоров"
+  },
+  "W0002": {
+   "en": "Lanterns on the water and blossom on the hillside",
+   "ru": "Фонари на воде и цветы на склоне"
+  },
+  "W0004": {
+   "en": "An underground river, the pillars and Heaven's Gate",
+   "ru": "Подземная река, столпы и Небесные врата"
+  },
+  "W0005": {
+   "en": "A village on two levels",
+   "ru": "Посёлок на двух уровнях"
+  },
+  "W0006": {
+   "en": "The town seen from the water",
+   "ru": "Город, увиденный с воды"
+  },
+  "W0007": {
+   "en": "A short stop, if the connection allows",
+   "ru": "Короткая остановка, если позволит пересадка"
+  },
+  "W0008": {
+   "en": "A morning on a raft without hurry",
+   "ru": "Утро на плоту без спешки"
+  },
+  "W0009": {
+   "en": "Flavours and crafts of Canton",
+   "ru": "Вкусы и ремёсла Кантона"
+  },
+  "W0010": {
+   "en": "A day without a full schedule",
+   "ru": "День без плотного расписания"
+  },
+  "W0011": {
+   "en": "Shenzhen from inside its technology",
+   "ru": "Шэньчжэнь изнутри технологий"
+  },
+  "W0003": {
+   "en": "Two banks and the vertical city",
+   "ru": "Два берега и вертикальный город"
+  }
+ },
+ "captions": {
+  "W0005-poi-02": {
+   "en": "Furong Old Town",
+   "ru": "Старый город Фужун"
+  },
+  "W0006-poi-03": {
+   "en": "Stilt houses on the Tuojiang River",
+   "ru": "Дома на сваях у реки Тоцзян"
+  },
+  "journey-w0001-poi-01": {
+   "en": "Hall of Prayer for Good Harvests at the Temple of Heaven",
+   "ru": "Зал молитвы об урожае в Храме Неба"
+  },
+  "journey-w0001-poi-05": {
+   "en": "Yinding Bridge in Shichahai",
+   "ru": "Мост Иньдин в Шичахае"
+  },
+  "journey-w0001-poi-03": {
+   "en": "South entrance of Jingshan Park",
+   "ru": "Южный вход в парк Цзиншань"
+  },
+  "journey-w0001-poi-04b": {
+   "en": "The wall at Mutianyu between the watchtowers",
+   "ru": "Стена в Мутяньюе между сторожевыми башнями"
+  },
+  "journey-w0001-poi-06": {
+   "en": "Dragon boat on Kunming Lake, at the Summer Palace",
+   "ru": "Лодка-дракон на озере Куньмин в Летнем дворце"
+  },
+  "journey-w0002-poi-01": {
+   "en": "Xinjiekou in Nanjing",
+   "ru": "Синьцзекоу в Нанкине"
+  },
+  "journey-w0002-poi-02": {
+   "en": "Zhonghua Gate in the city wall of Nanjing",
+   "ru": "Ворота Чжунхуа в городской стене Нанкина"
+  },
+  "journey-w0002-poi-07": {
+   "en": "Street in the historic district of Laomendong",
+   "ru": "Улица в историческом районе Лаомэньдун"
+  },
+  "journey-w0002-poi-03": {
+   "en": "Entrance of the Confucius Temple in Nanjing",
+   "ru": "Вход в Храм Конфуция в Нанкине"
+  },
+  "journey-w0002-poi-04": {
+   "en": "Wende Bridge over the Qinhuai",
+   "ru": "Мост Вэньде через Циньхуай"
+  },
+  "journey-w0002-poi-05": {
+   "en": "Lawn on Meihua Hill in Nanjing",
+   "ru": "Лужайка на холме Мэйхуа в Нанкине"
+  },
+  "journey-w0002-poi-06": {
+   "en": "Stone elephant on the way to the Ming Xiaoling Mausoleum",
+   "ru": "Каменный слон на дороге к мавзолею Мин Сяолин"
+  },
+  "journey-w0004-poi-03": {
+   "en": "Inside the Yellow Dragon Cave in Zhangjiajie",
+   "ru": "Внутри пещеры Жёлтого дракона в Чжанцзяцзе"
+  },
+  "journey-w0004-poi-02": {
+   "en": "Gate of the Wulingyuan scenic area",
+   "ru": "Ворота живописного района Улинъюань"
+  },
+  "journey-w0004-poi-04": {
+   "en": "Bailong Elevator against the sandstone cliff",
+   "ru": "Лифт Байлун у песчаникового обрыва"
+  },
+  "journey-w0004-poi-05": {
+   "en": "Rock formations of Yuanjiajie near the Bailong Elevator",
+   "ru": "Скалы Юаньцзяцзе рядом с лифтом Байлун"
+  },
+  "journey-w0004-poi-06": {
+   "en": "Landscape of Tianzi Mountain",
+   "ru": "Пейзаж горы Тяньцзы"
+  },
+  "journey-w0004-poi-01b": {
+   "en": "Tianmen cable car over the city",
+   "ru": "Канатная дорога Тяньмэнь над городом"
+  },
+  "journey-w0005-poi-01": {
+   "en": "Furong town at night",
+   "ru": "Посёлок Фужун ночью"
+  },
+  "journey-w0006-poi-01": {
+   "en": "Hongqiao covered bridge in Fenghuang",
+   "ru": "Крытый мост Хунцяо в Фэнхуане"
+  },
+  "journey-w0006-poi-02": {
+   "en": "Tuojiang River in the old town of Fenghuang",
+   "ru": "Река Тоцзян в старом городе Фэнхуана"
+  },
+  "journey-w0007-poi-01": {
+   "en": "Elephant Trunk Hill in Guilin",
+   "ru": "Холм Слоновий хобот в Гуйлине"
+  },
+  "journey-w0007-poi-02": {
+   "en": "Sun and Moon Pagodas on Shanhu Lake",
+   "ru": "Пагоды Солнца и Луны на озере Шаньху"
+  },
+  "journey-w0008-poi-04": {
+   "en": "Raft ride on the Yulong",
+   "ru": "Прогулка на плоту по Юйлуну"
+  },
+  "journey-w0008-poi-01": {
+   "en": "View of the Yulong from Gongnong Bridge",
+   "ru": "Вид на Юйлун с моста Гуннун"
+  },
+  "journey-w0008-poi-02": {
+   "en": "Part of the Ten-Mile Gallery in Yangshuo",
+   "ru": "Участок Галереи десяти ли в Яншо"
+  },
+  "journey-w0009-poi-01": {
+   "en": "Chapel of Our Lady of Lourdes in Shamian",
+   "ru": "Часовня Лурдской Богоматери на Шамяне"
+  },
+  "journey-w0009-poi-04": {
+   "en": "Entrance of Yongqing Fang",
+   "ru": "Вход в Юнцинфан"
+  },
+  "journey-w0009-poi-05": {
+   "en": "Main branch of the Guangzhou Restaurant",
+   "ru": "Главный филиал ресторана «Гуанчжоу»"
+  },
+  "journey-w0009-poi-02": {
+   "en": "Chen Clan Academy in Guangzhou",
+   "ru": "Академия клана Чэнь в Гуанчжоу"
+  },
+  "journey-w0009-poi-03": {
+   "en": "Huacheng Square in Guangzhou",
+   "ru": "Площадь Хуачэн в Гуанчжоу"
+  },
+  "journey-w0010-poi-02": {
+   "en": "Bishuiwan Hot Spring Resort",
+   "ru": "Термальный курорт Бишуйвань"
+  },
+  "journey-w0011-poi-01": {
+   "en": "South gate of Nantou Old Town",
+   "ru": "Южные ворота старого города Наньтоу"
+  },
+  "journey-w0011-poi-02": {
+   "en": "Shenzhen Bay Park",
+   "ru": "Парк залива Шэньчжэнь"
+  },
+  "journey-w0011-poi-05": {
+   "en": "Shenzhen Talent Park",
+   "ru": "Парк талантов в Шэньчжэне"
+  },
+  "journey-w0011-poi-03": {
+   "en": "SEG Plaza building in Huaqiangbei",
+   "ru": "Здание SEG Plaza в Хуацянбэе"
+  },
+  "journey-w0011-poi-08": {
+   "en": "Entrance of Shenzhen Central Park",
+   "ru": "Вход в Центральный парк Шэньчжэня"
+  },
+  "journey-w0003-poi-01b": {
+   "en": "Promenade of the Bund, with the Customs House",
+   "ru": "Набережная Вайтань со зданием таможни"
+  },
+  "journey-w0003-poi-02": {
+   "en": "Yu Garden in Shanghai",
+   "ru": "Сад Юйюань в Шанхае"
+  },
+  "journey-w0003-poi-03": {
+   "en": "City God Temple in Shanghai",
+   "ru": "Храм Бога города в Шанхае"
+  },
+  "journey-w0003-poi-04": {
+   "en": "Wukang Mansion",
+   "ru": "Дом Укан"
+  },
+  "journey-w0003-poi-05": {
+   "en": "Café on Anfu Road",
+   "ru": "Кафе на улице Аньфу"
+  },
+  "journey-w0003-poi-12": {
+   "en": "East building of the Shanghai Museum in Pudong",
+   "ru": "Восточный корпус Шанхайского музея в Пудуне"
+  },
+  "journey-w0003-poi-06": {
+   "en": "Shanghai Museum on People's Square",
+   "ru": "Шанхайский музей на Народной площади"
+  },
+  "journey-w0003-poi-13": {
+   "en": "View from the observation deck of the Shanghai Tower",
+   "ru": "Вид со смотровой площадки Шанхайской башни"
+  },
+  "journey-w0003-poi-14": {
+   "en": "Tuned mass damper of the Shanghai Tower",
+   "ru": "Инерционный демпфер Шанхайской башни"
+  },
+  "journey-w0003-poi-07": {
+   "en": "Fangsheng Bridge in Zhujiajiao",
+   "ru": "Мост Фаншэн в Чжуцзяцзяо"
+  },
+  "journey-w0003-poi-08": {
+   "en": "Circular walkway in Lujiazui",
+   "ru": "Круговой надземный переход в Луцзяцзуе"
+  },
+  "journey-w0003-poi-10b": {
+   "en": "Riverside in Pudong with the towers of Lujiazui",
+   "ru": "Набережная в Пудуне с башнями Луцзяцзуя"
+  },
+  "journey-w0003-poi-15": {
+   "en": "Dongchang Road ferry terminal",
+   "ru": "Паромный терминал Дунчан-роуд"
+  },
+  "journey-w0003-poi-11": {
+   "en": "Jing'an Temple in Shanghai",
+   "ru": "Храм Цзинъань в Шанхае"
+  },
+  "journey-w0008-poi-05": {
+   "en": "A scene of Impression Liu Sanjie on the Li River",
+   "ru": "Сцена представления «Впечатление Лю Саньцзе» на реке Ли"
+  }
+ },
+ "photoNotes": {
+  "W0004-poi-01": {
+   "en": "Shows the cable car over the city, not the lower station.",
+   "ru": "Канатная дорога над городом, а не нижняя станция."
+  },
+  "W0005-poi-02": {
+   "en": "Shows the town of Furong. The waterfall is not in the picture.",
+   "ru": "Посёлок Фужун. Водопада на снимке нет."
+  },
+  "W0006-poi-03": {
+   "en": "Shows the houses by the river, not the North pier.",
+   "ru": "Дома у реки, а не Северный причал."
+  },
+  "W0008-poi-03": {
+   "en": "Shows the Yulong River, without identifying the Jima pier.",
+   "ru": "Река Юйлун; это не обязательно причал Цзима."
+  },
+  "W0008-poi-04": {
+   "en": "Shows the Yulong River, without identifying the Shuiedi pier.",
+   "ru": "Река Юйлун; это не обязательно причал Шуйэди."
+  },
+  "W0010-poi-01": {
+   "en": "Shows the hot spring landscape, not a particular pool.",
+   "ru": "Термальный пейзаж, а не конкретный бассейн."
+  },
+  "W0011-poi-04": {
+   "en": "Shows the same park, not the drone or the Beiwan Lugang terminal.",
+   "ru": "Тот же парк, а не дрон и не терминал Бэйвань Луган."
+  },
+  "W0003-poi-14": {
+   "en": "Shows the tower damper, without confirming that this is the SKY632 room.",
+   "ru": "Демпфер башни; неизвестно, зал ли это SKY632."
+  },
+  "W0003-poi-10": {
+   "en": "Shows the riverside in Pudong, without confirming the exact stretch.",
+   "ru": "Набережная в Пудуне; точный участок не подтверждён."
+  }
+ }
+}

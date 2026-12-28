@@ -41,8 +41,18 @@ for (const [id, link] of Object.entries(photos)) {
   if (link.use === 'context' && !link.note) problems.push(`photos.json: ${id} shows the surroundings and has to say so in "note"`);
 }
 for (const m of extra) if (!Object.values(photos).some((l) => l.media === m.id)) problems.push(`media-extra.json: no place uses ${m.id}`);
+// The landscapes are a layer of their own: they never stand in for a photograph of the place, and say what they do not show.
+const scenes = JSON.parse(readFileSync(join(root, 'src/journeyGuide/data/scenic.json'), 'utf8'));
+const landscapes = JSON.parse(readFileSync(join(root, 'src/data/media-scenic.json'), 'utf8'));
+for (const [id, link] of Object.entries(scenes)) {
+  const m = landscapes.find((x) => x.id === link.media);
+  if (!placeIds.has(id) || m?.entityIds[0] !== `poi:${id}`) problems.push(`scenic.json: ${link.media} was not chosen for ${id}`);
+  if (m?.role !== 'scenic' || m.status !== 'local' || registered.has(link.media)) problems.push(`scenic.json: ${link.media} is not a landscape in the app`);
+  if (!['pt-BR', 'en', 'ru'].every((l) => link.note?.[l])) problems.push(`scenic.json: ${id} has to say in three languages what the landscape does not show`);
+}
+for (const m of landscapes) if (!Object.values(scenes).some((l) => l.media === m.id)) problems.push(`media-scenic.json: no place uses ${m.id}`);
 for (const c of guide.cities) {
-  const gate = c.places.map((p) => (photos[p.id]?.use === 'subject' ? photos[p.id].media : null));
+  const gate = c.places.map((p) => (scenes[p.id]?.gate ? scenes[p.id].media : photos[p.id]?.use === 'subject' ? photos[p.id].media : null));
   gate.forEach((m, i) => m && m === gate[i - 1] && problems.push(`photos.json: ${m} would show twice in a row in ${c.cityId}`));
 }
 
@@ -50,4 +60,4 @@ if (problems.length) {
   console.error(`Journey guide: ${problems.length} problem(s)\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
 }
-console.log(`Journey guide ${guide.revision}: ${guide.cities.length} cities, ${places.length} places, ${guide.moods.length} moods, ${Object.keys(photos).length} with a photograph; every reference is in the content.`);
+console.log(`Journey guide ${guide.revision}: ${guide.cities.length} cities, ${places.length} places, ${guide.moods.length} moods, ${Object.keys(photos).length} with a photograph, ${Object.keys(scenes).length} with a landscape; every reference is in the content.`);

@@ -8,6 +8,7 @@ import { addDays } from '../core/chinaTime';
 import { addDay, addPlace, dayOf, dayView, dropDay, freeDay, MAX_TEXT, moveCheck, setNote, settleDay, shift, takeOut, visitsIn, type Block, type DayView, type Finding, type MoveCheck, type Plan } from '../core/trip';
 import { guide } from '../data';
 import { chooseDay, editPlan, useJournal } from '../store/journal';
+import { nameIn, wordsOf } from '../words';
 import { usePanel } from './panelContext';
 import { cityLine, useAct, useWords } from './parts';
 import { Options } from './TripStrip';
@@ -19,7 +20,7 @@ function PlaceName({ id }: { id: string }) {
   return (
     <span className="jg-pname">
       <span lang="zh-CN">{p.name['zh-CN']}</span>
-      {locale !== 'zh-CN' && <small lang="pt-BR">{p.name['pt-BR']}</small>}
+      {locale !== 'zh-CN' && <small lang={locale}>{wordsOf(p, locale).name}</small>}
     </span>
   );
 }
@@ -222,11 +223,12 @@ function Blocks({ blocks }: { blocks: Block[] }) {
 
 /** One line of the day. Everything it can do is behind one button, so a finger never lands on the wrong one. */
 function Visit({ id, step = false, first = false, last = false }: { id: string; step?: boolean; first?: boolean; last?: boolean }) {
-  const { t } = useWords();
+  const { t, locale } = useWords();
   const act = useAct();
   const show = usePanel();
   const { seen } = useJournal();
   const place = guide.place(id)!;
+  const words = wordsOf(place, locale);
   const city = guide.cityOf(id)!.cityId;
   const run = (close: () => void, fn: () => void) => () => {
     close();
@@ -237,7 +239,7 @@ function Visit({ id, step = false, first = false, last = false }: { id: string; 
       <Link to={`/journey/${city}?poi=${id}`} onClick={() => chooseDay(null)}>
         <PlaceName id={id} />
         <small>
-          <span lang="pt-BR">{place.durationLabelPt}</span>
+          <span lang={words.lang}>{words.duration}</span>
           {seen(id) && (
             <span className="jg-seen">
               <Icon of="check" size={15} /> {t('jg_visited')}
@@ -312,7 +314,7 @@ function AddPlace({ plan, view }: { plan: Plan; view: DayView }) {
               {g.places.map((p) => (
                 <option key={p.id} value={p.id}>
                   {p.name['zh-CN']}
-                  {locale !== 'zh-CN' && ` · ${p.name['pt-BR']}`}
+                  {locale !== 'zh-CN' && ` · ${wordsOf(p, locale).name}`}
                 </option>
               ))}
             </optgroup>
@@ -327,7 +329,7 @@ function AddPlace({ plan, view }: { plan: Plan; view: DayView }) {
           {asking.transfer && <p>{t(asking.transfer === 'hotel-change' ? 'jg_moveHotel' : 'jg_moveCity')}</p>}
           {asking.optional.length > 0 && (
             <p>
-              {t('jg_moveBusy')} <span lang="pt-BR">{asking.optional.map((x) => guide.place(x)!.name['pt-BR']).join(', ')}.</span>
+              {t('jg_moveBusy')} <span lang={locale}>{asking.optional.map((x) => nameIn(guide.place(x)!, locale)).join(', ')}.</span>
             </p>
           )}
           <button type="button" className="btn btn-small" onClick={() => put()}>

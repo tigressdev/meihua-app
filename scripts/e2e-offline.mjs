@@ -8,6 +8,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startServer } from './serve.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -25,7 +26,7 @@ const packFiles = (id) => packs.packs.find((p) => p.packageId === id).files.map(
 
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required'] });
 const open = async (server, viewport = { width: 390, height: 844 }, extra = {}) => {
-  const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, locale: 'pt-BR', reducedMotion: 'reduce', ...extra });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport, deviceScaleFactor: 1, locale: 'pt-BR', reducedMotion: 'reduce', ...extra }));
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));

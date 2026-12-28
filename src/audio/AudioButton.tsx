@@ -3,6 +3,7 @@ import { useLocale } from '../i18n/locale';
 import { isOnline } from '../offline/online';
 import { SpeedControl } from './SpeedControl';
 import { useClip } from './useClip';
+import { Wave } from './Wave';
 
 /**
  * Plays an approved clip for (ref, voice). Renders nothing for an item without a clip,
@@ -32,7 +33,8 @@ export function AudioButton({
   return (
     <span className="audio-btn-wrap">
       <button type="button" className="icon-btn audio-btn" onClick={toggle} data-state={state} aria-busy={state === 'loading'}>
-        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} /> : <Volume2 {...icon} />}
+        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} size={15} /> : <Volume2 {...icon} />}
+        <Wave />
         <span className="sr-only">
           {state === 'playing' ? t('pause') : t('play')}: {label}
         </span>

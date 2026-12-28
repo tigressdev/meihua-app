@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { clipProblem, planProblems, planVoice, sha256, withVoice } from '../../scripts/lib/voice.mjs';
+import { clipProblem, placesPlan, planProblems, planVoice, sha256, withVoice } from '../../scripts/lib/voice.mjs';
 import { AudioIndex, AudioJob } from '../content/schemas';
 import { loadView } from './AlignedLine';
 
@@ -66,6 +66,24 @@ describe('the plan supplied with the situations', () => {
       expect(refs).toEqual(planned[k]!.refs);
       expect(manifest[k]!.provider).toBe('edge-tts');
     }
+  });
+});
+
+describe('the names of the places', () => {
+  const read = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
+  const guide = read('src/journeyGuide/data/guide.json');
+  const words = read('public/content/dictionary.json').words as { text: Record<string, string> }[];
+  const plan = placesPlan(guide, words);
+  const index = read('public/content/audio-index.json') as { clips: [string, number, number, string[]][] };
+  it('are clips of their own, unless a word of the dictionary is exactly the name', () => {
+    const refs = Object.values(plan).flatMap((j) => j.refs);
+    expect(refs).toHaveLength(55);
+    expect(refs.every((r) => /^poi:W\d{4}-poi-\d{2}$/.test(r))).toBe(true);
+  });
+  it('are offered only after the doubtful readings were set apart', () => {
+    const offered = new Set(index.clips.flatMap(([, , , refs]) => refs).filter((r) => r.startsWith('poi:')));
+    expect(offered.size).toBe(46);
+    for (const id of ['W0001-poi-05', 'W0003-poi-14', 'W0011-poi-07']) expect(offered.has(`poi:${id}`), id).toBe(false);
   });
 });
 

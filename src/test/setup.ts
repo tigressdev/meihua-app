@@ -1,5 +1,8 @@
 import '@testing-library/jest-dom/vitest';
 
+// The tests read the interface in Portuguese; jsdom says it is an American browser.
+Object.defineProperty(navigator, 'languages', { value: ['pt-BR'], configurable: true });
+
 // jsdom lacks layout APIs used for scrolling and media queries.
 Element.prototype.scrollIntoView = function () {};
 window.scrollTo = () => {};

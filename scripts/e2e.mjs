@@ -6,6 +6,7 @@
 import { chromium } from 'playwright-core';
 import { AxeBuilder } from '@axe-core/playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? 'e2e-shots';
@@ -65,7 +66,7 @@ function silentWav(seconds, rate = 8000) {
 }
 
 for (const width of [390, 1366].filter((w) => on(String(w)))) {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: width === 390 ? 844 : 900 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: width === 390 ? 844 : 900 }, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();
   // Most checks use the song page without Helen's recording (kit lines, word links); the bundle has its own block.
   const hideBundle = () => page.route('**/media/song/manifest.json', (r) => r.fulfill({ status: 404, body: '' }));
@@ -307,7 +308,7 @@ for (const width of [390, 1366].filter((w) => on(String(w)))) {
   await page.locator('.stamp-box').waitFor();
   check(`no stamp before explicit action ${tag}`, (await page.locator('.pstamp-faded').count()) === 1);
   await page.getByRole('button', { name: /Carimbar visita/ }).click();
-  check(`stamp state announced ${tag}`, (await page.locator('.stamp-state').innerText()) === 'Visita registrada');
+  check(`stamp state announced ${tag}`, /^Visita registrada, \d{1,2} de \S+ de 20\d\d$/.test(await page.locator('.stamp-state').innerText()));
   await page.goto(`${BASE}/passport`);
   await page.locator('.passport-grid').waitFor();
   check(`passport shows 桂林 stamp ${tag}`, (await page.locator('main').innerText()).includes('1 / 11'));
@@ -528,7 +529,7 @@ for (const width of [390, 1366].filter((w) => on(String(w)))) {
 const hosts = new Set();
 for (const width of [360, 375, 390, 768, 1024, 1366, 683].filter((w) => on(`sweep-${w}`))) {
   const zoom = width === 683; // 1366 px at 200 % zoom
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: zoom ? 430 : width <= 760 ? 800 : 860 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height: zoom ? 430 : width <= 760 ? 800 : 860 }, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();
   page.on('request', (r) => hosts.add(new URL(r.url()).host));
   const tag = zoom ? '1366px@200%' : `${width}px`;
@@ -596,7 +597,7 @@ for (const width of [360, 375, 390, 768, 1024, 1366, 683].filter((w) => on(`swee
 }
 if (on('blocked')) {
   // Blocked network: documentary photos fall back to local art labelled as illustration, never credited to the photographer.
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1366, height: 860 }, locale: 'pt-BR' });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1366, height: 860 }, locale: 'pt-BR' }));
   const page = await ctx.newPage();
   await page.route(/^https:\/\//, (r) => r.abort());
   await page.goto(`${BASE}/culture/history/north-south`);
@@ -626,7 +627,7 @@ for (const [label, tries, answer] of !on('failures') ? [] : [
   ['failed network', 3, { status: 503, body: '' }],
   ['bad JSON', 1, { status: 200, contentType: 'application/json', body: '{"characters": [' }],
 ]) {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 } });
+  const ctx = await knowsXiaomei(await browser.newContext({ locale: 'pt-BR', serviceWorkers: 'block', viewport: { width: 390, height: 844 } }));
   const page = await ctx.newPage();
   let answered = 0;
   await page.route('**/content/dictionary.json', async (r) => {

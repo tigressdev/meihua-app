@@ -4,6 +4,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import { useLocale } from '../i18n/locale';
+import { allTexts } from '../i18n/russian';
 import { MediaCredits, SourceList } from '../components/Refs';
 import { LexemeList } from '../components/InlineLexeme';
 import { CultureCover, MediaVisuals, cityArt, topicArt } from '../meihuaUX/integration';
@@ -12,7 +13,7 @@ import { noteBookmark } from '../pocket/saved';
 import { PracticeLink } from '../practice/PracticeLink';
 import type { Article, Trilingual } from '../content/schemas';
 
-const hay = (...tri: Trilingual[]) => fold(tri.flatMap((x) => [x['pt-BR'], x.en, x['zh-CN']]).join(' '));
+const hay = (...tri: Trilingual[]) => fold(tri.flatMap(allTexts).join(' '));
 
 /** Topics that open straight on one article (Helen's UX brief: História imperial → Duas capitais, uma direção). */
 const OPEN_ON: Record<string, string> = { history: 'north-south' };

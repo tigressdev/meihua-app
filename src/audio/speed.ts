@@ -16,7 +16,8 @@ function read(): Speed {
   }
 }
 
-let current: Speed = typeof localStorage === 'undefined' ? 1 : read();
+// With storage blocked even naming it throws, so the question is asked inside read().
+let current: Speed = read();
 
 export const getSpeed = () => current;
 

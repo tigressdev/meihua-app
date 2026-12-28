@@ -5,6 +5,7 @@ import { useContent, useSoft } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
+import { allTexts } from '../i18n/russian';
 import { ArtSlot } from '../components/ArtSlot';
 import { LexemeList } from '../components/InlineLexeme';
 import { ShowCard } from '../components/ShowCard';
@@ -30,9 +31,9 @@ import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
 import type { Entry, Trilingual } from '../content/schemas';
 
-const hay = (...tri: Trilingual[]) => fold(tri.flatMap((x) => [x['pt-BR'], x.en, x['zh-CN']]).join(' '));
+const hay = (...tri: Trilingual[]) => fold(tri.flatMap(allTexts).join(' '));
 /** What an entry says and how it is read. Reserved entries are never matched. */
-const hayOf = (list: (Entry | undefined)[]) => fold(list.flatMap((e) => (e && !isAutoHidden(e) ? [e.text['pt-BR'], e.text.en, e.text['zh-CN'], e.guide['pt-BR'], e.guide.en] : [])).join(' '));
+const hayOf = (list: (Entry | undefined)[]) => fold(list.flatMap((e) => (e && !isAutoHidden(e) ? [...allTexts(e.text), e.guide['pt-BR'], e.guide.en] : [])).join(' '));
 
 /** Travel mode: the pocket, scenes as tasks, a filter, and "Estou em…", which orders but never hides. */
 export function Travel() {

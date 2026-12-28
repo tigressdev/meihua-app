@@ -3,6 +3,7 @@
 // Run through scripts/e2e-all.mjs (suite "mobile").   E2E_ONLY=390x844,card-phone   E2E_JSON=<file>   SHOTS=<folder>
 import { chromium } from 'playwright-core';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? 'e2e-shots';
@@ -109,7 +110,7 @@ const inspect = () => {
 for (const spec of only.filter((x) => /^\d+x\d+$/.test(x))) {
   const [width, height] = spec.split('x').map(Number);
   const touch = width < 1000;
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: touch, isMobile: touch, deviceScaleFactor: 1 });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: touch, isMobile: touch, deviceScaleFactor: 1 }));
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -157,6 +158,8 @@ for (const spec of only.filter((x) => /^\d+x\d+$/.test(x))) {
 
   // Four destinations, search, language and travel mode are one or two taps away at every size.
   await page.goto(`${BASE}/dictionary`);
+  // The page is there before the app has drawn anything on it.
+  for (const l of [page.locator('.mh-rail a').last(), page.locator('#q')]) await l.waitFor({ timeout: 8000 }).catch(() => {});
   check(`four destinations ${at}`, (await page.locator('.mh-rail a').count()) === 4 && (await page.locator('.mh-rail a').last().isVisible()));
   check(`search and travel mode in the top bar ${at}`, (await page.locator('#q').isVisible()) && (await page.locator('.travel-shortcut').isVisible()));
   if (!(await page.locator('#lang').isVisible())) await page.locator('.prefs-toggle').click();
@@ -171,7 +174,7 @@ const cardSizes = [
 ];
 if (cardSizes.length) {
   for (const [w, h] of cardSizes) {
-    const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: w < 1000 });
+    const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: w < 1000 }));
     const page = await ctx.newPage();
     await page.goto(`${BASE}/travel/scene-hotel`);
     await page.getByRole('button', { name: /^Mostrar/ }).first().click();
@@ -221,7 +224,7 @@ if (cardSizes.length) {
 
 if (only.includes('keyboard')) {
   // The on-screen keyboard takes about half of the height: the field in use must stay visible.
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: true, isMobile: true });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, locale: 'pt-BR', reducedMotion: 'reduce', hasTouch: true, isMobile: true }));
   const page = await ctx.newPage();
   for (const [path, field] of [['/dictionary', '#q'], ['/travel', '#travel-q'], ['/culture', 'main input[type=search]']]) {
     await page.setViewportSize({ width: 390, height: 844 });
@@ -240,7 +243,7 @@ if (only.includes('keyboard')) {
   await ctx.close();
 
   // Keyboard alone: every stop of the Tab key shows where it is.
-  const desk = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1366, height: 768 }, locale: 'pt-BR', reducedMotion: 'reduce' });
+  const desk = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1366, height: 768 }, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const p2 = await desk.newPage();
   for (const path of ['/dictionary', '/travel/scene-hotel', '/culture/history/north-south', '/settings', '/pocket']) {
     await p2.goto(BASE + path);

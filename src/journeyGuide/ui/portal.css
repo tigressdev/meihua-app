@@ -1,4 +1,4 @@
-/* The photograph of a place inside a paifang gate: ink eaves, wine posts, fading to the card on the right and below. */
+/* The photograph of a place inside a paifang gate: ink eaves, wine posts, whole up to a breath of white at its right and lower edges. */
 .jg-place-btn:has(.mh-portal) {
   grid-template-columns: auto minmax(0, 1fr) 20px;
   gap: 8px;
@@ -25,14 +25,17 @@
   width: 74%;
   height: 79%;
   object-fit: cover;
-  filter: saturate(0.82);
+  filter: saturate(0.95);
 }
 .mh-portal::after {
   content: '';
   position: absolute;
   z-index: 1;
-  inset: 19% 13% 0 11%;
-  background: linear-gradient(90deg, transparent 54%, rgb(255 255 255 / 0.84) 88%, #fff), linear-gradient(transparent 66%, #fff);
+  /* Exactly over the photograph, under the gate. */
+  inset: 20% 14% 1% 12%;
+  background:
+    linear-gradient(90deg, transparent 82%, rgb(255 255 255 / 0.04) 92%, rgb(255 255 255 / 0.16)),
+    linear-gradient(transparent 86%, rgb(255 255 255 / 0.14));
 }
 .mh-portal-frame {
   z-index: 2;
@@ -81,6 +84,17 @@
   min-width: 0;
   margin: 14px 0 0;
 }
+/* Its box is as tall before the file arrives as after it: nothing below it moves. */
+.jg-photo > .mh-zoomable {
+  width: min(100%, 56vh * var(--r));
+  width: min(100%, 56svh * var(--r));
+}
+.jg-photo > .mh-zoomable > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
 .jg-photo > img {
   display: block;
   width: auto;
@@ -90,6 +104,11 @@
   max-height: 56svh;
   border-radius: 14px;
   background: var(--opal);
+}
+.jg-photo[data-art] > img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 .jg-photo figcaption {
   margin-top: 6px;

@@ -48,6 +48,26 @@ export function withVoice(manifest, add) {
   return { meta: { ...manifest.meta, count: list.length, withAudio: list.filter((x) => x.file).length, ...(Object.keys(others).length ? { others } : {}) }, items };
 }
 
+/**
+ * The names of the places of the guide, as clips of their own. A name the dictionary already says, letter by letter,
+ * keeps the recording of that word; the reference of the others is "poi:<id>", never the id of a word that looks like it.
+ * tools/places_voice.py speaks them.
+ */
+export function placesPlan(guide, words, voice = 'zh-CN-XiaoxiaoNeural', rate = '+0%') {
+  const said = new Set(words.map((w) => w.text['zh-CN']));
+  const plan = {};
+  for (const p of guide.cities.flatMap((c) => c.places)) {
+    const source = p.name['zh-CN'];
+    if (said.has(source)) continue;
+    const id = sha256(`${voice}|${rate}|${source}`).slice(0, 16);
+    plan[id] ??= { source, voice, rate, refs: [], path: `public/audio/zh-CN/places/${id}.mp3`, check: 'listening', status: 'planned' };
+    plan[id].refs.push(`poi:${p.id}`);
+  }
+  return plan;
+}
+/** The same names as entries, for the checks that ask what a reference says. */
+export const placeEntries = (guide) => guide.cities.flatMap((c) => c.places).map((p) => [`poi:${p.id}`, { text: p.name }]);
+
 /** What is wrong with the clips an editorial kit plans, beside the jobs already planned. A plan is not a recording. */
 export function planProblems(plan, { audio, entries }) {
   const bad = [];

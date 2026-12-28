@@ -7,6 +7,8 @@ import { createHash } from 'node:crypto';
 import { dirname, isAbsolute, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { placeEntries, placesPlan } from './lib/voice.mjs';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (n, d) => process.argv.find((a) => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=') ?? d;
 const outDir = isAbsolute(arg('out', '')) ? arg('out', '') : join(root, arg('out', 'reports/audio-audit'));
@@ -46,6 +48,8 @@ export function mp3Info(buf) {
 const manifest = read('src/data/audio-manifest.json').items;
 const plan = { ...read('kit/data/audio.json') };
 for (const [k, j] of Object.entries(read('extension/data/audio-extension.json'))) plan[k] = plan[k] ? { ...plan[k], refs: [...new Set([...plan[k].refs, ...j.refs])] } : j;
+const guide = read('src/journeyGuide/data/guide.json');
+Object.assign(plan, placesPlan(guide, read('public/content/dictionary.json').words));
 const shipped = read('public/content/audio.json');
 const dict = read('public/content/dictionary.json');
 const entries = new Map([...dict.characters, ...dict.words, ...dict.expressions].map((e) => [e.id, e]));
@@ -75,6 +79,7 @@ for (const id of radicals.keys()) want(id, DEFAULT, 'radicals');
 for (const s of sceneExt) for (const g of s.groups) for (const e of g.expressionIds) want(e, DEFAULT, `travel:${s.sceneId}`);
 for (const d of dialogues) for (const t of d.turns) want(t.ref, t.voice, `dialogue:${d.id}`);
 for (const s of journey) want(s.city, DEFAULT, 'journey');
+for (const [ref] of placeEntries(guide)) if (Object.values(plan).some((j) => j.refs.includes(ref))) want(ref, DEFAULT, 'guide');
 
 // ------------------------------------------------------------------ technical check of the files
 const tech = new Map();

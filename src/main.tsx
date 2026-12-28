@@ -4,6 +4,7 @@ import '@fontsource/belleza/400.css';
 import '@fontsource/marcellus/400.css';
 import '@fontsource/jost/400.css';
 import '@fontsource/jost/500.css';
+import '@fontsource/jost/700.css';
 import '@fontsource/parisienne/400.css';
 import './styles/fonts.css';
 import './styles/app.css';
@@ -16,9 +17,12 @@ import './styles/scene.css';
 import './styles/lexeme.css';
 import './styles/journey.css';
 import './journeyGuide/ui/portal.css';
+import './styles/v5.css';
+import './styles/tour.css';
 import App from './App';
 import { appStore } from './content/ContentProvider';
 import { domainsForPath } from './content/domains';
+import { prepareLocale } from './i18n/locale';
 import { preloadPage } from './routes/pages';
 import { watchConnection } from './offline/online';
 import { startPersistence } from './persistence/start';
@@ -31,10 +35,12 @@ void store.load('CORE').catch(() => {});
 for (const d of domainsForPath(pathname, search)) void store.load(d).catch(() => {});
 preloadPage(pathname);
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+void prepareLocale().then(() =>
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  ),
 );
 
 void startPersistence();

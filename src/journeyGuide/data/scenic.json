@@ -1,0 +1,49 @@
+{
+  "W0003-poi-15": {
+    "media": "huangpu-glow",
+    "gate": true,
+    "focus": "62% 50%",
+    "note": {
+      "pt-BR": "Paisagem do Huangpu à noite. O barco da foto não é a balsa.",
+      "en": "The Huangpu at night. The boat in the picture is not the ferry.",
+      "ru": "Хуанпу ночью. Судно на снимке — не этот паром."
+    }
+  },
+  "W0003-poi-01": {
+    "media": "huangpu-ship",
+    "gate": true,
+    "note": {
+      "pt-BR": "Do Bund para o rio. Os edifícios históricos estão na outra foto.",
+      "en": "Looking from the Bund to the river. The historic buildings are in the other photo.",
+      "ru": "Вид с набережной Вайтань на реку. Исторические здания — на другом снимке."
+    }
+  },
+  "W0008-poi-03": {
+    "media": "yulong-valley",
+    "gate": true,
+    "focus": "50% 60%",
+    "note": {
+      "pt-BR": "O vale do rio visto do alto, sem mostrar o cais Jima.",
+      "en": "The river valley from above. It does not show the Jima pier.",
+      "ru": "Долина реки сверху. Причала Цзима на снимке нет."
+    }
+  },
+  "W0008-poi-04": {
+    "media": "yulong-arch",
+    "gate": true,
+    "note": {
+      "pt-BR": "Uma ponte antiga do Yulong, sem identificar o cais Shuiedi.",
+      "en": "An old bridge on the Yulong, without identifying the Shuiedi pier.",
+      "ru": "Старый мост через Юйлун; это не обязательно причал Шуйэди."
+    }
+  },
+  "W0008-poi-01": {
+    "media": "yulong-mist",
+    "gate": false,
+    "note": {
+      "pt-BR": "Paisagem do mesmo rio. A ponte Gongnong está na outra foto.",
+      "en": "A landscape of the same river. Gongnong Bridge is in the other photo.",
+      "ru": "Пейзаж той же реки. Мост Гуннун — на другом снимке."
+    }
+  }
+}

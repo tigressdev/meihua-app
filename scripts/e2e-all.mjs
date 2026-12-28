@@ -1,5 +1,5 @@
 // Runs the independent parts of the browser suites side by side and writes one combined JSON report.
-// Usage: node scripts/e2e-all.mjs [--suites=regression,offline,mobile,song,flows,scenes,lexeme,journey] [--parts=card,install] [--jobs=5] [--out=reports/e2e.json]
+// Usage: node scripts/e2e-all.mjs [--suites=regression,offline,mobile,song,flows,scenes,lexeme,journey,tour] [--parts=card,install] [--jobs=5] [--out=reports/e2e.json]
 // Env: BASE_URL (an already running server; otherwise this script serves dist/ itself), CHROME_PATH, SHOTS.
 import { spawn } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -19,7 +19,8 @@ const SUITES = {
   flows: { script: 'scripts/e2e-flows.mjs', parts: ['connections', 'practice-390', 'practice-1366', 'practice-keys', 'journeys-390', 'journeys-1366', 'editorial-390', 'editorial-1366'] },
   scenes: { script: 'scripts/e2e-scenes.mjs', parts: ['sizes', 'use', 'situations', 'signs', 'languages', 'return', 'every-320', 'every-390', 'reading', 'offline'] },
   lexeme: { script: 'scripts/e2e-lexeme.mjs', parts: ['places', 'rules', 'cells', 'speeds', 'keeps,links', '320,375', '390,430', '440', 'large', 'offline'] },
-  journey: { script: 'scripts/e2e-journey.mjs', parts: ['places-1', 'places-2', 'places-3', 'routes', 'files', 'calendar', 'days', 'hotels', 'return', 'gestures', 'sizes-phone', 'sizes-small', 'sizes-wide', 'letters,upgrade', 'languages', 'axe', 'privacy', 'offline', 'rollback', 'photos-1', 'photos-2', 'photos-gate', 'photos-offline'] },
+  journey: { script: 'scripts/e2e-journey.mjs', parts: ['places-1', 'places-2', 'places-3', 'routes', 'files', 'calendar', 'days', 'hotels', 'return', 'gestures', 'sizes-phone', 'sizes-small', 'sizes-wide', 'letters,upgrade', 'languages', 'axe', 'privacy', 'offline', 'rollback', 'photos-1', 'photos-2', 'photos-gate', 'viewer', 'photos-offline'] },
+  tour: { script: 'scripts/e2e-tour.mjs', parts: ['invite', 'chosen', 'quiet', 'steps-pt-BR', 'steps-en', 'steps-ru', 'steps-zh-CN', 'sizes-phone', 'sizes-wide', 'letters', 'leave', 'resume', 'arrive,storage', 'trip', 'sound', 'offline'] },
 };
 
 const wanted = arg('suites', Object.keys(SUITES).join(',')).split(',').filter(Boolean);

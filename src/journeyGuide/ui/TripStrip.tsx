@@ -7,6 +7,7 @@ import { daysBetween } from '../core/chinaTime';
 import { choose, dayView, nextStep, phaseOf, settleDay, type DayView, type Plan, type Step } from '../core/trip';
 import { guide } from '../data';
 import { chooseDay, editPlan, useChosenDay, useJournal, useToday, useWaiting } from '../store/journal';
+import { wordsOf } from '../words';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
 
@@ -90,7 +91,7 @@ export function TripStrip({ cityId, d, onOpen, onStamp }: { cityId: string; d: C
   );
 }
 
-function Card({ icon, eyebrow, title, zh, pt, children, actions, tone, headingId }: { icon: AnyIcon; eyebrow?: ReactNode; title?: string; zh?: string; pt?: string; children?: ReactNode; actions?: ReactNode; tone?: 'open'; headingId?: string }) {
+function Card({ icon, eyebrow, title, zh, name, children, actions, tone, headingId }: { icon: AnyIcon; eyebrow?: ReactNode; title?: string; zh?: string; name?: string; children?: ReactNode; actions?: ReactNode; tone?: 'open'; headingId?: string }) {
   const { locale } = useWords();
   // Alone on the page the card is a section of its own; under the days it belongs to them.
   const Heading = headingId ? 'h2' : 'h3';
@@ -107,9 +108,9 @@ function Card({ icon, eyebrow, title, zh, pt, children, actions, tone, headingId
             {zh}
           </span>
         )}
-        {pt && locale !== 'zh-CN' && (
-          <span className="jg-next-pt" lang="pt-BR">
-            {pt}
+        {name && locale !== 'zh-CN' && (
+          <span className="jg-next-pt" lang={locale}>
+            {name}
           </span>
         )}
         {title && <span>{title}</span>}
@@ -187,6 +188,7 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
       break;
     case 'go': {
       const place = guide.place(step.id)!;
+      const words = wordsOf(place, locale);
       // On a day of travel the next door may be in the other city: its details are there.
       const away = guide.cityOf(step.id)!.cityId;
       card = (
@@ -194,7 +196,7 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
           icon="pin"
           eyebrow={lead(view.date === d.today ? 'jg_nextPlace' : 'jg_firstPlace')}
           zh={place.name['zh-CN']}
-          pt={place.name['pt-BR']}
+          name={words.name}
           actions={
             <>
               {away === cityId ? (
@@ -213,7 +215,7 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
           }
         >
           <p className="small muted">
-            <span lang="pt-BR">{place.durationLabelPt}</span>
+            <span lang={words.lang}>{words.duration}</span>
             {' · '}
             {count('jg_leftToday', step.left)}
           </p>
@@ -293,13 +295,14 @@ export function Options({ ids }: { ids: string[] }) {
     <ul className="jg-options">
       {ids.map((id) => {
         const p = guide.place(id)!;
+        const w = wordsOf(p, locale);
         return (
           <li key={id}>
             <span className="jg-options-zh" lang="zh-CN">
               {p.name['zh-CN']}
             </span>
-            {locale !== 'zh-CN' && <span lang="pt-BR">{p.name['pt-BR']}</span>}
-            <small lang="pt-BR">{p.durationLabelPt}</small>
+            {locale !== 'zh-CN' && <span lang={w.lang}>{w.name}</span>}
+            <small lang={w.lang}>{w.duration}</small>
             <button type="button" className="btn btn-small" onClick={() => void act(editPlan((x) => choose(x, guide, id)), t('jg_chosen'))}>
               {t('jg_take')}
               <span className="sr-only" lang="zh-CN">

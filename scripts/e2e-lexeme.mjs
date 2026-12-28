@@ -6,6 +6,7 @@ import { AxeBuilder } from '@axe-core/playwright';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
@@ -20,7 +21,7 @@ const check = (name, ok, detail = '') => {
 };
 const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (path, { width = 440, height = 956, ...extra } = {}) => {
-  const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', hasTouch: width < 1000, isMobile: width < 1000, ...extra });
+  const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', hasTouch: width < 1000, isMobile: width < 1000, ...extra }));
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -44,6 +45,18 @@ const same = (a, b) => a.url === b.url && a.steps === b.steps;
 const centre = async (page, l) => {
   await l.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
   await page.waitForTimeout(60);
+};
+
+/** Where a thing comes to rest. On a slow machine an answer is still unfolding after any fixed pause. */
+const rest = async (page, l) => {
+  let was = await top(l);
+  for (let still = 0, t = 0; still < 5 && t < 5000; t += 60) {
+    await page.waitForTimeout(60);
+    const y = await top(l);
+    still = y === was ? still + 1 : 0;
+    was = y;
+  }
+  return was;
 };
 
 /** Every kind of page where a word used to lead away. The group is the list whose words close one another. */
@@ -86,6 +99,8 @@ await part('places', async () => {
         check(`${name}: 2. playing leaves the word open`, (await a.getAttribute('aria-expanded')) === 'true' && ['playing', 'loading', 'idle'].includes(await play.getAttribute('data-state')), await play.getAttribute('data-state'));
       }
       await page.waitForTimeout(220);
+      // On the screen before it is measured: otherwise the tap itself brings it there, which is not the page moving.
+      await centre(page, b);
       const y = await top(b);
       await b.tap();
       // From the first frame to the last, the word under the finger stays where it was.
@@ -115,17 +130,16 @@ await part('rules', async () => {
   const word = (n) => page.locator('.results .lexeme-word').nth(n);
   await centre(page, word(20));
   await word(20).tap();
-  await page.waitForTimeout(260);
-  const [scroll, y] = [await page.evaluate(() => scrollY), await top(word(24))];
+  const [y, scroll] = [await rest(page, word(24)), await page.evaluate(() => scrollY)];
   await word(24).tap();
-  await page.waitForTimeout(420);
-  check('7. opening a word further down keeps it at the same height', Math.abs((await top(word(24))) - y) <= 1 && scroll > 200, `${await top(word(24))} ${y}`);
-  const yUp = await top(word(22));
+  const yDown = await rest(page, word(24));
+  check('7. opening a word further down keeps it at the same height', Math.abs(yDown - y) <= 1 && scroll > 200, `${yDown} ${y}`);
+  const yUp = await rest(page, word(22));
   await word(22).tap();
-  await page.waitForTimeout(420);
-  check('7. and a word further up', Math.abs((await top(word(22))) - yUp) <= 1);
+  const yUpAfter = await rest(page, word(22));
+  check('7. and a word further up', Math.abs(yUpAfter - yUp) <= 1, `${yUpAfter} ${yUp}`);
   await word(22).tap();
-  await page.waitForTimeout(300);
+  await rest(page, word(30));
   await page.evaluate(() => {
     const bar = document.querySelector('.mh-rail').getBoundingClientRect().top;
     const w = document.querySelectorAll('.results .lexeme-word')[30];
@@ -406,7 +420,7 @@ await part('offline', async () => {
   // 6. Its own server, so that it can be taken away.
   const { startServer } = await import('./serve.mjs');
   const server = await startServer({ dir: join(root, 'dist'), port: 0 });
-  const ctx = await browser.newContext({ viewport: { width: 440, height: 956 }, locale: 'pt-BR', hasTouch: true, isMobile: true });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport: { width: 440, height: 956 }, locale: 'pt-BR', hasTouch: true, isMobile: true }));
   const page = await ctx.newPage();
   await page.goto(`${server.url}/offline`);
   await page.locator('.app-state[data-state="ready"]').waitFor({ timeout: 40000 });

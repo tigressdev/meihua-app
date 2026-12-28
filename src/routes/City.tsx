@@ -14,6 +14,7 @@ import { byMood, type MoodId, type Place } from '../journeyGuide/core/guide';
 import { isBase, staysAround, visitsIn, type Block } from '../journeyGuide/core/trip';
 import { guide } from '../journeyGuide/data';
 import { chooseDay, useJournal } from '../journeyGuide/store/journal';
+import { themeOf, wordsOf } from '../journeyGuide/words';
 import { usePanel } from '../journeyGuide/ui/panelContext';
 import { Panels } from '../journeyGuide/ui/panels';
 import { useWide, useWords } from '../journeyGuide/ui/parts';
@@ -22,6 +23,7 @@ import { TripStrip, useCityDays, WHOLE, type CityDays } from '../journeyGuide/ui
 import { packManager } from '../offline/packManager';
 import { formatBytes } from '../offline/packs';
 import { usePacks } from '../offline/usePacks';
+import { favorites, useCollection } from '../persistence/collection';
 import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
 import { useOrderedStops } from '../state/stops';
@@ -189,7 +191,8 @@ function PackChip({ stop }: { stop: JourneyStop }) {
 function Cover({ stop, city, n, of }: { stop: JourneyStop; city: Entry; n: number; of: number }) {
   const { t, pick, locale } = useWords();
   const zh = city.text['zh-CN'];
-  const theme = guide.city(stop.city)?.theme;
+  const its = guide.city(stop.city);
+  const theme = its && themeOf(its, locale);
   return (
     <header className="jg-cover">
       <ArtSlot id={stop.art} className="city-hero-art" />
@@ -210,7 +213,11 @@ function Cover({ stop, city, n, of }: { stop: JourneyStop; city: Entry; n: numbe
         <ListenButton refId={city.id} label={zh} />
         <SaveButton id={`city:${stop.city}`} label={zh} />
       </span>
-      {theme && locale === 'pt-BR' && <p className="jg-theme">{theme}</p>}
+      {theme && locale !== 'zh-CN' && (
+        <p className="jg-theme" lang={theme.lang}>
+          {theme.text}
+        </p>
+      )}
     </header>
   );
 }
@@ -310,20 +317,27 @@ function useOpenPlace(page: RefObject<HTMLElement | null>) {
 type OpenPlace = ReturnType<typeof useOpenPlace>['open'];
 
 /** The filter of each city, for the time of this visit to the app: a word opened in full and back finds the same list. */
-const lastMood = new Map<string, MoodId>();
+type Filter = MoodId | 'saved';
+const lastMood = new Map<string, Filter>();
 
 function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPlace }) {
-  const { t, pick, count, locale } = useWords();
+  const { t, pick, count } = useWords();
   const city = guide.city(cityId)!;
   const { view, now } = d;
-  const [mood, setMood] = useState<MoodId | null>(() => lastMood.get(cityId) ?? null);
+  const [mood, setMood] = useState<Filter | null>(() => lastMood.get(cityId) ?? null);
   const [extras, setExtras] = useState(false);
   const asked = open.id ? guide.place(open.id) : undefined;
   const mine = !!asked && guide.cityOf(asked.id)?.cityId === cityId;
-  const shown = byMood(city.places, mood);
+  const saved = useCollection(favorites);
+  // What was saved when the filter was chosen stays listed until it changes: taking a mark off does not pull the card away.
+  const [kept, setKept] = useState<ReadonlySet<string>>(() => new Set());
+  const isSaved = (p: Place) => saved.has(`poi:${p.id}`);
+  const savedHere = city.places.filter(isSaved).length;
+  const shown = mood === 'saved' ? pinnedFirst(city.places.filter((p) => isSaved(p) || kept.has(p.id)), (p) => !view && !!saved.get(`poi:${p.id}`)?.pinned) : byMood(city.places, mood);
   const fixed = view ? view.commitments.flatMap((b) => b.ids) : [];
   const optional = view ? view.optional.flatMap((b) => b.ids) : [];
-  const choose = (m: MoodId | null) => {
+  const choose = (m: Filter | null) => {
+    setKept(new Set(m === 'saved' ? city.places.filter(isSaved).map((p) => p.id) : []));
     if (m) lastMood.set(cityId, m);
     else lastMood.delete(cityId);
     setMood(m);
@@ -373,6 +387,12 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
             {t('jg_all')}
           </button>
         </li>
+        <li>
+          <button type="button" aria-pressed={mood === 'saved'} onClick={() => choose(mood === 'saved' ? null : 'saved')}>
+            <Icon of="bookmark" size={20} filled={mood === 'saved'} /> {t('jg_savedOnes')}
+            {savedHere > 0 && <span className="jg-n">{savedHere}</span>}
+          </button>
+        </li>
         {guide.guide.moods.map((m) => (
           <li key={m.id}>
             <button type="button" aria-pressed={mood === m.id} onClick={() => choose(mood === m.id ? null : m.id)}>
@@ -396,7 +416,6 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
         )}
       </div>
       {mood === 'slow' && <p className="small muted">{t('jg_slowNote')}</p>}
-      {locale !== 'pt-BR' && <p className="jg-lang">{t('jg_inPortuguese')}</p>}
       {open.id && !mine && <LostPlace id={open.id} onClose={open.close} />}
 
       {view && view.commitments.length > 0 && (
@@ -429,7 +448,12 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
       {(!view || mood) && (
         <>
           {view && others.length > 0 && <h3 className="jg-list-h">{t('jg_alsoHere')}</h3>}
-          {shown.length === 0 && <p>{t('jg_noMatch')}</p>}
+          {shown.length === 0 && <p>{t(mood === 'saved' ? 'jg_noSaved' : 'jg_noMatch')}</p>}
+          {mood === 'saved' && saved.size > 0 && (
+            <p>
+              <Link to="/pocket?group=places">{t('jg_allSaved')} →</Link>
+            </p>
+          )}
           <ul className="jg-list">
             {others.map((p) => (
               <li key={p.id}>{card(p)}</li>
@@ -446,6 +470,8 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
   );
 }
 
+const pinnedFirst = (list: Place[], pinned: (p: Place) => boolean) => [...list.filter(pinned), ...list.filter((p) => !pinned(p))];
+
 /** A place of the day that is in the other city: named here, opened there. */
 function AwayPlace({ id }: { id: string }) {
   const c = useContent();
@@ -455,7 +481,7 @@ function AwayPlace({ id }: { id: string }) {
   return (
     <p className="jg-away">
       <span lang="zh-CN">{place.name['zh-CN']}</span>
-      {locale !== 'zh-CN' && <span lang="pt-BR">{place.name['pt-BR']}</span>}
+      {locale !== 'zh-CN' && <span lang={locale}>{wordsOf(place, locale).name}</span>}
       <Link to={`/journey/${to}?poi=${id}`}>{t('jg_goToCity', { city: pick(c.entries.get(to)!.text) })}</Link>
     </p>
   );

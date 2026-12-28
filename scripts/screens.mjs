@@ -9,6 +9,7 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startServer } from './serve.mjs';
+import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (name, fallback) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split('=').slice(1).join('=') ?? fallback;
@@ -26,7 +27,7 @@ async function series(tag) {
   const viewport = SIZES[tag];
   const phone = viewport.width < 600;
   const server = await startServer({ dir: abs(arg('dir', 'dist')), port: 0 });
-  const ctx = await browser.newContext({ viewport, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, deviceScaleFactor: phone ? 2 : 1 });
+  const ctx = await knowsXiaomei(await browser.newContext({ viewport, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, deviceScaleFactor: phone ? 2 : 1 }));
   const page = await ctx.newPage();
   page.setDefaultTimeout(10000);
   const go = async (path, ready = 'main h1') => {

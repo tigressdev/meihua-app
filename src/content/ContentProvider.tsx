@@ -1,7 +1,11 @@
 import { createContext, useContext, useEffect, useSyncExternalStore, type ReactNode } from 'react';
 import { ContentStore, type DomainStatus } from './contentStore';
 import type { Domain } from './domains';
+import { browserLocale, readPreferences } from '../i18n/preferences';
 import type { Content, ContentError } from './store';
+
+/** Said before any string of the interface has arrived. */
+const STARTING = { 'pt-BR': 'Carregando…', en: 'Loading…', ru: 'Загрузка…', 'zh-CN': '加载中…' };
 
 const StoreCtx = createContext<ContentStore | null>(null);
 const Ctx = createContext<Content | null>(null);
@@ -20,12 +24,13 @@ export function ContentProvider({ children, store = appStore() }: { children: Re
     void store.load('CORE').catch(() => {});
   }, [store]);
   const status = store.status('CORE');
+  const starting = browserLocale(readPreferences().mode);
 
   if (status === 'error') return <BootError error={store.error('CORE')} retry={() => void store.load('CORE').catch(() => {})} />;
   if (status !== 'ready')
     return (
       <p className="boot" role="status" lang="zh-CN">
-        梅花 · <span lang="pt-BR">Carregando…</span>
+        梅花 · <span lang={starting}>{STARTING[starting]}</span>
       </p>
     );
   return (
@@ -35,12 +40,13 @@ export function ContentProvider({ children, store = appStore() }: { children: Re
   );
 }
 
-/** Before CORE there are no interface strings yet, so this screen speaks all three languages at once. */
+/** Before CORE there are no interface strings yet, so this screen speaks all four languages at once. */
 function BootError({ error, retry }: { error: ContentError | null; retry: () => void }) {
   return (
     <div className="boot" role="alert">
       <p lang="pt-BR">Não foi possível abrir o conteúdo.</p>
       <p lang="en">The content could not be opened.</p>
+      <p lang="ru">Не удалось открыть содержимое.</p>
       <p lang="zh-CN">无法打开内容。</p>
       {error?.reason === 'network' && import.meta.env.DEV && (
         <p className="boot-hint">
@@ -50,7 +56,7 @@ function BootError({ error, retry }: { error: ContentError | null; retry: () => 
       )}
       <pre className="boot-detail">{error?.message}</pre>
       <button type="button" className="btn" onClick={retry}>
-        <span lang="pt-BR">Tentar de novo</span> · <span lang="en">Try again</span> · <span lang="zh-CN">重试</span>
+        <span lang="pt-BR">Tentar de novo</span> · <span lang="en">Try again</span> · <span lang="ru">Попробовать ещё раз</span> · <span lang="zh-CN">重试</span>
       </button>
     </div>
   );
