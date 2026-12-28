@@ -12,6 +12,7 @@ import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
 import { PracticeLink } from '../practice/PracticeLink';
 import type { Article, Trilingual } from '../content/schemas';
+import { Atlas, atlasText, SymbolAlbum, symbolsFor } from './album/Atlas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap(allTexts).join(' '));
 
@@ -28,11 +29,12 @@ export function Culture() {
     () =>
       c.culture.map((x) => {
         const articles = c.articlesByTopic.get(x.key) ?? [];
-        return { x, articles, text: hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body, ...(a.subtitle ? [a.subtitle] : []), ...(a.summary ? [a.summary] : [])])) };
+        return { x, articles, text: fold(atlasText(x.key)) + ' ' + hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body, ...(a.subtitle ? [a.subtitle] : []), ...(a.summary ? [a.summary] : [])])) };
       }),
     [c],
   );
   const shown = f ? topics.filter((r) => r.text.includes(f)) : topics;
+  const symbols = symbolsFor(f);
   return (
     <div className="page">
       <h1>{t('culture')}</h1>
@@ -44,9 +46,10 @@ export function Culture() {
         <input id="culture-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
       </div>
       <p role="status" className="sr-only">
-        {shown.length} / {topics.length}
+        {shown.length + symbols.length} / {topics.length + symbolsFor('').length}
       </p>
-      {shown.length === 0 && <p>{t('noResults')}</p>}
+      <SymbolAlbum found={symbols} searching={!!f} />
+      {shown.length + symbols.length === 0 && <p>{t('noResults')}</p>}
       <ul className="topic-grid">
         {shown.map(({ x, articles }) => (
           <li key={x.key}>
@@ -96,6 +99,7 @@ export function CultureTopic() {
       <p lang={locale} className="lead">
         {pick(topic.body)}
       </p>
+      <Atlas topic={key} />
       <LexemeList ids={topic.links} ret={`culture:${key}`} label={t('words')} study />
       {articles.length > 0 && (
         <section aria-labelledby="arts">
@@ -194,6 +198,8 @@ export function CultureArticle() {
           <ArticleText key={a.id} article={a} />
         </Suspense>
       )}
+      {/* The topic opens on this article, so its readings are here as well, after the introduction, as on the page of the topic. */}
+      {OPEN_ON[key] === a.id && <Atlas topic={key} />}
       <aside className="editorial">
         <p className="eyebrow">{t('cultureObserve')}</p>
         <p lang={locale}>{pick(a.observe)}</p>

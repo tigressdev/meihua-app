@@ -45,5 +45,281 @@
       "en": "A landscape of the same river. Gongnong Bridge is in the other photo.",
       "ru": "Пейзаж той же реки. Мост Гуннун — на другом снимке."
     }
+  },
+  "W0001-poi-05": {
+    "media": "atlas-105",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0001-poi-03": {
+    "media": "atlas-103",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0001-poi-04": {
+    "media": "atlas-104",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0002-poi-03": {
+    "media": "atlas-203",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0002-poi-05": {
+    "media": "atlas-205",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0004-poi-01": {
+    "media": "atlas-401",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0004-poi-02": {
+    "media": "atlas-402",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0004-poi-05": {
+    "media": "atlas-405",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0004-poi-06": {
+    "media": "atlas-406",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0005-poi-01": {
+    "media": "atlas-501",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0006-poi-02": {
+    "media": "atlas-602",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0006-poi-03": {
+    "media": "atlas-603",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0009-poi-03": {
+    "media": "atlas-903",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0009-poi-05": {
+    "media": "atlas-905",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0010-poi-01": {
+    "media": "atlas-1001",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0011-poi-08": {
+    "media": "atlas-1108",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-02": {
+    "media": "atlas-302",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-03": {
+    "media": "atlas-303",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-04": {
+    "media": "atlas-304",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-07": {
+    "media": "atlas-307",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-08": {
+    "media": "atlas-308",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-10": {
+    "media": "atlas-310",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
+  },
+  "W0003-poi-13": {
+    "media": "atlas-313",
+    "gate": true,
+    "fold": true,
+    "focus": "50% 50%",
+    "note": {
+      "pt-BR": "Imagem de contexto. Para localizar o ponto, use o mapa.",
+      "en": "Context view. Use the map for the exact location.",
+      "ru": "Для ориентира. Точное место указано на карте.",
+      "zh-CN": "图片仅供参考，具体位置请查看地图。"
+    }
   }
 }

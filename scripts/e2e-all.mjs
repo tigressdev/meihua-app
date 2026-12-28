@@ -1,5 +1,5 @@
 // Runs the independent parts of the browser suites side by side and writes one combined JSON report.
-// Usage: node scripts/e2e-all.mjs [--suites=regression,offline,mobile,song,flows,scenes,lexeme,journey,cards,tour,learn] [--parts=card,install] [--jobs=5] [--out=reports/e2e.json]
+// Usage: node scripts/e2e-all.mjs [--suites=regression,offline,mobile,song,flows,scenes,lexeme,journey,cards,tour,learn,culture] [--parts=card,install] [--jobs=5] [--out=reports/e2e.json]
 // Env: BASE_URL (an already running server; otherwise this script serves dist/ itself), CHROME_PATH, SHOTS.
 import { spawn } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -22,6 +22,7 @@ const SUITES = {
   journey: { script: 'scripts/e2e-journey.mjs', parts: ['places-1', 'places-2', 'places-3', 'routes', 'files', 'calendar', 'days', 'hotels', 'return', 'gestures', 'sizes-phone', 'sizes-small', 'sizes-wide', 'letters,upgrade', 'languages', 'axe', 'privacy', 'offline', 'rollback', 'photos-1', 'photos-2', 'photos-gate', 'viewer', 'photos-offline'] },
   cards: { script: 'scripts/e2e-cards.mjs', parts: ['folders', 'turning', 'blocks-pt-BR', 'blocks-en', 'blocks-ru', 'blocks-zh-CN', 'heard', 'city', 'row-pt-BR', 'row-en', 'row-ru', 'row-zh-CN', 'sizes-pt-BR', 'sizes-en', 'sizes-ru', 'sizes-zh-CN', 'axe-phone', 'axe-other', 'offline'] },
   learn: { script: 'scripts/e2e-learn.mjs', parts: ['round', 'day,direct', 'narrow,keys', 'bar', 'places-1', 'places-2', 'sound,icons', 'stamps', 'kept', 'sizes-pt-BR', 'sizes-en', 'sizes-ru', 'sizes-zh-CN', 'axe', 'offline'] },
+  culture: { script: 'scripts/e2e-culture.mjs', parts: ['open-pt-BR', 'open-en', 'open-ru', 'open-zh-CN', 'use', 'album,keys', 'axe', 'offline'] },
   tour: { script: 'scripts/e2e-tour.mjs', parts: ['invite', 'chosen', 'quiet', 'steps-pt-BR', 'steps-en', 'steps-ru', 'steps-zh-CN', 'sizes-phone', 'sizes-wide', 'letters', 'leave', 'resume', 'arrive,storage', 'trip', 'sound', 'offline'] },
 };
 

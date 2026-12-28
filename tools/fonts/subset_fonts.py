@@ -125,13 +125,14 @@ def main() -> int:
     for weight in ("700", "400"):
         full = [(noto / "files" / f"noto-sans-sc-{s}-{weight}-normal.woff2", None) for s in ("latin", "chinese-simplified")]
         report[f"noto-sans-sc-{weight}"] = build(f"noto-sans-sc-{weight}", full + slices(noto / f"{weight}.css", noto), wanted)
-    # LXGW WenKai only sets single characters (word parts, components, reference forms), never running text.
+    # LXGW WenKai sets single characters (word parts, components, reference forms) and the verses of Culture, never running text.
     singles = json.loads((ROOT / "public/content/dictionary.json").read_text(encoding="utf-8"))
     chips = {ch for k in singles for e in singles[k] for ch in e["text"]["zh-CN"]}
     chips |= {ch for r in json.loads((ROOT / "public/content/radicals.json").read_text(encoding="utf-8")) for ch in r["text"]["zh-CN"] + "".join(r["forms"])}
     chips |= {ch for v in json.loads((ROOT / "public/content/variants.json").read_text(encoding="utf-8")) for ch in "".join(v.values())}
     graph = json.loads((ROOT / "public/content/graph.json").read_text(encoding="utf-8"))
     chips |= set("".join(graph["components"])) | {ch for v in graph["components"].values() for ch in "".join(v)}
+    chips |= {ch for e in json.loads((ROOT / "src/routes/album/atlas.json").read_text(encoding="utf-8")) for line in e["lines"] for ch in line["zh"]}
     chips = {ch for ch in chips if ord(ch) >= 0x2E80}
     report["lxgw-wenkai-400"] = build("lxgw-wenkai-400", slices(wenkai / "lxgwwenkai-regular.css", wenkai), sorted(chips))
     uncovered = set(report["noto-sans-sc-700"]["missing"]) | set(report["noto-sans-sc-400"]["missing"])

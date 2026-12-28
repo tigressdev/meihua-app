@@ -27,6 +27,14 @@ export const NEW_STRINGS = {
   stampAward: { 'pt-BR': 'Carimbo especial Meihua', en: 'Special Meihua stamp', 'zh-CN': '梅花纪念章', ru: 'Особый штамп Мэйхуа' },
   stampHint: { 'pt-BR': 'Colecione os 11 carimbos das cidades.', en: 'Collect all 11 city stamps.', 'zh-CN': '集齐11座城市的印章。', ru: 'Соберите штампы всех 11 городов.' },
   stampAll: { 'pt-BR': 'Os 11 carimbos das cidades estão no seu passaporte.', en: 'All 11 city stamps are in your passport.', 'zh-CN': '11座城市的印章已集齐。', ru: 'Все 11 штампов городов уже в вашем паспорте.' },
+  /* ---- the readings of Culture (v8) ---- */
+  atlasPoetry: { 'pt-BR': 'Leitura verso a verso', en: 'Line by line', 'zh-CN': '逐句赏读', ru: 'Читаем по строкам' },
+  atlasFood: { 'pt-BR': 'Cozinhas da China', en: 'Cuisines of China', 'zh-CN': '中国地方风味', ru: 'Кухни Китая' },
+  atlasHistory: { 'pt-BR': 'Percurso imperial', en: 'Imperial journeys', 'zh-CN': '帝王足迹', ru: 'Императорский маршрут' },
+  atlasSymbols: { 'pt-BR': 'Símbolos e leitura', en: 'Imagery and interpretation', 'zh-CN': '意象与解读', ru: 'Образы и толкование' },
+  atlasSource: { 'pt-BR': 'Fonte', en: 'Source', 'zh-CN': '出处', ru: 'Источник' },
+  atlasAlbum: { 'pt-BR': 'Símbolos', en: 'Symbols', 'zh-CN': '意象', ru: 'Символы' },
+  atlasToday: { 'pt-BR': 'Para pensar hoje', en: 'To think about today', 'zh-CN': '今天想一想', ru: 'Повод задуматься сегодня' },
   group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },

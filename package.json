@@ -18,7 +18,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "e2e": "node scripts/e2e-all.mjs",
-    "e2e:public": "node scripts/e2e-all.mjs --suites=regression,offline,mobile,flows,scenes,lexeme,journey,cards,tour,learn",
+    "e2e:public": "node scripts/e2e-all.mjs --suites=regression,offline,mobile,flows,scenes,lexeme,journey,cards,tour,learn,culture",
     "e2e:personal": "node scripts/e2e-all.mjs --suites=song",
     "validate:kit": "python -X utf8 kit/tools/validate.py",
     "validate:extension": "python -X utf8 extension/tools/validate_extension.py --base .",

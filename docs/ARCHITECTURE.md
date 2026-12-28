@@ -43,7 +43,7 @@ Os corpos de artigos longos ficam em arquivos próprios (`public/content/article
 
 ## Fontes chinesas
 
-As famílias completas somam mais de quinhentos arquivos. O app carrega três subconjuntos (`src/assets/fonts`) com os caracteres que o acervo usa: 1.672 em cada peso da Noto Sans SC e 1.191 na LXGW WenKai. As famílias completas continuam em `dist/assets` e só são pedidas, em fatias, quando aparece um caractere fora do subconjunto, por exemplo algo digitado na busca. `scripts/font-coverage.mjs` roda antes de cada build e avisa se um conteúdo novo pede atualizar os subconjuntos.
+As famílias completas somam mais de quinhentos arquivos. O app carrega três subconjuntos (`src/assets/fonts`) com os caracteres que o acervo usa: 1.798 em cada peso da Noto Sans SC e 1.230 na LXGW WenKai. As famílias completas continuam em `dist/assets` e só são pedidas, em fatias, quando aparece um caractere fora do subconjunto, por exemplo algo digitado na busca. `scripts/font-coverage.mjs` roda antes de cada build e avisa se um conteúdo novo pede atualizar os subconjuntos.
 
 ## Dados da leitora
 

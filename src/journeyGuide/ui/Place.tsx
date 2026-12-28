@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUp, CircleMinus, ExternalLink, Pin, PinOff } from 'lucide-react';
-import { useId, type ReactNode } from 'react';
+import { useId, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ListenButton } from '../../audio/ListenButton';
 import { fileUrl } from '../../components/DocPicture';
@@ -17,7 +17,7 @@ import { setPinned } from '../../pocket/saved';
 import { isSameSpot, type GuideCity, type Place } from '../core/guide';
 import { dayOf, dayView, shift, takeOut, type Plan } from '../core/trip';
 import { guide } from '../data';
-import { gateOf, photoOf, sceneOf } from '../photos';
+import { gatesOf, photoOf, sceneOf } from '../photos';
 import { editPlan, toggleVisit, useChosenDay, useJournal } from '../store/journal';
 import { nameIn, wordsOf } from '../words';
 import { TourHint } from '../../tour/parts';
@@ -46,7 +46,6 @@ export function PlaceCard({ place, open, onToggle, ordered, lead, mood: filter =
   const { plan, seen } = useJournal();
   const c = useContent();
   const id = useId();
-  const gate = gateOf(place, c);
   const w = wordsOf(place, locale);
   const named = (p: Place) => nameIn(p, locale);
   const city = guide.cityOf(place.id)!;
@@ -61,8 +60,7 @@ export function PlaceCard({ place, open, onToggle, ordered, lead, mood: filter =
         <h3 className="jg-place-h">
           <button type="button" className="jg-place-btn" aria-expanded={open} aria-controls={id} onClick={(e) => onToggle(place.id, e.currentTarget)}>
             <PortalThumb
-              src={gate ? fileUrl(gate.file.thumbnailSrc) : undefined}
-              focus={gate?.focus}
+              pictures={gatesOf(place, c).map((x) => ({ src: fileUrl(x.file.thumbnailSrc), focus: x.focus }))}
               fallback={
                 <span className="jg-place-ic">
                   <Icon of={moodIcon(mood?.icon)} />
@@ -189,8 +187,11 @@ function PlaceBody({ place, city, plan, ordered, filter }: { place: Place; city:
   const title = h ? pick(h.title) : '';
   const photo = photoOf(place, c);
   const scene = sceneOf(place, c);
+  const [lost, setLost] = useState(false);
   const figure = photo && <PlaceFigure key={photo.id} place={place} photo={photo} />;
-  const landscape = scene && <SceneFigure key={scene.id} scene={scene} />;
+  const landscape = scene && !lost && <SceneFigure key={scene.id} scene={scene} onLost={() => setLost(true)} />;
+  /** The landscape of the gate opens the card, and the photograph of the place comes after it. */
+  const inGate = !!landscape && scene.gate;
   // The same picture is not shown twice on one card.
   const pictures = h?.mediaIds.filter((x) => x !== photo?.id) ?? [];
   const words = h?.entryIds.length ? h.entryIds : [city.cityId];
@@ -215,13 +216,22 @@ function PlaceBody({ place, city, plan, ordered, filter }: { place: Place; city:
       )}
       {plan && <PlaceDay place={place} plan={plan} ordered={ordered} />}
       {/* The picture of the closed card opens it. The other one comes with what to do there: at the ferry, that is the door to look for. */}
-      {scene?.gate ? landscape : (figure ?? <PlaceArt src={cityArt(c, city.cityId)} />)}
+      {inGate ? landscape : (figure ?? <PlaceArt src={cityArt(c, city.cityId)} />)}
       <PlaceWords place={place} observe={h && same ? pick(h.observe) : undefined} filter={filter} />
       <h4>
         <span className="mh-marker">{t('jg_do')}</span>
       </h4>
       <p lang={w.lang}>{w.visit}</p>
-      {scene?.gate ? figure : landscape}
+      {!inGate ? (
+        landscape
+      ) : figure && scene.fold ? (
+        <details className="jg-more mh-otherview">
+          <summary>{t('jg_otherView')}</summary>
+          {figure}
+        </details>
+      ) : (
+        figure
+      )}
       <div className="jg-tips">
         <h4>
           <span className="mh-marker">{t('jg_tips')}</span>

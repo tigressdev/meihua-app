@@ -1,0 +1,1081 @@
+[
+  {
+    "topic": "poetry",
+    "zh": "梅花",
+    "author": "王安石 · 宋",
+    "title": {
+      "pt-BR": "Flor de ameixeira",
+      "en": "Plum Blossoms",
+      "ru": "Цветы сливы",
+      "zh-CN": "梅花"
+    },
+    "body": {
+      "pt-BR": "No poema de Wang Anshi, da dinastia Song, a primavera cabe num canto de muro. Leia como um pequeno enigma. O que o poeta sabe de longe que os olhos ainda não podem confirmar?",
+      "en": "In this Song poem, Wang Anshi fits spring into a corner by a wall. Read it as a riddle. What can he tell from afar that his eyes cannot confirm?",
+      "ru": "В стихотворении Ван Аньши эпохи Сун весна умещается в уголке у стены. Что поэт узнал издали, пока глаза ещё сомневаются?",
+      "zh-CN": "宋代王安石把春意写在一个墙角。把诗当成谜语读：眼睛还分不清的时候，他凭什么就知道了？"
+    },
+    "lines": [
+      {
+        "zh": "墙角数枝梅",
+        "gloss": {
+          "pt-BR": "Junto ao muro, uns ramos de ameixeira",
+          "en": "A few sprigs of plum by the wall",
+          "ru": "В углу у стены несколько веток сливы",
+          "zh-CN": "墙角有几枝梅花。"
+        }
+      },
+      {
+        "zh": "凌寒独自开",
+        "gloss": {
+          "pt-BR": "enfrentam o frio e florescem a sós.",
+          "en": "brave the cold and bloom alone.",
+          "ru": "Цветут в одиночестве, стуже наперекор.",
+          "zh-CN": "冒着严寒，独自开放。"
+        }
+      },
+      {
+        "zh": "遥知不是雪",
+        "gloss": {
+          "pt-BR": "De longe sei que não é neve.",
+          "en": "From afar I know this is no snow.",
+          "ru": "Издали знаю, что это не снег.",
+          "zh-CN": "隔得很远就知道那不是雪。"
+        }
+      },
+      {
+        "zh": "为有暗香来",
+        "gloss": {
+          "pt-BR": "Chega até mim um perfume discreto.",
+          "en": "A faint fragrance drifts my way.",
+          "ru": "До меня долетает тонкий аромат.",
+          "zh-CN": "因为一缕幽香飘了过来。"
+        }
+      }
+    ],
+    "symbols": {
+      "pt-BR": "独, “a sós”, dá à flor a firmeza de quem resiste. 暗香 é um perfume sutil. Repare que a cor branca só aparece por sugestão, quando pensamos na neve. Em Nanjing, procure 梅花 na placa de 梅花山.",
+      "en": "独, “alone”, gives the flower quiet resolve. 暗香 is a subtle scent. We supply the white ourselves when we imagine snow. In Nanjing, look for 梅花 on the sign for 梅花山.",
+      "ru": "独 означает «в одиночестве» и подчёркивает стойкость цветка. 暗香 — едва уловимый аромат. Белизну мы сами представляем при слове «снег». В Нанкине найдите 梅花 на указателе 梅花山.",
+      "zh-CN": "“独”字显出梅花的坚韧。“暗香”是若有若无的香气。诗里没写“白”，读到“雪”却能想见花色。到南京时，找找梅花山路牌上的“梅花”。"
+    },
+    "sources": [
+      "https://www.classicalchineseliterature.org/article.php?article=%E6%A2%85%E8%8A%B1&lang=cs"
+    ],
+    "art": "poem0"
+  },
+  {
+    "topic": "poetry",
+    "zh": "静夜思",
+    "author": "李白 · 唐",
+    "title": {
+      "pt-BR": "Pensamentos numa noite quieta",
+      "en": "Thoughts on a Quiet Night",
+      "ru": "Думы тихой ночью",
+      "zh-CN": "静夜思"
+    },
+    "body": {
+      "pt-BR": "Li Bai, poeta Tang, guarda a palavra “terra natal” para o fim. Na primeira leitura, acompanhe apenas o olhar de quem está longe de casa.",
+      "en": "The Tang poet Li Bai saves “home” for the end. On the first reading, follow only the traveller’s gaze.",
+      "ru": "Ли Бо, поэт эпохи Тан, оставляет слово «родина» до последней строки. Сначала проследите лишь за взглядом путника.",
+      "zh-CN": "唐代李白把“故乡”留到了最后。初读时，先跟着游子的目光走一遍。"
+    },
+    "lines": [
+      {
+        "zh": "床前明月光",
+        "gloss": {
+          "pt-BR": "Diante da cama, o clarão da lua.",
+          "en": "Moonlight bright before my bed.",
+          "ru": "Перед постелью свет луны.",
+          "zh-CN": "明亮的月光洒在床前。"
+        }
+      },
+      {
+        "zh": "疑是地上霜",
+        "gloss": {
+          "pt-BR": "Pensei que fosse geada no chão.",
+          "en": "I wonder if the floor is white with frost.",
+          "ru": "Уж не иней ли это на полу?",
+          "zh-CN": "恍惚以为地上结了霜。"
+        }
+      },
+      {
+        "zh": "举头望明月",
+        "gloss": {
+          "pt-BR": "Ergo a cabeça e contemplo a lua.",
+          "en": "I lift my head and gaze at the moon.",
+          "ru": "Поднимаю голову, смотрю на луну.",
+          "zh-CN": "抬头望着明月。"
+        }
+      },
+      {
+        "zh": "低头思故乡",
+        "gloss": {
+          "pt-BR": "Baixo a cabeça e penso em casa.",
+          "en": "I bow my head and think of home.",
+          "ru": "Опускаю голову и думаю о родном крае.",
+          "zh-CN": "低下头，想念故乡。"
+        }
+      }
+    ],
+    "symbols": {
+      "pt-BR": "举 e 低 formam um par de gestos. A lua liga lugares distantes. Compare a geada com a neve de Wang Anshi. Os dois poemas começam por uma dúvida diante do branco.",
+      "en": "举 and 低 form a pair of gestures. The moon connects distant places. Compare this frost with Wang Anshi’s snow. In both poems whiteness invites a mistake.",
+      "ru": "举 и 低 — два противоположных движения. Луна соединяет далёкие места. Сравните иней со снегом у Ван Аньши. В обоих стихотворениях белизна обманывает взгляд.",
+      "zh-CN": "“举”和“低”两个动作相对。一轮明月把两地连在一起。对照王安石笔下的雪，两首诗都写到了白色带来的错觉。"
+    },
+    "sources": [
+      "https://gbcode.rthk.hk/TuniS/www.rthk.hk/chiculture/chipoem/poem18.htm"
+    ],
+    "art": "poem1"
+  },
+  {
+    "topic": "poetry",
+    "zh": "登鹳雀楼",
+    "author": "王之涣 · 唐",
+    "title": {
+      "pt-BR": "Subindo à Torre da Cegonha",
+      "en": "Climbing Stork Tower",
+      "ru": "Поднимаясь на Башню аиста",
+      "zh-CN": "登鹳雀楼"
+    },
+    "body": {
+      "pt-BR": "A torre do poema, tradicionalmente atribuído a Wang Zhihuan, ficava em Shanxi, acima do rio Amarelo. O olhar acompanha primeiro o sol e depois o rio.",
+      "en": "The tower in this poem, traditionally attributed to Wang Zhihuan, stood above the Yellow River in Shanxi. The eye follows the sun, then the river.",
+      "ru": "Башня из стихотворения, которое традиционно приписывают Ван Чжихуаню, стояла в Шаньси над Хуанхэ. Взгляд следует за солнцем, потом за рекой.",
+      "zh-CN": "这首唐诗一般署名王之涣。鹳雀楼故址在山西，临近黄河。目光先追着太阳，再顺着水流远去。"
+    },
+    "lines": [
+      {
+        "zh": "白日依山尽",
+        "gloss": {
+          "pt-BR": "O sol claro se apaga junto à serra.",
+          "en": "The bright sun slips behind the mountains.",
+          "ru": "Светлое солнце скрывается за горами.",
+          "zh-CN": "夕阳贴着山峦落下。"
+        }
+      },
+      {
+        "zh": "黄河入海流",
+        "gloss": {
+          "pt-BR": "O rio Amarelo corre para o mar.",
+          "en": "The Yellow River flows into the sea.",
+          "ru": "Хуанхэ течёт к морю.",
+          "zh-CN": "黄河奔流入海。"
+        }
+      },
+      {
+        "zh": "欲穷千里目",
+        "gloss": {
+          "pt-BR": "Se queres ver até mil léguas além,",
+          "en": "To see a thousand leagues away,",
+          "ru": "Хочешь окинуть взглядом тысячу ли —",
+          "zh-CN": "想把远方的景色尽收眼底，"
+        }
+      },
+      {
+        "zh": "更上一层楼",
+        "gloss": {
+          "pt-BR": "sobe mais um andar.",
+          "en": "climb one more storey.",
+          "ru": "Поднимись ещё на этаж.",
+          "zh-CN": "就再登上一层楼。"
+        }
+      }
+    ],
+    "symbols": {
+      "pt-BR": "千里 exagera a distância. 一层 é um passo possível. A torre vira uma imagem do esforço necessário para ampliar a visão. No mirante de Xangai, experimente localizar primeiro 山 e depois 河 na sua memória.",
+      "en": "千里 stretches distance beyond sight. 一层 is one attainable step. The tower gives us a way to picture effort. At a Shanghai viewpoint, recall the words 山 and 河.",
+      "ru": "千里 — необозримая даль, 一层 — всего один этаж. Башня даёт образ усилия, которое расширяет кругозор. На смотровой площадке Шанхая вспомните знаки 山 и 河.",
+      "zh-CN": "“千里”写极远，“一层”却是眼前能走的一段。登楼也就有了开阔眼界的意味。站在上海的观景台上，不妨回想诗里的“山”和“河”。"
+    },
+    "sources": [
+      "https://sxss.ntu.edu.cn/2018/0210/c6266a165768/page.htm"
+    ],
+    "art": "poem2"
+  },
+  {
+    "topic": "poetry",
+    "zh": "春望",
+    "author": "杜甫 · 唐",
+    "title": {
+      "pt-BR": "Vista na primavera",
+      "en": "Spring View",
+      "ru": "Весенний вид",
+      "zh-CN": "春望"
+    },
+    "body": {
+      "pt-BR": "Em 757, durante a rebelião de An Lushan, Du Fu estava em Chang’an, a capital ocupada, separado da família. Acompanhe a mudança de escala, do país inteiro a um grampo de cabelo.",
+      "en": "In 757, during the An Lushan rebellion, Du Fu was separated from his family in occupied Chang’an. Watch the scale shrink from a whole country to a hairpin.",
+      "ru": "В 757 году, во время мятежа Ань Лушаня, Ду Фу оказался в захваченной столице Чанъань вдали от семьи. Масштаб сужается от целой страны до шпильки.",
+      "zh-CN": "公元757年，安史之乱中，杜甫身在沦陷的长安，与家人分离。看看视线怎样从整个国家收回到一根簪子上。"
+    },
+    "lines": [
+      {
+        "zh": "国破山河在",
+        "gloss": {
+          "pt-BR": "O país em ruínas. Montanhas e rios ficam.",
+          "en": "The country lies broken. Mountains and rivers remain.",
+          "ru": "Страна разбита, горы и реки остались.",
+          "zh-CN": "国都沦陷，山河依旧。"
+        }
+      },
+      {
+        "zh": "城春草木深",
+        "gloss": {
+          "pt-BR": "Na cidade é primavera. O mato sobe alto.",
+          "en": "Spring in the city. Grass and trees grow thick.",
+          "ru": "В городе весна, густо разрослись травы и деревья.",
+          "zh-CN": "城中春来，草木丛生。"
+        }
+      },
+      {
+        "zh": "感时花溅泪",
+        "gloss": {
+          "pt-BR": "Aflito com estes tempos, choro ao ver as flores.",
+          "en": "Grieving for these times, I weep at the flowers.",
+          "ru": "Скорбя о времени, плачу при виде цветов.",
+          "zh-CN": "感伤时局，见花落泪。"
+        }
+      },
+      {
+        "zh": "恨别鸟惊心",
+        "gloss": {
+          "pt-BR": "Dói a distância. O canto das aves me assusta.",
+          "en": "In the pain of parting, birdsong startles me.",
+          "ru": "В разлуке даже пение птиц тревожит сердце.",
+          "zh-CN": "苦于离别，闻鸟心惊。"
+        }
+      },
+      {
+        "zh": "烽火连三月",
+        "gloss": {
+          "pt-BR": "Há três meses ardem os fogos da guerra.",
+          "en": "For three months the beacons of war have burned.",
+          "ru": "Третий месяц пылают огни войны.",
+          "zh-CN": "战火已持续数月。"
+        }
+      },
+      {
+        "zh": "家书抵万金",
+        "gloss": {
+          "pt-BR": "Uma carta de casa vale uma fortuna.",
+          "en": "One letter from home is worth a fortune.",
+          "ru": "Письмо из дома дороже золота.",
+          "zh-CN": "一封家书珍贵无比。"
+        }
+      },
+      {
+        "zh": "白头搔更短",
+        "gloss": {
+          "pt-BR": "Passo a mão nos cabelos brancos, cada vez mais ralos.",
+          "en": "I scratch my white head. The hair grows thinner still.",
+          "ru": "Ерошу седые волосы, они всё реже.",
+          "zh-CN": "愁得搔头，白发越来越稀。"
+        }
+      },
+      {
+        "zh": "浑欲不胜簪",
+        "gloss": {
+          "pt-BR": "Mal conseguem sustentar o grampo.",
+          "en": "Soon they will hardly hold a pin.",
+          "ru": "Скоро и шпильке не удержаться.",
+          "zh-CN": "简直要插不住簪子了。"
+        }
+      }
+    ],
+    "symbols": {
+      "pt-BR": "O mato alto sugere ruas abandonadas. Flores e aves, sinais alegres da estação, agora ferem. Outra leitura possível dá as lágrimas às próprias flores. A guerra chega até o corpo do poeta.",
+      "en": "Overgrowth hints at deserted streets. Flowers and birds, usually welcome, now hurt. Another reading lets the flowers themselves shed tears. Even the poet’s body bears the war.",
+      "ru": "Заросли напоминают о безлюдных улицах. Цветы и птицы теперь причиняют боль. Можно прочесть и так, будто плачут сами цветы. Война оставила след даже на теле поэта.",
+      "zh-CN": "草木繁盛反衬人烟稀少。花鸟本应使人欣喜，如今却令人伤心。也可以读成花在落泪。战乱最终写到了诗人的身体上。"
+    },
+    "sources": [
+      "https://www.chinakongzi.org/kzsf/wxxs/zuozhe/dufu/200705/t20070525_30771.htm"
+    ],
+    "art": "poem3"
+  },
+  {
+    "topic": "food",
+    "zh": "八大菜系",
+    "author": "",
+    "title": {
+      "pt-BR": "Como ler o mapa culinário",
+      "en": "Reading the culinary map",
+      "ru": "Как читать кулинарную карту",
+      "zh-CN": "读懂饮食地图"
+    },
+    "body": {
+      "pt-BR": "As oito grandes tradições são uma maneira de organizar a cozinha chinesa. Pequim, Guangxi e Xangai têm histórias culinárias próprias. Compare o que muda quando o mesmo ingrediente atravessa uma fronteira. Comece pelo pato em Pequim e em Nanjing.",
+      "en": "The eight great traditions are one way of mapping Chinese cooking. Beijing, Guangxi and Shanghai also have their own stories. Follow one ingredient across a boundary. Start with duck in Beijing and Nanjing.",
+      "ru": "Восемь великих кухонь — один из способов описать кулинарию Китая. У Пекина, Гуанси и Шанхая свои традиции. Сравните, как меняется один продукт в разных местах. Начните с утки в Пекине и Нанкине.",
+      "zh-CN": "八大菜系是认识中国饮食的一条线索。北京、广西和上海也各有自己的味道。可以先比较北京和南京对同一种食材——鸭子的不同做法。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "http://english.scio.gov.cn/featured/chinakeywords/2024-08/30/content_117397262.htm"
+    ],
+    "art": "food0"
+  },
+  {
+    "topic": "food",
+    "zh": "北京烤鸭",
+    "author": "",
+    "title": {
+      "pt-BR": "Pequim · A pele do pato",
+      "en": "Beijing · The skin of the duck",
+      "ru": "Пекин · Хрустящая кожица",
+      "zh-CN": "北京 · 烤鸭的脆皮"
+    },
+    "body": {
+      "pt-BR": "Em 北京烤鸭, 烤 quer dizer assar e 鸭, pato. Prove uma lasca da pele antes de enrolar a carne na panqueca fina com cebolinha e molho. O contraste entre a pele quebradiça e a massa macia explica a montagem.",
+      "en": "In 北京烤鸭, 烤 means roast and 鸭 means duck. Try a sliver of skin before folding the meat into a thin pancake with scallion and sauce. Notice how the crisp skin contrasts with the soft wrapper.",
+      "ru": "В 北京烤鸭 знак 烤 означает «запекать», а 鸭 — «утка». Попробуйте кусочек кожицы, прежде чем завернуть мясо в блинчик с луком и соусом. Сравните хруст и мягкость.",
+      "zh-CN": "北京烤鸭的“烤”是做法，“鸭”是食材。先尝一片鸭皮，再用薄饼卷上鸭肉、葱丝和酱，感受酥脆和柔软的对比。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html"
+    ],
+    "art": "food1"
+  },
+  {
+    "topic": "food",
+    "zh": "苏菜 · 盐水鸭",
+    "author": "",
+    "title": {
+      "pt-BR": "Jiangsu · O pato de Nanjing",
+      "en": "Jiangsu · Nanjing’s duck",
+      "ru": "Цзянсу · Утка по-нанкински",
+      "zh-CN": "江苏 · 南京盐水鸭"
+    },
+    "body": {
+      "pt-BR": "Em Nanjing, procure 盐水鸭. 盐 é sal, 水 é água. A carne delicada, salgada e cozida, costuma chegar fria e em fatias. Compare a pele clara com a do pato assado de Pequim.",
+      "en": "Look for 盐水鸭 in Nanjing. 盐 is salt and 水 is water. The delicately salted, cooked meat often arrives cool and sliced. Compare its pale skin with Beijing’s roasted duck.",
+      "ru": "В Нанкине ищите 盐水鸭. 盐 — соль, 水 — вода. Нежную просоленную и отваренную утку часто подают холодной, ломтиками. Сравните светлую кожу с румяной пекинской.",
+      "zh-CN": "南京的盐水鸭经过腌制和煮制，常切块凉食。留意鸭皮的颜色，再和北京烤鸭比较。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.gotonanjing.com/sites/default/files/pdf/1474995626-Nanjing_Cuisine_FINAL.pdf#page=1"
+    ],
+    "art": "food2"
+  },
+  {
+    "topic": "food",
+    "zh": "湘菜 · 剁椒鱼头",
+    "author": "",
+    "title": {
+      "pt-BR": "Hunan · Pimenta picada",
+      "en": "Hunan · Chopped chillies",
+      "ru": "Хунань · Рубленый перец",
+      "zh-CN": "湖南 · 剁椒鱼头"
+    },
+    "body": {
+      "pt-BR": "Na viagem por Zhangjiajie e Fenghuang, procure 剁椒鱼头. 剁椒 é pimenta picada, muitas vezes fermentada. Ela cobre a cabeça de peixe cozida no vapor. Perceba o toque ácido por trás da ardência.",
+      "en": "Around Zhangjiajie and Fenghuang, look for 剁椒鱼头. Chopped, often fermented chillies cover a steamed fish head. Look for the tang behind the heat.",
+      "ru": "В Чжанцзяцзе и Фэнхуане ищите 剁椒鱼头. Рыбью голову готовят на пару под рубленым, часто ферментированным перцем. За остротой можно уловить кислинку.",
+      "zh-CN": "在张家界和凤凰可以找找剁椒鱼头。鱼头上铺一层常经发酵的剁椒，再上锅蒸。除了辣味，还能尝出一点酸香。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://enghunan.gov.cn/hneng/Services/QuickLinks/QA/202502/t20250210_33583862.html"
+    ],
+    "art": "food3"
+  },
+  {
+    "topic": "food",
+    "zh": "桂林米粉 · 啤酒鱼",
+    "author": "",
+    "title": {
+      "pt-BR": "Guangxi · Do arroz ao rio",
+      "en": "Guangxi · Rice and river fish",
+      "ru": "Гуанси · Рис и речная рыба",
+      "zh-CN": "广西 · 从米粉到啤酒鱼"
+    },
+    "body": {
+      "pt-BR": "Em Guilin, o segredo de uma tigela de 米粉 está no 卤水, o caldo temperado que envolve o macarrão de arroz. Em Yangshuo, procure 啤酒鱼. O nome já entrega os dois ingredientes, cerveja e peixe.",
+      "en": "In Guilin, look for 卤水, the seasoned liquid coating the rice noodles in a bowl of 米粉. In Yangshuo, order 啤酒鱼. The name gives away the two key ingredients, beer and fish.",
+      "ru": "В Гуйлине попробуйте 米粉 с ароматной заправкой 卤水. В Яншо обратите внимание на 啤酒鱼. В самом названии два ингредиента — пиво и рыба.",
+      "zh-CN": "桂林米粉的味道很大程度上来自卤水。到了阳朔，再看“啤酒鱼”三个字，酒和鱼两样食材都写在菜名里了。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.greaterbay-airlines.com/hk/en/travel-guide-for-spots/Guilin-travel-guide.html"
+    ],
+    "art": "food4"
+  },
+  {
+    "topic": "food",
+    "zh": "粤菜 · 早茶",
+    "author": "",
+    "title": {
+      "pt-BR": "Guangdong · Uma manhã à mesa",
+      "en": "Guangdong · A morning at the table",
+      "ru": "Гуандун · Утро за столом",
+      "zh-CN": "广东 · 饮早茶"
+    },
+    "body": {
+      "pt-BR": "Em Guangzhou, 早茶 significa literalmente chá da manhã. A mesa se enche de pequenas porções. Compare a massa translúcida do 虾饺, bolinho de camarão, com a lâmina macia de arroz enrolada no 肠粉.",
+      "en": "In Guangzhou, 早茶 literally means morning tea. Small plates gather round the pot. Compare the translucent skin of a shrimp dumpling, 虾饺, with the soft rolled rice sheet of 肠粉.",
+      "ru": "В Гуанчжоу 早茶 буквально означает «утренний чай». К нему подают небольшие блюда. Сравните полупрозрачную оболочку пельменя с креветкой 虾饺 и мягкий рисовый рулет 肠粉.",
+      "zh-CN": "在广州，饮早茶常配几笼点心。比一比虾饺半透明的外皮和肠粉柔软的米皮，同桌就有两种口感。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.eguangzhou.gov.cn/gzspecialreports/intlblocks/fun/cuisine/content/post_31934.html"
+    ],
+    "art": "food5"
+  },
+  {
+    "topic": "food",
+    "zh": "南翔小笼包",
+    "author": "",
+    "title": {
+      "pt-BR": "Xangai · Caldo dentro da massa",
+      "en": "Shanghai · Broth inside a dumpling",
+      "ru": "Шанхай · Бульон внутри",
+      "zh-CN": "上海 · 南翔小笼包"
+    },
+    "body": {
+      "pt-BR": "Nos 小笼包 de Nanxiang, uma gelatina de caldo derrete durante o cozimento a vapor. O cesto de bambu ajuda a lembrar 笼. Ao abrir um bolinho, veja o caldo se separar do recheio.",
+      "en": "In Nanxiang xiaolongbao, jellied stock melts during steaming. The bamboo steamer is a clue to 笼. Open one dumpling and watch the broth separate from the filling.",
+      "ru": "В сяолунбао из Наньсяна желе из бульона тает при готовке на пару. Бамбуковая пароварка поможет запомнить 笼. Раскройте один пельмень и посмотрите, как вытекает бульон.",
+      "zh-CN": "南翔小笼包里的皮冻蒸熟后化为汤汁。看到竹蒸笼，就能记住“笼”字。轻轻打开一只，看看汤汁怎样从肉馅里流出来。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://english.shanghai.gov.cn/en-SpecialtyFood/20260511/594d417a429d426e8442a47336c47574.html"
+    ],
+    "art": "food6"
+  },
+  {
+    "topic": "food",
+    "zh": "川菜 · 麻婆豆腐",
+    "author": "",
+    "title": {
+      "pt-BR": "Sichuan · Dois tipos de ardência",
+      "en": "Sichuan · Two sensations",
+      "ru": "Сычуань · Два ощущения",
+      "zh-CN": "四川 · 麻与辣"
+    },
+    "body": {
+      "pt-BR": "No 麻婆豆腐, compare o ardor da pimenta com o formigamento da pimenta-de-sichuan, 花椒. A combinação recebe o nome 麻辣. O primeiro caractere ajuda a pedir o sabor com mais precisão.",
+      "en": "In mapo tofu, compare chilli heat with the tingling of Sichuan pepper, 花椒. The pairing is called 麻辣. The first character names that tingling sensation.",
+      "ru": "В мапо тофу сравните жжение чили с покалыванием от сычуаньского перца 花椒. Вместе это 麻辣. Первый знак передаёт ощущение лёгкого онемения.",
+      "zh-CN": "吃麻婆豆腐时，区分辣椒的辣和花椒的麻。把两种感觉说清楚，下次点菜就更容易表达口味。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://english.shanghai.gov.cn/en-StudentStories/20240205/075f7fd0d9274c91880b121891163a2e.html"
+    ],
+    "art": "food7"
+  },
+  {
+    "topic": "food",
+    "zh": "鲁菜 · 糖醋鲤鱼",
+    "author": "",
+    "title": {
+      "pt-BR": "Shandong · O doce e o ácido",
+      "en": "Shandong · Sweet and sour",
+      "ru": "Шаньдун · Сладкое и кислое",
+      "zh-CN": "山东 · 糖醋鲤鱼"
+    },
+    "body": {
+      "pt-BR": "Em Jinan, a carpa do rio Amarelo pode chegar frita sob um molho agridoce. Leia 糖醋 antes do nome do peixe. Açúcar e vinagre já anunciam o sabor do prato.",
+      "en": "In Jinan, Yellow River carp can come fried under a sweet-and-sour sauce. Read 糖醋 before the name of the fish. Sugar and vinegar tell you what to expect.",
+      "ru": "В Цзинане карпа из Хуанхэ подают жареным в кисло-сладком соусе. В названии 糖醋 стоит перед рыбой. Сахар и уксус заранее подсказывают вкус.",
+      "zh-CN": "济南的糖醋黄河鲤鱼先炸后浇汁。菜名里的“糖醋”放在鱼名前，先告诉你味道，再说食材。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://english.jinan.gov.cn/col/col108322/art/2026/art_98708aebbc1e4c1dbd3338d597ccfa4e.html"
+    ],
+    "art": "food8"
+  },
+  {
+    "topic": "food",
+    "zh": "浙菜 · 龙井虾仁",
+    "author": "",
+    "title": {
+      "pt-BR": "Zhejiang · Chá no prato",
+      "en": "Zhejiang · Tea on the plate",
+      "ru": "Чжэцзян · Чай в тарелке",
+      "zh-CN": "浙江 · 龙井虾仁"
+    },
+    "body": {
+      "pt-BR": "Em Hangzhou, folhas de chá verde Longjing acompanham camarões descascados. Procure 虾, camarão, também no nome do bolinho cantonês 虾饺. Uma palavra liga duas cozinhas.",
+      "en": "In Hangzhou, Longjing green tea leaves accompany peeled shrimp. Spot 虾, shrimp, in the Cantonese dumpling 虾饺 too. One word connects two cuisines.",
+      "ru": "В Ханчжоу очищенные креветки готовят с зелёным чаем лунцзин. Найдите 虾, «креветка», и в кантонском 虾饺. Один знак связывает две кухни.",
+      "zh-CN": "杭州的龙井虾仁把茶叶和虾仁放在一起。再看广东的虾饺，同一个“虾”字串起两地的味道。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://ehangzhou.gov.cn/2026-12/02/c_299859.htm"
+    ],
+    "art": "food9"
+  },
+  {
+    "topic": "food",
+    "zh": "闽菜 · 佛跳墙",
+    "author": "",
+    "title": {
+      "pt-BR": "Fujian · Uma história no nome",
+      "en": "Fujian · A story in a name",
+      "ru": "Фуцзянь · История в названии",
+      "zh-CN": "福建 · 佛跳墙"
+    },
+    "body": {
+      "pt-BR": "Em Fuzhou, 佛跳墙 reúne ingredientes do mar e da terra num caldo de cozimento lento. O nome, “Buda salta o muro”, brinca com a ideia de um aroma irresistível. É uma lenda culinária.",
+      "en": "In Fuzhou, 佛跳墙 brings ingredients from land and sea together in a slow-cooked broth. Its name, “Buddha jumps over the wall”, plays on a culinary legend about an irresistible aroma.",
+      "ru": "В Фучжоу в одном бульоне долго томят морепродукты и мясо. Название 佛跳墙, «Будда перепрыгивает через стену», отсылает к легенде о неотразимом аромате.",
+      "zh-CN": "福州佛跳墙把山珍海味放在一起慢煨。菜名借一个传说来夸香气诱人，仿佛连佛也要跳墙来尝。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.fujian.gov.cn/english/cultureandtravel/dining/202512/t20251217_7047382.htm"
+    ],
+    "art": "food10"
+  },
+  {
+    "topic": "food",
+    "zh": "徽菜 · 臭鳜鱼",
+    "author": "",
+    "title": {
+      "pt-BR": "Anhui · Um nome franco",
+      "en": "Anhui · A candid name",
+      "ru": "Аньхой · Честное название",
+      "zh-CN": "安徽 · 臭鳜鱼"
+    },
+    "body": {
+      "pt-BR": "Em Huizhou, o peixe-mandarim fermentado ganhou o nome 臭鳜鱼. 臭 avisa que o cheiro é forte. Observe o contraste entre o aroma intenso e a carne que se solta em lascas.",
+      "en": "In Huizhou, fermented mandarin fish is called 臭鳜鱼. 臭 warns you of a pungent smell. Notice the contrast between the assertive aroma and the flaky flesh.",
+      "ru": "В Хуэйчжоу ферментированную рыбу называют 臭鳜鱼. Знак 臭 предупреждает о резком запахе. Обратите внимание, как легко мякоть разделяется на слои.",
+      "zh-CN": "徽州的臭鳜鱼经过腌制发酵。“臭”点明了气味。再看鱼肉，一瓣瓣分开，气味和口感形成有趣的对照。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://english.shanghai.gov.cn/en-StudentStories/20250313/f2f0f0f9905c49cea0822c0ef311bd6c.html"
+    ],
+    "art": "food11"
+  },
+  {
+    "topic": "history",
+    "zh": "唐 · 长安",
+    "author": "",
+    "title": {
+      "pt-BR": "Tang · Uma capital de muitas vozes",
+      "en": "Tang · A capital of many voices",
+      "ru": "Тан · Многоголосая столица",
+      "zh-CN": "唐代长安的多种声音"
+    },
+    "body": {
+      "pt-BR": "Na Chang’an dos Tang, caravanas traziam cavalos e tecidos. Músicos e dançarinos também atravessavam essas rotas. É essa capital cosmopolita que vale imaginar antes de ler a cidade em ruínas de Du Fu em 757. Que som terá desaparecido das ruas?",
+      "en": "In Tang Chang’an, caravans brought horses and textiles. Musicians and dancers travelled the same routes. Picture that cosmopolitan capital before reading Du Fu’s vision of the city in ruins in 757. What sounds might have vanished from its streets?",
+      "ru": "В танский Чанъань караваны везли ткани и приводили лошадей. По тем же путям ехали музыканты и танцоры. Представьте этот многоязычный город, прежде чем читать стихи Ду Фу о разорённой столице в 757 году. Какие звуки исчезли с улиц?",
+      "zh-CN": "唐代长安，商队带来马匹和织物，乐师和舞者也沿着商路而来。读杜甫在公元757年写下的《春望》之前，先想象这座繁华的都城。战乱中，街头少了哪些声音？"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.metmuseum.org/essays/tang-dynasty-618-906"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "宋 · 士大夫",
+    "author": "",
+    "title": {
+      "pt-BR": "Song · O pincel do funcionário",
+      "en": "Song · The official’s brush",
+      "ru": "Сун · Кисть чиновника",
+      "zh-CN": "宋代士大夫的笔"
+    },
+    "body": {
+      "pt-BR": "Na dinastia Song, muitos letrados que serviam ao Estado também praticavam poesia e caligrafia. Wang Anshi propôs reformas na corte e escreveu sobre algumas flores junto a um muro. Releia 梅花 pensando na diferença entre convencer um imperador e convidar alguém a perceber um perfume.",
+      "en": "Under the Song, many scholars in government also wrote poetry and practised calligraphy. Wang Anshi proposed reforms at court and wrote about a few blossoms by a wall. Read 梅花 again. How does persuading an emperor differ from inviting someone to notice a scent?",
+      "ru": "При Сун многие учёные на государственной службе писали стихи и занимались каллиграфией. Ван Аньши предлагал двору реформы и писал о цветах у стены. Перечитайте «梅花». Как меняется речь, когда нужно убедить императора или помочь читателю уловить аромат?",
+      "zh-CN": "宋代许多士大夫既从政，也作诗、习书。王安石在朝堂上推行变法，也写墙角的几枝梅。重读《梅花》，想想劝谏君王和引人察觉一缕幽香，用笔有何不同。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.metmuseum.org/zh/press-releases/the-embodied-image-chinese-calligraphy-from-the-john-b-elliott-collection-2000-exhibitions"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "明 · 明孝陵",
+    "author": "",
+    "title": {
+      "pt-BR": "Nanjing · Um cortejo de pedra",
+      "en": "Nanjing · A procession in stone",
+      "ru": "Нанкин · Каменная процессия",
+      "zh-CN": "南京石像生"
+    },
+    "body": {
+      "pt-BR": "Zhu Yuanzhang, fundador da dinastia Ming, escolheu Nanjing como capital. No caminho cerimonial de sua tumba, Xiaoling, os animais de pedra aparecem ora de pé, ora ajoelhados. Ao caminhar, perceba como a repetição dos pares marca o ritmo de aproximação ao mausoléu.",
+      "en": "Zhu Yuanzhang, founder of the Ming, chose Nanjing as his capital. Along the ceremonial way to his tomb, Xiaoling, stone animals stand or kneel. As you walk, notice how the repeating pairs set the pace of the approach.",
+      "ru": "Основатель династии Мин Чжу Юаньчжан избрал Нанкин столицей. На церемониальном пути к его гробнице Сяолин каменные животные то стоят, то преклоняют колени. Прислушайтесь к ритму шагов мимо повторяющихся пар.",
+      "zh-CN": "明太祖朱元璋定都南京。走在明孝陵神道上，可以看到成对的石兽，或立或跪。留意这些反复出现的形象怎样为走向陵寝的脚步定下节奏。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://whc.unesco.org/uploads/nominations/1004ter.pdf#page=202"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "明 · 迁都",
+    "author": "",
+    "title": {
+      "pt-BR": "1421 · Duas capitais no mapa",
+      "en": "1421 · Two capitals on the map",
+      "ru": "1421 · Две столицы на карте",
+      "zh-CN": "1421年迁都北京"
+    },
+    "body": {
+      "pt-BR": "Em 1421, o imperador Yongle transferiu a capital Ming de Nanjing para Pequim. Nanjing conservou repartições do governo. Repare na memória dessa geografia nos nomes. 京 significa capital, 南 indica sul e 北, norte.",
+      "en": "In 1421 the Yongle emperor moved the Ming capital from Nanjing to Beijing. Nanjing retained government offices. The city names preserve that geography. 京 means capital, 南 means south and 北 means north.",
+      "ru": "В 1421 году император Юнлэ перенёс столицу Мин из Нанкина в Пекин. В Нанкине сохранились правительственные ведомства. В названиях городов осталась эта география. 京 означает столицу, 南 — юг, 北 — север.",
+      "zh-CN": "1421年，明成祖将都城从南京迁到北京。南京仍保留了一套中央官署。两座城市的名字记录着这段地理记忆。京指都城，南和北则点明方位。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=c4976af5-48d9-4c69-9e56-aad107a68831",
+      "http://www.njtb.gov.cn/njjj/lsyg/"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "故宫",
+    "author": "",
+    "title": {
+      "pt-BR": "Pequim · Quem atravessa o portão?",
+      "en": "Beijing · Who may pass?",
+      "ru": "Пекин · Кому можно пройти?",
+      "zh-CN": "谁能走过宫门"
+    },
+    "body": {
+      "pt-BR": "Por quase cinco séculos, a Cidade Proibida abrigou soberanos Ming e Qing. Ao passar dos grandes pátios de cerimônia à parte residencial, observe a escala dos espaços. Onde caberia uma audiência da corte? Onde se poderia conversar em voz baixa?",
+      "en": "For almost five centuries the Forbidden City housed Ming and Qing rulers. Follow the change in scale from the great ceremonial courtyards to the living quarters. Where could a court audience take place? Where could two people speak quietly?",
+      "ru": "Почти пять веков в Запретном городе жили правители Мин и Цин. Сравните размеры парадных дворов и жилых покоев. Где можно было дать аудиенцию двору? А где поговорить вполголоса?",
+      "zh-CN": "近五百年间，紫禁城是明清两代的皇宫。从外朝的开阔庭院走进内廷，留意空间尺度的变化。哪里适合举行朝会？哪里又能让两人低声交谈？"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://whc.unesco.org/en/list/439/"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "天坛",
+    "author": "",
+    "title": {
+      "pt-BR": "Templo do Céu · O calendário do poder",
+      "en": "Temple of Heaven · A ritual calendar",
+      "ru": "Храм Неба · Календарь обрядов",
+      "zh-CN": "天坛的礼仪历法"
+    },
+    "body": {
+      "pt-BR": "Na capital imperial, pedir uma boa colheita era um dever do soberano. Compare o telhado azul e circular do Salão de Oração pelas Boas Colheitas com os limites do complexo. As formas redondas e quadradas evocam uma concepção antiga do céu e da terra.",
+      "en": "In the imperial capital, praying for a good harvest was a duty of the ruler. Compare the round blue roof of the Hall of Prayer for Good Harvests with the boundaries of the complex. Circles and squares recall an ancient conception of heaven and earth.",
+      "ru": "В столице молиться о хорошем урожае полагалось самому императору. Сравните круглую синюю крышу Зала молитвы об урожае с очертаниями комплекса. Круг и квадрат напоминают о древнем представлении о небе и земле.",
+      "zh-CN": "在帝都，祈求五谷丰登是天子的职责。把祈年殿的蓝色圆顶和坛墙的轮廓放在一起看，圆与方呼应了古人对天地的理解。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://whc.unesco.org/en/list/881"
+    ]
+  },
+  {
+    "topic": "history",
+    "zh": "清 · 宫廷绘画",
+    "author": "",
+    "title": {
+      "pt-BR": "Qing · O olhar da corte",
+      "en": "Qing · Through court eyes",
+      "ru": "Цин · Взгляд двора",
+      "zh-CN": "清代宫廷的目光"
+    },
+    "body": {
+      "pt-BR": "Na corte Qing, artistas chineses e missionários europeus trabalharam para os imperadores. Em alguns retratos, o volume do rosto vem de sombras delicadas, enquanto o tecido é descrito fio a fio. Cubra metade da imagem e compare como o pintor tratou a pele e o bordado.",
+      "en": "Chinese artists and European missionaries worked for Qing emperors. In some portraits, delicate shading models a face while fabric is traced thread by thread. Cover half the picture and compare the painter’s treatment of skin and embroidery.",
+      "ru": "При дворе Цин работали китайские художники и европейские миссионеры. На некоторых портретах мягкие тени придают лицу объём, а ткань выписана нить за нитью. Прикройте половину изображения и сравните, как написаны кожа и вышивка.",
+      "zh-CN": "清代宫廷中，中国画家和欧洲传教士都曾为皇帝作画。有的肖像以细微的明暗表现面部起伏，衣料则丝丝分明。试着遮住半幅画，比较皮肤和刺绣的画法。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "",
+      "en": "",
+      "ru": "",
+      "zh-CN": ""
+    },
+    "sources": [
+      "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+    ]
+  },
+  {
+    "topic": "symbols",
+    "zh": "红绳",
+    "author": "hóngshéng",
+    "title": {
+      "pt-BR": "O fio vermelho",
+      "en": "The red thread",
+      "ru": "Красная нить",
+      "zh-CN": "月下的红绳"
+    },
+    "body": {
+      "pt-BR": "Em 定婚店, conto da época Tang, Wei Gu encontra um velho lendo ao luar. O livro registra casamentos. Na bolsa, o velho guarda fios vermelhos para atar os pés de futuros esposos, mesmo que vivam longe. Quando lhe mostram a criança que um dia será sua mulher, Wei Gu manda matá-la. Ela sobrevive. Catorze anos depois, ele pergunta à esposa por que usa um enfeite entre as sobrancelhas. A cicatriz que ela esconde revela quem ela é. Na tradição popular, esse casamenteiro é Yuè Lǎo (月老), o Velho sob a Lua.",
+      "en": "In the Tang tale 定婚店, Wei Gu meets an old man reading by moonlight. His book records marriages. In his bag are red cords to tie the feet of future spouses, however far apart they live. Shown the child who will become his wife, Wei Gu orders her killed. She survives. Fourteen years later, he asks his wife why she wears an ornament between her eyebrows. The scar beneath it reveals who she is. In folk tradition the matchmaker is Yuè Lǎo (月老), the Old Man under the Moon.",
+      "ru": "В танском рассказе «定婚店» Вэй Гу встречает старика, который при луне читает книгу браков. В сумке у него красные нити. Ими он связывает ноги будущих супругов, как бы далеко друг от друга они ни жили. Узнав, какая девочка станет его женой, Вэй Гу велит её убить. Она выживает. Четырнадцать лет спустя он спрашивает жену, зачем ей украшение между бровями. Под ним скрыт шрам, по которому он её узнаёт. В народной традиции этого свата зовут Юэ Лао (月老), старец под луной.",
+      "zh-CN": "唐人传奇《定婚店》里，韦固遇见一位借月光翻看婚书的老人。老人袋里装着赤绳，用来系住未来夫妻的双脚，哪怕两人远隔千里。韦固得知将来的妻子是谁，竟派人去杀那个女孩。她活了下来。十四年后，他问妻子为何总在眉间贴花钿。花钿下的伤疤揭开了她的身世。民间称这位牵线的老人为月下老人，简称月老。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "O velho antecipa o destino. A mulher é quem conta o que aconteceu. Na nossa fita, deixamos uma volta solta. Quanto espaço um laço precisa dar a quem caminha?",
+      "en": "The old man foretells a fate. The woman tells what happened. We left a loose loop in our ribbon. How much room does a bond need to give each person to walk?",
+      "ru": "Старик предсказывает судьбу. Женщина рассказывает, что произошло. На нашей ленте оставлена свободная петля. Сколько свободы нужно каждому, чтобы идти рядом?",
+      "zh-CN": "老人预言了命运，女子却亲口讲出了自己的经历。画里的红带留了一个松松的圈。两个人并肩走路，需要给彼此留多少余地？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%BA%8C%E5%B9%BD%E6%80%AA%E9%8C%84_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E5%9B%9B",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1252"
+    ],
+    "art": "symbol0"
+  },
+  {
+    "topic": "symbols",
+    "zh": "梅花",
+    "author": "méihuā",
+    "title": {
+      "pt-BR": "A flor que se anuncia pelo perfume",
+      "en": "A fragrance before a flower",
+      "ru": "Сначала аромат",
+      "zh-CN": "暗香里的梅花"
+    },
+    "body": {
+      "pt-BR": "A ameixeira, o pinheiro e o bambu formam os Três Amigos do Inverno. No poema de Wang Anshi, a distância apaga a diferença entre pétalas e neve. O perfume resolve o enigma. Em Nanjing, procure 梅花山 no roteiro. O nome da colina guarda as duas primeiras sílabas do nosso aplicativo.",
+      "en": "Plum, pine and bamboo are the Three Friends of Winter. In Wang Anshi’s poem, distance blurs the difference between petals and snow. Scent solves the riddle. Look for 梅花山 in Nanjing. The hill’s name begins with our app’s name.",
+      "ru": "Слива, сосна и бамбук — три друга зимы. У Ван Аньши издали трудно отличить лепестки от снега. Загадку решает аромат. Найдите в Нанкине холм 梅花山. Его название начинается с имени нашего приложения.",
+      "zh-CN": "梅、松、竹合称岁寒三友。王安石笔下，远望花与雪难分，暗香却解开了谜底。在南京的行程中找找梅花山，山名前两个字就是应用的名字。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Imagine uma história de amor em que o inverno é só a estação em que a flor se abre. O que muda quando ela não precisa sofrer para merecer a primavera?",
+      "en": "Imagine a love story in which winter is simply the season of flowering. What changes when the blossom need not suffer to deserve spring?",
+      "ru": "Представьте историю любви, где зима — просто время цветения. Что изменится, если цветку не нужно страдать, чтобы заслужить весну?",
+      "zh-CN": "想象一个爱情故事，冬天只是花开的季节。如果花不必受苦就能迎来春天，故事会怎样？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/",
+      "https://english.nanjing.gov.cn/LINKS/ServiceGuideforForeigners/202405/P020241213555830235764.pdf#page=9"
+    ],
+    "art": "symbol1"
+  },
+  {
+    "topic": "symbols",
+    "zh": "莲花",
+    "author": "liánhuā",
+    "title": {
+      "pt-BR": "Lótus · A lama também conta",
+      "en": "Lotus · The mud matters",
+      "ru": "Лотос и ил",
+      "zh-CN": "莲与淤泥"
+    },
+    "body": {
+      "pt-BR": "No ensaio 爱莲说, Zhou Dunyi olha primeiro para o fundo do lago. A flor emerge do lodo sem se manchar. Para ele, o lótus lembra o 君子, a pessoa que cultiva o próprio caráter.",
+      "en": "In 爱莲说, Zhou Dunyi looks first to the bottom of the pond. The flower rises unstained from the mud. For him the lotus recalls the 君子, a person who cultivates moral character.",
+      "ru": "В эссе «爱莲说» Чжоу Дуньи сначала смотрит на дно пруда. Цветок растёт из ила, оставаясь чистым. Он напоминает автору о 君子 — человеке, который воспитывает в себе благородство.",
+      "zh-CN": "周敦颐在《爱莲说》中从池底写起。莲花出淤泥而不染，让他想到修养品德的君子。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Siga o caule até a água. O que ficaria de fora se víssemos só as pétalas?",
+      "en": "Follow the stem to the water. What would a close-up of the petals leave out?",
+      "ru": "Проследите взглядом за стеблем до воды. Что ускользнёт, если смотреть лишь на лепестки?",
+      "zh-CN": "顺着花茎看到水面。只看花瓣，会错过什么？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4",
+      "https://www.metmuseum.org/art/collection/search/754610"
+    ],
+    "art": "symbol2"
+  },
+  {
+    "topic": "symbols",
+    "zh": "牡丹",
+    "author": "mǔdan",
+    "title": {
+      "pt-BR": "Peônia · A flor da fortuna",
+      "en": "Peony · Wealth in bloom",
+      "ru": "Пион и достаток",
+      "zh-CN": "牡丹与富贵"
+    },
+    "body": {
+      "pt-BR": "Zhou Dunyi chama a peônia de flor da riqueza e da posição social. No fim do ensaio, ironiza a multidão que a admira. O mesmo buquê pode desejar prosperidade a um amigo ou denunciar uma ambição.",
+      "en": "Zhou Dunyi calls the peony the flower of wealth and rank. He ends his essay teasing the crowds who admire it. The same bouquet might wish a friend prosperity or expose ambition.",
+      "ru": "Чжоу Дуньи называет пион цветком богатства и знатности. В конце эссе он иронизирует над толпами его поклонников. Один букет может желать другу достатка или выдавать честолюбие.",
+      "zh-CN": "周敦颐说牡丹是花中的富贵者，篇末又调侃爱牡丹的人多。同一束花，可以祝人富贵，也能流露出对名利的渴望。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Quem oferece a flor? Quem está olhando? Troque o narrador e releia a imagem.",
+      "en": "Who gives the flower? Who is watching? Change the narrator and read the image again.",
+      "ru": "Кто дарит цветок? Кто смотрит? Смените рассказчика и перечитайте образ.",
+      "zh-CN": "谁在送花？谁在看？换个讲述者，再读这幅画。"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4"
+    ],
+    "art": "symbol3"
+  },
+  {
+    "topic": "symbols",
+    "zh": "菊花",
+    "author": "júhuā",
+    "title": {
+      "pt-BR": "Crisântemo · A escolha de se retirar",
+      "en": "Chrysanthemum · Choosing retreat",
+      "ru": "Хризантема и уединение",
+      "zh-CN": "菊与隐逸"
+    },
+    "body": {
+      "pt-BR": "Ao falar do poeta Tao Yuanming, Zhou Dunyi associa o crisântemo à vida retirada. Ao lado da peônia e do lótus, a flor faz o leitor pensar em três maneiras de viver em sociedade.",
+      "en": "Writing of the poet Tao Yuanming, Zhou Dunyi connects chrysanthemums with a life of retreat. Beside peony and lotus, this flower invites us to consider three ways of living in society.",
+      "ru": "Вспоминая поэта Тао Юаньмина, Чжоу Дуньи связывает хризантему с уединением. Вместе с пионом и лотосом она предлагает три разных пути в обществе.",
+      "zh-CN": "周敦颐从陶渊明写到菊，把菊比作隐士。菊、牡丹、莲放在一起，像是三种不同的处世选择。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Se pudesse escolher uma flor para a sua mesa de trabalho hoje, qual das três seria?",
+      "en": "Which of the three would you put on your desk today?",
+      "ru": "Какой из трёх цветков вы поставили бы сегодня на свой стол?",
+      "zh-CN": "今天想把哪一种花放在书桌上？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4",
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol4"
+  },
+  {
+    "topic": "symbols",
+    "zh": "兰花",
+    "author": "lánhuā",
+    "title": {
+      "pt-BR": "Orquídea · Um gesto do pincel",
+      "en": "Orchid · A sweep of the brush",
+      "ru": "Орхидея и взмах кисти",
+      "zh-CN": "兰叶的笔势"
+    },
+    "body": {
+      "pt-BR": "Na pintura chinesa, a orquídea integra os Quatro Cavalheiros com a ameixeira, o bambu e o crisântemo. Aqui, as folhas longas conduzem o olhar até uma flor pequena, fácil de perder de vista.",
+      "en": "In Chinese painting, orchid joins plum, bamboo and chrysanthemum as the Four Gentlemen. Here, long leaves guide the eye towards a small flower that is easy to miss.",
+      "ru": "В китайской живописи орхидея вместе со сливой, бамбуком и хризантемой входит в число четырёх благородных растений. Длинные листья ведут взгляд к неприметному цветку.",
+      "zh-CN": "中国画里的兰与梅、竹、菊并称四君子。细长的叶子把视线引向一朵容易错过的小花。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Desenhe uma folha no ar com o dedo. Onde a mão precisaria aliviar a pressão?",
+      "en": "Trace one leaf in the air. Where would you ease the pressure?",
+      "ru": "Нарисуйте лист в воздухе. Где вы ослабите нажим?",
+      "zh-CN": "用手指在空中写一片兰叶。哪里该提笔？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol5"
+  },
+  {
+    "topic": "symbols",
+    "zh": "竹",
+    "author": "zhú",
+    "title": {
+      "pt-BR": "Bambu · Dois círculos de amigos",
+      "en": "Bamboo · Two circles of friends",
+      "ru": "Бамбук в двух кругах",
+      "zh-CN": "竹的两群朋友"
+    },
+    "body": {
+      "pt-BR": "Com pinheiro e ameixeira, o bambu atravessa o inverno. Com orquídea, ameixeira e crisântemo, vira um dos Quatro Cavalheiros. Na pintura, os vizinhos ajudam a ler o símbolo.",
+      "en": "With pine and plum, bamboo endures winter. With orchid, plum and chrysanthemum, it becomes one of the Four Gentlemen. A plant’s neighbours help us read a painting.",
+      "ru": "С сосной и сливой бамбук стойко переносит зиму. С орхидеей, сливой и хризантемой он входит в четвёрку благородных растений. Соседи помогают прочитать картину.",
+      "zh-CN": "与松、梅相伴，竹是岁寒三友之一。与兰、梅、菊相伴，它又是四君子之一。读画时也要看它身旁有谁。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Quais são as duas plantas que pertencem aos dois grupos?",
+      "en": "Which two plants belong to both groups?",
+      "ru": "Какие два растения входят в обе группы?",
+      "zh-CN": "哪两种植物同时出现在两组中？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol6"
+  },
+  {
+    "topic": "symbols",
+    "zh": "鹤",
+    "author": "hè",
+    "title": {
+      "pt-BR": "Grou · Um desejo de vida longa",
+      "en": "Crane · A wish for long life",
+      "ru": "Журавль и долголетие",
+      "zh-CN": "鹤与长寿"
+    },
+    "body": {
+      "pt-BR": "No Metropolitan Museum há um pequeno recipiente Qing em forma de grou, usado para pingar água na pedra de tinta. A ave carrega um ramo com pêssegos. Juntos, expressam um desejo de longevidade.",
+      "en": "The Met holds a Qing water dropper shaped like a crane, used to drip water onto an inkstone. The bird carries a peach branch. Together they express a wish for long life.",
+      "ru": "В музее Метрополитен хранится цинский сосуд в форме журавля. Из него капали воду на тушечницу. Птица держит ветку с персиками. Вместе они выражают пожелание долголетия.",
+      "zh-CN": "大都会艺术博物馆藏有一件清代鹤形水滴，用来给砚台添水。鹤衔桃枝，寄托长寿的祝愿。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Na ilustração há duas aves. Abra a fonte e descubra onde o artesão colocou o ramo na peça original.",
+      "en": "Our illustration shows two birds. Open the source to see where the maker placed the branch on the original vessel.",
+      "ru": "На рисунке две птицы. Откройте источник и найдите ветку на самом сосуде.",
+      "zh-CN": "插画中有两只鹤。打开出处，看看原作上的桃枝在哪里。"
+    },
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/44137"
+    ],
+    "art": "symbol7"
+  },
+  {
+    "topic": "symbols",
+    "zh": "松柏",
+    "author": "sōngbǎi",
+    "title": {
+      "pt-BR": "Confúcio · Quando chega o frio",
+      "en": "Confucius · When cold comes",
+      "ru": "Конфуций и холода",
+      "zh-CN": "孔子与岁寒"
+    },
+    "body": {
+      "pt-BR": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Só quando chega o frio sabemos que o pinheiro e o cipreste são os últimos a perder o verde.",
+      "en": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Only when the cold comes do we know that pine and cypress are the last to lose their green.",
+      "ru": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Лишь с наступлением холодов мы узнаём, что сосна и кипарис увядают последними.",
+      "zh-CN": "《论语·子罕》「岁寒，然后知松柏之后凋也。」到了一年中最冷的时候，才知道松柏最后才会凋零。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Repare em 然后, “só então”. O inverno torna visível uma qualidade que já estava ali. Que gesto de alguém você só entendeu muito depois?",
+      "en": "Notice 然后, “only then”. Winter reveals a quality already there. Whose gesture did you understand only much later?",
+      "ru": "Заметьте 然后 — «лишь тогда». Зима открывает качество, которое было и прежде. Чей поступок вы поняли лишь спустя годы?",
+      "zh-CN": "留意“然后”。冬天让原本就有的品质显现出来。谁的一个举动，你过了很久才明白？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol8"
+  }
+]
