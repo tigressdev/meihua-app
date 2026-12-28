@@ -12,7 +12,7 @@ import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
 import { PracticeLink } from '../practice/PracticeLink';
 import type { Article, Trilingual } from '../content/schemas';
-import { Atlas, atlasText } from './album/Atlas';
+import { Atlas, atlasText, SymbolAlbum, symbolsFor } from './album/Atlas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap(allTexts).join(' '));
 
@@ -34,6 +34,7 @@ export function Culture() {
     [c],
   );
   const shown = f ? topics.filter((r) => r.text.includes(f)) : topics;
+  const symbols = symbolsFor(f);
   return (
     <div className="page">
       <h1>{t('culture')}</h1>
@@ -45,9 +46,10 @@ export function Culture() {
         <input id="culture-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
       </div>
       <p role="status" className="sr-only">
-        {shown.length} / {topics.length}
+        {shown.length + symbols.length} / {topics.length + symbolsFor('').length}
       </p>
-      {shown.length === 0 && <p>{t('noResults')}</p>}
+      <SymbolAlbum found={symbols} searching={!!f} />
+      {shown.length + symbols.length === 0 && <p>{t('noResults')}</p>}
       <ul className="topic-grid">
         {shown.map(({ x, articles }) => (
           <li key={x.key}>

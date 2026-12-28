@@ -61,7 +61,8 @@
     },
     "sources": [
       "https://www.classicalchineseliterature.org/article.php?article=%E6%A2%85%E8%8A%B1&lang=cs"
-    ]
+    ],
+    "art": "poem0"
   },
   {
     "topic": "poetry",
@@ -125,7 +126,8 @@
     },
     "sources": [
       "https://gbcode.rthk.hk/TuniS/www.rthk.hk/chiculture/chipoem/poem18.htm"
-    ]
+    ],
+    "art": "poem1"
   },
   {
     "topic": "poetry",
@@ -189,7 +191,8 @@
     },
     "sources": [
       "https://sxss.ntu.edu.cn/2018/0210/c6266a165768/page.htm"
-    ]
+    ],
+    "art": "poem2"
   },
   {
     "topic": "poetry",
@@ -289,7 +292,8 @@
     },
     "sources": [
       "https://www.chinakongzi.org/kzsf/wxxs/zuozhe/dufu/200705/t20070525_30771.htm"
-    ]
+    ],
+    "art": "poem3"
   },
   {
     "topic": "food",
@@ -316,7 +320,8 @@
     },
     "sources": [
       "http://english.scio.gov.cn/featured/chinakeywords/2024-08/30/content_117397262.htm"
-    ]
+    ],
+    "art": "food0"
   },
   {
     "topic": "food",
@@ -343,7 +348,8 @@
     },
     "sources": [
       "https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html"
-    ]
+    ],
+    "art": "food1"
   },
   {
     "topic": "food",
@@ -370,7 +376,8 @@
     },
     "sources": [
       "https://www.gotonanjing.com/sites/default/files/pdf/1474995626-Nanjing_Cuisine_FINAL.pdf#page=1"
-    ]
+    ],
+    "art": "food2"
   },
   {
     "topic": "food",
@@ -397,7 +404,8 @@
     },
     "sources": [
       "https://enghunan.gov.cn/hneng/Services/QuickLinks/QA/202502/t20250210_33583862.html"
-    ]
+    ],
+    "art": "food3"
   },
   {
     "topic": "food",
@@ -424,7 +432,8 @@
     },
     "sources": [
       "https://www.greaterbay-airlines.com/hk/en/travel-guide-for-spots/Guilin-travel-guide.html"
-    ]
+    ],
+    "art": "food4"
   },
   {
     "topic": "food",
@@ -451,7 +460,8 @@
     },
     "sources": [
       "https://www.eguangzhou.gov.cn/gzspecialreports/intlblocks/fun/cuisine/content/post_31934.html"
-    ]
+    ],
+    "art": "food5"
   },
   {
     "topic": "food",
@@ -478,7 +488,8 @@
     },
     "sources": [
       "https://english.shanghai.gov.cn/en-SpecialtyFood/20260511/594d417a429d426e8442a47336c47574.html"
-    ]
+    ],
+    "art": "food6"
   },
   {
     "topic": "food",
@@ -505,7 +516,8 @@
     },
     "sources": [
       "https://english.shanghai.gov.cn/en-StudentStories/20240205/075f7fd0d9274c91880b121891163a2e.html"
-    ]
+    ],
+    "art": "food7"
   },
   {
     "topic": "food",
@@ -532,7 +544,8 @@
     },
     "sources": [
       "https://english.jinan.gov.cn/col/col108322/art/2026/art_98708aebbc1e4c1dbd3338d597ccfa4e.html"
-    ]
+    ],
+    "art": "food8"
   },
   {
     "topic": "food",
@@ -559,7 +572,8 @@
     },
     "sources": [
       "https://ehangzhou.gov.cn/2026-12/02/c_299859.htm"
-    ]
+    ],
+    "art": "food9"
   },
   {
     "topic": "food",
@@ -586,7 +600,8 @@
     },
     "sources": [
       "https://www.fujian.gov.cn/english/cultureandtravel/dining/202512/t20251217_7047382.htm"
-    ]
+    ],
+    "art": "food10"
   },
   {
     "topic": "food",
@@ -613,7 +628,8 @@
     },
     "sources": [
       "https://english.shanghai.gov.cn/en-StudentStories/20250313/f2f0f0f9905c49cea0822c0ef311bd6c.html"
-    ]
+    ],
+    "art": "food11"
   },
   {
     "topic": "history",
@@ -804,5 +820,262 @@
     "sources": [
       "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
     ]
+  },
+  {
+    "topic": "symbols",
+    "zh": "红绳",
+    "author": "hóngshéng",
+    "title": {
+      "pt-BR": "O fio vermelho",
+      "en": "The red thread",
+      "ru": "Красная нить",
+      "zh-CN": "月下的红绳"
+    },
+    "body": {
+      "pt-BR": "Em 定婚店, conto da época Tang, Wei Gu encontra um velho lendo ao luar. O livro registra casamentos. Na bolsa, o velho guarda fios vermelhos para atar os pés de futuros esposos, mesmo que vivam longe. Quando lhe mostram a criança que um dia será sua mulher, Wei Gu manda matá-la. Ela sobrevive. Catorze anos depois, ele pergunta à esposa por que usa um enfeite entre as sobrancelhas. A cicatriz que ela esconde revela quem ela é. Na tradição popular, esse casamenteiro é Yuè Lǎo (月老), o Velho sob a Lua.",
+      "en": "In the Tang tale 定婚店, Wei Gu meets an old man reading by moonlight. His book records marriages. In his bag are red cords to tie the feet of future spouses, however far apart they live. Shown the child who will become his wife, Wei Gu orders her killed. She survives. Fourteen years later, he asks his wife why she wears an ornament between her eyebrows. The scar beneath it reveals who she is. In folk tradition the matchmaker is Yuè Lǎo (月老), the Old Man under the Moon.",
+      "ru": "В танском рассказе «定婚店» Вэй Гу встречает старика, который при луне читает книгу браков. В сумке у него красные нити. Ими он связывает ноги будущих супругов, как бы далеко друг от друга они ни жили. Узнав, какая девочка станет его женой, Вэй Гу велит её убить. Она выживает. Четырнадцать лет спустя он спрашивает жену, зачем ей украшение между бровями. Под ним скрыт шрам, по которому он её узнаёт. В народной традиции этого свата зовут Юэ Лао (月老), старец под луной.",
+      "zh-CN": "唐人传奇《定婚店》里，韦固遇见一位借月光翻看婚书的老人。老人袋里装着赤绳，用来系住未来夫妻的双脚，哪怕两人远隔千里。韦固得知将来的妻子是谁，竟派人去杀那个女孩。她活了下来。十四年后，他问妻子为何总在眉间贴花钿。花钿下的伤疤揭开了她的身世。民间称这位牵线的老人为月下老人，简称月老。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "O velho antecipa o destino. A mulher é quem conta o que aconteceu. Na nossa fita, deixamos uma volta solta. Quanto espaço um laço precisa dar a quem caminha?",
+      "en": "The old man foretells a fate. The woman tells what happened. We left a loose loop in our ribbon. How much room does a bond need to give each person to walk?",
+      "ru": "Старик предсказывает судьбу. Женщина рассказывает, что произошло. На нашей ленте оставлена свободная петля. Сколько свободы нужно каждому, чтобы идти рядом?",
+      "zh-CN": "老人预言了命运，女子却亲口讲出了自己的经历。画里的红带留了一个松松的圈。两个人并肩走路，需要给彼此留多少余地？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%BA%8C%E5%B9%BD%E6%80%AA%E9%8C%84_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E5%9B%9B",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1252"
+    ],
+    "art": "symbol0"
+  },
+  {
+    "topic": "symbols",
+    "zh": "梅花",
+    "author": "méihuā",
+    "title": {
+      "pt-BR": "A flor que se anuncia pelo perfume",
+      "en": "A fragrance before a flower",
+      "ru": "Сначала аромат",
+      "zh-CN": "暗香里的梅花"
+    },
+    "body": {
+      "pt-BR": "A ameixeira, o pinheiro e o bambu formam os Três Amigos do Inverno. No poema de Wang Anshi, a distância apaga a diferença entre pétalas e neve. O perfume resolve o enigma. Em Nanjing, procure 梅花山 no roteiro. O nome da colina guarda as duas primeiras sílabas do nosso aplicativo.",
+      "en": "Plum, pine and bamboo are the Three Friends of Winter. In Wang Anshi’s poem, distance blurs the difference between petals and snow. Scent solves the riddle. Look for 梅花山 in Nanjing. The hill’s name begins with our app’s name.",
+      "ru": "Слива, сосна и бамбук — три друга зимы. У Ван Аньши издали трудно отличить лепестки от снега. Загадку решает аромат. Найдите в Нанкине холм 梅花山. Его название начинается с имени нашего приложения.",
+      "zh-CN": "梅、松、竹合称岁寒三友。王安石笔下，远望花与雪难分，暗香却解开了谜底。在南京的行程中找找梅花山，山名前两个字就是应用的名字。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Imagine uma história de amor em que o inverno é só a estação em que a flor se abre. O que muda quando ela não precisa sofrer para merecer a primavera?",
+      "en": "Imagine a love story in which winter is simply the season of flowering. What changes when the blossom need not suffer to deserve spring?",
+      "ru": "Представьте историю любви, где зима — просто время цветения. Что изменится, если цветку не нужно страдать, чтобы заслужить весну?",
+      "zh-CN": "想象一个爱情故事，冬天只是花开的季节。如果花不必受苦就能迎来春天，故事会怎样？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/",
+      "https://english.nanjing.gov.cn/LINKS/ServiceGuideforForeigners/202405/P020241213555830235764.pdf#page=9"
+    ],
+    "art": "symbol1"
+  },
+  {
+    "topic": "symbols",
+    "zh": "莲花",
+    "author": "liánhuā",
+    "title": {
+      "pt-BR": "Lótus · A lama também conta",
+      "en": "Lotus · The mud matters",
+      "ru": "Лотос и ил",
+      "zh-CN": "莲与淤泥"
+    },
+    "body": {
+      "pt-BR": "No ensaio 爱莲说, Zhou Dunyi olha primeiro para o fundo do lago. A flor emerge do lodo sem se manchar. Para ele, o lótus lembra o 君子, a pessoa que cultiva o próprio caráter.",
+      "en": "In 爱莲说, Zhou Dunyi looks first to the bottom of the pond. The flower rises unstained from the mud. For him the lotus recalls the 君子, a person who cultivates moral character.",
+      "ru": "В эссе «爱莲说» Чжоу Дуньи сначала смотрит на дно пруда. Цветок растёт из ила, оставаясь чистым. Он напоминает автору о 君子 — человеке, который воспитывает в себе благородство.",
+      "zh-CN": "周敦颐在《爱莲说》中从池底写起。莲花出淤泥而不染，让他想到修养品德的君子。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Siga o caule até a água. O que ficaria de fora se víssemos só as pétalas?",
+      "en": "Follow the stem to the water. What would a close-up of the petals leave out?",
+      "ru": "Проследите взглядом за стеблем до воды. Что ускользнёт, если смотреть лишь на лепестки?",
+      "zh-CN": "顺着花茎看到水面。只看花瓣，会错过什么？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4",
+      "https://www.metmuseum.org/art/collection/search/754610"
+    ],
+    "art": "symbol2"
+  },
+  {
+    "topic": "symbols",
+    "zh": "牡丹",
+    "author": "mǔdan",
+    "title": {
+      "pt-BR": "Peônia · A flor da fortuna",
+      "en": "Peony · Wealth in bloom",
+      "ru": "Пион и достаток",
+      "zh-CN": "牡丹与富贵"
+    },
+    "body": {
+      "pt-BR": "Zhou Dunyi chama a peônia de flor da riqueza e da posição social. No fim do ensaio, ironiza a multidão que a admira. O mesmo buquê pode desejar prosperidade a um amigo ou denunciar uma ambição.",
+      "en": "Zhou Dunyi calls the peony the flower of wealth and rank. He ends his essay teasing the crowds who admire it. The same bouquet might wish a friend prosperity or expose ambition.",
+      "ru": "Чжоу Дуньи называет пион цветком богатства и знатности. В конце эссе он иронизирует над толпами его поклонников. Один букет может желать другу достатка или выдавать честолюбие.",
+      "zh-CN": "周敦颐说牡丹是花中的富贵者，篇末又调侃爱牡丹的人多。同一束花，可以祝人富贵，也能流露出对名利的渴望。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Quem oferece a flor? Quem está olhando? Troque o narrador e releia a imagem.",
+      "en": "Who gives the flower? Who is watching? Change the narrator and read the image again.",
+      "ru": "Кто дарит цветок? Кто смотрит? Смените рассказчика и перечитайте образ.",
+      "zh-CN": "谁在送花？谁在看？换个讲述者，再读这幅画。"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4"
+    ],
+    "art": "symbol3"
+  },
+  {
+    "topic": "symbols",
+    "zh": "菊花",
+    "author": "júhuā",
+    "title": {
+      "pt-BR": "Crisântemo · A escolha de se retirar",
+      "en": "Chrysanthemum · Choosing retreat",
+      "ru": "Хризантема и уединение",
+      "zh-CN": "菊与隐逸"
+    },
+    "body": {
+      "pt-BR": "Ao falar do poeta Tao Yuanming, Zhou Dunyi associa o crisântemo à vida retirada. Ao lado da peônia e do lótus, a flor faz o leitor pensar em três maneiras de viver em sociedade.",
+      "en": "Writing of the poet Tao Yuanming, Zhou Dunyi connects chrysanthemums with a life of retreat. Beside peony and lotus, this flower invites us to consider three ways of living in society.",
+      "ru": "Вспоминая поэта Тао Юаньмина, Чжоу Дуньи связывает хризантему с уединением. Вместе с пионом и лотосом она предлагает три разных пути в обществе.",
+      "zh-CN": "周敦颐从陶渊明写到菊，把菊比作隐士。菊、牡丹、莲放在一起，像是三种不同的处世选择。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Se pudesse escolher uma flor para a sua mesa de trabalho hoje, qual das três seria?",
+      "en": "Which of the three would you put on your desk today?",
+      "ru": "Какой из трёх цветков вы поставили бы сегодня на свой стол?",
+      "zh-CN": "今天想把哪一种花放在书桌上？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E7%88%B1%E8%8E%B2%E8%AF%B4",
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol4"
+  },
+  {
+    "topic": "symbols",
+    "zh": "兰花",
+    "author": "lánhuā",
+    "title": {
+      "pt-BR": "Orquídea · Um gesto do pincel",
+      "en": "Orchid · A sweep of the brush",
+      "ru": "Орхидея и взмах кисти",
+      "zh-CN": "兰叶的笔势"
+    },
+    "body": {
+      "pt-BR": "Na pintura chinesa, a orquídea integra os Quatro Cavalheiros com a ameixeira, o bambu e o crisântemo. Aqui, as folhas longas conduzem o olhar até uma flor pequena, fácil de perder de vista.",
+      "en": "In Chinese painting, orchid joins plum, bamboo and chrysanthemum as the Four Gentlemen. Here, long leaves guide the eye towards a small flower that is easy to miss.",
+      "ru": "В китайской живописи орхидея вместе со сливой, бамбуком и хризантемой входит в число четырёх благородных растений. Длинные листья ведут взгляд к неприметному цветку.",
+      "zh-CN": "中国画里的兰与梅、竹、菊并称四君子。细长的叶子把视线引向一朵容易错过的小花。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Desenhe uma folha no ar com o dedo. Onde a mão precisaria aliviar a pressão?",
+      "en": "Trace one leaf in the air. Where would you ease the pressure?",
+      "ru": "Нарисуйте лист в воздухе. Где вы ослабите нажим?",
+      "zh-CN": "用手指在空中写一片兰叶。哪里该提笔？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol5"
+  },
+  {
+    "topic": "symbols",
+    "zh": "竹",
+    "author": "zhú",
+    "title": {
+      "pt-BR": "Bambu · Dois círculos de amigos",
+      "en": "Bamboo · Two circles of friends",
+      "ru": "Бамбук в двух кругах",
+      "zh-CN": "竹的两群朋友"
+    },
+    "body": {
+      "pt-BR": "Com pinheiro e ameixeira, o bambu atravessa o inverno. Com orquídea, ameixeira e crisântemo, vira um dos Quatro Cavalheiros. Na pintura, os vizinhos ajudam a ler o símbolo.",
+      "en": "With pine and plum, bamboo endures winter. With orchid, plum and chrysanthemum, it becomes one of the Four Gentlemen. A plant’s neighbours help us read a painting.",
+      "ru": "С сосной и сливой бамбук стойко переносит зиму. С орхидеей, сливой и хризантемой он входит в четвёрку благородных растений. Соседи помогают прочитать картину.",
+      "zh-CN": "与松、梅相伴，竹是岁寒三友之一。与兰、梅、菊相伴，它又是四君子之一。读画时也要看它身旁有谁。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Quais são as duas plantas que pertencem aos dois grupos?",
+      "en": "Which two plants belong to both groups?",
+      "ru": "Какие два растения входят в обе группы?",
+      "zh-CN": "哪两种植物同时出现在两组中？"
+    },
+    "sources": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol6"
+  },
+  {
+    "topic": "symbols",
+    "zh": "鹤",
+    "author": "hè",
+    "title": {
+      "pt-BR": "Grou · Um desejo de vida longa",
+      "en": "Crane · A wish for long life",
+      "ru": "Журавль и долголетие",
+      "zh-CN": "鹤与长寿"
+    },
+    "body": {
+      "pt-BR": "No Metropolitan Museum há um pequeno recipiente Qing em forma de grou, usado para pingar água na pedra de tinta. A ave carrega um ramo com pêssegos. Juntos, expressam um desejo de longevidade.",
+      "en": "The Met holds a Qing water dropper shaped like a crane, used to drip water onto an inkstone. The bird carries a peach branch. Together they express a wish for long life.",
+      "ru": "В музее Метрополитен хранится цинский сосуд в форме журавля. Из него капали воду на тушечницу. Птица держит ветку с персиками. Вместе они выражают пожелание долголетия.",
+      "zh-CN": "大都会艺术博物馆藏有一件清代鹤形水滴，用来给砚台添水。鹤衔桃枝，寄托长寿的祝愿。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Na ilustração há duas aves. Abra a fonte e descubra onde o artesão colocou o ramo na peça original.",
+      "en": "Our illustration shows two birds. Open the source to see where the maker placed the branch on the original vessel.",
+      "ru": "На рисунке две птицы. Откройте источник и найдите ветку на самом сосуде.",
+      "zh-CN": "插画中有两只鹤。打开出处，看看原作上的桃枝在哪里。"
+    },
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/44137"
+    ],
+    "art": "symbol7"
+  },
+  {
+    "topic": "symbols",
+    "zh": "松柏",
+    "author": "sōngbǎi",
+    "title": {
+      "pt-BR": "Confúcio · Quando chega o frio",
+      "en": "Confucius · When cold comes",
+      "ru": "Конфуций и холода",
+      "zh-CN": "孔子与岁寒"
+    },
+    "body": {
+      "pt-BR": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Só quando chega o frio sabemos que o pinheiro e o cipreste são os últimos a perder o verde.",
+      "en": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Only when the cold comes do we know that pine and cypress are the last to lose their green.",
+      "ru": "《论语·子罕》「岁寒，然后知松柏之后凋也。」 Лишь с наступлением холодов мы узнаём, что сосна и кипарис увядают последними.",
+      "zh-CN": "《论语·子罕》「岁寒，然后知松柏之后凋也。」到了一年中最冷的时候，才知道松柏最后才会凋零。"
+    },
+    "lines": [],
+    "symbols": {
+      "pt-BR": "Repare em 然后, “só então”. O inverno torna visível uma qualidade que já estava ali. Que gesto de alguém você só entendeu muito depois?",
+      "en": "Notice 然后, “only then”. Winter reveals a quality already there. Whose gesture did you understand only much later?",
+      "ru": "Заметьте 然后 — «лишь тогда». Зима открывает качество, которое было и прежде. Чей поступок вы поняли лишь спустя годы?",
+      "zh-CN": "留意“然后”。冬天让原本就有的品质显现出来。谁的一个举动，你过了很久才明白？"
+    },
+    "sources": [
+      "https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/a-branch-of-bamboo/"
+    ],
+    "art": "symbol8"
   }
 ]

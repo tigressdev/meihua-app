@@ -124,3 +124,77 @@
   min-height: 44px;
   color: var(--interact);
 }
+
+/* ---- a reading with a drawing: small beside the name, and above it, large, once it is open ---- */
+/* The paper goes on around the drawing, so that a square one has no edges in a wide place. */
+.mh-ink {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: clamp(72px, 21vw, 88px);
+  overflow: hidden;
+  background: var(--opal);
+  border-radius: 14px;
+}
+.mh-ink img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+[data-topic='poetry'] > summary .mh-ink {
+  width: clamp(88px, 26vw, 112px);
+  background: #f5f2ec;
+}
+[data-topic='food'] > summary .mh-ink {
+  background: #f8f4f0;
+}
+/* Where a name does not fit beside its drawing, it stands under it. */
+.mh-atlas summary:has(> .mh-ink) {
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+.mh-ink + .mh-atlas-name {
+  flex: 1 1 7rem;
+}
+.mh-atlas .mh-drawn[open] > summary {
+  padding-top: 18px;
+}
+.mh-atlas .mh-drawn[open] > summary .mh-ink {
+  width: 100%;
+}
+.mh-drawn[open] > summary img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(16rem, 62svh);
+}
+.mh-atlas-name small[lang='zh-Latn-pinyin'] {
+  color: var(--wine);
+}
+/* As in the song: Jost misplaces the macron, and has no ǎ. */
+.mh-atlas [lang='zh-Latn-pinyin'] {
+  font-family: system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+.mh-atlas-on {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  color: var(--interact);
+}
+
+/* ---- the album of symbols, above the topics ---- */
+.mh-album {
+  margin-block: 16px;
+}
+.mh-album .topic-title {
+  font-family: var(--f-text);
+  word-spacing: 0;
+}
+.mh-album .mh-atlas-list .mh-atlas-list {
+  margin-inline: -18px;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}

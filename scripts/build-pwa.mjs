@@ -50,6 +50,8 @@ const fonts = styles.flatMap((css) => [...readFileSync(join(dist, css), 'utf8').
 const appFiles = [
   '/index.html',
   ...[...files.keys()].filter((u) => /^\/assets\/[^/]+\.js$/.test(u)),
+  // The drawings of the readings of Culture (src/routes/album/ink), the only pictures that the code itself names.
+  ...[...files.keys()].filter((u) => /^\/assets\/[^/]+\.webp$/.test(u)),
   ...styles,
   ...new Set(fonts),
   ...APP_CONTENT.map((f) => `/content/${f}`),

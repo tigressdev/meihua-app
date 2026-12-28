@@ -33,6 +33,8 @@ export const NEW_STRINGS = {
   atlasHistory: { 'pt-BR': 'Percurso imperial', en: 'Imperial journeys', 'zh-CN': '帝王足迹', ru: 'Императорский маршрут' },
   atlasSymbols: { 'pt-BR': 'Símbolos e leitura', en: 'Imagery and interpretation', 'zh-CN': '意象与解读', ru: 'Образы и толкование' },
   atlasSource: { 'pt-BR': 'Fonte', en: 'Source', 'zh-CN': '出处', ru: 'Источник' },
+  atlasAlbum: { 'pt-BR': 'Símbolos', en: 'Symbols', 'zh-CN': '意象', ru: 'Символы' },
+  atlasToday: { 'pt-BR': 'Para pensar hoje', en: 'To think about today', 'zh-CN': '今天想一想', ru: 'Повод задуматься сегодня' },
   group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },
