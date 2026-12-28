@@ -87,10 +87,12 @@ Uma paisagem é escolhida pela luz e mostra a região, não o ponto. Por isso n�
 | Arquivo | O que tem |
 | --- | --- |
 | `src/data/media-scenic.json` | autor, licença, página, SHA-256 do original e das três versões, legenda em quatro idiomas |
-| `src/journeyGuide/data/scenic.json` | que lugar usa qual paisagem, se ela ocupa o pórtico (`gate`), `focus` e a nota do que ela não mostra, em português, inglês e russo |
+| `src/journeyGuide/data/scenic.json` | que lugar usa qual paisagem, se ela ocupa o pórtico (`gate`), se a foto do lugar fica dobrada em “Outra referência visual” (`fold`), `focus` e a nota do que ela não mostra, em português, inglês, russo e, quando existe, chinês |
 | `public/culture/scenic/{thumb,card,reading}/` | os arquivos |
 
 `tools/media/import_scenic.py <kit>/media` importa: confere os hashes do kit, a licença e o original na página de origem, com pausa entre os pedidos. `validate:media` e `validate:guide` conferem as duas camadas. Quando a paisagem ocupa o pórtico, a foto do lugar aparece na ficha aberta, junto do que fazer lá.
+
+As 23 paisagens `atlas-…` da v8 vieram prontas, com o registro de procedência conferido na Wikimedia. Em 20 delas o SHA-256 e a versão grande são de uma redução de 960 px do Commons, não do original: ampliadas, ficam menos nítidas que as de 1440 px. `atlas-205` e `atlas-905` já não têm o mesmo hash na origem, porque a Wikimedia recodificou a redução; a imagem é a mesma.
 
 Sem foto livre, a ficha aberta mostra a arte da cidade com a legenda "Ilustração Meihua", e o cartão fechado fica com o ícone.
 

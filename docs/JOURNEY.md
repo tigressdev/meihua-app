@@ -7,7 +7,7 @@ A Jornada tem 61 lugares em onze cidades, um calendário pessoal, hospedagens, u
 | Parte | Onde |
 | --- | --- |
 | Lugares, moods e fontes | `src/journeyGuide/data/guide.json`, cópia idêntica do kit da jornada |
-| Paisagem de cinco lugares | `src/journeyGuide/data/scenic.json`, `sceneOf` e `gateOf` em `photos.ts` |
+| Paisagem de 28 lugares | `src/journeyGuide/data/scenic.json`, `sceneOf` e `gatesOf` em `photos.ts` |
 | Textos em inglês e russo | `src/journeyGuide/data/places.i18n.json`, `words.ts`. O `guide.json` continua em português e intocado |
 | Voz dos nomes | palavra do dicionário idêntica ao nome, ou o clipe `poi:<id>` (`placesPlan` em `scripts/lib/voice.mjs`, `tools/places_voice.py`) |
 | Foto de cada lugar | `src/journeyGuide/data/photos.json`, `photos.ts`, `ui/PortalThumb.tsx` (pórtico), `ui/PlaceFigure.tsx` (foto grande com crédito) |
@@ -32,7 +32,7 @@ O endereço nunca leva data, hotel ou posição.
 | --- | --- |
 | Todo lugar, palavra, foto e mood citado existe | `npm run validate:guide`, que roda antes de cada build |
 | O pórtico recebe foto do próprio lugar ou uma paisagem escolhida em `scenic.json`. Toda foto da região diz o que não mostra | `photos.json`, `validate:guide` |
-| Um arquivo que não abre devolve o ícone e some com o crédito | `PortalThumb.tsx`, `PlaceFigure.tsx` |
+| Uma paisagem que não abre dá lugar à foto do lugar. Sem as duas, volta o ícone, e ninguém é creditado por uma imagem que não aparece | `PortalThumb.tsx`, `PlaceFigure.tsx`, `Place.tsx` |
 | Um botão Ouvir só aparece quando o nome exato foi gravado (6 dos 61) | `names.ts`, `Place.tsx` |
 | Hospedagem só vira base depois de confirmada, com nome e endereço em chinês | `isBase`, em `core/trip.ts` |
 | Um opcional nunca vira compromisso sozinho | `core/trip.ts` |

@@ -297,3 +297,12 @@ A identidade visual das três pranchas entregues por Helen: 24 ícones próprios
 - O pacote de cada cidade ganhou o som das palavras dos lugares dela (de 0,1 a 0,9 MB). Quem já tinha a cidade baixada vê "Atualização disponível" e baixa só o que falta.
 - Falta: nove nomes de lugares ainda sem gravação aprovada. Depois da escuta, `node tools/media/voice_waves.mjs` desenha o som deles.
 - Falta: iPhone real e VoiceOver.
+
+## Meihua v8, o Atlas (2026-12-28, ramo `feature/meihua-v8`, sobre a `main` com a v6 e a v7)
+
+23 fotografias novas nos pórticos, com a foto anterior guardada em “Outra referência visual”, e 23 leituras em Cultura: quatro poemas verso a verso, doze cozinhas e sete passagens da história. Como funciona: `docs/CULTURE.md` e `docs/JOURNEY.md`. Relatório: `reports/v8/RELATORIO.md`.
+
+- Os pacotes das cidades com foto nova cresceram. Quem já tinha a cidade baixada continua com a foto anterior sem internet, até tocar em atualizar.
+- O que não mudou: áudios, léxico, fonética, `guide.json`, favoritos, carimbos e dados do aparelho.
+- Falta: fotos livres e exatas para W0011-poi-06 e W0011-poi-07. W0005-poi-02, W0011-poi-04 e W0003-poi-14 continuam com imagem de contexto e o aviso.
+- Falta: iPhone real e VoiceOver.
