@@ -18,7 +18,7 @@ const check = (name, ok, detail = '') => {
 };
 const PHONE = { width: 390, height: 844 };
 const DESKTOP = { width: 1366, height: 768 };
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (viewport, path) => {
   const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();

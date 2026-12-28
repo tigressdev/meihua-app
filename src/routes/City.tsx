@@ -84,7 +84,7 @@ function CityPage({ stop, city, stops }: { stop: JourneyStop; city: Entry; stops
           {wide && summary}
         </div>
         <div className="jg-main">
-          <TripStrip cityId={id} d={d} onOpen={openPlace} onStamp={toStamp} />
+          {(!d.ready || d.stored) && <TripStrip cityId={id} d={d} onOpen={openPlace} onStamp={toStamp} />}
           <Places cityId={id} d={d} open={open} />
           {!wide && summary}
           <div className="jg-reading-part">
@@ -222,7 +222,7 @@ function Cover({ stop, city, n, of }: { stop: JourneyStop; city: Entry; n: numbe
   );
 }
 
-/** Three things for the street: today, the hotel, the way back to it. Each says in words where it stands. */
+/** Three things for the street, as signs: today, the hotel, the way back to it. The name of each says where it stands. */
 function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToday: () => void }) {
   const { t, day, count } = useWords();
   const show = usePanel();
@@ -238,6 +238,8 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
   const marked = stay && isBase(stay) ? pins.has(`stay:${stay.id}`) : pins.has(`city:${cityId}`);
   const todayState = !d.ready ? '' : !plan ? t(stored ? 'jg_pausedShort' : 'jg_noPlanShort') : phase === 'before' && first ? count('jg_toGo', daysBetween(today, first)) : phase === 'after' ? t('jg_over') : day(today, { day: 'numeric', month: 'short' });
   const goToday = () => {
+    // Without a plan the calendar is where one begins: reading a file in, or starting with nothing but dates.
+    if (!stored) return void navigate('/journey/plan');
     chooseDay(null);
     const now = plan?.days.find((x) => x.date === today);
     const city = now && !d.days.includes(today) ? (now.ids[0] ? guide.cityOf(now.ids[0])?.cityId : staysAround(stays, today).to?.cityId) : undefined;
@@ -253,13 +255,14 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
   ];
   return (
     <div className="jg-tools">
-      {items.map((x) => (
-        <button key={x.label} type="button" onClick={x.run}>
-          <Icon of={x.icon} />
-          <b>{x.label}</b>
-          <small data-warn={x.warn || undefined}>{x.state}</small>
-        </button>
-      ))}
+      {items.map((x) => {
+        const name = x.state ? `${x.label}: ${x.state}` : x.label;
+        return (
+          <button key={x.label} type="button" title={name} aria-label={name} data-warn={x.warn || undefined} onClick={x.run}>
+            <Icon of={x.icon} />
+          </button>
+        );
+      })}
     </div>
   );
 }

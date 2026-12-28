@@ -24,7 +24,7 @@ const check = (name, ok, detail = '') => {
 const packs = JSON.parse(readFileSync(join(dist, 'pwa/packs.json'), 'utf8'));
 const packFiles = (id) => packs.packs.find((p) => p.packageId === id).files.map((i) => packs.files[i][0]);
 
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required'] });
 const open = async (server, viewport = { width: 390, height: 844 }, extra = {}) => {
   const ctx = await knowsXiaomei(await browser.newContext({ viewport, deviceScaleFactor: 1, locale: 'pt-BR', reducedMotion: 'reduce', ...extra }));
   const page = await ctx.newPage();

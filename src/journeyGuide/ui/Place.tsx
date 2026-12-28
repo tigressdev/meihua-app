@@ -83,7 +83,7 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
               <span className="jg-place-meta">
                 <span lang={w.lang}>{w.duration}</span>
                 {ordered ? <span>{t(`jg_pr_${place.priorityPt}`)}</span> : <span>{date ? day(date) : t(`jg_pr_${place.priorityPt}`)}</span>}
-                {visited && (
+                {visited && !open && (
                   <span className="jg-seen">
                     <Icon of="check" size={16} /> {t('jg_visited')}
                   </span>
@@ -153,7 +153,6 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
   const zh = place.name['zh-CN'];
   const clip = useNameClip(place);
   const w = wordsOf(place, locale);
-  const { saved, toggle } = useSaved(`poi:${place.id}`);
   const row = useCollection(favorites).get(`poi:${place.id}`);
   const visited = seen(place.id);
   const h = c.cityExt.get(city.cityId)?.highlights.find((x) => x.id === place.relatedHighlightId);
@@ -168,21 +167,18 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
   const words = h?.entryIds.length ? h.entryIds : [city.cityId];
   return (
     <>
-      <div className="acts">
-        <button type="button" className="act act-main" onClick={() => show({ kind: 'card', zh })}>
-          <Icon of="expand" size={19} /> {t('jg_show')}
-        </button>
-        <ListenButton refId={clip} label={zh} wide />
-        <button type="button" className="act" onClick={() => show({ kind: 'map', search: { zh, area: city.searchArea, full: place.queryZh } })}>
-          <Icon of="map" size={19} /> {t('jg_map')}
-        </button>
-      </div>
-      <div className="jg-marks">
-        <button type="button" className="jg-mark" aria-pressed={visited} onClick={() => void act(toggleVisit(place.id))}>
-          <Icon of="check" size={19} /> {t('jg_visited')}
-        </button>
-        <button type="button" className="jg-mark" aria-pressed={saved} onClick={toggle}>
-          <Icon of="bookmark" size={19} filled={saved} /> {t('jg_save')}
+      <div className="mh-actions">
+        <div className="acts">
+          <button type="button" className="act act-main" onClick={() => show({ kind: 'card', zh })}>
+            <Icon of="expand" size={16} /> {t('jg_show')}
+          </button>
+          <ListenButton refId={clip} label={zh} wide />
+          <button type="button" className="act" onClick={() => show({ kind: 'map', search: { zh, area: city.searchArea, full: place.queryZh } })}>
+            <Icon of="map" size={16} /> <span className="act-word">{t('jg_map')}</span>
+          </button>
+        </div>
+        <button type="button" className="mh-seen" aria-pressed={visited} onClick={() => void act(toggleVisit(place.id))}>
+          <Icon of="check" size={16} /> <span>{t('jg_visited')}</span>
         </button>
       </div>
       <TourHint placeId={place.id} />

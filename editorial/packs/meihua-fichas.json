@@ -1,0 +1,797 @@
+{
+  "format": 1,
+  "packId": "meihua-fichas",
+  "version": 1,
+  "title": "À mesa e pelo mundo",
+  "createdAt": "2026-12-28",
+  "mode": "incremental",
+  "replaces": [],
+  "words": [
+    {
+      "id": "W7001",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "nacionalidade",
+        "en": "nationality",
+        "zh-CN": "国籍"
+      },
+      "guide": {
+        "pt-BR": "guó dji",
+        "en": "gwaw jee"
+      },
+      "tone": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W7002",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Rússia",
+        "en": "Russia",
+        "zh-CN": "俄罗斯"
+      },
+      "guide": {
+        "pt-BR": "â luó s",
+        "en": "uh lwaw suh"
+      },
+      "tone": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "W7003",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "russo ou russa",
+        "en": "Russian person",
+        "zh-CN": "俄罗斯人"
+      },
+      "guide": {
+        "pt-BR": "â luó s hân",
+        "en": "uh lwaw suh ren"
+      },
+      "tone": [
+        2,
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W7004",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "França",
+        "en": "France",
+        "zh-CN": "法国"
+      },
+      "guide": {
+        "pt-BR": "fá guó",
+        "en": "fah gwaw"
+      },
+      "tone": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W7005",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "francês ou francesa",
+        "en": "French person",
+        "zh-CN": "法国人"
+      },
+      "guide": {
+        "pt-BR": "fá guó hân",
+        "en": "fah gwaw ren"
+      },
+      "tone": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7006",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Estados Unidos",
+        "en": "United States",
+        "zh-CN": "美国"
+      },
+      "guide": {
+        "pt-BR": "mêi guó",
+        "en": "may gwaw"
+      },
+      "tone": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W7007",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "estadunidense",
+        "en": "American person",
+        "zh-CN": "美国人"
+      },
+      "guide": {
+        "pt-BR": "mêi guó hân",
+        "en": "may gwaw ren"
+      },
+      "tone": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7008",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Reino Unido",
+        "en": "United Kingdom",
+        "zh-CN": "英国"
+      },
+      "guide": {
+        "pt-BR": "ing guó",
+        "en": "ying gwaw"
+      },
+      "tone": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "W7009",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "britânico ou britânica",
+        "en": "British person",
+        "zh-CN": "英国人"
+      },
+      "guide": {
+        "pt-BR": "ing guó hân",
+        "en": "ying gwaw ren"
+      },
+      "tone": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7010",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Japão",
+        "en": "Japan",
+        "zh-CN": "日本"
+      },
+      "guide": {
+        "pt-BR": "hì bân",
+        "en": "rih bun"
+      },
+      "tone": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "W7011",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "japonês ou japonesa",
+        "en": "Japanese person",
+        "zh-CN": "日本人"
+      },
+      "guide": {
+        "pt-BR": "hì bân hân",
+        "en": "rih bun ren"
+      },
+      "tone": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W7012",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Alemanha",
+        "en": "Germany",
+        "zh-CN": "德国"
+      },
+      "guide": {
+        "pt-BR": "dâ guó",
+        "en": "duh gwaw"
+      },
+      "tone": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7013",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "alemão ou alemã",
+        "en": "German person",
+        "zh-CN": "德国人"
+      },
+      "guide": {
+        "pt-BR": "dâ guó hân",
+        "en": "duh gwaw ren"
+      },
+      "tone": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7014",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Espanha",
+        "en": "Spain",
+        "zh-CN": "西班牙"
+      },
+      "guide": {
+        "pt-BR": "shi ban iá",
+        "en": "shee bahn yah"
+      },
+      "tone": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "W7015",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "espanhol ou espanhola",
+        "en": "Spanish person",
+        "zh-CN": "西班牙人"
+      },
+      "guide": {
+        "pt-BR": "shi ban iá hân",
+        "en": "shee bahn yah ren"
+      },
+      "tone": [
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "W7016",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Itália",
+        "en": "Italy",
+        "zh-CN": "意大利"
+      },
+      "guide": {
+        "pt-BR": "i da li",
+        "en": "ee dah lee"
+      },
+      "tone": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W7017",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "italiano ou italiana",
+        "en": "Italian person",
+        "zh-CN": "意大利人"
+      },
+      "guide": {
+        "pt-BR": "i da li hân",
+        "en": "ee dah lee ren"
+      },
+      "tone": [
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W7018",
+      "topic": "food",
+      "text": {
+        "pt-BR": "pãozinho dourado na frigideira",
+        "en": "pan-fried bun",
+        "zh-CN": "生煎包"
+      },
+      "guide": {
+        "pt-BR": "shâng djiên bau",
+        "en": "shung jyen bow"
+      },
+      "tone": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "W7019",
+      "topic": "food",
+      "text": {
+        "pt-BR": "macarrão com óleo de cebolinha",
+        "en": "scallion oil noodles",
+        "zh-CN": "葱油拌面"
+      },
+      "guide": {
+        "pt-BR": "tsông ióu ban miên",
+        "en": "tsoong yo bahn myen"
+      },
+      "tone": [
+        1,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W7020",
+      "topic": "food",
+      "text": {
+        "pt-BR": "sopa de aletria com sangue de pato",
+        "en": "duck blood vermicelli soup",
+        "zh-CN": "鸭血粉丝汤"
+      },
+      "guide": {
+        "pt-BR": "ia shüê fân s tang",
+        "en": "yah shweh fun suh tahng"
+      },
+      "tone": [
+        1,
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "W7021",
+      "topic": "food",
+      "text": {
+        "pt-BR": "sobremesa de taro em calda",
+        "en": "taro in sweet syrup",
+        "zh-CN": "糖芋苗"
+      },
+      "guide": {
+        "pt-BR": "táng ü miáu",
+        "en": "tahng yü myow"
+      },
+      "tone": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "W7022",
+      "topic": "food",
+      "text": {
+        "pt-BR": "pudim cantonês de leite",
+        "en": "double-skin milk pudding",
+        "zh-CN": "双皮奶"
+      },
+      "guide": {
+        "pt-BR": "shuang pí nâi",
+        "en": "shwahng pee nye"
+      },
+      "tone": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "W7023",
+      "topic": "food",
+      "text": {
+        "pt-BR": "mingau de arroz à moda dos barqueiros",
+        "en": "sampan congee",
+        "zh-CN": "艇仔粥"
+      },
+      "guide": {
+        "pt-BR": "tíng dzâi djôu",
+        "en": "ting dzye joe"
+      },
+      "tone": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "W7024",
+      "topic": "food",
+      "text": {
+        "pt-BR": "pãozinho de porco assado",
+        "en": "barbecue pork bun",
+        "zh-CN": "叉烧包"
+      },
+      "guide": {
+        "pt-BR": "tcha shau bau",
+        "en": "chah show bow"
+      },
+      "tone": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "W7025",
+      "topic": "food",
+      "text": {
+        "pt-BR": "tortinha de creme de ovos",
+        "en": "egg tart",
+        "zh-CN": "蛋挞"
+      },
+      "guide": {
+        "pt-BR": "dan ta",
+        "en": "dahn tah"
+      },
+      "tone": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W7026",
+      "topic": "food",
+      "text": {
+        "pt-BR": "bolinho de osmanthus",
+        "en": "osmanthus cake",
+        "zh-CN": "桂花糕"
+      },
+      "guide": {
+        "pt-BR": "guêi hua gau",
+        "en": "gway hwah gow"
+      },
+      "tone": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "W7027",
+      "topic": "food",
+      "text": {
+        "pt-BR": "broto de bambu fermentado",
+        "en": "fermented bamboo shoots",
+        "zh-CN": "酸笋"
+      },
+      "guide": {
+        "pt-BR": "suan suên",
+        "en": "swahn swoon"
+      },
+      "tone": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "W7028",
+      "topic": "food",
+      "text": {
+        "pt-BR": "peixe cozido na cerveja",
+        "en": "beer-braised fish",
+        "zh-CN": "啤酒鱼"
+      },
+      "guide": {
+        "pt-BR": "pí djiôu iü",
+        "en": "pee jyo yü"
+      },
+      "tone": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "W7029",
+      "topic": "food",
+      "text": {
+        "pt-BR": "ingredientes",
+        "en": "ingredients",
+        "zh-CN": "配料"
+      },
+      "guide": {
+        "pt-BR": "pêi liau",
+        "en": "pay lyaow"
+      },
+      "tone": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W7030",
+      "topic": "food",
+      "text": {
+        "pt-BR": "molho para mergulhar",
+        "en": "dipping sauce",
+        "zh-CN": "蘸料"
+      },
+      "guide": {
+        "pt-BR": "djan liau",
+        "en": "jahn lyaow"
+      },
+      "tone": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "W7031",
+      "topic": "food",
+      "text": {
+        "pt-BR": "consumo no local",
+        "en": "dine-in",
+        "zh-CN": "堂食"
+      },
+      "guide": {
+        "pt-BR": "táng shí",
+        "en": "tahng shir"
+      },
+      "tone": [
+        2,
+        2
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "E7001",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "De que país você é? (formal)",
+        "en": "What country are you from? (polite)",
+        "zh-CN": "您是哪国人？"
+      },
+      "guide": {
+        "pt-BR": "nín shì ná guó hân",
+        "en": "neen shir nah gwaw ren"
+      },
+      "tone": [
+        2,
+        4,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "E7002",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "Sou do Brasil.",
+        "en": "I’m Brazilian.",
+        "zh-CN": "我是巴西人。"
+      },
+      "guide": {
+        "pt-BR": "uô shì ba shi hân",
+        "en": "waw shir bah shee ren"
+      },
+      "tone": [
+        3,
+        4,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E7003",
+      "topic": "nationality",
+      "text": {
+        "pt-BR": "E você?",
+        "en": "And you?",
+        "zh-CN": "你呢？"
+      },
+      "guide": {
+        "pt-BR": "nî nâ",
+        "en": "nee nuh"
+      },
+      "tone": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "E7004",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Uma porção de pãezinhos na frigideira, por favor.",
+        "en": "One order of pan-fried buns, please.",
+        "zh-CN": "请给我一份生煎包。"
+      },
+      "guide": {
+        "pt-BR": "tchíng gêi uô í fên shâng djiên bau",
+        "en": "ching gay waw ee fun shung jyen bow"
+      },
+      "tone": [
+        3,
+        3,
+        3,
+        2,
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "E7005",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Tem carne aqui dentro?",
+        "en": "Is there meat in this?",
+        "zh-CN": "这里面有肉吗？"
+      },
+      "guide": {
+        "pt-BR": "djê lî miên iôu hôu ma",
+        "en": "juh lee myen yo row mah"
+      },
+      "tone": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "id": "E7006",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Dá para fazer só um pouco picante?",
+        "en": "Can you make it mildly spicy?",
+        "zh-CN": "可以做成微辣的吗？"
+      },
+      "guide": {
+        "pt-BR": "kâ î dzuô tchâng uêi la dâ ma",
+        "en": "kuh yee dzwaw chung way lah duh mah"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E7007",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Pode deixar o molho à parte, por favor?",
+        "en": "Please serve the dipping sauce separately.",
+        "zh-CN": "请把蘸料分开放。"
+      },
+      "guide": {
+        "pt-BR": "tchíng bá djan liau fân kai fang",
+        "en": "ching bah jahn lyaow fun kye fahng"
+      },
+      "tone": [
+        3,
+        3,
+        4,
+        4,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "E7008",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Quero experimentar a comida local.",
+        "en": "I’d like to try the local food.",
+        "zh-CN": "我想尝尝当地菜。"
+      },
+      "guide": {
+        "pt-BR": "uô shiâng tcháng tchang dang di tsai",
+        "en": "waw shyahng chahng chahng dahng dee tsye"
+      },
+      "tone": [
+        3,
+        3,
+        2,
+        0,
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "E7009",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Como se come isso?",
+        "en": "How do you eat this?",
+        "zh-CN": "这个怎么吃？"
+      },
+      "guide": {
+        "pt-BR": "djê gâ dzân mâ tchî",
+        "en": "juh guh dzun muh chir"
+      },
+      "tone": [
+        4,
+        0,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "E7010",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Vamos comer aqui.",
+        "en": "We’ll eat here.",
+        "zh-CN": "我们在这里吃。"
+      },
+      "guide": {
+        "pt-BR": "uô mên dzai djê lî tchî",
+        "en": "waw mun dzye juh lee chir"
+      },
+      "tone": [
+        3,
+        0,
+        4,
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "E7011",
+      "topic": "food",
+      "text": {
+        "pt-BR": "Podemos pagar separado?",
+        "en": "Can we pay separately?",
+        "zh-CN": "可以分开结账吗？"
+      },
+      "guide": {
+        "pt-BR": "kâ î fân kai djié djang ma",
+        "en": "kuh yee fun kye jyeh jahng mah"
+      },
+      "tone": [
+        3,
+        3,
+        1,
+        1,
+        2,
+        4,
+        0
+      ]
+    }
+  ]
+}

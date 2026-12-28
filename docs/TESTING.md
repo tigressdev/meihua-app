@@ -40,6 +40,7 @@ npm run e2e
 | `scenes` | cenas no celular: seis tamanhos, sinais, frase por vez, toque e setas, retorno com foco, as 15 cenas em 320 e 390, contraste sobre a arte, texto a 200%, transparência reduzida, modo avião; situações: filtro por sinal, treino de escuta, retorno, os 47 sinais nas duas telas, resposta em áudio, as três línguas e a busca |
 | `lexeme` | a consulta de palavras no lugar, em 12 telas: endereço, som, uma por grupo, idioma, fonética, offline, rolagem, dados salvos, links antigos, cinco larguras com uma palavra aberta e texto a 200%; grade de caracteres e radicais; três velocidades |
 | `journey` | o guia da jornada: as 11 cidades e as 61 fichas, arquivos bons e ruins, calendário, meia-noite na China, hospedagens, ponto de retorno, toque e foco, sete tamanhos e zoom, letras em dobro, três idiomas, Axe, o que sai do aparelho, modo avião, banco da versão anterior e o app com o guia desligado |
+| `cards` | o fichário: abas nos quatro idiomas, tema mantido na troca, frases reservadas, blocos inteiros até com letras em dobro, voz das respostas de atendente, cidade sem plano, com plano e em pausa, a linha de ações de 320 a 440 px, dez tamanhos, Axe e modo avião |
 | `tour` | a primeira visita com a Xiaomei: quem recebe o convite e quem não recebe, os quatro passos nos quatro idiomas, oito tamanhos e letras em dobro, sair, retomar e rever, chegada à colina e ao verbete, viagem sem Nanjing, som, armazenamento bloqueado, conexão lenta e modo avião |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
@@ -56,6 +57,8 @@ node scripts/e2e-all.mjs --jobs=10 --out=reports/e2e.json
 ```
 
 `--jobs` diz quantos navegadores rodam lado a lado. Cinco é o padrão; dez termina em cerca de 50 segundos em um computador com 20 núcleos. Imagens das telas vão para `e2e-shots/`.
+
+O Chrome dos testes abre sem a placa de vídeo (`--disable-gpu`). Com seis navegadores ao mesmo tempo ela atrasava as telas em alguns segundos, e um toque ou uma página passava do limite por acaso. Em 84 aberturas medidas, a pior espera por vinte quadros caiu de 3,7 para 0,5 segundo. Se uma página ainda demorar, o relatório diz o que ela esperava.
 
 O navegador é o Chrome instalado no computador. Para usar outro, informe `CHROME_PATH`.
 

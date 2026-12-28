@@ -22,7 +22,10 @@ export function Rail({locale,paths,active}:{locale:UiLocale;paths:[string,string
  return <nav className={'mh-rail'+(full?' full':'')+(phone?' mh-mobile-rail':'')} aria-label={destinations[locale]}>
  {(phone?(['book','music','map','temple'] as const):[BookOpen,Music,Map,Landmark]).map((Pic,i)=>{
  const label=copy[locale][i]!
- return <Link key={i} to={paths[i]!} className={active===i?'selected':undefined} aria-current={active===i?'true':undefined} title={label} aria-label={label}>{typeof Pic==='string'?<Icon of={Pic} size={24}/>:<Pic aria-hidden/>}<span>{phone&&i===2?journey[locale]:label}</span></Link>})}
+ const seen=phone&&i===2?journey[locale]:label
+ // Whoever speaks to the phone says what is written there: the name has to contain it. In Russian the short one is another word.
+ const name=label.toLowerCase().includes(seen.toLowerCase())?label:seen
+ return <Link key={i} to={paths[i]!} className={active===i?'selected':undefined} aria-current={active===i?'true':undefined} title={name} aria-label={name}>{typeof Pic==='string'?<Icon of={Pic} size={24}/>:<Pic aria-hidden/>}<span>{seen}</span></Link>})}
  <button type="button" title={copy[locale][4]} aria-label={copy[locale][4]} aria-expanded={full} onClick={()=>{set(!full);try{localStorage.setItem('meihua.rail',full?'compact':'full')}catch{/* private session */}}}><PanelLeft aria-hidden/></button>
  </nav>
 }

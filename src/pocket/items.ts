@@ -31,6 +31,7 @@ const BY_TOPIC: Record<string, Group[]> = {
   location: ['travel'],
   journey: ['travel'],
   social: ['travel'],
+  nationality: ['travel'],
   heritage: ['culture', 'travel'],
   art: ['culture'],
   culture: ['culture'],

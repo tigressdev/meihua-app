@@ -86,9 +86,6 @@
 .jg-pin {
   margin-top: 4px;
 }
-.jg-mark:nth-child(2)[aria-pressed='true'] {
-  color: var(--interact);
-}
 @media (max-width: 365px), (max-width: 24em) {
   .jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
     grid-template-columns: 94px minmax(0, 1fr) 36px;
@@ -147,7 +144,6 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .mh-bookmark,
-  .jg-mark,
   .mh-rail a {
     transition:
       background-color 0.14s ease,
@@ -296,10 +292,8 @@
 
 /* ---- a phone with the page at twice its size: about 195 px left ---- */
 @media (max-width: 260px) {
-  .acts,
-  .jg-marks {
+  .acts {
     flex-direction: column;
-    grid-template-columns: minmax(0, 1fr);
   }
   main select,
   main img,
@@ -314,8 +308,7 @@
     display: none;
   }
   main .btn,
-  main .act,
-  main .jg-mark {
+  main .act {
     max-width: 100%;
     white-space: normal;
   }

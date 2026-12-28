@@ -28,7 +28,7 @@ const AIR = '/travel/scene-airport';
 /** The phrases of the arrival as supplied: the scene's own, then what the traveller says in its situations. */
 const AIR_GROUPS = [...EXT.find((x) => x.sceneId === 'scene-airport').groups, ...inScene('scene-airport').flatMap((s) => s.groups)];
 const AIR_ROWS = AIR_GROUPS.flatMap((g) => g.expressionIds).length;
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (w, h, path, extra = {}, base = BASE) => {
   const phone = w <= 760;
   const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, ...extra }));

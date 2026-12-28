@@ -190,10 +190,15 @@ function Picture({ src, alt, className, note, children }: { src?: string; alt: s
   const [state, setState] = useState<'coming' | 'here' | 'gone'>('coming');
   if (!src || state === 'gone') return null;
   const here = state === 'here';
+  // Loaded is not painted yet: the caption and the mark wait for the picture itself.
+  const paint = (img: HTMLImageElement) => {
+    const show = () => setState('here');
+    img.decode().then(show, show);
+  };
   return (
     <figure className={`mh-tour-art ${className}`}>
       <div>
-        <img src={src} alt={alt} decoding="async" onLoad={() => setState('here')} onError={() => setState('gone')} />
+        <img src={src} alt={alt} decoding="async" onLoad={(e) => paint(e.currentTarget)} onError={() => setState('gone')} />
         {here && children}
       </div>
       {here && note && <figcaption>{note}</figcaption>}

@@ -134,6 +134,13 @@ for (const { packId, audioPlan } of complements) {
   if (bad.length) throw new Error(`Names of places: ${bad.length} problem(s) in the audio plan\n${bad.join('\n')}`);
   Object.assign(audio, plan);
 }
+// The recordings of the word cards belong to an editorial pack: without the pack there is nothing to record.
+if (packs.some((p) => p.packId === 'meihua-fichas')) {
+  const plan = read(join(root, 'scripts', 'fichas-audio.json'));
+  const bad = planProblems(plan, { audio, entries: known.entries });
+  if (bad.length) throw new Error(`Word cards: ${bad.length} problem(s) in the audio plan\n${bad.join('\n')}`);
+  Object.assign(audio, plan);
+}
 // Approval lives in app-root audio/approved.csv (file,approved,notes), like art: a clip is
 // "verified" only after a human listened to it and the MP3 is in public/audio. Planned != ready.
 try {

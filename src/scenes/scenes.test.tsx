@@ -130,7 +130,7 @@ describe('PhraseDeck', () => {
   it('says so in words when a phrase has no recording', async () => {
     const c = await realContent();
     wrap(<Deck cards={entries(c, ['E0064'])} />);
-    expect(await screen.findByText('Áudio ainda não disponível', { exact: false })).toHaveClass('act-none');
+    expect((await screen.findByText('Áudio ainda não disponível', { exact: false })).closest('.act-none')).not.toBeNull();
     expect(screen.queryByRole('button', { name: /^Ouvir/ })).toBeNull();
     expect(screen.getByRole('button', { name: /^Mostrar/ })).toBeInTheDocument();
   });

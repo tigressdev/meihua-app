@@ -192,61 +192,6 @@ html:has(.jg-prepare) {
   text-wrap: balance;
 }
 
-/* ---------- Three things for the street ---------- */
-.jg-tools {
-  display: grid;
-  /* Three side by side, down to 320 px; with letters at twice the size they take two rows. */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.4rem), 1fr));
-  gap: 8px;
-  margin-top: 12px;
-}
-.jg-tools button {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-  min-height: 92px;
-  padding: 12px;
-  border: 1px solid var(--edge);
-  border-radius: 18px;
-  background: #fff;
-  color: var(--ink);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-  box-shadow: var(--lift);
-  transition:
-    transform var(--quick),
-    background-color var(--quick);
-}
-.jg-tools svg {
-  color: var(--wine);
-  margin-bottom: 4px;
-}
-.jg-tools b {
-  font-weight: 500;
-  line-height: 1.2;
-}
-.jg-tools small {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-  overflow-wrap: anywhere;
-  min-height: 1.25em;
-  color: var(--ink-2);
-  font-size: 0.82rem;
-  line-height: 1.25;
-}
-.jg-tools small[data-warn] {
-  color: var(--interact);
-  font-weight: 500;
-}
-.jg-tools button:active {
-  transform: scale(0.975);
-  background: var(--tint);
-}
-
 /* ---------- The days, and one decision ---------- */
 .jg-strip {
   margin-top: 24px;
@@ -326,7 +271,6 @@ html:has(.jg-prepare) {
 }
 .jg-day-all {
   max-width: 5.4rem;
-  font-size: 0.95rem !important;
   line-height: 1.2;
 }
 .jg-days [aria-pressed='true'],
@@ -618,38 +562,6 @@ html:has(.jg-prepare) {
   margin: 0 0 8px;
   overflow-wrap: anywhere;
 }
-.jg-marks {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: 8px;
-}
-.jg-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 46px;
-  padding: 6px 12px;
-  border: 1px solid var(--field);
-  border-radius: 14px;
-  background: transparent;
-  color: var(--ink);
-  font: inherit;
-  font-weight: 500;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-.jg-mark[aria-pressed='true'] {
-  border-color: var(--wine);
-  background: var(--tint);
-  color: var(--wine);
-}
-.jg-mark[aria-pressed='true']:first-child {
-  border-color: var(--mineral);
-  background: var(--mineral-soft);
-  color: var(--mineral);
-}
 .jg-inplan {
   display: flex;
   align-items: center;
@@ -898,11 +810,9 @@ html:has(.jg-prepare) {
   .jg-visit a:hover .jg-pname {
     color: var(--wine);
   }
-  .jg-tools button:hover,
   .jg-pack:hover,
   .jg-days button:hover,
-  .jg-moods button:hover,
-  .jg-mark:hover {
+  .jg-moods button:hover {
     border-color: rgb(146 33 69 / 0.3);
   }
 }

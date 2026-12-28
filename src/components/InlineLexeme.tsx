@@ -2,6 +2,7 @@ import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type Reac
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { ListenButton } from '../audio/ListenButton';
 import { useContent } from '../content/ContentProvider';
+import { phraseParts } from '../content/phraseParts';
 import type { Trilingual } from '../content/schemas';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
@@ -97,12 +98,31 @@ export function LexemeAnswer({ item }: { item: Lexeme }) {
   const twin = item.id[0] === 'R' ? c.byGlyph.get(item.text['zh-CN']) : undefined;
   const refId = twin && twin.guide['pt-BR'] === item.guide['pt-BR'] ? twin.id : item.id;
   return (
-    <div className="lexeme-answer">
-      <ListenButton refId={refId} label={item.text['zh-CN']} always />
-      <p className="lexeme-gloss" lang={lang}>
-        {gloss(item.text)}
-      </p>
-    </div>
+    <>
+      <div className="lexeme-answer">
+        <ListenButton refId={refId} label={item.text['zh-CN']} always />
+        <p className="lexeme-gloss" lang={lang}>
+          {gloss(item.text)}
+        </p>
+      </div>
+      <Parts id={item.id} />
+    </>
+  );
+}
+
+/** The phrase in blocks, each with what it says. For a reader of Chinese a block is repeated only when it is explained. */
+function Parts({ id }: { id: string }) {
+  const { locale } = useLocale();
+  const parts = phraseParts(id);
+  if (!parts) return null;
+  return (
+    <ul className="mh-parts">
+      {parts.map(({ zh, gloss }) => (
+        <li key={zh}>
+          <b lang="zh-CN">{zh}</b> {gloss[locale] !== zh && <span lang={locale}>{gloss[locale]}</span>}
+        </li>
+      ))}
+    </ul>
   );
 }
 

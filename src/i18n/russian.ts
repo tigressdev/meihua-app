@@ -12,9 +12,9 @@ let asked: Promise<void> | null = null;
 
 /** Its own file: other readers never load it, and it is part of the app that is stored for use without a network. */
 export function loadRussian(): Promise<void> {
-  asked ??= import('./ru').then(
-    (m) => {
-      layer = m.russian;
+  asked ??= Promise.all([import('./ru'), import('./fichas-ru.json')]).then(
+    ([m, extra]) => {
+      layer = { ...m.russian, content: { ...extra.default, ...m.russian.content } };
     },
     (e: unknown) => {
       asked = null;

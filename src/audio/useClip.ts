@@ -4,13 +4,19 @@ import { recordExposure } from '../learning/persistence/record';
 import { clipFor, clipUrl, currentClip, DEFAULT_VOICE, onExclusiveChange, playExclusive } from './clips';
 import { applySpeed, onSpeedChange } from './speed';
 
+/** E0225 to E0232: heard at a counter, never offered as something to say. */
+const STAFF = /^E02(2[5-9]|3[0-2])$/;
+const STAFF_VOICE = 'zh-CN-YunxiNeural';
+
 export type ClipState = 'idle' | 'loading' | 'playing' | 'error';
 
 /** The approved clip of (ref, voice), played by the one shared player. `url` is null when there is no clip. */
 export function useClip(refId: string, voice = DEFAULT_VOICE) {
   const c = useContent();
   const known = useSoft('AUDIO');
-  const job = known ? clipFor(c.audio, refId, voice) : undefined;
+  const own = known ? clipFor(c.audio, refId, voice) : undefined;
+  // What staff answer was recorded in the other voice only. A voice that was asked for by name is never exchanged.
+  const job = own ?? (known && voice === DEFAULT_VOICE && STAFF.test(refId) ? clipFor(c.audio, refId, STAFF_VOICE) : undefined);
   const url = job ? clipUrl(import.meta.env.BASE_URL, job) : null;
   const [state, setState] = useState<ClipState>('idle');
   const el = useRef<HTMLAudioElement | null>(null);

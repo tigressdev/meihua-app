@@ -15,6 +15,8 @@ export interface NewString {
 export const NEW_STRINGS = {
   langAuto: { 'pt-BR': 'Automático', en: 'Automatic', 'zh-CN': '自动', ru: 'Автоматически' },
   readingHelpNote: { 'pt-BR': 'O app ainda não tem uma leitura escrita em letras russas.', en: 'The app has no reading written in Russian letters yet.', ru: 'Чтения русскими буквами в приложении пока нет.' },
+  /** A topic of the dictionary, beside the ones that the kit names in ui.json. */
+  nationality: { 'pt-BR': 'Nacionalidades', en: 'Nationalities', 'zh-CN': '国籍', ru: 'Национальности' },
   group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },

@@ -15,7 +15,7 @@ mkdirSync(SHOTS, { recursive: true });
 const only = (process.env.E2E_ONLY ?? '').split(',').filter(Boolean);
 const on = (part) => !only.length || only.includes(part);
 
-const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome' });
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome', args: ['--disable-gpu'] });
 const results = [];
 const check = (name, ok, detail = '') => {
   results.push({ name, ok, detail });

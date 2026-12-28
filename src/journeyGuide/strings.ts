@@ -82,8 +82,6 @@ export const JOURNEY_STRINGS = {
   jg_over: { 'pt-BR': 'Viagem encerrada', en: 'Trip finished' },
   jg_noPlanShort: { 'pt-BR': 'Sem plano', en: 'No plan' },
   jg_pausedShort: { 'pt-BR': 'Plano em pausa', en: 'Plan paused' },
-  jg_noPlan: { 'pt-BR': 'Seu calendário, no seu aparelho', en: 'Your calendar, on your device' },
-  jg_noPlanText: { 'pt-BR': 'Traga um plano pronto ou comece em branco. Ele não sai daqui sem você pedir.', en: 'Bring a plan you already have or start blank. It does not leave this device unless you ask.' },
   jg_import: { 'pt-BR': 'Importar plano', en: 'Import itinerary' },
   jg_startBlank: { 'pt-BR': 'Começar em branco', en: 'Start from scratch' },
   jg_nextPlace: { 'pt-BR': 'Próximo lugar', en: 'Next place', 'zh-CN': '下一站' },
