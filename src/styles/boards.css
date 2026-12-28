@@ -845,3 +845,65 @@ p.mh-voice {
   gap: 8px;
   min-height: 44px;
 }
+
+/* ---- a phone with the page at twice its size: about 195 px left. One thing under the other, and nothing left out ---- */
+@media (max-width: 260px) {
+  .topbar {
+    gap: 2px;
+  }
+  .topbar .search {
+    flex: 1 1 44px;
+    padding-left: 0;
+  }
+  /* While a question is typed it lies over the whole bar. */
+  .topbar .search:has(input:focus) {
+    position: absolute;
+    inset: 9px 8px auto;
+    z-index: 1;
+    background: #fff;
+  }
+  .topbar .search input:focus {
+    flex: 1;
+  }
+  .subnav li {
+    flex: none;
+  }
+}
+@media (max-width: 185px) {
+  /* It leads to the dictionary, as the first sign of the bar below does. */
+  .topbar .brand {
+    display: none;
+  }
+}
+@media (max-width: 260px) {
+  .aligned-controls label {
+    max-width: 100%;
+  }
+  /* The three signs stand over the city. Once the page moves the city stays, and they go under the top bar. */
+  .jg-bar {
+    top: calc(var(--top-h) - 48px);
+    flex-wrap: wrap-reverse;
+  }
+  .jg-bar:has(.jg-tools :focus-visible) {
+    top: var(--top-h);
+  }
+  .jg-tools {
+    flex: 1 0 100%;
+    justify-content: flex-end;
+  }
+  .jg-cover-acts {
+    position: static;
+    justify-content: flex-end;
+    padding: 8px 8px 0;
+  }
+  .jg-places {
+    --gate: 112px;
+  }
+  .jg-place-btn {
+    grid-template-columns: minmax(0, 1fr);
+    padding-right: 0;
+  }
+  .mh-seen {
+    left: -6px;
+  }
+}

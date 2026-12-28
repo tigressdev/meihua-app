@@ -12,6 +12,7 @@
 | 768×1024, 1024×768 | tablet |
 | 1366×768, 1440×900 | computador |
 | 683×384 | computador com zoom de 200% |
+| 195×422, 220×478 | celular com a página a 200%: um item embaixo do outro, e nada some |
 
 Em todos eles:
 

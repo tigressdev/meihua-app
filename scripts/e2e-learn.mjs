@@ -616,6 +616,9 @@ const SCREENS = [
   [1366, 768],
   [390, 844, 2],
   [683, 384, 1.5],
+  // 390 and 440 px with the page at twice its size.
+  [195, 422],
+  [220, 478],
 ];
 for (const lang of LANGS)
   await part(`sizes-${lang}`, async () => {
@@ -648,6 +651,12 @@ for (const lang of LANGS)
             // A title that is only there for who listens is one pixel wide.
             if (r.width > 2 && /hidden|clip/.test(st.overflowX) && e.scrollWidth > e.clientWidth + 1 && st.textOverflow !== 'ellipsis' && e.textContent.trim()) out.push(`cut ${name(e)}`);
           }
+          // A name set one letter under the other.
+          for (const e of document.querySelectorAll('main :is(p, h1, h2, h3, h4, a, button, .jg-place-names > span)')) {
+            const r = e.getBoundingClientRect();
+            const size = parseFloat(getComputedStyle(e).fontSize);
+            if (e.checkVisibility() && r.width > 2 && r.width < 3 * size && r.height > 5 * size && e.textContent.trim().length > 4) out.push(`column ${name(e)} ${Math.round(r.width)}×${Math.round(r.height)}`);
+          }
           // What a finger has to hit.
           for (const e of document.querySelectorAll('.mh-file :is(button, a), .mh-file-head .jg-pick, .mh-folders button, .jg-bar :is(button, a), .mh-actions button, .mh-words, .mh-seen, .jg-place-btn, .mh-rail a, .passport-grid a')) {
             const r = e.getBoundingClientRect();
@@ -675,7 +684,7 @@ for (const lang of LANGS)
       if (s.errors.length) bad.push(s.errors.join(' | '));
       await s.ctx.close();
     }
-    check(`${lang}: six pages on ${SCREENS.length} screens, with letters at 100, 150 and 200%: nothing sticks out, is cut, too small or covered`, !bad.length, bad.join(' | '));
+    check(`${lang}: six pages on ${SCREENS.length} screens, with letters at 100, 150 and 200% and the page at 200%: nothing sticks out, is cut, in a column, too small or covered`, !bad.length, bad.join(' | '));
   });
 
 // ------------------------------------------------------------------ what rests on the bar at the bottom

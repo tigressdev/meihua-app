@@ -152,7 +152,7 @@ function PackChip({ stop }: { stop: JourneyStop }) {
   useEffect(() => {
     if (known) noteOnDevice(id, stored);
   }, [id, known, stored]);
-  if (state === 'unsupported') return null;
+  if (state === 'unsupported' || state === 'none') return null;
   const on = v ? stored : wasOnDevice(id);
   return (
     <span className="jg-pack-room">
