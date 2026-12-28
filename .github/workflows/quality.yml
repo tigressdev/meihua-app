@@ -46,6 +46,7 @@ jobs:
       - name: Content build and audit
         run: |
           npm run content
+          npm run validate:guide
           node scripts/audit-content.mjs --out=reports/ci/content
           node scripts/graph-report.mjs --out=reports/ci/knowledge
           node scripts/learning-report.mjs --out=reports/ci/learning
@@ -74,7 +75,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [regression, offline, mobile, flows, scenes, lexeme]
+        suite: [regression, offline, mobile, flows, scenes, lexeme, journey]
     steps:
       - uses: actions/checkout@v7
         with:

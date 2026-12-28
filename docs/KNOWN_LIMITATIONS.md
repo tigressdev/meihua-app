@@ -24,7 +24,8 @@ O que ainda não foi provado, o que depende de uma decisão e o que foi deixado 
 | --- | --- | --- |
 | Áudios em espera por dúvida de leitura | 268, mais 1 proposto | `audio/tts-decisions.csv` |
 | Entre eles, os prioritários | E0148 (肚), E0064 e E0217 (长), E0170 (谁) | idem |
-| Textos novos da interface sem chinês aprovado | 314 | pacote editorial, seção `ui` |
+| Textos novos da interface sem chinês aprovado | 606 | pacote editorial, seção `ui` |
+| Textos do guia da jornada à espera de tradução | 72 | `reports/editorial/linguistic-backlog.csv`, domínio `journey` |
 | Relações prováveis entre caracteres | 255 | `reports/editorial/linguistic-backlog.csv` |
 | Palavras da música sem verbete | 7 | idem |
 | Traduções da música em português e russo | marcadas como rascunho | `public/media/song/mapping.json` |
@@ -34,6 +35,19 @@ O que ainda não foi provado, o que depende de uma decisão e o que foi deixado 
 Enquanto a decisão não chega: item sem leitura decidida não tem botão de áudio, texto sem chinês aparece em português ou inglês, relação provável não aparece como fato.
 
 O conteúdo entregue em `extension/` está marcado como rascunho editorial e ainda pede revisão de uma pessoa fluente em mandarim.
+
+## Guia da jornada
+
+- **Posição no iPhone:** testada só com posições simuladas no Chrome. O pedido de permissão no app instalado, a precisão na rua e o tempo de resposta precisam do aparelho.
+- **Só linha reta:** o app não mostra rota, direção, tempo a pé nem chegada. A distância existe só até um ponto que a pessoa marcou.
+- **Sem conversão de mapas:** o aparelho usa WGS‑84 e os mapas chineses usam GCJ‑02. Por isso os links levam nome e cidade, nunca coordenadas.
+- **Mapas de fora:** o Amap e o Apple Maps precisam dos próprios downloads e, em geral, de rede. O link do Apple Maps usa a forma `?q=`, que a Apple mantém na documentação antiga; confira no aparelho.
+- **Áudio:** 6 dos 61 lugares têm o nome exato gravado. Os outros não mostram o botão Ouvir.
+- **Idioma:** as notas dos 61 lugares existem só em português e aparecem assim, com aviso, na interface em inglês e em chinês.
+- **Fotos:** 49 lugares têm foto própria no pórtico, 9 mostram só a região e 3 ficam com o ícone (o espetáculo Impression Liu Sanjie, o centro de robôs no Li Ning Center e a loja 6S). Procedência em `docs/MEDIA_PIPELINE.md`.
+- **Data das fotos:** várias têm mais de dez anos. Elas ajudam a reconhecer o lugar, não provam como a entrada está hoje.
+- **Legendas das fotos:** só em português. Em inglês o app as marca como português; em chinês usa o nome do lugar.
+- **Horários, preços e reservas** dos lugares não são verificados pelo app. As fontes ficam em cada ficha.
 
 ## Sem fotografia
 

@@ -53,6 +53,22 @@ Precisa de um endereço `https` (uma prévia da Vercel, por exemplo). Reserve 20
 - [ ] Na música, tocar, trocar de idioma e voltar de uma palavra ao mesmo verso.
 - [ ] Aumentar o texto do iPhone em Ajustes, Tela e Brilho, e rever a ficha de uma palavra.
 
+### Jornada
+
+Use a viagem de exemplo `src/journeyGuide/test/trip.json` se for fotografar a tela.
+
+- [ ] Em Minha viagem, importar o arquivo pelo app Arquivos. A prévia aparece antes de gravar.
+- [ ] Abrir Xangai. O nome 上海, o seletor de cidade e os três atalhos aparecem sem rolar.
+- [ ] Abrir uma ficha, tocar em Ouvir no Bund (外滩), trocar de mood e salvar. A tela não pula.
+- [ ] Confirmar uma hospedagem e mostrar o cartão do motorista. Só nome e endereço, legíveis a um braço de distância.
+- [ ] Tocar em Localizar. Nenhum aviso de permissão aparece antes de tocar em Marcar onde estou.
+- [ ] Negar a permissão uma vez: aparece "Mostrar endereço". Depois liberar em Ajustes e tentar de novo.
+- [ ] Marcar o ponto na porta, andar cerca de 200 metros e medir. Anotar a distância mostrada e a margem.
+- [ ] Mandar o app para o fundo e voltar. A distância antiga sumiu.
+- [ ] Abrir Amap e Apple Maps pelos links de uma ficha. Anotar se o lugar certo aparece.
+- [ ] Exportar o ponto em GPX e abrir no Organic Maps.
+- [ ] Em modo avião, com o app fechado e aberto de novo: cidade, ficha, áudio, plano, cartão do motorista e Preparar para a China.
+
 ### Cenas de viagem
 
 - [ ] Em Aeroporto, o passaporte e a mala aparecem, e Ouvir e Mostrar estão na tela sem rolar.

@@ -80,9 +80,10 @@ let report;
 try {
   const { check, knownFrom } = await load('/src/editorial/check.ts');
   const { NEW_STRINGS } = await load('/src/i18n/newStrings.ts');
+  const { JOURNEY_STRINGS } = await load('/src/journeyGuide/strings.ts');
   const content = await appContent(load);
   const installed = installedPacks(folder, { restore: true });
-  const waiting = Object.entries(NEW_STRINGS).filter(([, x]) => !x['zh-CN']).map(([k]) => k);
+  const waiting = Object.entries({ ...NEW_STRINGS, ...JOURNEY_STRINGS }).filter(([, x]) => !x['zh-CN']).map(([k]) => k);
   report = check(raw, knownFrom(content, installed, waiting), installed.find((p) => p.packId === raw?.packId) ?? null, flag('allow-removal'));
 } finally {
   await close();

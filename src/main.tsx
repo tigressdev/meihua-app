@@ -14,6 +14,8 @@ import './styles/practice.css';
 import './styles/editorial.css';
 import './styles/scene.css';
 import './styles/lexeme.css';
+import './styles/journey.css';
+import './journeyGuide/ui/portal.css';
 import App from './App';
 import { appStore } from './content/ContentProvider';
 import { domainsForPath } from './content/domains';

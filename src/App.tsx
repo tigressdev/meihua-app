@@ -8,6 +8,7 @@ import { Layout } from './components/Layout';
 import { ScrollToTop } from './components/ScrollToTop';
 import { Dictionary } from './routes/Dictionary';
 import * as Page from './routes/pages';
+import { JOURNEY_GUIDE } from './journeyGuide/flag';
 
 /** A page and the content it cannot do without; extras are asked for inside the page. */
 const needs = (page: ReactNode, ...domains: Domain[]) => <Need domains={domains}>{page}</Need>;
@@ -49,6 +50,8 @@ export function AppRoutes() {
         <Route path="g/:glyph" element={needs(<Page.GlyphPage />, 'DICTIONARY', 'KNOWLEDGE')} />
         <Route path="routes" element={needs(<Page.RoutesPage />, 'DICTIONARY', 'KNOWLEDGE')} />
         <Route path="journey" element={needs(<Page.Journey />, 'DICTIONARY')} />
+        {JOURNEY_GUIDE && <Route path="journey/plan" element={needs(<Page.PlanPage />, 'DICTIONARY')} />}
+        {JOURNEY_GUIDE && <Route path="journey/prepare" element={needs(<Page.PreparePage />, 'DICTIONARY')} />}
         <Route path="journey/:id" element={needs(<Page.City />, 'DICTIONARY', 'JOURNEY')} />
         <Route path="passport" element={needs(<Page.Passport />, 'DICTIONARY')} />
         <Route path="travel" element={needs(<Page.Travel />, 'TRAVEL', 'DICTIONARY')} />

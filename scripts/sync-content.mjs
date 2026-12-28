@@ -5,7 +5,7 @@
 // No source is modified. Merges follow extension/docs/CONTRATO.md and docs/EDITORIAL_IMPORT.md.
 // Internal pinyin and syllable keys are removed from every public file.
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { missingGlyphs } from './font-coverage.mjs';
@@ -54,13 +54,22 @@ const strip = (v) => {
   return v;
 };
 
-rmSync(out, { recursive: true, force: true });
+// Only what changed is written, and the folder itself stays: on Windows, a dev server that is watching it never
+// stops spinning once the folder has been taken away. Whatever this run did not produce is removed at the end.
 mkdirSync(out, { recursive: true });
+const made = new Set();
+const put = (file, text) => {
+  const path = join(out, file);
+  made.add(path);
+  if (existsSync(path) && readFileSync(path, 'utf8') === text) return;
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, text);
+};
 const digest = createHash('sha256');
 const write = (name, obj) => {
   const text = JSON.stringify(obj);
   digest.update(name).update(text);
-  writeFileSync(join(out, name), text);
+  put(name, text);
 };
 
 // --- What the editorial packs add to topics, articles, sources, pictures and words.
@@ -211,8 +220,7 @@ const MERGED = { 'culture-extension': editorial.articles, sources: editorial.sou
 if (hasExt) for (const n of EXT_FILES) write(`${n}.json`, MERGED[n] ?? xd(n));
 for (const [file, text] of editorial.bodies) {
   digest.update(file).update(text);
-  mkdirSync(dirname(join(out, file)), { recursive: true });
-  writeFileSync(join(out, file), text);
+  put(file, text);
 }
 
 // --- Art: manifest from the kit, approvals from art/approved.csv (outside the locked kit).
@@ -350,6 +358,10 @@ if (core.fontGap) console.warn(`Fonts: ${[...core.fontGap].length} character(s) 
 digest.update('core.json').update(JSON.stringify(core));
 const content = digest.digest('hex').slice(0, 16);
 const version = { kit: kitManifest.version, extension: extManifest?.version ?? null, status: extManifest?.status ?? kitManifest.status, content, audio: audioCounts, ...(packs.length ? { packs: packs.map((p) => `${p.packId}@${p.version}`) } : {}) };
-writeFileSync(join(out, 'version.json'), JSON.stringify(version));
-writeFileSync(join(out, 'core.json'), JSON.stringify({ version, ...core }));
+put('version.json', JSON.stringify(version));
+put('core.json', JSON.stringify({ version, ...core }));
+for (const e of readdirSync(out, { recursive: true, withFileTypes: true })) {
+  const path = join(e.parentPath, e.name);
+  if (e.isFile() && !made.has(path)) rmSync(path);
+}
 console.log(`Kit ${kitManifest.version}${extManifest ? ` + extension ${extManifest.version}` : ''} verified${packs.length ? `, ${packs.length} editorial pack(s)` : ''}. Content ${content}.`);

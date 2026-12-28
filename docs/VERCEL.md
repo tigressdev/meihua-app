@@ -22,7 +22,7 @@ git add .gitattributes; git add --renormalize kit extension
 | Output Directory | `dist` |
 | Install Command | padrão (`npm ci`, pelo lockfile) |
 | Node.js | `24.x`, definido em `engines` no `package.json` |
-| Variáveis de ambiente | nenhuma |
+| Variáveis de ambiente | nenhuma. `VITE_JOURNEY_GUIDE=off` desliga o guia da jornada, se for preciso |
 
 Projetos novos usam o Node 26 por padrão. O campo `engines` tem prioridade e mantém a versão testada ([documentação](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)).
 
@@ -63,6 +63,7 @@ O app não carrega nada de outros endereços: fontes, imagens e áudios vêm do 
 ## O que `vercel.json` faz
 
 - Rotas do app, como `/journey/W0001`, devolvem `index.html`.
+- `Permissions-Policy: geolocation=(self)` deixa só o próprio app pedir a posição. O Safari do iPhone não aplica esse cabeçalho; ali a proteção é o próprio código, que só pede depois de um toque.
 - Um arquivo que não existe em `content`, `assets`, `art`, `audio`, `media`, `culture`, `icons`, `licenses` ou `pwa` devolve **404**, nunca uma página HTML.
 - `sw.js` nunca fica em cache do navegador, para que as atualizações cheguem.
 - Arquivos com hash no nome ficam em cache por um ano; áudios e imagens, por um dia, com renovação em segundo plano.
@@ -73,6 +74,8 @@ O app não carrega nada de outros endereços: fontes, imagens e áudios vêm do 
 
 - [ ] A página inicial abre no Dicionário.
 - [ ] `/journey/W0001` abre direto e continua abrindo depois de recarregar.
+- [ ] `/journey/W0003?poi=W0003-poi-01` abre com a ficha do lugar.
+- [ ] Em Minha viagem não há calendário nenhum antes de importar um.
 - [ ] `/audio/nao-existe.mp3` responde 404.
 - [ ] `/media/song/song.mp3` responde 404.
 - [ ] Um áudio toca e uma foto de Cultura aparece com crédito.
@@ -81,4 +84,4 @@ O app não carrega nada de outros endereços: fontes, imagens e áudios vêm do 
 
 ## Atualizar durante a viagem
 
-Uma publicação nova não interrompe quem está usando o app: a versão nova é baixada ao lado e entra quando a pessoa toca em **Atualizar**. Evite publicar em dias de deslocamento. Se algo sair errado, o painel da Vercel volta à publicação de produção imediatamente anterior ([Instant Rollback](https://vercel.com/docs/instant-rollback)). No plano gratuito, só a uma versão atrás.
+Uma publicação nova não interrompe quem está usando o app: a versão nova é baixada ao lado e entra quando a pessoa toca em **Atualizar**. Evite publicar em dias de deslocamento. Se algo sair errado, o painel da Vercel volta à publicação de produção imediatamente anterior ([Instant Rollback](https://vercel.com/docs/instant-rollback)). No plano gratuito, só a uma versão atrás. Para tirar apenas o guia da jornada, publique com `VITE_JOURNEY_GUIDE=off` em vez de voltar a um build antigo: o antigo não abre o banco novo ([JOURNEY.md](JOURNEY.md#desligar)).

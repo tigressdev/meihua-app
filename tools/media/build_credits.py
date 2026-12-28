@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 
-from common import CREDITS, MANIFEST, RELATIONS, ROOT, STATE, kind_of, origin_of, public_src, read_json, records, rendition_paths, write_json
+from common import CREDITS, MANIFEST, PLACE_PHOTOS, RELATIONS, ROOT, STATE, kind_of, origin_of, public_src, read_json, records, rendition_paths, write_json
 
 
 def entity_index() -> dict[str, list[str]]:
@@ -33,6 +33,8 @@ def entity_index() -> dict[str, list[str]]:
         articles.add(a["id"])
         for m in a["mediaIds"]:
             add(m, f"cultureArticle:{a['id']}")
+    for place, link in read_json(PLACE_PHOTOS, {}).items():
+        add(link["media"], f"poi:{place}")
     for source, relation, target in read_json(RELATIONS, []):
         if relation != "illustratedBy":
             continue
@@ -46,7 +48,7 @@ def entity_index() -> dict[str, list[str]]:
 
 
 def attribution(record: dict, st: dict) -> str:
-    title = record["caption"]["en"]
+    title = record.get("title") or record["caption"]["en"]
     if origin_of(record) == "met":
         parts = [title, record["author"], st.get("creditLine"), "Open Access, CC0"]
     else:

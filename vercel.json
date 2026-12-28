@@ -1,6 +1,7 @@
 {
   "rewrites": [{ "source": "/((?!content/|assets/|art/|audio/|media/|icons/|licenses/|pwa/|.*\\.[A-Za-z0-9]+$).*)", "destination": "/index.html" }],
   "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "Permissions-Policy", "value": "geolocation=(self)" }] },
     {
       "source": "/sw.js",
       "headers": [

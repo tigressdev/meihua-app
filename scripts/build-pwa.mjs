@@ -61,11 +61,17 @@ const appFiles = [
 const gone = appFiles.filter((u) => !files.has(u));
 if (gone.length) throw new Error(`Missing from the build: ${gone.join(', ')}`);
 
+// A page that brings its own stylesheet would not open without a network: only the sheets of complete typefaces may stay out.
+const apart = [...files.keys()].filter((u) => /^\/assets\/[^/]+\.css$/.test(u) && !styles.includes(u) && readFileSync(join(dist, u), 'utf8').replace(/@font-face\s*\{[^}]*\}|\/\*[\s\S]*?\*\//g, '').trim());
+if (apart.length) throw new Error(`Stylesheets outside the app shell, import them in src/main.tsx: ${apart.join(', ')}`);
+
 // ---------------------------------------------------------------- packs
 const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const content = Object.fromEntries(APP_CONTENT.map((f) => [f.replace('.json', ''), json(join(dist, 'content', f))]));
 content.song = json(join(dist, 'media/song/pinyin.json'));
 content.relations = json(join(root, 'src/meihuaUX/relations.json'));
+content.guide = json(join(root, 'src/journeyGuide/data/guide.json'));
+content.placePhotos = json(join(root, 'src/journeyGuide/data/photos.json'));
 content.bodies = Object.fromEntries(content['culture-extension'].flatMap((a) => (a.bodySrc ? [[a.bodySrc, json(join(dist, 'content', a.bodySrc))]] : [])));
 /** The date of the source, so that building the same source twice gives the same files. */
 const createdAt = (() => {

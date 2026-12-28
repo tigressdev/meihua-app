@@ -621,13 +621,18 @@ check('no requests to paid or unknown services', paid.length === 0, paid.join(',
 }
 
 // Failure states: failed network and bad JSON for a content file.
-for (const [label, handler] of !on('failures') ? [] : [
-  ['failed network', (r) => r.fulfill({ status: 503, body: '' })],
-  ['bad JSON', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"characters": [' })],
+// `tries`: how often one visit asks for the file before it says so (two quiet retries for the network, none for bad data).
+for (const [label, tries, answer] of !on('failures') ? [] : [
+  ['failed network', 3, { status: 503, body: '' }],
+  ['bad JSON', 1, { status: 200, contentType: 'application/json', body: '{"characters": [' }],
 ]) {
   const ctx = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 } });
   const page = await ctx.newPage();
-  await page.route('**/content/dictionary.json', handler);
+  let answered = 0;
+  await page.route('**/content/dictionary.json', async (r) => {
+    await r.fulfill(answer);
+    answered++;
+  });
   await page.goto(`${BASE}/`);
   const alert = page.getByRole('alert');
   await alert.waitFor();
@@ -636,7 +641,11 @@ for (const [label, handler] of !on('failures') ? [] : [
   await page.locator('.mh-rail a').nth(3).click();
   await page.locator('.topic-tile').first().waitFor({ timeout: 8000 }).catch(() => {});
   check(`${label}: culture still opens`, (await page.locator('.topic-tile').count()) === 12);
+  // Coming back asks again by itself. The button to press is the one that stays after that has failed as well.
+  const before = answered;
   await page.goBack();
+  for (let i = 0; i < 100 && answered < before + tries; i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(100);
   await alert.waitFor();
   await page.unroute('**/content/dictionary.json');
   await alert.getByRole('button').click();

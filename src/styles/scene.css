@@ -643,7 +643,7 @@ html:has(.sheet[open]) {
 }
 
 @media (max-width: 760px) {
-  /* Itinerary, passport and travel mode are in the panel behind the place name. */
+  /* Itinerary, passport and travel mode are in the panel behind the place name; a city has its own bar, and links to both. */
   .subnav-scene {
     display: none;
   }

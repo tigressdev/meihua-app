@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { getDb, seal, tryWrite, type MeihuaDb } from './db';
 
-type Small = 'favorites' | 'travelPocket' | 'recentEntries' | 'bookmarks' | 'downloadPackages' | 'sessions' | 'learningState';
+type Small = 'favorites' | 'travelPocket' | 'recentEntries' | 'bookmarks' | 'downloadPackages' | 'sessions' | 'learningState' | 'journeyPlans' | 'journeyVisits' | 'journeyPins';
 type Row<N extends Small> = MeihuaDb[N]['value'];
 
 /**
@@ -17,6 +17,8 @@ export class Collection<N extends Small> {
   constructor(
     readonly name: N,
     private keyOf: (row: Row<N>) => string,
+    /** The key on disk, where it is not that same text. */
+    private diskKey: (key: string) => IDBValidKey = (k) => k,
   ) {}
 
   /** Reads the store once. Rows written before it finished win over what was on disk. */
@@ -64,7 +66,7 @@ export class Collection<N extends Small> {
     this.#set(next);
     return tryWrite(async (db) => {
       const tx = db.transaction(this.name, 'readwrite');
-      await Promise.all([...keys.map((k) => tx.store.delete(k)), seal(tx)]);
+      await Promise.all([...keys.map((k) => tx.store.delete(this.diskKey(k) as MeihuaDb[N]['key'])), seal(tx)]);
     });
   }
 
@@ -77,6 +79,13 @@ export class Collection<N extends Small> {
       const store = tx.store as unknown as { put(row: Row<N>): Promise<unknown> };
       await Promise.all([tx.store.clear(), ...rows.map((r) => store.put(r)), seal(tx)]);
     });
+  }
+
+  /** Shows rows that a transaction of the caller's own already wrote. Nothing goes to disk from here. */
+  reflect(rows: Row<N>[]) {
+    this.#ready = true;
+    this.#loaded ??= Promise.resolve();
+    this.#set(new Map(rows.map((r) => [this.keyOf(r), r])));
   }
 
   subscribe = (fn: () => void) => {
@@ -108,6 +117,14 @@ export const bookmarks = new Collection('bookmarks', (r) => r.id);
 export const downloadPackages = new Collection('downloadPackages', (r) => r.packageId);
 export const sessions = new Collection('sessions', (r) => r.id);
 export const learningState = new Collection('learningState', (r) => r.key);
+/** Written only by journeyGuide/store/journal.ts, which changes the three together. */
+export const journeyPlans = new Collection('journeyPlans', (r) => r.id);
+export const journeyVisits = new Collection(
+  'journeyVisits',
+  (r) => `${r.planId}|${r.poiId}`,
+  (k) => k.split('|'),
+);
+export const journeyPins = new Collection('journeyPins', (r) => r.id);
 
 export function useCollection<N extends Small>(c: Collection<N>): ReadonlyMap<string, Row<N>> {
   return useSyncExternalStore(c.subscribe, c.getSnapshot, c.getSnapshot);

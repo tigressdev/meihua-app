@@ -254,6 +254,14 @@ Fases 4.5, 5, 5.1, 6 e 6.1. Os detalhes estão em `docs/`; aqui fica o resumo.
 - Áudio editorial: planejado em `editorial/complements/*/audio-plan.json`, na pasta `viagem-seis`. Voz aprovada por Helen em 2026-12-24, pelas seis amostras. 176 planejados, 176 gerados e oferecidos.
 - Detalhes em `reports/viagem-6.1/RELATORIO.md`.
 
+**Jornada v4 (2026-12-27, sem commit)**
+- 61 lugares em onze cidades, com moods, fichas, mapas por nome, calendário, hospedagens, ponto de retorno e "Preparar para a China". Guia em `docs/JOURNEY.md`.
+- Banco local versão 2, com três tabelas novas. Backup geral sem nada da viagem; cópia privada à parte.
+- `VITE_JOURNEY_GUIDE=off` volta às páginas anteriores.
+- `scripts/sync-content.mjs` grava só o que mudou e não apaga mais a pasta: no Windows isso fazia o servidor do preview gastar processador sem parar.
+- Testes e medições em `reports/jornada-v4/RELATORIO.md`. Falta: iPhone real.
+- Fotos no pórtico: 49 dos 61 lugares com foto própria, 9 com foto da região só na ficha aberta, 3 com o ícone. 51 fotos novas do Wikimedia Commons, todas locais e nos pacotes offline ("Tudo disponível" foi de 78,3 para 94,7 MB). Relatório por lugar em `reports/fotos-portico/RELATORIO.md`. 330 testes unitários e 1.774 verificações de navegador.
+
 **Pendências editoriais novas**
-- 31. 314 textos novos da interface estão sem chinês, à espera de tradução aprovada: `reports/editorial/linguistic-backlog.csv`.
+- 31. 606 textos novos da interface e 72 textos do guia da jornada esperam tradução aprovada: `reports/editorial/linguistic-backlog.csv`.
 - 32. 255 relações prováveis entre caracteres esperam decisão; nenhuma aparece no app.

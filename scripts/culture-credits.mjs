@@ -11,7 +11,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p, fallback) => (existsSync(join(root, p)) ? JSON.parse(readFileSync(join(root, p), 'utf8')) : fallback);
 const manifest = read('src/data/media-manifest.json', []);
 const known = new Set(manifest.map((m) => m.id));
-const pending = [...read('src/meihuaUX/media.json', []), ...installedPacks(join(root, 'editorial')).flatMap((p) => p.media ?? [])]
+const pending = [...read('src/meihuaUX/media.json', []), ...read('src/data/media-extra.json', []), ...installedPacks(join(root, 'editorial')).flatMap((p) => p.media ?? [])]
   .filter((m) => !known.has(m.id))
   .map((m) => ({ ...m, sourcePage: m.url, origin: m.apiUrl || /metmuseum/.test(m.url) ? 'met' : 'commons', status: 'missing', kind: m.kind ?? (m.apiUrl ? 'artwork' : 'photograph') }));
 const onDisk = (src) => !!src && existsSync(join(root, 'public', src.replace(/^\//, '')));

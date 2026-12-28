@@ -42,6 +42,7 @@ Abra `http://localhost:4173`.
 | `npm run e2e:public` | As mesmas, menos as que dependem da gravação pessoal da música |
 | `npm run typecheck`, `npm run lint` | Tipos e regras de código |
 | `npm run validate:kit`, `npm run validate:extension` | Integridade dos pacotes linguísticos entregues |
+| `npm run validate:guide` | O guia da jornada e tudo o que ele cita |
 | `npm run validate:media` | Fotos, créditos e arquivos de imagem (precisa de Pillow) |
 | `npm run song:check` | Letra, tempos e camadas da música |
 | `npm run import:editorial -- <pacote.json> --dry-run` | Confere um pacote editorial sem instalar |
@@ -56,6 +57,7 @@ src/content          Leitura do acervo por domínio
 src/knowledge        Relações entre palavras, lugares, cenas, artigos e música
 src/learning         Exercícios, evidências e revisão espaçada (sem React)
 src/practice         Telas de prática
+src/journeyGuide     Guia dos 61 lugares, plano da viagem, hospedagens e ponto de retorno
 src/offline, src/sw  Downloads, estado da conexão e service worker
 src/persistence      Progresso, favoritos e preferências no aparelho, com backup
 src/routes           Uma página por arquivo
@@ -77,6 +79,7 @@ scripts/, tools/     Geração de conteúdo, auditorias, testes no navegador e f
 | [Modelo de conteúdo](docs/CONTENT_MODEL.md) | Arquivos, identificadores e regras do acervo |
 | [Grafo de conhecimento](docs/KNOWLEDGE_GRAPH.md) | Tipos de relação, origem e regras |
 | [Motor de aprendizagem](docs/LEARNING_ENGINE.md) | Exercícios, evidências e calendário de revisão |
+| [Guia da jornada](docs/JOURNEY.md) | Lugares, arquivo da viagem, posição, mapas e como desligar |
 | [Uso offline](docs/OFFLINE.md) | Instalar no iPhone, baixar pacotes e preparar a viagem |
 | [Imagens, áudios e fontes](docs/MEDIA_PIPELINE.md) | Trazer e conferir mídia |
 | [Testes em celular](docs/MOBILE_QA.md) | O que foi conferido e o roteiro para o aparelho real |

@@ -2,7 +2,7 @@ import { isAutoHidden, isHeard, type Content } from '../content/store';
 import type { Entry, Trilingual } from '../content/schemas';
 
 /** What can be saved. The id only points at existing content: nothing of the content is copied. */
-export const SAVED_KINDS = ['entry', 'city', 'landmark', 'scene', 'dialogue', 'article', 'song'] as const;
+export const SAVED_KINDS = ['entry', 'city', 'landmark', 'poi', 'scene', 'dialogue', 'article', 'song'] as const;
 export type SavedKind = (typeof SAVED_KINDS)[number];
 
 export function parseSaved(id: string): { kind: SavedKind; ref: string } | null {
@@ -70,14 +70,23 @@ export interface SavedView {
   kind: SavedKind;
   zh: string;
   text: Trilingual;
+  /** Set when the name beside the Chinese one exists in this language only, whatever the reader's. */
+  lang?: 'pt-BR';
   to: string;
   groups: Group[];
   /** The entry behind it, when there is one: reading guide, audio, card. */
   entry?: Entry;
 }
 
+/** A place of the journey guide, as a list outside the journey needs it. */
+export interface PlaceName {
+  cityId: string;
+  zh: string;
+  pt: string;
+}
+
 /** Fields that may not have arrived yet; a saved item they describe is simply not listed until then. */
-export type Names = Pick<Content, 'entries' | 'cityIds'> & Partial<Pick<Content, 'cityExt' | 'scenes' | 'dialogues' | 'articles' | 'music'>>;
+export type Names = Pick<Content, 'entries' | 'cityIds'> & Partial<Pick<Content, 'cityExt' | 'scenes' | 'dialogues' | 'articles' | 'music'>> & { places?: ReadonlyMap<string, PlaceName> };
 
 /** Null when the content no longer has it (or has not loaded it yet). */
 export function viewOf(c: Names, id: string): SavedView | null {
@@ -99,6 +108,10 @@ export function viewOf(c: Names, id: string): SavedView | null {
         if (h) return of(h.title, `/journey/${cityId}#hl-${h.id}`, ['travel', 'culture']);
       }
       return null;
+    case 'poi': {
+      const x = c.places?.get(p.ref);
+      return x ? { ...of({ 'pt-BR': x.pt, en: x.pt, 'zh-CN': x.zh }, `/journey/${x.cityId}?poi=${p.ref}`, ['travel']), lang: 'pt-BR' } : null;
+    }
     case 'scene': {
       const s = c.scenes?.find((x) => x.id === p.ref);
       return s ? of(s.title, `/travel/${s.id}`, ['travel', ...(BY_SCENE[s.id] ?? [])]) : null;

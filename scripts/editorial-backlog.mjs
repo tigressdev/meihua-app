@@ -17,6 +17,7 @@ const c = await appContent(load);
 const { knowledgeOf } = await load('/src/knowledge/registry.ts');
 const { FUTURE_RELATION_TYPES } = await load('/src/knowledge/types.ts');
 const { NEW_STRINGS } = await load('/src/i18n/newStrings.ts');
+const { JOURNEY_STRINGS } = await load('/src/journeyGuide/strings.ts');
 const k = knowledgeOf(c);
 const zh = (e) => e.text['zh-CN'];
 const lesson = new Map(c.characters.map((e) => [zh(e), e.id]));
@@ -71,9 +72,16 @@ if (noParts.length) add('component:not-registered', 'knowledge', `${noParts.leng
 const mapping = JSON.parse(readFileSync(join(root, 'public/media/song/mapping.json'), 'utf8'));
 if (/draft/.test(mapping.quality?.status ?? '')) add('song:mapping-status', 'music', 'public/media/song/mapping.json', 'Camadas em português e russo', 'pt-BR + ru', 'aprovação das traduções interpretativas', 'O próprio arquivo de mapeamento diz que essas traduções são interpretativas e não foram aprovadas como texto', 'A página da música continua como você a aprovou; falta apenas a revisão linguística das linhas em português e russo', 'P3');
 
+// ---- the journey guide exists in Portuguese only; its Chinese names and searches are complete.
+const guide = JSON.parse(readFileSync(join(root, 'src/journeyGuide/data/guide.json'), 'utf8'));
+for (const g of guide.cities) {
+  add(`guide:${g.cityId}`, 'journey', g.cityId, g.theme, 'en + zh-CN', 'theme', 'Frase de abertura da cidade só em português', `Capa de ${g.city} na Jornada; nos outros idiomas ela não aparece`, 'P3');
+  for (const p of g.places) add(`guide:${p.id}`, 'journey', p.id, `${p.name['zh-CN']} · ${p.name['pt-BR']}`, 'en + zh-CN', 'name.en, visitNotePt, planningTipPt, contextPt, durationLabelPt', 'Ficha do guia só em português', `${g.city}. Nos outros idiomas a ficha avisa que os detalhes estão em português`, 'P3');
+}
+
 // ---- interface strings without Chinese. The Chinese interface shows the reader's help language meanwhile.
-const source = readFileSync(join(root, 'src/i18n/newStrings.ts'), 'utf8');
-const PLACE = { 'loading and connection': 'avisos de carregamento', articles: 'artigos de cultura', pictures: 'fotografias e créditos', 'menu and connection': 'menu e estado da conexão', downloads: 'tela Disponível offline', connections: 'conexões e glossário', practice: 'prática', pocket: 'Meu bolso de viagem e cartões', 'settings and backup': 'preferências e backup' };
+const source = ['src/i18n/newStrings.ts', 'src/journeyGuide/strings.ts'].map((f) => readFileSync(join(root, f), 'utf8')).join('\n');
+const PLACE = { 'loading and connection': 'avisos de carregamento', articles: 'artigos de cultura', pictures: 'fotografias e créditos', 'menu and connection': 'menu e estado da conexão', downloads: 'tela Disponível offline', connections: 'conexões e glossário', practice: 'prática', pocket: 'Meu bolso de viagem e cartões', 'settings and backup': 'preferências e backup', 'guide: the city': 'Jornada, página da cidade', 'guide: a place': 'Jornada, ficha do lugar', 'guide: out to a map': 'Jornada, mapas externos', 'trip: today and the days': 'Jornada, dias da viagem', 'stay: hotels': 'Jornada, hospedagens', 'return: coming back to a point': 'Jornada, ponto de retorno', 'plan: calendar page': 'Minha viagem', 'prepare: before leaving': 'Preparar para a China' };
 let place = '';
 const placeOf = new Map();
 for (const line of source.split('\n')) {
@@ -82,8 +90,8 @@ for (const line of source.split('\n')) {
   const key = /^ {2}(\w+): \{/.exec(line);
   if (key) placeOf.set(key[1], place);
 }
-const travel = new Set(['Meu bolso de viagem e cartões', 'prática', 'conexões e glossário']);
-for (const [key, s] of Object.entries(NEW_STRINGS)) {
+const travel = new Set(['Meu bolso de viagem e cartões', 'prática', 'conexões e glossário', 'Jornada, página da cidade', 'Jornada, ficha do lugar', 'Jornada, dias da viagem', 'Jornada, hospedagens', 'Jornada, ponto de retorno', 'Jornada, mapas externos']);
+for (const [key, s] of Object.entries({ ...NEW_STRINGS, ...JOURNEY_STRINGS })) {
   if (s['zh-CN'] || c.chinese[key]) continue;
   const where = placeOf.get(key) ?? 'interface';
   add(`ui:${key}`, 'interface', key, s['pt-BR'], 'zh-CN', `ui.${key}`, 'Texto novo da interface sem redação aprovada em chinês', `${where}. Em inglês: ${s.en}`, travel.has(where) ? 'P3' : 'P4');

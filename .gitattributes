@@ -5,3 +5,5 @@ kit/** -text
 extension/** -text
 # Supplied with an editorial pack and checked by hash as well.
 editorial/complements/** -text
+# The journey guide as delivered: scripts/check-guide.mjs compares its hash before every build.
+src/journeyGuide/data/guide.json -text

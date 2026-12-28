@@ -1,7 +1,7 @@
 import type { LucideIcon } from 'lucide-react';
 
-/** The 23 drawings of the mobile proposal: 24-unit grid, one path each, coloured by the text around them. */
-const PATHS = {
+/** The drawings of the mobile proposal, and seven more for the journey: 24-unit grid, one path each, coloured by the text around them. */
+export const PATHS = {
   passport: 'M6 3h11q2 0 2 2v14q0 2-2 2H6q-2 0-2-2V5q0-2 2-2ZM4 18h15M7.5 10a4 4 0 1 0 8 0a4 4 0 1 0-8 0M8 10h7M11.5 6q-3 4 0 8q3-4 0-8',
   gate: 'M3 21V4q0-1 1-1h16q1 0 1 1v17M3 7h18M6 21v-8h3v8M15 21v-8h3v8M2 21h6m8 0h6M9 10h6m-2-2 2 2-2 2',
   customs: 'M3 15h18v3H3zM5 18v3m14-3v3M6 15v-2q0-3 4-3t4 3v2M7 6a3 3 0 0 0 6 0M6 5l4-3 4 3H6M17 12l1.5 1.5L22 10',
@@ -25,6 +25,13 @@ const PATHS = {
   pocket: 'M5 4h14l1 12q-8 10-16 0ZM5 8h14M10 12h4',
   pause: 'M9 5v14m6-14v14',
   list: 'M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1',
+  peaks: 'M2 19 9 5l4 8 3-5 6 11ZM7 9l2 2 2-2',
+  chip: 'M6 6h12v12H6ZM10 10h4v4h-4ZM9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3',
+  tea: 'M3 10h14v3q0 6-7 6t-7-6ZM17 11h2q5 2-3 5M8 7Q5 5 8 3M13 7q-3-2 0-4M3 21h15',
+  leaf: 'M4 20 15 9M6 17Q0 7 20 4 21 22 6 17Z',
+  camera: 'M3 7h5l2-3h4l2 3h5v13H3ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+  locate: 'M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0ZM12 2v4m0 12v4M2 12h4m12 0h4M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  stay: 'M3 20V4m0 13h18v3m0-3v-4q0-3-3-3h-6v7M3 14h9M9 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
 } as const;
 
 export type IconName = keyof typeof PATHS;

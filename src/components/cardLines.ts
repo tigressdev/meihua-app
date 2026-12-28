@@ -5,12 +5,13 @@
  */
 const CLOSING = /^[\p{Pe}\p{Pf}\p{Po}]+$/u;
 
-export function cardPieces(zh: string): string[] {
+/** `name`: the name of a place. There 门, 区 or 山 alone on a line would read as a word of its own, so it stays with what comes before. */
+export function cardPieces(zh: string, name = false): string[] {
   const Segmenter = (Intl as { Segmenter?: typeof Intl.Segmenter }).Segmenter;
   const parts = Segmenter ? [...new Segmenter('zh', { granularity: 'word' }).segment(zh)].map((s) => s.segment) : [...zh];
   const out: string[] = [];
   for (const p of parts) {
-    if (out.length && CLOSING.test(p)) out[out.length - 1] += p;
+    if (out.length && (CLOSING.test(p) || (name && size(p) === 1))) out[out.length - 1] += p;
     else out.push(p);
   }
   return out;
@@ -19,7 +20,9 @@ export function cardPieces(zh: string): string[] {
 /** A full stop or comma at the end of a line fills half its square: it may hang out of the line. */
 export const hangs = (s: string) => /[。，、；：！？]$/u.test(s);
 const size = (s: string) => [...s].length;
-const measure = (s: string) => size(s) - (hangs(s) ? 0.5 : 0);
+/** What the end of a line does not need: half a full stop, or the space between the two parts of a name. */
+const spare = (s: string) => (hangs(s) ? 0.5 : /\s$/u.test(s) ? 1 : 0);
+const measure = (s: string) => size(s) - spare(s);
 
 /** The pieces over `lines` lines, the longest line as short as possible. */
 export function splitInto(pieces: string[], lines: number): string[] {
@@ -27,7 +30,7 @@ export function splitInto(pieces: string[], lines: number): string[] {
   const k = Math.min(lines, n);
   const at = [0];
   for (const p of pieces) at.push(at.at(-1)! + size(p));
-  const span = (a: number, b: number) => at[b]! - at[a]! - (hangs(pieces[b - 1]!) ? 0.5 : 0);
+  const span = (a: number, b: number) => at[b]! - at[a]! - spare(pieces[b - 1]!);
   // best[l][i]: shortest possible longest line for the first i pieces on l lines, and where the last one starts.
   const best: { w: number; from: number }[][] = [at.map((_, i) => ({ w: i ? Infinity : 0, from: 0 }))];
   for (let l = 1; l <= k; l++) {
@@ -58,8 +61,8 @@ export interface CardLayout {
 }
 
 /** The arrangement with the largest type that fits a box of this size (never under 40 px, nor over 176 px). */
-export function layoutCard(zh: string, width: number, height: number): CardLayout {
-  const pieces = cardPieces(zh);
+export function layoutCard(zh: string, width: number, height: number, name = false): CardLayout {
+  const pieces = cardPieces(zh, name);
   let best: CardLayout | null = null;
   for (let l = 1; l <= Math.min(6, pieces.length); l++) {
     const lines = splitInto(pieces, l);

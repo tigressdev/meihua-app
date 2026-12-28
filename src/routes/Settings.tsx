@@ -3,10 +3,12 @@ import { useEffect, useState, type ChangeEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { SpeedControl } from '../audio/SpeedControl';
 import { HelpSelect, LOCALE_NAMES } from '../components/Layout';
+import { handFile } from '../components/handFile';
 import { say } from '../components/Toaster';
 import { useContent } from '../content/ContentProvider';
 import { LOCALES, type Locale } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
+import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 import { useConnectionLine } from '../offline/status';
 import { currentData, exportBackup, importBackup, preview, readBackup, undoImport, type Backup, type PreviewRow } from '../persistence/backup';
 import { isDurable } from '../persistence/db';
@@ -90,22 +92,7 @@ function BackupSection({ contentVersion, durable }: { contentVersion: string; du
 
   const save = async () => {
     const { name, text } = await exportBackup(contentVersion);
-    const file = new File([text], name, { type: 'application/json' });
-    // On a phone the share sheet can put the file in Files or send it on; a plain download may not.
-    if (navigator.canShare?.({ files: [file] }) && matchMedia('(pointer: coarse)').matches) {
-      try {
-        await navigator.share({ files: [file] });
-        return;
-      } catch (e) {
-        if (e instanceof DOMException && e.name === 'AbortError') return;
-      }
-    }
-    const url = URL.createObjectURL(file);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = name;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    if ((await handFile(name, text, 'application/json')) !== 'saved') return;
     say(t('backupSaved', { name }));
   };
 
@@ -137,6 +124,11 @@ function BackupSection({ contentVersion, durable }: { contentVersion: string; du
     <section aria-labelledby="backup-h" className="backup">
       <h2 id="backup-h">{t('backup')}</h2>
       <p>{t('backupNote')}</p>
+      {JOURNEY_GUIDE && (
+        <p>
+          {t('backupTrip')} <Link to="/journey/plan#private">{t('backupTripCopy')}</Link>
+        </p>
+      )}
       {!durable && (
         <p className="pack-trouble" role="status">
           <CircleAlert {...icon} /> {t('notDurable')}

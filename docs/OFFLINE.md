@@ -6,10 +6,13 @@
 2. Toque em Compartilhar e em **Adicionar à Tela de Início**. Se aparecer a opção de abrir como app web, deixe ligada.
 3. Abra o Meihua **pelo ícone**, não pelo Safari. O app instalado tem um espaço próprio: o que foi baixado no Safari não aparece nele.
 4. Se você já usava o app no Safari, salve uma cópia lá (Preferências, Cópia de segurança) e abra essa cópia no app instalado.
-5. Em **Preferências e downloads**, abra **Disponível offline** e baixe os pacotes. "Tudo disponível" ocupa cerca de 76 MB sem a gravação da música.
+5. Em **Preferências e downloads**, abra **Disponível offline** e baixe os pacotes. "Tudo disponível" ocupa cerca de 98 MB sem a gravação da música.
 6. Toque em **Começar o ensaio**. Ele abre cada arquivo guardado sem usar a rede.
 7. Ative o modo avião, feche o app, abra pelo ícone e confira a busca, um áudio, um cartão de viagem e uma foto.
 8. Salve uma cópia de segurança fora do aparelho.
+9. Em **Minha jornada, Preparar para a China**, siga a lista até o fim. Ela junta os passos acima e confere calendário, hospedagens, mapas e localização.
+
+O calendário e as hospedagens entram por **Minha viagem, Importar plano**, no app instalado. Eles não passam do computador para o iPhone sozinhos: leve o arquivo em um pendrive (exFAT ou FAT32) aberto pelo [app Arquivos](https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios), ou pelo iCloud Drive, sabendo que aí uma cópia passa pela Apple. Apague a cópia que sobrar no caminho. Depois salve a **cópia privada**, que é separada da cópia de segurança.
 
 Repita o ensaio na véspera. Nenhum navegador promete guardar arquivos para sempre: com pouco espaço, o iPhone pode apagar os pacotes. O passo 7 ainda não foi feito em um iPhone real durante o desenvolvimento.
 
@@ -17,12 +20,14 @@ Repita o ensaio na véspera. Nenhum navegador promete guardar arquivos para semp
 
 | Cache | Conteúdo | Quem apaga |
 | --- | --- | --- |
-| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios (cerca de 2,2 MB) | a versão seguinte, depois de instalada por completo |
+| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios e o guia da jornada (cerca de 2,7 MB) | a versão seguinte, depois de instalada por completo |
 | `meihua-packs-v1` | arquivos dos pacotes baixados | o botão Remover |
 | `meihua-seen-v1` | até 300 áudios e fotos vistos com internet | os mais antigos saem sozinhos |
 | `meihua-personal-v1` | a gravação que a pessoa trouxe do aparelho | o botão Apagar a gravação daqui |
 
-Progresso, favoritos e bolso ficam no IndexedDB. Remover um pacote nunca os apaga.
+Progresso, favoritos, bolso, calendário, hospedagens e pontos de retorno ficam no IndexedDB, nunca nos caches acima. Remover um pacote nunca os apaga.
+
+Os mapas do Amap e da Apple não fazem parte do app e não funcionam só porque o Meihua foi baixado. Baixe os mapas da região dentro do aplicativo de mapas.
 
 ## Pacotes
 
@@ -51,7 +56,11 @@ npm run build
 node scripts/e2e-all.mjs --suites=offline
 ```
 
-A suíte desliga o servidor de verdade e confere recarga, rota interna, reabertura, busca, áudio, salto no áudio, fotos, favoritos, exercícios, retomada de download, atualização, atualização com falha e falta de espaço.
+```powershell
+node scripts/e2e-all.mjs --suites=journey --parts=offline
+```
+
+A segunda baixa duas cidades, desliga o servidor e abre as fichas, os áudios, o plano e o cartão do motorista. A primeira desliga o servidor de verdade e confere recarga, rota interna, reabertura, busca, áudio, salto no áudio, fotos, favoritos, exercícios, retomada de download, atualização, atualização com falha e falta de espaço.
 
 `npm run serve -- --host` mostra o app a um celular na mesma rede, mas por `http` o navegador não instala nem guarda nada: serve só para ver as telas. Para testar offline no iPhone é preciso `https`, com uma publicação de teste ou `node scripts/serve.mjs --host --https=certificado.pem,chave.pem` e um certificado que o iPhone aceite.
 

@@ -69,7 +69,8 @@ export function domainsForPath(pathname: string, search = ''): Domain[] {
     case 'pronunciation':
       return ['DICTIONARY', 'KNOWLEDGE', 'PRONUNCIATION'];
     case 'journey':
-      return b ? ['DICTIONARY', 'JOURNEY'] : ['DICTIONARY'];
+      // The calendar and the preparation only need the names of the cities.
+      return b && b !== 'plan' && b !== 'prepare' ? ['DICTIONARY', 'JOURNEY'] : ['DICTIONARY'];
     case 'travel':
     case 'pocket':
       return ['DICTIONARY', 'TRAVEL'];

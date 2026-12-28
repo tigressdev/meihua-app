@@ -144,7 +144,9 @@
   cursor: pointer;
 }
 .toast .toast-action {
+  flex: none;
   padding: 0 10px;
+  white-space: nowrap;
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 3px;

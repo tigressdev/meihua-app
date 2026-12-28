@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUp, Briefcase, Pin, PinOff, Signpost, Star } from 'lucide-react';
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
@@ -10,33 +10,54 @@ import { useContent, useSoft } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
+import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 import { PracticeLink } from '../practice/PracticeLink';
 import { bookmarks, favorites, recentEntries, travelPocket, useCollection } from '../persistence/collection';
 import { ItemMenu, PocketMenuItem, SaveMenuItem, StudyMenuItem } from '../pocket/SaveButton';
 import { moveInPocket, pocketRows, setPinned } from '../pocket/saved';
 import { isHeard } from '../content/store';
-import { arrange, canShow, GROUPS, viewOf, type Group, type Order, type SavedView } from '../pocket/items';
+import { arrange, canShow, GROUPS, viewOf, type Group, type Names, type Order, type SavedView } from '../pocket/items';
 
 const icon = { size: 20, strokeWidth: 1.7, 'aria-hidden': true } as const;
 
-/** Names of saved things come from four areas; whatever has arrived is listed. */
+/** The names of the guide's places, asked for only when one of them is saved. */
+function usePlaceNames(): Names['places'] {
+  const saved = useCollection(favorites);
+  const pocket = useCollection(travelPocket);
+  const wanted = JOURNEY_GUIDE && [...saved.keys(), ...pocket.keys()].some((id) => id.startsWith('poi:'));
+  const [names, setNames] = useState<Names['places']>();
+  useEffect(() => {
+    if (!wanted || names) return;
+    let alive = true;
+    // Without the file (a first visit that lost the network) the other saved things are listed all the same.
+    void import('../journeyGuide/names').then((m) => alive && setNames(m.placeNames), () => {});
+    return () => {
+      alive = false;
+    };
+  }, [wanted, names]);
+  return names;
+}
+
+/** Names of saved things come from five areas; whatever has arrived is listed. */
 export function useSavedView(): (id: string) => SavedView | null {
   const c = useContent();
   const journey = useSoft('JOURNEY');
   const travel = useSoft('TRAVEL');
   const culture = useSoft('CULTURE');
   const music = useSoft('MUSIC');
+  const places = usePlaceNames();
   return useMemo(() => {
-    const names = {
+    const names: Names = {
       entries: c.entries,
       cityIds: c.cityIds,
       ...(journey ? { cityExt: c.cityExt } : {}),
       ...(travel ? { scenes: c.scenes, dialogues: c.dialogues } : {}),
       ...(culture ? { articles: c.articles } : {}),
       ...(music ? { music: c.music } : {}),
+      ...(places ? { places } : {}),
     };
     return (id: string) => viewOf(names, id);
-  }, [c, journey, travel, culture, music]);
+  }, [c, journey, travel, culture, music, places]);
 }
 
 /** Cards of the pocket, ready to hold up. */
@@ -92,7 +113,7 @@ export function Pocket() {
                   <PocketText v={v}>
                     <Zh className="pocket-zh">{v.zh}</Zh>
                     {locale !== 'zh-CN' && (
-                      <span className="phrase-gloss" lang={locale}>
+                      <span className="phrase-gloss" lang={v.lang ?? locale}>
                         {pick(v.text)}
                       </span>
                     )}
@@ -200,7 +221,7 @@ function Favourites() {
                 ) : (
                   <Link to={v.to} className="fav-text">
                     <Zh className="entry-link-zh">{v.zh}</Zh>
-                    {locale !== 'zh-CN' && <span lang={locale}>{pick(v.text)}</span>}
+                    {locale !== 'zh-CN' && <span lang={v.lang ?? locale}>{pick(v.text)}</span>}
                     <span className="muted small">{t(`kind_${v.kind}`)}</span>
                   </Link>
                 )}

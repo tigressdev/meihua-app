@@ -3,18 +3,19 @@ import { useContent } from '../content/ContentProvider';
 import type { LocalMedia } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 
-const url = (src: string) => `${import.meta.env.BASE_URL}${src.replace(/^\//, '')}`;
+/** Address of a file of public/, wherever the app is served from. */
+export const fileUrl = (src: string) => `${import.meta.env.BASE_URL}${src.replace(/^\//, '')}`;
 
 /** A strip much wider than tall (a panorama) is shown at its own height and slides sideways. */
 export const isPanorama = (m: Pick<LocalMedia, 'width' | 'height'>) => m.width / m.height > 3;
 
 export const srcSetOf = (m: LocalMedia) => {
   // A small original gives two equal sizes; listing the same width twice is invalid.
-  return [m.thumbnailSrc, m.cardSrc, m.readingSrc].flatMap((s, i) => (m.widths.indexOf(m.widths[i]!) === i ? [`${url(s)} ${m.widths[i]}w`] : [])).join(', ');
+  return [m.thumbnailSrc, m.cardSrc, m.readingSrc].flatMap((s, i) => (m.widths.indexOf(m.widths[i]!) === i ? [`${fileUrl(s)} ${m.widths[i]}w`] : [])).join(', ');
 };
 
 /** Card-sized file for covers; a panorama needs its full size to fill a short, wide box. */
-export const coverSrc = (m: LocalMedia) => url(isPanorama(m) ? m.readingSrc : m.cardSrc);
+export const coverSrc = (m: LocalMedia) => fileUrl(isPanorama(m) ? m.readingSrc : m.cardSrc);
 
 /**
  * A documentary photograph or a museum reproduction, saved in the app and labelled as what it is.
@@ -48,7 +49,7 @@ export function DocPicture({ id, fallback }: { id: string; fallback: string }) {
       width={local!.width}
       height={local!.height}
       style={local!.tint ? { backgroundColor: local!.tint } : undefined}
-      src={url(pano ? local!.readingSrc : local!.cardSrc)}
+      src={fileUrl(pano ? local!.readingSrc : local!.cardSrc)}
       srcSet={pano ? undefined : srcSetOf(local!)}
       sizes={pano ? undefined : '(min-width: 860px) 700px, 100vw'}
       alt={pick(m.caption)}
