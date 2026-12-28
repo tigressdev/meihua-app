@@ -24,6 +24,7 @@ Cada leitura tem `topic`, `zh`, `author`, `title`, `body`, `lines` (o verso e a 
 - O verso fica como o poeta escreveu. A linha de baixo é uma versão de leitura, não uma tradução palavra por palavra. Em chinês, é uma paráfrase moderna. Nenhuma das duas é gerada de novo.
 - As leituras não criam verbetes nem áudio.
 - Toda leitura mostra a sua fonte. Dois endereços ficam em `http` porque o certificado do site não vale para o nome dele, e o navegador mostraria um aviso: `njtb.gov.cn` e `english.scio.gov.cn`.
+- Elas vêm depois da abertura do tema. No artigo de história, que abre direto, a foto continua logo abaixo do título.
 - A busca do índice de Cultura lê tudo, em qualquer idioma.
 - O verso usa a LXGW WenKai. Texto novo em chinês pede refazer o recorte das fontes: `node scripts/font-coverage.mjs --write` e `tools/fonts/subset_fonts.py`.
 

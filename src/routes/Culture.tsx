@@ -171,7 +171,6 @@ export function CultureArticle() {
           {pick(a.subtitle)}
         </p>
       )}
-      {OPEN_ON[key] === a.id && <Atlas topic={key} />}
       <MediaVisuals ids={a.mediaIds} fallback={cityArt(c, a.cityIds[0]) || topicArt(c, key)} />
       <p lang={locale} className="lead">
         {pick(a.body)}
@@ -197,6 +196,8 @@ export function CultureArticle() {
           <ArticleText key={a.id} article={a} />
         </Suspense>
       )}
+      {/* The topic opens on this article, so its readings are here as well, after the introduction, as on the page of the topic. */}
+      {OPEN_ON[key] === a.id && <Atlas topic={key} />}
       <aside className="editorial">
         <p className="eyebrow">{t('cultureObserve')}</p>
         <p lang={locale}>{pick(a.observe)}</p>
