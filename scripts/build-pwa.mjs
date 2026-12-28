@@ -57,6 +57,8 @@ const appFiles = [
   ...[...files.keys()].filter((u) => u.startsWith('/icons/')),
   // The three drawings of the first visit with Xiaomei, which may be the first thing opened without a network.
   ...['tour-xiaomei', 'hero', 'city-02'].map((f) => `/art/${f}.webp`),
+  // The stamps of the passport: all of them are on one page, whichever cities were downloaded.
+  ...[...files.keys()].filter((u) => u.startsWith('/meihua/')),
   '/favicon.svg',
   '/manifest.webmanifest',
 ];

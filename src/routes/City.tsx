@@ -528,7 +528,7 @@ function CitySummary({ stop }: { stop: JourneyStop }) {
       <StampControl stop={stop} />
       <p className="muted small">{t('jg_stampNote')}</p>
       <Link to="/passport" className="jg-quiet-link">
-        {t('passport')} <Icon of={ArrowRight} size={18} />
+        <Icon of="passport" /> {t('passport')} <Icon of={ArrowRight} size={18} />
       </Link>
     </section>
   );

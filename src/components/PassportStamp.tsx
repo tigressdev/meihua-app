@@ -1,7 +1,10 @@
+import { useState } from 'react';
 import { dayLabel } from '../journeyGuide/core/chinaTime';
 import { useLocale } from '../i18n/locale';
+import { InkStamp } from '../meihuaJourney/InkStamp';
+import { inkOf } from '../meihuaJourney/passport';
 
-/** One drawing for each city, in the line of the app's own icons: what a traveller recognises it by. */
+/** One small drawing for each city, for the stamp that is set in type. */
 const MOTIFS: Record<string, string> = {
   W0001: 'M24 1v3M17 9q5-1 7-5q2 4 7 5ZM13 16q7-1 11-6q4 5 11 6ZM9 23q10-1 15-6q5 5 15 6ZM14 23v3m20-3v3M7 26h34',
   W0002: 'M6 26V12h36v14ZM6 12V8h4v4m4 0V8h4v4m4 0V8h4v4m4 0V8h4v4m4 0V8h4v4M19 26v-4a5 5 0 0 1 10 0v4',
@@ -16,9 +19,23 @@ const MOTIFS: Record<string, string> = {
   W0011: 'M24 1l4 8v17h-8V9ZM24 9v17M10 26V14h6v12M33 26V11l6 3v12M4 26h40',
 };
 
-/** A passport stamp set in type with the real, checked city name from journey.json, and the day it was pressed. */
-export function PassportStamp({ text, city, day, faded = false, fresh = false }: { text: string; city?: string; day?: string; faded?: boolean; fresh?: boolean }) {
+interface Props {
+  text: string;
+  /** null is the award for all the cities. */
+  city?: string | null;
+  day?: string;
+  faded?: boolean;
+  fresh?: boolean;
+}
+
+/**
+ * The stamp of a city in the passport: the drawing in ink or, when its file cannot be read, one set in type with the
+ * checked name from journey.json. Decorative in both forms: the name, the day and the state are in words beside it.
+ */
+export function PassportStamp({ text, city, day, faded = false, fresh = false }: Props) {
   const { locale } = useLocale();
+  const [failed, setFailed] = useState(false);
+  if (city !== undefined && !failed && inkOf(city)) return <InkStamp city={city} earned={!faded} fresh={fresh} onError={() => setFailed(true)} />;
   const motif = city ? MOTIFS[city] : undefined;
   return (
     <span className={`pstamp ${faded ? 'pstamp-faded' : ''} ${fresh ? 'pstamp-fresh' : ''}`} aria-hidden="true">

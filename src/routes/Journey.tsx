@@ -1,18 +1,22 @@
 import { ArrowDown, ArrowUp, RotateCcw, Stamp } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ArtSlot } from '../components/ArtSlot';
+import { Icon } from '../components/Icon';
 import { PassportStamp } from '../components/PassportStamp';
 import { Zh } from '../components/Zh';
 import { useContent } from '../content/ContentProvider';
 import { CITY_COORDS } from '../content/geo';
 import type { JourneyStop } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
+import { dayLabel } from '../journeyGuide/core/chinaTime';
 import { CityDates, NextStop, TripLinks } from '../journeyGuide/ui/NextStop';
+import { passportState } from '../meihuaJourney/passport';
 import { DestinationCard } from '../scenes/DestinationCard';
 import { move, updateProgress, useProgress } from '../state/progress';
 import { useOrderedStops } from '../state/stops';
 import { usePhone } from '../state/usePhone';
 import { JOURNEY_GUIDE } from '../journeyGuide/flag';
+import { StampAward } from './cityParts';
 
 const icon = { size: 24, strokeWidth: 1.7, 'aria-hidden': true } as const;
 
@@ -93,7 +97,9 @@ export function Journey() {
             </button>
           )}
           <p>
-            <Link to="/passport">{t('tripOpenPassport')} →</Link>
+            <Link to="/passport" className="icon-line">
+              <Icon of="passport" /> {t('tripOpenPassport')}
+            </Link>
           </p>
         </section>
       </div>
@@ -147,40 +153,45 @@ export function Passport() {
   const { t, pick, locale } = useLocale();
   const p = useProgress();
   const stops = useOrderedStops();
-  const validStamps = stops.filter((s) => p.stamps.includes(s.city)).length;
+  const { count, total, bonus } = passportState(new Set(p.stamps));
   const nextStop = stops.find((s) => !p.stamps.includes(s.city));
   return (
-    <div className="page">
+    <div className="page passport">
       <h1>{t('passport')}</h1>
       <p className="muted" lang={locale}>
         {pick(c.nav.passport.description)}
       </p>
-      <p>
-        {validStamps} / {stops.length}
-      </p>
-      {nextStop && (
-        <p>
+      <div className="passport-top">
+        <p className="passport-count">
+          <Icon of="passport" size={26} /> {count} / {total}
+        </p>
+        {nextStop && (
           <Link className="btn btn-primary" to={`/journey/${nextStop.city}`}>
             {t('tripNext')}: <Zh>{nextStop.stamp}</Zh>
           </Link>
-        </p>
-      )}
+        )}
+      </div>
       <ul className="passport-grid">
         {stops.map((s) => {
           const on = p.stamps.includes(s.city);
           const city = c.entries.get(s.city);
+          const day = on && p.stampedOn?.[s.city];
           return (
             <li key={s.city}>
               <Link to={`/journey/${s.city}`} className={`passport-cell ${on ? '' : 'passport-empty'}`}>
                 <PassportStamp text={s.stamp} city={s.city} day={p.stampedOn?.[s.city]} faded={!on} />
-                <span lang={locale}>{city && locale !== 'zh-CN' ? pick(city.text) : ''}</span>
-                <span className="sr-only">{on ? t('tripStamped') : t('tripNotVisited')}</span>
+                <span className="passport-name">
+                  <Zh>{city?.text['zh-CN'] ?? s.stamp}</Zh> {city && locale !== 'zh-CN' && <span lang={locale}>{pick(city.text)}</span>}
+                </span>
+                <span className="passport-state">{on ? t('tripStamped') : t('tripNotVisited')}</span>
+                {day && <span className="passport-day">{dayLabel(day, locale, { day: '2-digit', month: '2-digit', year: 'numeric' })}</span>}
               </Link>
             </li>
           );
         })}
       </ul>
-      {p.stamps.length === 0 && <p>{t('noStamps')}</p>}
+      {count === 0 && <p>{t('noStamps')}</p>}
+      <StampAward earned={bonus} as="h2" />
     </div>
   );
 }

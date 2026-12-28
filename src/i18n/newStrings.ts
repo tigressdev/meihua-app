@@ -17,6 +17,13 @@ export const NEW_STRINGS = {
   readingHelpNote: { 'pt-BR': 'O app ainda não tem uma leitura escrita em letras russas.', en: 'The app has no reading written in Russian letters yet.', ru: 'Чтения русскими буквами в приложении пока нет.' },
   /** A topic of the dictionary, beside the ones that the kit names in ui.json. */
   nationality: { 'pt-BR': 'Nacionalidades', en: 'Nationalities', 'zh-CN': '国籍', ru: 'Национальности' },
+  /* ---- the passport and the words of a place (v7) ---- */
+  placeWords: { 'pt-BR': 'Palavras deste lugar', en: 'Words for this place', 'zh-CN': '景点相关词汇', ru: 'Слова для этого места' },
+  backPlace: { 'pt-BR': 'Voltar ao local', en: 'Back to the place', 'zh-CN': '返回景点', ru: 'Назад к месту' },
+  backHill: { 'pt-BR': 'Voltar à colina', en: 'Back to the hill', 'zh-CN': '返回梅花山', ru: 'Вернуться к холму' },
+  stampAward: { 'pt-BR': 'Carimbo especial Meihua', en: 'Special Meihua stamp', 'zh-CN': '梅花纪念章', ru: 'Особый штамп Мэйхуа' },
+  stampHint: { 'pt-BR': 'Colecione os 11 carimbos das cidades.', en: 'Collect all 11 city stamps.', 'zh-CN': '集齐11座城市的印章。', ru: 'Соберите штампы всех 11 городов.' },
+  stampAll: { 'pt-BR': 'Os 11 carimbos das cidades estão no seu passaporte.', en: 'All 11 city stamps are in your passport.', 'zh-CN': '11座城市的印章已集齐。', ru: 'Все 11 штампов городов уже в вашем паспорте.' },
   group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },
