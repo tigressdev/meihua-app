@@ -12,6 +12,7 @@ import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
 import { PracticeLink } from '../practice/PracticeLink';
 import type { Article, Trilingual } from '../content/schemas';
+import { Atlas, atlasText } from './album/Atlas';
 
 const hay = (...tri: Trilingual[]) => fold(tri.flatMap(allTexts).join(' '));
 
@@ -28,7 +29,7 @@ export function Culture() {
     () =>
       c.culture.map((x) => {
         const articles = c.articlesByTopic.get(x.key) ?? [];
-        return { x, articles, text: hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body, ...(a.subtitle ? [a.subtitle] : []), ...(a.summary ? [a.summary] : [])])) };
+        return { x, articles, text: fold(atlasText(x.key)) + ' ' + hay(x.title, x.body, ...articles.flatMap((a) => [a.title, a.body, ...(a.subtitle ? [a.subtitle] : []), ...(a.summary ? [a.summary] : [])])) };
       }),
     [c],
   );
@@ -96,6 +97,7 @@ export function CultureTopic() {
       <p lang={locale} className="lead">
         {pick(topic.body)}
       </p>
+      <Atlas topic={key} />
       <LexemeList ids={topic.links} ret={`culture:${key}`} label={t('words')} study />
       {articles.length > 0 && (
         <section aria-labelledby="arts">
@@ -169,6 +171,7 @@ export function CultureArticle() {
           {pick(a.subtitle)}
         </p>
       )}
+      {OPEN_ON[key] === a.id && <Atlas topic={key} />}
       <MediaVisuals ids={a.mediaIds} fallback={cityArt(c, a.cityIds[0]) || topicArt(c, key)} />
       <p lang={locale} className="lead">
         {pick(a.body)}

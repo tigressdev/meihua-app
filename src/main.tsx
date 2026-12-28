@@ -24,6 +24,7 @@ import './journeyGuide/ui/portal.css';
 import './styles/v5.css';
 import './styles/tour.css';
 import './styles/compact.css';
+import './styles/atlas.css';
 import './styles/boards.css';
 import App from './App';
 import { appStore } from './content/ContentProvider';

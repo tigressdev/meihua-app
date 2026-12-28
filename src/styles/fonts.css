@@ -1,5 +1,5 @@
 /* Approved Chinese typefaces, cut to the glyphs the content uses: Noto Sans SC 700 (study and signage),
-   Noto Sans SC 400 (interface in Chinese) and LXGW WenKai (single characters and word parts).
+   Noto Sans SC 400 (interface in Chinese) and LXGW WenKai (single characters, word parts and verses).
    SIL Open Font License 1.1; licences in public/licenses. Built by tools/fonts/subset_fonts.py. */
 /* Marcellus and Belleza have no Cyrillic: Russian titles are set in Forum, cut from the same Roman model (OFL 1.1). */
 @font-face {

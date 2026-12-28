@@ -1,0 +1,126 @@
+/* ---- the readings of Culture: one card, a row for each reading, opened in place like a word ---- */
+.mh-atlas {
+  margin-block: 20px 24px;
+}
+.mh-atlas h2 {
+  margin: 0 0 10px;
+}
+.mh-atlas-list {
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  box-shadow: var(--lift);
+}
+.mh-atlas details + details {
+  border-top: 1px solid var(--line);
+}
+.mh-atlas details {
+  padding-inline: 18px;
+  overflow-wrap: anywhere;
+}
+.mh-atlas summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  margin-inline: -18px;
+  padding: 10px 18px;
+  list-style: none;
+}
+.mh-atlas summary::-webkit-details-marker {
+  display: none;
+}
+.mh-atlas summary:focus-visible {
+  outline-offset: -3px;
+  border-radius: 20px;
+}
+.mh-atlas summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: 0 4px 0 auto;
+  border: solid var(--ink-2);
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--quick);
+}
+.mh-atlas details[open] > summary::after {
+  transform: translateY(1px) rotate(225deg);
+}
+.mh-atlas-name {
+  min-width: 0;
+  font-family: var(--f-zh);
+  font-size: 1.2rem;
+  line-height: 1.35;
+  /* The dot between two Chinese names is as wide as a character, and needs no room around it. */
+  word-spacing: -0.2em;
+}
+.mh-atlas-name small {
+  margin-left: 6px;
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+.mh-atlas-title {
+  display: block;
+  color: var(--ink-2);
+  font: 400 1rem/1.35 var(--f-text);
+  word-spacing: 0;
+}
+/* In Chinese the whole text is Chinese: only the names stay bold. */
+.mh-atlas p[lang='zh-CN'],
+.mh-verses > li > span[lang='zh-CN']:not(.mh-verse),
+.mh-atlas-title[lang='zh-CN'] {
+  font-family: var(--f-zh);
+  font-weight: 400;
+}
+.mh-atlas-title[lang='zh-CN'] {
+  word-spacing: -0.2em;
+}
+.mh-atlas details > p {
+  margin: 2px 0 14px;
+  max-width: 68ch;
+}
+.mh-verses {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+.mh-verses li {
+  display: grid;
+  gap: 2px;
+  padding-block: 10px;
+  border-top: 1px solid var(--line);
+}
+.mh-verse {
+  color: var(--wine);
+  font: 400 1.5rem/1.3 var(--f-zh-2);
+  letter-spacing: 0.04em;
+}
+.mh-atlas-symbols {
+  margin-bottom: 6px;
+  padding: 12px 16px;
+  background: var(--opal);
+  border-radius: 14px;
+}
+.mh-atlas-symbols p:last-child {
+  margin: 0;
+  max-width: 66ch;
+}
+.mh-atlas .mh-atlas-sources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 14px;
+  margin: 0 0 8px;
+  color: var(--ink-2);
+  font: 400 0.8125rem/1.4 var(--f-ui);
+}
+.mh-atlas-sources a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  color: var(--interact);
+}
