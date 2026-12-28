@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, Presentation } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { Need } from '../content/Need';
@@ -158,7 +158,7 @@ function EntryActions({ entry }: { entry: Entry }) {
             <>
               {!phone && (
                 <button type="button" onClick={() => (close(), setShowing(true))}>
-                  <Presentation size={20} strokeWidth={1.7} aria-hidden="true" /> {t('show')}
+                  <Icon of="expand" size={20} /> {t('show')}
                 </button>
               )}
               <PocketMenuItem id={id} done={close} />

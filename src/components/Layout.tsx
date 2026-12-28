@@ -1,10 +1,11 @@
-import { CloudDownload, CloudOff, Settings2, Signpost, Star } from 'lucide-react';
+import { CloudDownload, CloudOff, Settings2, Signpost } from 'lucide-react';
 import { Suspense, useEffect, useRef, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { activeChild, macroFor, visibleChildren } from '../content/nav';
 import { useLocale, type ReadingHelp, type UiLocale } from '../i18n/locale';
 import { UI_LOCALES, type LocaleMode } from '../i18n/preferences';
+import { Icon } from './Icon';
 import { SearchField } from './SearchField';
 import { Seal } from './Seal';
 import { Rail } from '../meihuaUX/Context';
@@ -119,7 +120,7 @@ export function Layout() {
         </div>
         <nav aria-label={t('menuMore')} className="prefs-links">
           <Link to="/pocket">
-            <Star {...icon} size={20} /> {t('pocket')}
+            <Icon of="saved" size={20} /> {t('pocket')}
           </Link>
           <Link to="/offline">
             <CloudDownload {...icon} size={20} /> {t('offline')}

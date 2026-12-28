@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarDays, CircleAlert } from 'lucide-react';
+import { ArrowRight, CircleAlert } from 'lucide-react';
 import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Icon, type AnyIcon } from '../../components/Icon';
@@ -124,7 +124,7 @@ function Card({ icon, eyebrow, title, zh, name, children, actions, tone, heading
 function Nothing({ here }: { here: boolean }) {
   const { t } = useWords();
   return (
-    <Card icon={here ? 'check' : CalendarDays} title={t(here ? 'jg_allClear' : 'jg_notInPlan')}>
+    <Card icon={here ? 'check' : 'calendar'} title={t(here ? 'jg_allClear' : 'jg_notInPlan')}>
       {here && <p>{t('jg_allClearText')}</p>}
     </Card>
   );
@@ -169,13 +169,13 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
     case 'stay':
       card = (
         <Card
-          icon="stay"
+          icon="hotel"
           tone="open"
           eyebrow={when ?? day(view.date)}
           title={t('jg_stayOpen')}
           actions={
             <button type="button" className="act act-main" onClick={() => show({ kind: 'stay', draft: step.stay })}>
-              <Icon of="stay" size={19} /> {t('jg_stayFix')}
+              <Icon of="hotel" size={19} /> {t('jg_stayFix')}
             </button>
           }
         >
@@ -201,11 +201,11 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
             <>
               {away === cityId ? (
                 <button type="button" className="act act-main" onClick={() => onOpen(place.id)}>
-                  <Icon of="next" size={19} /> {t('jg_openCard')}
+                  <Icon of="portal" size={19} /> {t('jg_openCard')}
                 </button>
               ) : (
                 <Link className="act act-main" to={`/journey/${away}?poi=${place.id}`}>
-                  <Icon of="next" size={19} /> {t('jg_openCard')}
+                  <Icon of="portal" size={19} /> {t('jg_openCard')}
                 </Link>
               )}
               <button type="button" className="act" onClick={() => show({ kind: 'card', zh: place.name['zh-CN'] })}>
@@ -253,7 +253,7 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
       break;
     case 'past':
       card = (
-        <Card icon={CalendarDays} eyebrow={when ?? day(view.date)} title={t(step.of ? 'jg_past' : 'jg_free')}>
+        <Card icon="calendar" eyebrow={when ?? day(view.date)} title={t(step.of ? 'jg_past' : 'jg_free')}>
           {step.of > 0 && <p>{t('jg_pastText', { n: step.seen, m: step.of })}</p>}
         </Card>
       );
@@ -359,12 +359,12 @@ function Paused() {
   return (
     <section className="jg-strip" aria-labelledby="jg-trip">
       <Card
-        icon={CalendarDays}
+        icon="calendar"
         headingId="jg-trip"
         title={t('jg_paused')}
         actions={
           <Link className="act" to="/journey/plan">
-            <Icon of={CalendarDays} size={19} /> {t('jg_openPlan')}
+            <Icon of="calendar" size={19} /> {t('jg_openPlan')}
           </Link>
         }
       >

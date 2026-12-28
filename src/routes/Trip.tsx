@@ -90,7 +90,7 @@ function Begin({ today }: { today: string }) {
         <h3 id="stay-only">{t('jg_onlyStay')}</h3>
         <p>{t('jg_noStayText')}</p>
         <button type="button" className="btn" onClick={() => show({ kind: 'stay', draft: draftFor(stored, guide.guide.cities[0]!.cityId, null, today) })}>
-          <Icon of="stay" size={20} /> {t('jg_addStay')}
+          <Icon of="hotel" size={20} /> {t('jg_addStay')}
         </button>
       </section>
     </>

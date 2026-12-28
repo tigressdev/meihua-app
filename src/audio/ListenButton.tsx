@@ -28,7 +28,7 @@ export function ListenFace({ clip, label, wide = false, always = false }: { clip
   if (!url && always)
     return (
       <button type="button" className="audio-btn ib ib-glass" data-state={known ? 'none' : 'waiting'} disabled>
-        {known ? <VolumeX size={20} strokeWidth={1.65} aria-hidden="true" /> : <Icon of="speaker" size={20} />}
+        {known ? <VolumeX size={20} strokeWidth={1.65} aria-hidden="true" /> : <Icon of="audio" size={20} />}
         <span className="sr-only">
           {t(known ? 'travelNoAudio' : 'loading')}: {label}
         </span>
@@ -50,7 +50,7 @@ export function ListenFace({ clip, label, wide = false, always = false }: { clip
         {state === 'loading' ? (
           <Loader2 size={20} strokeWidth={1.65} aria-hidden="true" className="spin" />
         ) : wide && state === 'playing' ? null : (
-          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'speaker'} size={state === 'playing' ? 15 : 20} />
+          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'audio'} size={state === 'playing' ? 15 : 20} />
         )}
         {/* The wide button says "Pause" in words; the round one keeps the sign beside the bars. */}
         <Wave />

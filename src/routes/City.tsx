@@ -1,9 +1,9 @@
-import { ArrowRight, CalendarDays, CircleAlert, CloudCheck, CloudDownload, Download, Loader2 } from 'lucide-react';
+import { ArrowRight, CircleAlert, CloudCheck, CloudDownload, Download, Loader2 } from 'lucide-react';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ListenButton } from '../audio/ListenButton';
 import { ArtSlot } from '../components/ArtSlot';
-import { Icon, type AnyIcon, type IconName } from '../components/Icon';
+import { Icon, type IconName } from '../components/Icon';
 import { Reading } from '../components/Reading';
 import { holdStill } from '../components/stillness';
 import { Zh } from '../components/Zh';
@@ -15,6 +15,7 @@ import { isBase, staysAround, visitsIn, type Block } from '../journeyGuide/core/
 import { guide } from '../journeyGuide/data';
 import { chooseDay, useJournal } from '../journeyGuide/store/journal';
 import { themeOf, wordsOf } from '../journeyGuide/words';
+import { moodIcon } from '../journeyGuide/ui/moodIcon';
 import { usePanel } from '../journeyGuide/ui/panelContext';
 import { Panels } from '../journeyGuide/ui/panels';
 import { useWide, useWords } from '../journeyGuide/ui/parts';
@@ -248,9 +249,9 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
   };
   const stayState = !d.ready ? '' : !stay ? t('jg_addShort') : !stay.address || !stay.zh ? t('jg_addressShort') : stay.status !== 'confirmed' ? t('jg_confirmShort') : stay.title || stay.zh;
   const open = !!stay && !isBase(stay);
-  const items: { icon: AnyIcon; label: string; state: string; warn?: boolean; run: () => void }[] = [
-    { icon: CalendarDays, label: t('jg_today'), state: todayState, run: goToday },
-    { icon: 'stay', label: t(stay ? 'jg_myHotel' : 'jg_myBase'), state: stayState, warn: open, run: () => show({ kind: 'hotel', cityId, date }) },
+  const items: { icon: IconName; label: string; state: string; warn?: boolean; run: () => void }[] = [
+    { icon: 'calendar', label: t('jg_today'), state: todayState, run: goToday },
+    { icon: 'hotel', label: t(stay ? 'jg_myHotel' : 'jg_myBase'), state: stayState, warn: open, run: () => show({ kind: 'hotel', cityId, date }) },
     { icon: 'locate', label: t('jg_locate'), state: d.ready ? t(marked ? 'jg_markedShort' : 'jg_markShort') : '', run: () => show({ kind: 'locate', cityId, date }) },
   ];
   return (
@@ -392,14 +393,14 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
         </li>
         <li>
           <button type="button" aria-pressed={mood === 'saved'} onClick={() => choose(mood === 'saved' ? null : 'saved')}>
-            <Icon of="bookmark" size={20} filled={mood === 'saved'} /> {t('jg_savedOnes')}
+            <Icon of="saved" size={20} filled={mood === 'saved'} /> {t('jg_savedOnes')}
             {savedHere > 0 && <span className="jg-n">{savedHere}</span>}
           </button>
         </li>
         {guide.guide.moods.map((m) => (
           <li key={m.id}>
             <button type="button" aria-pressed={mood === m.id} onClick={() => choose(mood === m.id ? null : m.id)}>
-              <Icon of={m.icon as IconName} size={20} /> {pick(m.label)}
+              <Icon of={moodIcon(m.icon)} size={20} /> {pick(m.label)}
             </button>
           </li>
         ))}

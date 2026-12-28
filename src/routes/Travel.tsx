@@ -1,4 +1,4 @@
-import { ChevronRight, CloudCheck, CloudDownload, MapPin } from 'lucide-react';
+import { ChevronRight, CloudCheck, CloudDownload } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { useContent, useSoft } from '../content/ContentProvider';
@@ -7,6 +7,7 @@ import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
 import { allTexts } from '../i18n/russian';
 import { ArtSlot } from '../components/ArtSlot';
+import { Icon } from '../components/Icon';
 import { LexemeList } from '../components/InlineLexeme';
 import { ShowCard } from '../components/ShowCard';
 import { Zh } from '../components/Zh';
@@ -159,7 +160,7 @@ function HereNow({ city }: { city: string }) {
   return (
     <section className="here" aria-labelledby="here-h">
       <h2 id="here-h">
-        <MapPin size={20} strokeWidth={1.7} aria-hidden="true" />
+        <Icon of="pin" size={20} />
         <Link to={`/journey/${city}`}>
           <Zh>{entry.text['zh-CN']}</Zh>
           {locale !== 'zh-CN' && <span lang={locale}> {pick(entry.text)}</span>}

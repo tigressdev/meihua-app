@@ -1,4 +1,3 @@
-import { CalendarDays } from 'lucide-react';
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
@@ -6,6 +5,7 @@ import { fold } from '../content/search';
 import { useLocale } from '../i18n/locale';
 import { allTexts } from '../i18n/russian';
 import { MediaCredits, SourceList } from '../components/Refs';
+import { Icon } from '../components/Icon';
 import { LexemeList } from '../components/InlineLexeme';
 import { CultureCover, MediaVisuals, cityArt, topicArt } from '../meihuaUX/integration';
 import { SaveButton } from '../pocket/SaveButton';
@@ -112,7 +112,7 @@ export function CultureTopic() {
                   </span>
                   {a.calendarNote && (
                     <span className="small">
-                      <CalendarDays size={16} strokeWidth={1.7} aria-hidden="true" /> {a.calendarNote.date}
+                      <Icon of="calendar" size={16} /> {a.calendarNote.date}
                     </span>
                   )}
                 </Link>
@@ -201,7 +201,7 @@ export function CultureArticle() {
       {a.calendarNote && (
         <aside className="calendar-note" aria-labelledby="cal-h">
           <p className="eyebrow">
-            <CalendarDays size={18} strokeWidth={1.7} aria-hidden="true" /> <time dateTime={a.calendarNote.date}>{a.calendarNote.date}</time>
+            <Icon of="calendar" size={18} /> <time dateTime={a.calendarNote.date}>{a.calendarNote.date}</time>
           </p>
           <h2 id="cal-h" lang={locale}>
             {pick(a.calendarNote.title)}

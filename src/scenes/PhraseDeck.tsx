@@ -97,5 +97,5 @@ export function PocketMark({ entry }: { entry: Entry }) {
   const c = useContent();
   const { t } = useLocale();
   const { inside, toggle } = useInPocket(savedIdOf(c, entry));
-  return <IconButton icon="bookmark" className="ib-mark" label={`${t('pocketAdd')}: ${entry.text['zh-CN']}`} pressed={inside} onClick={toggle} />;
+  return <IconButton icon="pocket" className="ib-mark" label={`${t('pocketAdd')}: ${entry.text['zh-CN']}`} pressed={inside} onClick={toggle} />;
 }

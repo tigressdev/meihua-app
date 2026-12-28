@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
-import { PATHS } from '../../components/Icon';
+import { GUIDE_DRAWINGS } from '../ui/moodIcon';
 import { realContent } from '../../test/content';
 import { guide } from '../data';
 import { addDays, chinaDate, dayLabel, daysBetween, isDay, untilTomorrow } from './chinaTime';
@@ -28,7 +28,7 @@ describe('the guide', () => {
   it('has 61 places in the eleven cities, all pointing at things the app has', async () => {
     const c = await realContent();
     const cities = new Map(c.journey.map((s) => [s.city, { art: s.art, highlights: (c.cityExt.get(s.city)?.highlights ?? []).map((h) => h.id) }]));
-    expect(guideProblems(JSON.parse(file('data/guide.json')), { cities, icons: Object.keys(PATHS) })).toEqual([]);
+    expect(guideProblems(JSON.parse(file('data/guide.json')), { cities, icons: GUIDE_DRAWINGS })).toEqual([]);
     expect(guide.guide.cities.flatMap((x) => x.places)).toHaveLength(61);
     // Shown in the order of the itinerary, where Shanghai is last whatever its number.
     expect(guide.guide.cities.map((x) => x.cityId)).toEqual(c.journey.map((s) => s.city));

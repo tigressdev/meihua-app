@@ -1,8 +1,8 @@
-import { ArrowDown, ArrowUp, CalendarDays, CircleMinus, ExternalLink, Pin, PinOff } from 'lucide-react';
+import { ArrowDown, ArrowUp, CircleMinus, ExternalLink, Pin, PinOff } from 'lucide-react';
 import { useId, useMemo, type ReactNode } from 'react';
 import { ListenButton } from '../../audio/ListenButton';
 import { fileUrl } from '../../components/DocPicture';
-import { Icon, type IconName } from '../../components/Icon';
+import { Icon } from '../../components/Icon';
 import { LexemeList } from '../../components/InlineLexeme';
 import { MediaCredits, SourceList } from '../../components/Refs';
 import { useContent } from '../../content/ContentProvider';
@@ -17,6 +17,7 @@ import { gateOf, photoOf, sceneOf } from '../photos';
 import { editPlan, toggleVisit, useJournal } from '../store/journal';
 import { nameIn, wordsOf } from '../words';
 import { TourHint } from '../../tour/parts';
+import { moodIcon } from './moodIcon';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
 import { PlaceArt, PlaceFigure, SceneFigure } from './PlaceFigure';
@@ -67,7 +68,7 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
               focus={gate?.focus}
               fallback={
                 <span className="jg-place-ic">
-                  <Icon of={(mood?.icon ?? 'pin') as IconName} />
+                  <Icon of={moodIcon(mood?.icon)} />
                 </span>
               }
             />
@@ -136,7 +137,7 @@ function PlaceBookmark({ place }: { place: Place }) {
   const { saved, toggle } = useSaved(`poi:${place.id}`);
   return (
     <button type="button" className="mh-bookmark" aria-pressed={saved} onClick={toggle}>
-      <Icon of="bookmark" size={21} filled={saved} />
+      <Icon of="saved" size={21} filled={saved} />
       <span className="sr-only">
         {t('jg_save')}: <span lang="zh-CN">{place.name['zh-CN']}</span>
       </span>
@@ -256,7 +257,7 @@ function PlaceDay({ place, plan, ordered }: { place: Place; plan: Plan; ordered?
   return (
     <div className="jg-inplan">
       <button type="button" className="jg-inplan-day" onClick={() => show({ kind: 'day', id: place.id })}>
-        <Icon of={CalendarDays} size={18} />
+        <Icon of="calendar" size={18} />
         <span>
           {date && <span className="sr-only">{t('jg_inPlan')}: </span>}
           {date ? day(date) : t('jg_notPlanned')}

@@ -1,6 +1,7 @@
-import { BookOpen, Briefcase, Ellipsis, Star } from 'lucide-react';
+import { Briefcase, Ellipsis } from 'lucide-react';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { Icon } from '../components/Icon';
 import { say } from '../components/Toaster';
 import { useLocale } from '../i18n/locale';
 import { favorites, travelPocket, useCollection } from '../persistence/collection';
@@ -36,13 +37,13 @@ export function useInPocket(id: string) {
   };
 }
 
-/** The star. With `text` it also says what it does; alone, the name is there for screen readers. */
+/** The bookmark. With `text` it also says what it does; alone, the name is there for screen readers. */
 export function SaveButton({ id, label, text = false }: { id: string; label: string; text?: boolean }) {
   const { t } = useLocale();
   const { saved, toggle } = useSaved(id);
   return (
     <button type="button" className={text ? 'btn btn-small save-btn' : 'icon-btn save-btn'} aria-pressed={saved} onClick={toggle} title={text ? undefined : t(saved ? 'unsave' : 'save')}>
-      <Star {...icon} fill={saved ? 'currentColor' : 'none'} />
+      <Icon of="saved" size={20} filled={saved} />
       {text ? <span>{t(saved ? 'saved' : 'save')}</span> : null}
       <span className="sr-only">{text ? `: ${label}` : `${t('save')}: ${label}`}</span>
     </button>
@@ -109,7 +110,7 @@ export function SaveMenuItem({ id, done }: { id: string; done: () => void }) {
         done();
       }}
     >
-      <Star {...icon} fill={saved ? 'currentColor' : 'none'} /> {t(saved ? 'unsave' : 'save')}
+      <Icon of="saved" size={20} filled={saved} /> {t(saved ? 'unsave' : 'save')}
     </button>
   );
 }
@@ -134,7 +135,7 @@ export function StudyMenuItem({ to }: { to: string }) {
   const { t } = useLocale();
   return (
     <Link to={to}>
-      <BookOpen {...icon} /> {t('glossFull')}
+      <Icon of="book" size={20} /> {t('glossFull')}
     </Link>
   );
 }

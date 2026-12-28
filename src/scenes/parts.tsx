@@ -1,5 +1,5 @@
-import { MessagesSquare } from 'lucide-react';
 import { AudioButton } from '../audio/AudioButton';
+import { Icon } from '../components/Icon';
 import { LexemeList, studyPath } from '../components/InlineLexeme';
 import { Reading } from '../components/Reading';
 import { useContent } from '../content/ContentProvider';
@@ -84,7 +84,7 @@ export function DialogueView({ d }: { d: Dialogue }) {
     <div className="dialogue-box" id={d.id}>
       <details className="dialogue">
         <summary>
-          <MessagesSquare size={20} strokeWidth={1.7} aria-hidden="true" /> {t('dialogue')}: <span lang={locale}>{pick(d.title)}</span>
+          <Icon of="social" size={20} /> {t('dialogue')}: <span lang={locale}>{pick(d.title)}</span>
         </summary>
         <p className="muted small">{t('dialogueNote')}</p>
         <ol className="dialogue-turns">

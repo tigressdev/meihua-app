@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, CalendarDays, CircleAlert, CircleMinus, Plus, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, CircleAlert, CircleMinus, Plus, Trash2 } from 'lucide-react';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Icon } from '../../components/Icon';
@@ -261,7 +261,7 @@ function Visit({ id, step = false, first = false, last = false }: { id: string; 
               </button>
             )}
             <button type="button" onClick={run(close, () => show({ kind: 'day', id }))}>
-              <Icon of={CalendarDays} size={20} /> {t('jg_changeDay')}
+              <Icon of="calendar" size={20} /> {t('jg_changeDay')}
             </button>
             <button type="button" onClick={run(close, () => void act(editPlan((p) => takeOut(p, guide, id)), t('jg_removed')))}>
               <Icon of={CircleMinus} size={20} /> {t(step ? 'jg_skip' : 'jg_takeOut')}

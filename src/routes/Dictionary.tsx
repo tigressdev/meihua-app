@@ -1,4 +1,4 @@
-import { BedDouble, CalendarDays, Cloud, Compass, Folder, Globe, Heart, Lamp, Landmark, LifeBuoy, ListFilter, MessagesSquare, Palette, ShoppingBag, Signpost, Soup, TrainFront } from 'lucide-react';
+import { Cloud, Folder, LifeBuoy, ListFilter, Palette, Signpost } from 'lucide-react';
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Icon, type AnyIcon } from '../components/Icon';
@@ -21,25 +21,25 @@ const KINDS: { kind: EntryKind; key: string }[] = [
 ];
 /** The drawing on each divider. A topic that is not here still has its divider, with a plain folder. */
 const FOLDERS: Record<string, AnyIcon> = {
-  food: Soup,
-  nationality: Globe,
-  airport: 'plane',
-  rail: TrainFront,
+  food: 'food',
+  nationality: 'nationality',
+  airport: 'airport',
+  rail: 'rail',
   street: Signpost,
-  hotel: BedDouble,
-  shops: ShoppingBag,
-  health: Heart,
+  hotel: 'hotel',
+  shops: 'shops',
+  health: 'health',
   help: LifeBuoy,
-  social: MessagesSquare,
-  journey: Compass,
+  social: 'social',
+  journey: 'map',
   location: 'pin',
-  heritage: Landmark,
-  culture: Lamp,
+  heritage: 'portal',
+  culture: 'culture',
   art: Palette,
   music: 'music',
-  nature: 'leaf',
+  nature: 'nature',
   weather: Cloud,
-  calendar: CalendarDays,
+  calendar: 'calendar',
   tech: 'chip',
 };
 /** The two that a traveller opens most stand first; the others keep the order of the list. */
@@ -185,7 +185,7 @@ function Folders({ topics, topic, count, onPick }: { topics: string[]; topic: st
     <div className="mh-folders" role="group" aria-label={t('topic')} ref={row}>
       {['', ...topics].map((key) => (
         <button key={key} type="button" aria-pressed={topic === key} onClick={() => onPick(key)}>
-          <Icon of={key ? (FOLDERS[key] ?? Folder) : 'book'} size={16} />
+          <Icon of={key ? (FOLDERS[key] ?? Folder) : 'folders'} size={16} />
           {t(key || 'all')}
           {topic === key && <small aria-hidden="true">{count}</small>}
         </button>
