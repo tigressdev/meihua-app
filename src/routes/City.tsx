@@ -1,12 +1,11 @@
-import { ArrowRight, CalendarDays, CircleAlert, CloudCheck, CloudDownload, Download, Loader2 } from 'lucide-react';
+import { ArrowRight, CircleAlert, CloudCheck, CloudDownload, Download, Loader2 } from 'lucide-react';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ListenButton } from '../audio/ListenButton';
 import { ArtSlot } from '../components/ArtSlot';
-import { Icon, type AnyIcon, type IconName } from '../components/Icon';
+import { Icon, type IconName } from '../components/Icon';
 import { Reading } from '../components/Reading';
 import { holdStill } from '../components/stillness';
-import { Zh } from '../components/Zh';
 import { useContent } from '../content/ContentProvider';
 import type { Entry, JourneyStop } from '../content/schemas';
 import { daysBetween } from '../journeyGuide/core/chinaTime';
@@ -15,14 +14,17 @@ import { isBase, staysAround, visitsIn, type Block } from '../journeyGuide/core/
 import { guide } from '../journeyGuide/data';
 import { chooseDay, useJournal } from '../journeyGuide/store/journal';
 import { themeOf, wordsOf } from '../journeyGuide/words';
+import { moodIcon } from '../journeyGuide/ui/moodIcon';
 import { usePanel } from '../journeyGuide/ui/panelContext';
 import { Panels } from '../journeyGuide/ui/panels';
 import { useWide, useWords } from '../journeyGuide/ui/parts';
 import { PlaceCard } from '../journeyGuide/ui/Place';
+import { PickFace } from '../journeyGuide/ui/PlaceName';
 import { TripStrip, useCityDays, WHOLE, type CityDays } from '../journeyGuide/ui/TripStrip';
-import { packManager } from '../offline/packManager';
+import { dropVisit, visitAt, type Visit } from '../meihuaJourney/visit';
+import { packManager, type PackView } from '../offline/packManager';
 import { formatBytes } from '../offline/packs';
-import { usePacks } from '../offline/usePacks';
+import { noteOnDevice, usePacks, wasOnDevice } from '../offline/usePacks';
 import { favorites, useCollection } from '../persistence/collection';
 import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
@@ -72,20 +74,29 @@ function CityPage({ stop, city, stops }: { stop: JourneyStop; city: Entry; stops
   const idx = stops.indexOf(stop);
   const toStamp = () => bring(document.getElementById('stamp-h'));
   const toDay = () => bring(document.getElementById('jg-trip'));
-  const { open, openPlace } = useOpenPlace(page);
+  // Back from the words of a place: the card, the filter and the day are the ones that were left.
+  const { key } = useLocation();
+  const [left] = useState(() => visitAt(key));
+  useLayoutEffect(() => {
+    if (!left) return;
+    dropVisit();
+    if (left.day) chooseDay(left.day);
+  }, [left]);
+  const { open, openPlace } = useOpenPlace(page, left);
   const summary = <CitySummary stop={stop} />;
   return (
     <article className="page city jg-city" ref={page}>
-      <CityBar stop={stop} stops={stops} />
+      <CityBar stop={stop} stops={stops}>
+        <Shortcuts cityId={id} d={d} onToday={toDay} />
+      </CityBar>
       <div className="jg-cols">
         <div className="jg-side">
           <Cover stop={stop} city={city} n={idx + 1} of={stops.length} />
-          <Shortcuts cityId={id} d={d} onToday={toDay} />
           {wide && summary}
         </div>
         <div className="jg-main">
-          <TripStrip cityId={id} d={d} onOpen={openPlace} onStamp={toStamp} />
-          <Places cityId={id} d={d} open={open} />
+          {(!d.ready || d.stored) && <TripStrip cityId={id} d={d} onOpen={openPlace} onStamp={toStamp} />}
+          <Places cityId={id} d={d} open={open} left={left} />
           {!wide && summary}
           <div className="jg-reading-part">
             <CityReading stop={stop} ways />
@@ -99,13 +110,12 @@ function CityPage({ stop, city, stops }: { stop: JourneyStop; city: Entry; stops
 
 // ------------------------------------------------------------------ the bar that stays
 
-/** Way back, the other cities and whether this one is on the device. It stays under the app's own bar. */
-function CityBar({ stop, stops }: { stop: JourneyStop; stops: JourneyStop[] }) {
+/** Way back, the other cities and what is needed on the street. It stays under the app's own bar. */
+function CityBar({ stop, stops, children }: { stop: JourneyStop; stops: JourneyStop[]; children: ReactNode }) {
   const c = useContent();
   const { t, pick, locale } = useWords();
   const navigate = useNavigate();
   const nameOf = (s: JourneyStop) => c.entries.get(s.city)!;
-  const now = nameOf(stop);
   return (
     <div className="jg-bar">
       <Link to="/journey" className="ib" aria-label={`${t('back')}: ${t('trip')}`}>
@@ -113,13 +123,7 @@ function CityBar({ stop, stops }: { stop: JourneyStop; stops: JourneyStop[] }) {
       </Link>
       <label className="jg-pick">
         <span className="sr-only">{t('jg_city')}</span>
-        <span className="jg-pick-face" aria-hidden="true">
-          <span className="jg-pick-names">
-            <Zh>{now.text['zh-CN']}</Zh>
-            {locale !== 'zh-CN' && <span className="jg-pick-own">{pick(now.text)}</span>}
-          </span>
-          <Icon of="next" size={18} className="jg-down" />
-        </span>
+        <PickFace city={nameOf(stop)} />
         <select value={stop.city} onChange={(e) => navigate(`/journey/${e.target.value}`)}>
           {stops.map((s, i) => (
             <option key={s.city} value={s.city}>
@@ -129,22 +133,52 @@ function CityBar({ stop, stops }: { stop: JourneyStop; stops: JourneyStop[] }) {
           ))}
         </select>
       </label>
-      <PackChip stop={stop} />
+      {children}
     </div>
   );
 }
 
-/** The city's download, where the city is. Anything out of the ordinary leads to the page of downloads. */
+/**
+ * The city's download, where the city is. The list of downloads comes after the page, so the button has its room from
+ * the first moment, as wide as it gets: nothing under it moves when it arrives, nor from one city to the next.
+ */
 function PackChip({ stop }: { stop: JourneyStop }) {
-  const c = useContent();
-  const { t, pick, locale } = useWords();
+  const { t, locale } = useWords();
   const { state, views } = usePacks();
   const id = `city-${stop.city}`;
   const v = state === 'ready' ? views.find((x) => x.pack.packageId === id) : undefined;
-  if (!v) return null;
+  const stored = !!v && (v.status === 'installed' || (v.status === 'absent' && v.haveFiles === v.pack.files.length));
+  const known = !!v;
+  useEffect(() => {
+    if (known) noteOnDevice(id, stored);
+  }, [id, known, stored]);
+  if (state === 'unsupported' || state === 'none') return null;
+  const on = v ? stored : wasOnDevice(id);
+  return (
+    <span className="jg-pack-room">
+      <span className="jg-pack-held" data-on={on || undefined} aria-hidden="true">
+        <Icon of={on ? CloudCheck : CloudDownload} size={20} />{' '}
+        {on ? (
+          <span>{t('jg_packOn')}</span>
+        ) : (
+          <span>
+            <span className="jg-pack-verb">{t('doDownload')} </span>
+            {formatBytes(88_800_000, locale)}
+          </span>
+        )}
+      </span>
+      {v && <PackButton stop={stop} v={v} stored={stored} />}
+    </span>
+  );
+}
+
+/** Anything out of the ordinary leads to the page of downloads. */
+function PackButton({ stop, v, stored }: { stop: JourneyStop; v: PackView; stored: boolean }) {
+  const c = useContent();
+  const { t, pick, locale } = useWords();
+  const id = v.pack.packageId;
   const name = pick(c.entries.get(stop.city)!.text);
   const to = `/offline#${id}`;
-  const stored = v.status === 'installed' || (v.status === 'absent' && v.haveFiles === v.pack.files.length);
   if (stored)
     return (
       <Link className="jg-pack" data-on to={to}>
@@ -213,16 +247,19 @@ function Cover({ stop, city, n, of }: { stop: JourneyStop; city: Entry; n: numbe
         <ListenButton refId={city.id} label={zh} />
         <SaveButton id={`city:${stop.city}`} label={zh} />
       </span>
-      {theme && locale !== 'zh-CN' && (
-        <p className="jg-theme" lang={theme.lang}>
-          {theme.text}
-        </p>
-      )}
+      <div className="jg-cover-foot">
+        {theme && locale !== 'zh-CN' && (
+          <p className="jg-theme" lang={theme.lang}>
+            {theme.text}
+          </p>
+        )}
+        <PackChip stop={stop} />
+      </div>
     </header>
   );
 }
 
-/** Three things for the street: today, the hotel, the way back to it. Each says in words where it stands. */
+/** Three things for the street, as signs: today, the hotel, the way back to it. The name of each says where it stands. */
 function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToday: () => void }) {
   const { t, day, count } = useWords();
   const show = usePanel();
@@ -238,6 +275,8 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
   const marked = stay && isBase(stay) ? pins.has(`stay:${stay.id}`) : pins.has(`city:${cityId}`);
   const todayState = !d.ready ? '' : !plan ? t(stored ? 'jg_pausedShort' : 'jg_noPlanShort') : phase === 'before' && first ? count('jg_toGo', daysBetween(today, first)) : phase === 'after' ? t('jg_over') : day(today, { day: 'numeric', month: 'short' });
   const goToday = () => {
+    // Without a plan the calendar is where one begins: reading a file in, or starting with nothing but dates.
+    if (!stored) return void navigate('/journey/plan');
     chooseDay(null);
     const now = plan?.days.find((x) => x.date === today);
     const city = now && !d.days.includes(today) ? (now.ids[0] ? guide.cityOf(now.ids[0])?.cityId : staysAround(stays, today).to?.cityId) : undefined;
@@ -246,20 +285,21 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
   };
   const stayState = !d.ready ? '' : !stay ? t('jg_addShort') : !stay.address || !stay.zh ? t('jg_addressShort') : stay.status !== 'confirmed' ? t('jg_confirmShort') : stay.title || stay.zh;
   const open = !!stay && !isBase(stay);
-  const items: { icon: AnyIcon; label: string; state: string; warn?: boolean; run: () => void }[] = [
-    { icon: CalendarDays, label: t('jg_today'), state: todayState, run: goToday },
-    { icon: 'stay', label: t(stay ? 'jg_myHotel' : 'jg_myBase'), state: stayState, warn: open, run: () => show({ kind: 'hotel', cityId, date }) },
+  const items: { icon: IconName; label: string; state: string; warn?: boolean; run: () => void }[] = [
+    { icon: 'calendar', label: t('jg_today'), state: todayState, run: goToday },
+    { icon: 'hotel', label: t(stay ? 'jg_myHotel' : 'jg_myBase'), state: stayState, warn: open, run: () => show({ kind: 'hotel', cityId, date }) },
     { icon: 'locate', label: t('jg_locate'), state: d.ready ? t(marked ? 'jg_markedShort' : 'jg_markShort') : '', run: () => show({ kind: 'locate', cityId, date }) },
   ];
   return (
     <div className="jg-tools">
-      {items.map((x) => (
-        <button key={x.label} type="button" onClick={x.run}>
-          <Icon of={x.icon} />
-          <b>{x.label}</b>
-          <small data-warn={x.warn || undefined}>{x.state}</small>
-        </button>
-      ))}
+      {items.map((x) => {
+        const name = x.state ? `${x.label}: ${x.state}` : x.label;
+        return (
+          <button key={x.label} type="button" title={name} aria-label={name} data-warn={x.warn || undefined} onClick={x.run}>
+            <Icon of={x.icon} />
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -267,7 +307,7 @@ function Shortcuts({ cityId, d, onToday }: { cityId: string; d: CityDays; onToda
 // ------------------------------------------------------------------ the places
 
 /** Which place is open is written in the address (?poi=), so that a link, a reload and a favourite all lead to it. */
-function useOpenPlace(page: RefObject<HTMLElement | null>) {
+function useOpenPlace(page: RefObject<HTMLElement | null>, left: Visit | null) {
   const [params, setParams] = useSearchParams();
   const open = params.get('poi');
   const held = useRef<{ button: HTMLElement; top: number } | null>(null);
@@ -297,9 +337,12 @@ function useOpenPlace(page: RefObject<HTMLElement | null>) {
   const arrive = useCallback(() => {
     const card = wanted.current ? page.current?.querySelector<HTMLElement>(`[data-poi="${CSS.escape(wanted.current)}"]`) : null;
     if (!card) return;
+    const words = left?.poi === wanted.current ? card.querySelector<HTMLElement>('.mh-words') : null;
     wanted.current = null;
-    bring(card);
-  }, [page]);
+    if (!left || !words) return bring(card);
+    holdStill(words, left.top);
+    words.focus({ preventScroll: true });
+  }, [page, left]);
   const toggle = (id: string, button: HTMLElement) => {
     // Closed from its end, the card's own title may be far above: it comes back to just under the bar.
     const bar = page.current?.querySelector('.jg-bar')?.getBoundingClientRect().bottom ?? 0;
@@ -319,12 +362,13 @@ type OpenPlace = ReturnType<typeof useOpenPlace>['open'];
 /** The filter of each city, for the time of this visit to the app: a word opened in full and back finds the same list. */
 type Filter = MoodId | 'saved';
 const lastMood = new Map<string, Filter>();
+const isFilter = (x: unknown): x is Filter => x === 'saved' || guide.guide.moods.some((m) => m.id === x);
 
-function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPlace }) {
+function Places({ cityId, d, open, left }: { cityId: string; d: CityDays; open: OpenPlace; left: Visit | null }) {
   const { t, pick, count } = useWords();
   const city = guide.city(cityId)!;
   const { view, now } = d;
-  const [mood, setMood] = useState<Filter | null>(() => lastMood.get(cityId) ?? null);
+  const [mood, setMood] = useState<Filter | null>(() => lastMood.get(cityId) ?? (isFilter(left?.mood) ? left.mood : null));
   const [extras, setExtras] = useState(false);
   const asked = open.id ? guide.place(open.id) : undefined;
   const mine = !!asked && guide.cityOf(asked.id)?.cityId === cityId;
@@ -361,7 +405,7 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
     return () => cancelAnimationFrame(frame);
   }, [d.ready, askedId, extra, extras, listed, onDay, wanted, arrive]);
 
-  const card = (p: Place, more: { ordered?: boolean; lead?: ReactNode } = {}) => <PlaceCard key={p.id} place={p} open={open.id === p.id} onToggle={open.toggle} {...more} />;
+  const card = (p: Place, more: { ordered?: boolean; lead?: ReactNode } = {}) => <PlaceCard key={p.id} place={p} open={open.id === p.id} onToggle={open.toggle} mood={mood} {...more} />;
   const list = (blocks: Block[]) =>
     blocks.map((b) =>
       b.kind === 'choice' ? (
@@ -380,7 +424,9 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
   const pinned = !view && mood && now ? now.commitments.flatMap((b) => b.ids).filter((x) => !shown.some((p) => p.id === x) && guide.cityOf(x)?.cityId === cityId) : [];
   return (
     <section className="jg-places" aria-labelledby="jg-explore">
-      <h2 id="jg-explore">{t('jg_explore')}</h2>
+      <h2 id="jg-explore" className="jg-explore">
+        {t('jg_explore')}
+      </h2>
       <ul className="jg-moods" aria-label={t('filter')}>
         <li>
           <button type="button" aria-pressed={!mood} onClick={() => choose(null)}>
@@ -389,19 +435,20 @@ function Places({ cityId, d, open }: { cityId: string; d: CityDays; open: OpenPl
         </li>
         <li>
           <button type="button" aria-pressed={mood === 'saved'} onClick={() => choose(mood === 'saved' ? null : 'saved')}>
-            <Icon of="bookmark" size={20} filled={mood === 'saved'} /> {t('jg_savedOnes')}
+            <Icon of="saved" size={20} filled={mood === 'saved'} /> {t('jg_savedOnes')}
             {savedHere > 0 && <span className="jg-n">{savedHere}</span>}
           </button>
         </li>
         {guide.guide.moods.map((m) => (
           <li key={m.id}>
             <button type="button" aria-pressed={mood === m.id} onClick={() => choose(mood === m.id ? null : m.id)}>
-              <Icon of={m.icon as IconName} size={20} /> {pick(m.label)}
+              <Icon of={moodIcon(m.icon)} size={20} /> {pick(m.label)}
             </button>
           </li>
         ))}
       </ul>
-      <div className="jg-count">
+      {/* With nothing chosen the list speaks for itself; the number is still said to who listens. */}
+      <div className="jg-count" data-plain={(!mood && !view) || undefined}>
         <p role="status">
           {mood
             ? t('jg_placesOf', { n: shown.length, m: city.places.length })
@@ -524,7 +571,7 @@ function CitySummary({ stop }: { stop: JourneyStop }) {
       <StampControl stop={stop} />
       <p className="muted small">{t('jg_stampNote')}</p>
       <Link to="/passport" className="jg-quiet-link">
-        {t('passport')} <Icon of={ArrowRight} size={18} />
+        <Icon of="passport" /> {t('passport')} <Icon of={ArrowRight} size={18} />
       </Link>
     </section>
   );

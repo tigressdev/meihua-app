@@ -75,7 +75,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [regression, offline, mobile, flows, scenes, lexeme, journey, tour]
+        suite: [regression, offline, mobile, flows, scenes, lexeme, journey, cards, tour, learn]
     steps:
       - uses: actions/checkout@v7
         with:

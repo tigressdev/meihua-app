@@ -28,13 +28,20 @@ export function ListenFace({ clip, label, wide = false, always = false }: { clip
   if (!url && always)
     return (
       <button type="button" className="audio-btn ib ib-glass" data-state={known ? 'none' : 'waiting'} disabled>
-        {known ? <VolumeX size={20} strokeWidth={1.65} aria-hidden="true" /> : <Icon of="speaker" size={20} />}
+        {known ? <VolumeX size={20} strokeWidth={1.65} aria-hidden="true" /> : <Icon of="audio" size={20} />}
         <span className="sr-only">
           {t(known ? 'travelNoAudio' : 'loading')}: {label}
         </span>
       </button>
     );
-  if (!url) return wide ? known ? <span className="act-none">{t('travelNoAudio')}</span> : <span className="act act-wait" /> : null;
+  if (!url)
+    return !wide ? null : !known ? (
+      <span className="act act-wait" />
+    ) : (
+      <span className="act-none">
+        <VolumeX size={16} strokeWidth={1.65} aria-hidden="true" /> <span className="act-word">{t('travelNoAudio')}</span>
+      </span>
+    );
   const word = t(state === 'playing' ? 'pause' : 'listen');
   const away = state === 'error' && !isOnline();
   return (
@@ -43,11 +50,11 @@ export function ListenFace({ clip, label, wide = false, always = false }: { clip
         {state === 'loading' ? (
           <Loader2 size={20} strokeWidth={1.65} aria-hidden="true" className="spin" />
         ) : wide && state === 'playing' ? null : (
-          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'speaker'} size={state === 'playing' ? 15 : 20} />
+          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'audio'} size={state === 'playing' ? 15 : 20} />
         )}
         {/* The wide button says "Pause" in words; the round one keeps the sign beside the bars. */}
         <Wave />
-        {wide && word}
+        {wide && <span className="act-word">{word}</span>}
         <span className="sr-only">{wide ? `: ${label}` : `${word}: ${label}`}</span>
       </button>
       {state === 'error' && (

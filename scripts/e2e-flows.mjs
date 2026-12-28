@@ -18,7 +18,7 @@ const check = (name, ok, detail = '') => {
 };
 const PHONE = { width: 390, height: 844 };
 const DESKTOP = { width: 1366, height: 768 };
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (viewport, path) => {
   const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport, locale: 'pt-BR', reducedMotion: 'reduce' }));
   const page = await ctx.newPage();
@@ -390,21 +390,21 @@ for (const [tag, viewport] of [['390', PHONE], ['1366', DESKTOP]]) {
     // Left right after the tap: five words saved this way, none of them lost. A page whose own first record is on the
     // disk has its storage open, which on a slow machine happens after the title is drawn.
     const quick = ['C0044', 'W0106', 'E0014', 'W0305', 'C0022'];
-    const writes = (id) =>
+    const onDisk = (store, id, there = true) =>
       page.waitForFunction(
-        async (key) => {
+        async ([store, key, there]) => {
           const db = await new Promise((ok) => { const r = indexedDB.open('meihua'); r.onsuccess = () => ok(r.result); });
-          const row = await new Promise((ok) => { const r = db.transaction('recentEntries').objectStore('recentEntries').get(key); r.onsuccess = () => ok(r.result); });
+          const row = await new Promise((ok) => { const r = db.transaction(store).objectStore(store).get(key); r.onsuccess = () => ok(r.result); });
           db.close();
-          return !!row;
+          return !!row === there;
         },
-        `entry:${id}`,
+        [store, `entry:${id}`, there],
         { polling: 100 },
       );
     for (const id of quick) {
       await page.goto(`${BASE}/e/${id}`);
       await page.locator('#entry-title').waitFor();
-      await writes(id);
+      await onDisk('recentEntries', id);
       await page.locator('.entry-actions .save-btn').click();
     }
     await page.goto(`${BASE}/pocket`);
@@ -420,6 +420,7 @@ for (const [tag, viewport] of [['390', PHONE], ['1366', DESKTOP]]) {
     for (const id of quick) {
       await page.goto(`${BASE}/e/${id}`);
       await page.locator('.entry-actions .save-btn[aria-pressed=true]').click();
+      await onDisk('favorites', id, false);
     }
     await page.goto(`${BASE}/e/W0053`);
     await page.locator('#entry-title').waitFor();

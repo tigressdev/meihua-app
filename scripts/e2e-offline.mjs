@@ -24,7 +24,7 @@ const check = (name, ok, detail = '') => {
 const packs = JSON.parse(readFileSync(join(dist, 'pwa/packs.json'), 'utf8'));
 const packFiles = (id) => packs.packs.find((p) => p.packageId === id).files.map((i) => packs.files[i][0]);
 
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required'] });
 const open = async (server, viewport = { width: 390, height: 844 }, extra = {}) => {
   const ctx = await knowsXiaomei(await browser.newContext({ viewport, deviceScaleFactor: 1, locale: 'pt-BR', reducedMotion: 'reduce', ...extra }));
   const page = await ctx.newPage();
@@ -69,8 +69,11 @@ if (only.includes('install')) {
   await page.waitForURL('**/dictionary');
   await page.locator('.results li').first().waitFor();
   check('first visit: the service worker takes over', await ready(page));
-  const heavy = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path));
+  // Only the drawings of the app itself: three of the first visit with Xiaomei, and the twelve stamps, which one page shows together.
+  const stamps = packs.files.filter(([u]) => u.startsWith('/meihua/stamps/'));
+  const heavy = server.state.log.filter((r) => /\.(mp3|webp)$/.test(r.path) && !stamps.some(([u]) => u === r.path));
   check('first visit downloads no sound or picture on its own', heavy.length <= 3, heavy.map((r) => r.path).join(', '));
+  check('the twelve stamps weigh less than half a megabyte', stamps.length === 12 && stamps.reduce((n, [, bytes]) => n + bytes, 0) < 500 * 1024, stamps.join(' '));
 
   const manifest = await page.evaluate(async () => (await fetch(document.querySelector('link[rel=manifest]').href)).json());
   check('manifest: name, start and colours', manifest.name === 'Meihua' && manifest.start_url === '/dictionary' && manifest.display === 'standalone' && manifest.theme_color === '#F7F6F2' && manifest.background_color === '#F7F6F2' && manifest.lang === 'pt-BR', JSON.stringify(manifest));

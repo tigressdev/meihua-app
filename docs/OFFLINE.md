@@ -6,7 +6,7 @@
 2. Toque em Compartilhar e em **Adicionar à Tela de Início**. Se aparecer a opção de abrir como app web, deixe ligada.
 3. Abra o Meihua **pelo ícone**, não pelo Safari. O app instalado tem um espaço próprio: o que foi baixado no Safari não aparece nele.
 4. Se você já usava o app no Safari, salve uma cópia lá (Preferências, Cópia de segurança) e abra essa cópia no app instalado.
-5. Em **Preferências e downloads**, abra **Disponível offline** e baixe os pacotes. "Tudo disponível" ocupa cerca de 98 MB sem a gravação da música.
+5. Em **Preferências e downloads**, abra **Disponível offline** e baixe os pacotes. "Tudo disponível" ocupa cerca de 101 MB sem a gravação da música.
 6. Toque em **Começar o ensaio**. Ele abre cada arquivo guardado sem usar a rede.
 7. Ative o modo avião, feche o app, abra pelo ícone e confira a busca, um áudio, um cartão de viagem e uma foto.
 8. Salve uma cópia de segurança fora do aparelho.
@@ -20,7 +20,7 @@ Repita o ensaio na véspera. Nenhum navegador promete guardar arquivos para semp
 
 | Cache | Conteúdo | Quem apaga |
 | --- | --- | --- |
-| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios e o guia da jornada (cerca de 2,7 MB) | a versão seguinte, depois de instalada por completo |
+| `meihua-app-<versão>` | o app, os textos, a busca, os exercícios e o guia da jornada e os carimbos (cerca de 4 MB) | a versão seguinte, depois de instalada por completo |
 | `meihua-packs-v1` | arquivos dos pacotes baixados | o botão Remover |
 | `meihua-seen-v1` | até 300 áudios e fotos vistos com internet | os mais antigos saem sozinhos |
 | `meihua-personal-v1` | a gravação que a pessoa trouxe do aparelho | o botão Apagar a gravação daqui |
@@ -31,7 +31,7 @@ Os mapas do Amap e da Apple não fazem parte do app e não funcionam só porque 
 
 ## Pacotes
 
-`scripts/pwa-packs.mjs` calcula o que cada pacote precisa a partir do próprio conteúdo, e `scripts/build-pwa.mjs` grava `dist/pwa/packs.json` com tamanho e hash de cada arquivo. Um arquivo usado por vários pacotes é guardado uma vez. Mudar um artigo muda só os arquivos dele.
+`scripts/pwa-packs.mjs` calcula o que cada pacote precisa a partir do próprio conteúdo (o de uma cidade leva também o som das palavras sugeridas para os lugares dela, em `src/meihuaJourney/places.json`), e `scripts/build-pwa.mjs` grava `dist/pwa/packs.json` com tamanho e hash de cada arquivo. Um arquivo usado por vários pacotes é guardado uma vez. Mudar um artigo muda só os arquivos dele.
 
 O download retoma de onde parou, tenta de novo o que falhou, para quando falta espaço sem perder o que chegou e confere o hash antes de guardar. "Conferir" relê tudo; "Reparar" busca só o que falta ou está danificado.
 

@@ -14,6 +14,13 @@
       "title": "Viagem 6 • chinês da interface",
       "installedAt": "2026-12-24",
       "sha256": "effc721fcdd47126eb0f340a07d8b47d5b212a5c9e88f51ee7396031e6836bec"
+    },
+    {
+      "packId": "meihua-fichas",
+      "version": 1,
+      "title": "À mesa e pelo mundo",
+      "installedAt": "2026-12-28",
+      "sha256": "fbd0accd860c49c280411b60612dc4c1aa2971a39bdac08929d3cbdd8e0c170f"
     }
   ]
 }

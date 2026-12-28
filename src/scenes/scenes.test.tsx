@@ -65,7 +65,7 @@ describe('SignStrip', () => {
 
 describe('SceneHero', () => {
   const title = { 'pt-BR': 'Imigração', en: 'Immigration', 'zh-CN': '入境' };
-  const base = { title, icon: 'plane' as const, place: 'Aeroporto', onPlace: () => {}, back: '/travel', backLabel: 'Voltar' };
+  const base = { title, icon: 'airport' as const, place: 'Aeroporto', onPlace: () => {}, back: '/travel', backLabel: 'Voltar' };
   it('puts the title on the side the picture leaves empty', async () => {
     const { container } = wrap(<SceneHero {...base} art={{ src: '/art/x.webp', alt: 'x' }} clear="right" />);
     await screen.findByRole('heading', { level: 1 });
@@ -130,7 +130,7 @@ describe('PhraseDeck', () => {
   it('says so in words when a phrase has no recording', async () => {
     const c = await realContent();
     wrap(<Deck cards={entries(c, ['E0064'])} />);
-    expect(await screen.findByText('Áudio ainda não disponível', { exact: false })).toHaveClass('act-none');
+    expect((await screen.findByText('Áudio ainda não disponível', { exact: false })).closest('.act-none')).not.toBeNull();
     expect(screen.queryByRole('button', { name: /^Ouvir/ })).toBeNull();
     expect(screen.getByRole('button', { name: /^Mostrar/ })).toBeInTheDocument();
   });

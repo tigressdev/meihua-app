@@ -25,7 +25,7 @@ const TRIP = json('src/journeyGuide/test/trip.json');
 const HILL = 'W0002-poi-05';
 const WORD = 'W0106';
 const isWebkit = process.env.ENGINE === 'webkit';
-const browser = isWebkit ? await webkit.launch() : await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = isWebkit ? await webkit.launch() : await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 
 const start = async ({ w = 390, h = 844, lang = 'pt-BR', base = BASE, from = browser, ...extra } = {}) => {
   const phone = Math.min(w, h) < 600;
@@ -97,6 +97,7 @@ const faults = (page) =>
     for (const i of d.querySelectorAll('img')) {
       for (let n = 0; n < 100 && !i.naturalWidth; n++) await new Promise((r) => setTimeout(r, 50));
       if (!i.naturalWidth) out.push(`no picture ${i.src}`);
+      await i.decode().catch(() => {});
       const box = i.getBoundingClientRect();
       if (/xiaomei/.test(i.src) && Math.abs(box.width / box.height - i.naturalWidth / i.naturalHeight) > 0.02) out.push(`Xiaomei is cropped: ${box.width}x${box.height}`);
     }
@@ -272,7 +273,7 @@ await part('sizes-wide', () => sizes([[844, 390], [768, 1024], [1366, 768], [683
 
 // Letters at twice the size, set in the browser the way somebody who needs them does it.
 await part('letters', async () => {
-  const large = await chromium.launch({ executablePath: chrome, args: ['--blink-settings=defaultFontSize=32,defaultFixedFontSize=26'] });
+  const large = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--blink-settings=defaultFontSize=32,defaultFixedFontSize=26'] });
   for (const [w, h] of [[390, 844], [440, 956], [1366, 768]])
     for (const lang of ['pt-BR', 'ru']) {
       const { ctx, page, go: visit } = await start({ w, h, lang, from: large });

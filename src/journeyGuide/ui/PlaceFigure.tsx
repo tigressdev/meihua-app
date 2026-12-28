@@ -53,17 +53,22 @@ function Figure({ of, caption, note, scenic }: { of: Pick<PlacePhoto, 'file' | '
           {note.text}
         </span>
       )}
-      <span className="jg-photo-credit">
-        {t(scenic ? 'landscapeLabel' : 'photoLabel')}: {record.author} ·{' '}
-        <a href={record.licenseUrl} target="_blank" rel="license noopener noreferrer">
-          {record.license}
-        </a>{' '}
-        ·{' '}
-        <a href={record.url} target="_blank" rel="noopener noreferrer">
-          {t('imageSource')}
-        </a>
-      </span>
-      <span className="jg-photo-credit">{t('imageChanges')}</span>
+      <details className="mh-rights">
+        <summary>
+          {record.author} · {record.license}
+        </summary>
+        <span className="jg-photo-credit">
+          {t(scenic ? 'landscapeLabel' : 'photoLabel')}:{' '}
+          <a href={record.licenseUrl} target="_blank" rel="license noopener noreferrer">
+            {record.license}
+          </a>{' '}
+          ·{' '}
+          <a href={record.url} target="_blank" rel="noopener noreferrer">
+            {t('imageSource')}
+          </a>
+        </span>
+        <span className="jg-photo-credit">{t('imageChanges')}</span>
+      </details>
     </>
   );
   const img = (

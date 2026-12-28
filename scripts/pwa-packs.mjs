@@ -37,7 +37,7 @@ const kindOf = (url) => (url.endsWith('.mp3') ? 'audio' : /\.(webp|png|avif|jpg)
 /**
  * @param {Map<string, {bytes: number, hash: string}>} files every file of the build, by address
  * @param {Record<string, any>} content parsed content files, by name without .json, plus `song` (pinyin.json),
- *   `relations`, `guide` (the journey guide), `placePhotos` and `placeScenes` (its photographs and landscapes, by place) and `bodies` (long articles by address: "articles/<id>.<hash>.json")
+ *   `relations`, `guide` (the journey guide), `placePhotos` and `placeScenes` (its photographs and landscapes, by place), `placeWords` (the words suggested for each place) and `bodies` (long articles by address: "articles/<id>.<hash>.json")
  * @param {string[]} appFiles addresses of the app itself
  */
 export function buildPacks({ files, content, appFiles, contentVersion, createdAt }) {
@@ -74,6 +74,8 @@ export function buildPacks({ files, content, appFiles, contentVersion, createdAt
   const wordIds = new Map(content.dictionary.words.map((e) => [e.text['zh-CN'], e.id]));
   const placeClips = (list = []) => list.flatMap((g) => g.places).flatMap((p) => clipUrls.get(wordIds.get(p.name['zh-CN']) ?? `poi:${p.id}`) ?? []);
   const guide = content.guide?.cities;
+  /** The words suggested for each place. The page they open on plays every one of them. */
+  const placeWords = Object.values(content.placeWords ?? {});
   /** Photographs of the places of these cities. */
   const placePhotos = (list = []) => list.flatMap((g) => g.places).flatMap((p) => [content.placePhotos?.[p.id]?.media ?? [], content.placeScenes?.[p.id]?.media ?? []].flat());
 
@@ -81,7 +83,7 @@ export function buildPacks({ files, content, appFiles, contentVersion, createdAt
     dictionary: [...art.values()],
     audio: allClips,
     travel: [...audioOf(travel, core.journey.map((j) => j.city)), ...turnClips, ...artOf(travel)],
-    journey: [...audioOf(journey), ...placeClips(guide), ...photosOf(journey, placePhotos(guide), journey.flat().flatMap((c) => (c.highlights ?? []).map((h) => pictured(h.id)))), ...artOf(journey)],
+    journey: [...audioOf(journey, placeWords), ...placeClips(guide), ...photosOf(journey, placePhotos(guide), journey.flat().flatMap((c) => (c.highlights ?? []).map((h) => pictured(h.id)))), ...artOf(journey)],
     culture: [...audioOf(culture), ...photosOf(culture), ...artOf(culture), ...bodyFiles(content['culture-extension'])],
     music: [...audioOf(song), ...SONG_SYNC.map((f) => `/media/song/${f}`), RECORDING],
   };
@@ -93,7 +95,7 @@ export function buildPacks({ files, content, appFiles, contentVersion, createdAt
     const scenes = content['travel-extension'].filter((s) => (ext?.sceneIds ?? []).includes(s.sceneId));
     const texts = articles.map(whole);
     const shown = [ext, ext?.highlights?.map((h) => pictured(h.id)), texts];
-    return [`city-${stop.city}`, [...audioOf(stop, ext, scenes, situations.filter((s) => s.cityIds.includes(stop.city) || (ext?.sceneIds ?? []).includes(s.sceneId)), texts), ...placeClips(guide?.filter((g) => g.cityId === stop.city)), ...photosOf(shown, placePhotos(guide?.filter((g) => g.cityId === stop.city))), ...artOf(stop, ext), ...bodyFiles(articles)]];
+    return [`city-${stop.city}`, [...audioOf(stop, ext, scenes, situations.filter((s) => s.cityIds.includes(stop.city) || (ext?.sceneIds ?? []).includes(s.sceneId)), texts, placeWords.filter((p) => p.cityId === stop.city)), ...placeClips(guide?.filter((g) => g.cityId === stop.city)), ...photosOf(shown, placePhotos(guide?.filter((g) => g.cityId === stop.city))), ...artOf(stop, ext), ...bodyFiles(articles)]];
   });
 
   const table = [...files].map(([url, f]) => [url, f.bytes, f.hash]);

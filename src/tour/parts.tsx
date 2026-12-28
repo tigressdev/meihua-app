@@ -63,7 +63,7 @@ export function TourHint({ placeId }: { placeId: string }) {
     <aside className="mh-tour-hint" aria-label={label('hints', locale)}>
       <ul>
         <li>
-          <Icon of="bookmark" size={18} />
+          <Icon of="saved" size={18} />
           <span>
             <b>{t('jg_save')}:</b> {label('hintSave', locale)}
           </span>

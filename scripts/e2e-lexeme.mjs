@@ -19,7 +19,7 @@ const check = (name, ok, detail = '') => {
   results.push({ name, ok: !!ok, detail: ok ? '' : String(detail).slice(0, 600) });
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${ok ? '' : ` — ${String(detail).slice(0, 600)}`}`);
 };
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const open = async (path, { width = 440, height = 956, ...extra } = {}) => {
   const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width, height }, locale: 'pt-BR', hasTouch: width < 1000, isMobile: width < 1000, ...extra }));
   const page = await ctx.newPage();

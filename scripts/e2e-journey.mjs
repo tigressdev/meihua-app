@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startServer } from './serve.mjs';
+import { openPage } from './lib/pages.mjs';
 import { knowsXiaomei } from './lib/visitor.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -38,7 +39,7 @@ const SETTLED = { ...TRIP, stays: TRIP.stays.map((s) => ({ ...s, address: s.addr
 /** Everything in the invented trip that would be personal in a real one. */
 const PERSONAL = TRIP.stays.flatMap((s) => [s.title, s.zh, s.address]).filter(Boolean).concat(TRIP.days.map((d) => d.note).filter(Boolean));
 
-const browser = await chromium.launch({ executablePath: chrome, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 /** A new visitor. `at` sets the clock, which then runs on; `lang` is the language of the interface. */
 const start = async ({ w = 390, h = 844, lang = 'pt-BR', at = null, base = BASE, from = browser, ...extra } = {}) => {
   const phone = Math.min(w, h) < 600;
@@ -51,7 +52,7 @@ const start = async ({ w = 390, h = 844, lang = 'pt-BR', at = null, base = BASE,
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   if (at) await page.clock.install({ time: new Date(at) });
   const go = async (path) => {
-    await page.goto(base + path);
+    await openPage(page, base + path);
     await page.locator('main :is(h1, [role=alert])').first().waitFor();
   };
   return { ctx, page, errors, go, base };
@@ -95,6 +96,8 @@ const text = (l) => l.innerText().then((x) => x.replace(/\s+/g, ' ').trim());
 /** What can be seen of a card to show: without the copy for screen readers, and in one line. */
 const plain = (l) => l.evaluate((el) => { const c = el.cloneNode(true); c.querySelectorAll('.sr-only').forEach((x) => x.remove()); return c.textContent.replace(/\s/g, ''); });
 const said = (page) => page.locator('.toast').last();
+/** What a sign without words says to whoever cannot see it. */
+const nameOf = (l) => l.getAttribute('aria-label');
 const card = (page, id) => page.locator(`.jg-place[data-poi="${id}"]`);
 const openCard = async (page, id) => {
   if (!(await card(page, id).getAttribute('data-open'))) await card(page, id).locator('.jg-place-btn').click();
@@ -261,9 +264,9 @@ await part('routes', async () => {
 
   // A favourite of a place, from the card to the pocket and back.
   await s.go('/journey/W0003?poi=W0003-poi-13');
-  const mark = card(page, 'W0003-poi-13').locator('.jg-mark').nth(1);
+  const mark = card(page, 'W0003-poi-13').locator('.mh-bookmark');
   await mark.click();
-  await page.locator('.jg-place[data-poi="W0003-poi-13"] .jg-mark[aria-pressed=true]').waitFor();
+  await page.locator('.jg-place[data-poi="W0003-poi-13"] .mh-bookmark[aria-pressed=true]').waitFor();
   await until(page, (k) => k.favorites.length === 1);
   await s.go('/pocket');
   const row = page.locator('.fav-row', { hasText: '上海中心大厦' });
@@ -335,8 +338,8 @@ await part('files', async () => {
   // Something of each kind, so that the copy has something to carry.
   await s.go('/journey/W0008');
   await openCard(page, 'W0008-poi-01');
-  await card(page, 'W0008-poi-01').locator('.jg-mark').first().click();
-  await card(page, 'W0008-poi-01').locator('.jg-mark').nth(1).click();
+  await card(page, 'W0008-poi-01').locator('.mh-seen').click();
+  await card(page, 'W0008-poi-01').locator('.mh-bookmark').click();
   await page.evaluate(async () => {
     const db = await new Promise((ok) => { const r = indexedDB.open('meihua'); r.onsuccess = () => ok(r.result); });
     const tx = db.transaction('journeyPins', 'readwrite');
@@ -516,7 +519,7 @@ await part('calendar', async () => {
   await s.go('/journey/W0007');
   for (const id of ['W0007-poi-01', 'W0007-poi-02']) {
     await openCard(page, id);
-    await card(page, id).locator('.jg-mark').first().click();
+    await card(page, id).locator('.mh-seen').click();
   }
   k = await until(page, (x) => x.visits.length === 2);
   check('visits are kept apart from the stamp and from the order of the cities', k.visits.length === 2 && (await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('meihua.progress') ?? '{}'); return !(p.stamps?.length) && !p.order; })));
@@ -620,7 +623,7 @@ await part('days', async () => {
   for (const id of day) {
     order.push(await next.locator('.jg-next-zh').innerText());
     await openCard(busy.page, id);
-    await card(busy.page, id).locator('.jg-mark').first().click();
+    await card(busy.page, id).locator('.mh-seen').click();
     await busy.page.locator(`.jg-place[data-poi="${id}"][data-seen]`).waitFor();
   }
   check('the next visit follows the order of the day', order.join() === day.map((id) => placeOf(id).name['zh-CN']).join(), order.join());
@@ -650,8 +653,8 @@ await part('hotels', async () => {
   await bring(s);
   await s.go('/journey/W0004');
   const tool = page.locator('.jg-tools button').nth(1);
-  await page.waitForFunction(() => document.querySelectorAll('.jg-tools small')[1]?.textContent.trim());
-  check('a hotel that was not checked says so', (await text(tool)).includes('Falta confirmar'), await text(tool));
+  await page.waitForFunction(() => document.querySelectorAll('.jg-tools button')[1]?.getAttribute('aria-label').includes(': '));
+  check('a hotel that was not checked says so', (await nameOf(tool)).includes('Falta confirmar') && (await tool.getAttribute('data-warn')) === 'true', await nameOf(tool));
   await tool.click();
   const stay = page.locator('dialog .jg-stay').first();
   check('and cannot be shown to a driver yet', (await stay.innerText()).includes('Falta conferir com a reserva') && !(await stay.innerText()).includes('Mostrar ao motorista'));
@@ -678,12 +681,12 @@ await part('hotels', async () => {
   check('and the page says what will be shared', (await page.locator('dialog.sheet[open]').last().innerText()).includes('O nome do seu hotel vai para o aplicativo'));
   await page.keyboard.press('Escape');
   await page.keyboard.press('Escape');
-  check('the hotel is named in the city now', (await text(tool)).includes('Hotel Exemplo Montanha'), await text(tool));
+  check('the hotel is named in the city now', (await nameOf(tool)).includes('Hotel Exemplo Montanha') && !(await tool.getAttribute('data-warn')), await nameOf(tool));
 
   // Without an address it is no base, whatever is ticked.
   await s.go('/journey/W0003');
-  await page.waitForFunction(() => document.querySelectorAll('.jg-tools small')[1]?.textContent.trim());
-  check('a hotel without an address says what is missing', (await text(tool)).includes('Falta endereço'), await text(tool));
+  await page.waitForFunction(() => document.querySelectorAll('.jg-tools button')[1]?.getAttribute('aria-label').includes(': '));
+  check('a hotel without an address says what is missing', (await nameOf(tool)).includes('Falta endereço'), await nameOf(tool));
   await tool.click();
   await page.locator('dialog .jg-stay .act-main').first().click();
   await form.locator('input[type=checkbox]').check();
@@ -722,7 +725,7 @@ await part('hotels', async () => {
   await until(page, (x) => x.plan.paused);
   await s.go('/journey/W0004');
   await page.locator('.jg-place').first().waitFor();
-  check('a paused plan leaves the whole city, and the hotel within reach', (await page.locator('.jg-place').count()) === 6 && (await page.locator('.jg-day').count()) === 0 && (await text(tool)).includes('Hotel Exemplo Montanha'), await text(tool));
+  check('a paused plan leaves the whole city, and the hotel within reach', (await page.locator('.jg-place').count()) === 6 && (await page.locator('.jg-day').count()) === 0 && (await nameOf(tool)).includes('Hotel Exemplo Montanha'), await nameOf(tool));
   check('hotels: no page errors', !clean(s.errors).length, s.errors.join(' | '));
   await s.ctx.close();
 
@@ -940,12 +943,12 @@ await part('gestures', async () => {
   const before = { url: page.url(), n: await page.evaluate(() => history.length) };
   await word.click();
   await c.locator('.lexeme[data-open] .lexeme-gloss').waitFor();
-  const save = c.locator('.jg-mark').nth(1);
+  const save = c.locator('.mh-bookmark');
   await save.scrollIntoViewIfNeeded();
   const s1 = await topOf(save);
   await save.click();
-  await c.locator('.jg-mark').first().click();
-  await page.locator('.jg-place[data-poi="W0003-poi-02"] .jg-mark[aria-pressed=true]').nth(1).waitFor();
+  await c.locator('.mh-seen').click();
+  await page.locator('.jg-place[data-poi="W0003-poi-02"]:has(.mh-seen[aria-pressed=true]) .mh-bookmark[aria-pressed=true]').waitFor();
   check('a word, a favourite and a visit change neither the address nor the scroll', page.url() === before.url && (await page.evaluate(() => history.length)) === before.n && Math.abs((await topOf(save)) - s1) <= 2, `${page.url()} ${s1} → ${await topOf(save)}`);
   const moods = page.locator('.jg-moods');
   await moods.scrollIntoViewIfNeeded();
@@ -964,7 +967,7 @@ await part('gestures', async () => {
     return {
       none: [...document.querySelectorAll('main :is(button, a, select, input)')].filter((el) => el.checkVisibility() && !name(el)).map((el) => el.outerHTML.slice(0, 120)),
       nested: document.querySelectorAll('summary :is(button, a, input), button :is(button, a), a :is(button, a)').length,
-      toggles: [...document.querySelectorAll('.jg-moods button, .jg-mark, .jg-day')].filter((b) => !['true', 'false'].includes(b.getAttribute('aria-pressed'))).length,
+      toggles: [...document.querySelectorAll('.jg-moods button, .mh-seen, .mh-bookmark, .jg-day')].filter((b) => !['true', 'false'].includes(b.getAttribute('aria-pressed'))).length,
     };
   });
   check('every control has a name, and none is inside another', !nameless.none.length && !nameless.nested && !nameless.toggles, JSON.stringify(nameless));
@@ -1145,7 +1148,7 @@ for (const [name, list] of Object.entries(SIZES))
 
 await part('letters', async () => {
   // Letters at twice the size, set in the browser the way somebody who needs them does it.
-  const large = await chromium.launch({ executablePath: chrome, args: ['--blink-settings=defaultFontSize=32,defaultFixedFontSize=26'] });
+  const large = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--blink-settings=defaultFontSize=32,defaultFixedFontSize=26'] });
   for (const [w, h] of [[390, 844], [768, 1024]]) {
     const s = await start({ w, h, at: '2031-05-07T02:00:00Z', from: large });
     const { page } = s;
@@ -1194,9 +1197,15 @@ await part('languages', async () => {
     check(`${lang}: the notes in Portuguese are marked as Portuguese`, !plain.length, [...new Set(plain)].slice(0, 8).join(' | '));
     await s.go('/journey/W0003?poi=W0003-poi-01');
     await page.locator('.jg-place[data-open]').waitFor();
+    // What to look at comes first, in the language of the page: the city guide has it in all of them.
+    const look = page.locator('.jg-place[data-open] .jg-place-in h4 + p').first();
+    const bund = PLACES.find((p) => p.id === 'W0003-poi-01').relatedHighlightId;
+    const observe = json('public/content/journey-extension.json').flatMap((x) => x.highlights).find((x) => x.id === bund).observe[lang];
+    check(`${lang}: what to look at is in the language of the page`, (await look.getAttribute('lang')) === lang && (await look.innerText()) === observe, await look.innerText());
     // The long texts have an English version, which readers of Chinese get as well, marked as English.
-    const note = page.locator('.jg-place[data-open] .jg-place-in h4 + p').first();
-    check(`${lang}: the notes are in English and say so`, (await note.getAttribute('lang')) === 'en' && (await note.innerText()) === WORDS['W0003-poi-01'].en.visit && (await page.locator('main').innerText()).includes(city), await note.innerText());
+    const notes = await page.locator('.jg-place[data-open] .jg-place-in h4 + p').evaluateAll((l) => l.map((e) => [e.innerText, e.lang]));
+    const { visit, tip, context } = WORDS['W0003-poi-01'].en;
+    check(`${lang}: the notes are in English and say so`, [visit, tip, context].every((x) => notes.some(([text, l]) => text === x && l === 'en')) && (await page.locator('main').innerText()).includes(city), JSON.stringify(notes));
     const bad = await faults(page);
     check(`${lang}: nothing is cut`, !bad.length, bad.slice(0, 5).join(' | '));
     check(`${lang}: no page errors`, !clean(s.errors).length, s.errors.join(' | '));
@@ -1573,7 +1582,7 @@ await part('offline', async () => {
   await c.locator('.acts .act').last().click();
   check('flight mode: the maps are named for what they are', (await page.locator('.sheet').innerText()).includes('Você está sem conexão'));
   await page.keyboard.press('Escape');
-  await c.locator('.jg-mark').first().click();
+  await c.locator('.mh-seen').click();
   await until(page, (k) => k.visits.length === 1);
   await page.locator('.jg-day').nth(1).click();
   await page.locator('.jg-tools button').nth(2).click();

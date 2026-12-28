@@ -15,6 +15,18 @@ export interface NewString {
 export const NEW_STRINGS = {
   langAuto: { 'pt-BR': 'Automático', en: 'Automatic', 'zh-CN': '自动', ru: 'Автоматически' },
   readingHelpNote: { 'pt-BR': 'O app ainda não tem uma leitura escrita em letras russas.', en: 'The app has no reading written in Russian letters yet.', ru: 'Чтения русскими буквами в приложении пока нет.' },
+  /** A topic of the dictionary, beside the ones that the kit names in ui.json. */
+  nationality: { 'pt-BR': 'Nacionalidades', en: 'Nationalities', 'zh-CN': '国籍', ru: 'Национальности' },
+  /* ---- the passport and the words of a place (v7) ---- */
+  placeWords: { 'pt-BR': 'Palavras deste lugar', en: 'Words for this place', 'zh-CN': '景点相关词汇', ru: 'Слова для этого места' },
+  backPlace: { 'pt-BR': 'Voltar ao local', en: 'Back to the place', 'zh-CN': '返回景点', ru: 'Назад к месту' },
+  backHill: { 'pt-BR': 'Voltar à colina', en: 'Back to the hill', 'zh-CN': '返回梅花山', ru: 'Вернуться к холму' },
+  cardFile: { 'pt-BR': 'Fichário', en: 'Word cards', 'zh-CN': '词卡', ru: 'Картотека' },
+  filePlace: { 'pt-BR': 'Escolher outro lugar', en: 'Choose another place', 'zh-CN': '选择其他景点', ru: 'Выбрать другое место' },
+  allWords: { 'pt-BR': 'Ver todo o dicionário', en: 'See the whole dictionary', 'zh-CN': '查看整部词典', ru: 'Открыть весь словарь' },
+  stampAward: { 'pt-BR': 'Carimbo especial Meihua', en: 'Special Meihua stamp', 'zh-CN': '梅花纪念章', ru: 'Особый штамп Мэйхуа' },
+  stampHint: { 'pt-BR': 'Colecione os 11 carimbos das cidades.', en: 'Collect all 11 city stamps.', 'zh-CN': '集齐11座城市的印章。', ru: 'Соберите штампы всех 11 городов.' },
+  stampAll: { 'pt-BR': 'Os 11 carimbos das cidades estão no seu passaporte.', en: 'All 11 city stamps are in your passport.', 'zh-CN': '11座城市的印章已集齐。', ru: 'Все 11 штампов городов уже в вашем паспорте.' },
   group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },
@@ -184,7 +196,7 @@ export const NEW_STRINGS = {
   px_song: { 'pt-BR': 'Palavras da música', en: 'Words of the song' },
   px_favorites: { 'pt-BR': 'Favoritos', en: 'Favourites' },
   px_errors: { 'pt-BR': 'Erros recentes', en: 'Recent mistakes' },
-  px_noFavorites: { 'pt-BR': 'Salve palavras com a estrela para praticá-las aqui.', en: 'Save words with the star to practise them here.' },
+  px_noFavorites: { 'pt-BR': 'Salve palavras com o marcador para praticá-las aqui.', en: 'Save words with the bookmark to practise them here.' },
   px_noErrors: { 'pt-BR': 'Nenhum erro nas últimas duas semanas.', en: 'No mistakes in the last two weeks.' },
   px_nothing: { 'pt-BR': 'Não há perguntas possíveis aqui agora. Sem conexão, as de escuta precisam dos áudios baixados.', en: 'No questions are possible here now. Without a connection, listening needs downloaded audio.' },
   px_do_today: { 'pt-BR': 'Praticar', en: 'Practise' },
@@ -313,7 +325,7 @@ export const NEW_STRINGS = {
     en: 'Phrases and places you want to show or hear quickly live here. In travel mode, tap the three dots of a phrase and choose Add to the pocket.',
   },
   pocketHint: { 'pt-BR': 'As frases que você colocar no bolso aparecem aqui, prontas para mostrar.', en: 'Phrases you put in the pocket appear here, ready to show.' },
-  favoritesEmpty: { 'pt-BR': 'Nada salvo ainda. A estrela aparece em palavras, frases, cidades, pontos turísticos, diálogos e artigos.', en: 'Nothing saved yet. The star appears on words, phrases, cities, sights, dialogues and articles.' },
+  favoritesEmpty: { 'pt-BR': 'Nada salvo ainda. O marcador aparece em palavras, frases, cidades, pontos turísticos, diálogos e artigos.', en: 'Nothing saved yet. The bookmark appears on words, phrases, cities, sights, dialogues and articles.' },
   favoritesFind: { 'pt-BR': 'Procurar nos favoritos', en: 'Search favourites' },
   orderBy: { 'pt-BR': 'Ordem', en: 'Order' },
   orderRecent: { 'pt-BR': 'Mais recentes primeiro', en: 'Newest first' },

@@ -28,15 +28,16 @@ export function slideFrom(from: HTMLElement, by: number) {
   }
 }
 
-/** Only when the answer would open under the bar at the bottom: the page moves just enough to show it. */
+/** Only when the answer would open under the bar at the bottom: the page moves just enough to show all of it, and never so far that the word itself leaves. */
 export function showPanel(button: HTMLElement): (() => void) | void {
   const timer = window.setTimeout(() => {
     const panel = document.getElementById(button.getAttribute('aria-controls') ?? '');
-    const answer = panel?.firstElementChild?.firstElementChild;
+    const answer = panel?.firstElementChild?.lastElementChild;
     if (!panel || !answer) return;
     const bar = document.querySelector('.mh-rail')?.getBoundingClientRect();
     const floor = !button.closest('dialog') && bar && bar.width > bar.height ? bar.top : window.innerHeight;
-    const hidden = answer.getBoundingClientRect().bottom + 10 - floor;
+    const ceiling = button.closest('dialog') ? 0 : (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0);
+    const hidden = Math.min(answer.getBoundingClientRect().bottom + 10 - floor, button.getBoundingClientRect().top - ceiling);
     if (hidden > 0) scrollerOf(button).scrollBy({ top: hidden, behavior: calm() ? 'instant' : 'smooth' });
   }, calm() ? 0 : 190);
   return () => window.clearTimeout(timer);

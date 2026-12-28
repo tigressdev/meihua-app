@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BookOpen, Music, Map, Landmark, PanelLeft, Palette, Feather, Soup, Lamp, Guitar, Castle, Flame, Cpu, Shirt, Mountain, ScrollText } from 'lucide-react'
+import { PanelLeft, Palette, Feather, Lamp, Flame, Shirt, ScrollText } from 'lucide-react'
 import { DocPicture } from '../components/DocPicture'
-import { Icon } from '../components/Icon'
+import { Icon, type AnyIcon } from '../components/Icon'
 import type { UiLocale } from '../i18n/preferences'
 import { usePhone } from '../state/usePhone'
 import './context.css'
@@ -20,18 +20,20 @@ export function Rail({locale,paths,active}:{locale:UiLocale;paths:[string,string
  const [full,set]=useState(()=>{try{return localStorage.getItem('meihua.rail')==='full'}catch{return false}})
  const phone=usePhone()
  return <nav className={'mh-rail'+(full?' full':'')+(phone?' mh-mobile-rail':'')} aria-label={destinations[locale]}>
- {(phone?(['book','music','map','temple'] as const):[BookOpen,Music,Map,Landmark]).map((Pic,i)=>{
+ {(['book','music','map','culture'] as const).map((pic,i)=>{
  const label=copy[locale][i]!
- return <Link key={i} to={paths[i]!} className={active===i?'selected':undefined} aria-current={active===i?'true':undefined} title={label} aria-label={label}>{typeof Pic==='string'?<Icon of={Pic} size={24}/>:<Pic aria-hidden/>}<span>{phone&&i===2?journey[locale]:label}</span></Link>})}
+ const seen=phone&&i===2?journey[locale]:label
+ // Whoever speaks to the phone says what is written there: the name has to contain it. In Russian the short one is another word.
+ const name=label.toLowerCase().includes(seen.toLowerCase())?label:seen
+ return <Link key={i} to={paths[i]!} className={active===i?'selected':undefined} aria-current={active===i?'true':undefined} title={name} aria-label={name}><Icon of={pic} size={24}/><span>{seen}</span></Link>})}
  <button type="button" title={copy[locale][4]} aria-label={copy[locale][4]} aria-expanded={full} onClick={()=>{set(!full);try{localStorage.setItem('meihua.rail',full?'compact':'full')}catch{/* private session */}}}><PanelLeft aria-hidden/></button>
  </nav>
 }
-const themes={history:Landmark,painting:Palette,poetry:Feather,food:Soup,festivals:Lamp,music:Guitar,architecture:Castle,myths:Flame,technology:Cpu,clothing:Shirt,geography:Mountain,script:ScrollText}
-export function TopicCover({topic,src,fallback=''}:{topic:keyof typeof themes;src:string;fallback?:string}){
- const Icon=themes[topic]??BookOpen
+const themes:Record<string,AnyIcon>={history:'culture',painting:Palette,poetry:Feather,food:'food',festivals:Lamp,music:'music',architecture:'portal',myths:Flame,technology:'chip',clothing:Shirt,geography:'nature',script:ScrollText}
+export function TopicCover({topic,src,fallback=''}:{topic:string;src:string;fallback?:string}){
  const [n,set]=useState(0)
  const now=[src,fallback].filter((x,i,a)=>!!x&&a.indexOf(x)===i)[n]
- return <span className="mh-cover">{now&&<img key={now} alt="" loading="lazy" decoding="async" src={now} onError={()=>set(n+1)}/>}<Icon aria-hidden/></span>
+ return <span className="mh-cover">{now&&<img key={now} alt="" loading="lazy" decoding="async" src={now} onError={()=>set(n+1)}/>}<Icon of={themes[topic]??'book'} size={24}/></span>
 }
 /** Documentary picture with Meihua's illustration as fallback; see components/DocPicture. */
 export function Visual({id,fallback}:{id:string;fallback:string}){

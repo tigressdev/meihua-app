@@ -17,6 +17,7 @@
   --f-brand: 'Belleza', 'Forum', 'Jost', system-ui, sans-serif;
   --f-title: 'Marcellus', 'Forum', Georgia, serif;
   --f-text: 'Jost', system-ui, sans-serif;
+  --f-ui: 'Roboto', 'Meihua Sans SC', 'Noto Sans SC', system-ui, sans-serif; /* small controls and credits, never reading */
   --f-aside: 'Parisienne', cursive;
   /* "Meihua …" are the approved typefaces cut to the glyphs the content uses (tools/fonts); the complete
      families behind them load only when another character appears (styles/fullFonts.ts). */
@@ -50,6 +51,10 @@ body {
 
 :lang(zh-CN) {
   font-family: var(--f-zh);
+}
+/* A translation inside the Chinese interface keeps the letters, and the apostrophes, of its own language. */
+:where(:root:lang(zh-CN)) :where([lang='en'], [lang='pt-BR'], [lang='ru']) {
+  font-family: var(--f-text);
 }
 /* Study and signage Chinese is Noto Sans SC Bold; zh-CN interface chrome stays regular. */
 :not(html)[lang='zh-CN'] {
@@ -562,6 +567,7 @@ h1 .reading {
 }
 .entry-link-gloss {
   color: var(--ink);
+  overflow-wrap: anywhere;
 }
 .badge {
   font-size: 0.8rem;

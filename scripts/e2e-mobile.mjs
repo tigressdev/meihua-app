@@ -45,7 +45,7 @@ const ROUTES = {
   summary: '/dictionary/review?s=mobile-3',
 };
 
-const browser = await chromium.launch({ executablePath: chrome });
+const browser = await chromium.launch({ executablePath: chrome, args: ['--disable-gpu'] });
 const seed = {
   // A pocket and favourites with something in them, so that their pages are judged full, not empty.
   favorites: ['entry:W0304', 'city:W0001', 'landmark:forbidden', 'article:north-south', 'entry:E0087', 'song:v03'],

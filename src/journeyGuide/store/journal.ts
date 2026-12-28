@@ -161,6 +161,16 @@ export interface JournalView {
   pins: ReadonlyMap<string, Pin>;
 }
 
+const HAD_TRIP = 'meihua.trip';
+/** Whether this device had a trip when a page last read it. Known before the disk answers, so that room is kept only for a trip that is coming. */
+export function expectsTrip(): boolean {
+  try {
+    return localStorage.getItem(HAD_TRIP) === '1';
+  } catch {
+    return false;
+  }
+}
+
 export function useJournal(): JournalView {
   const plans = useCollection(journeyPlans);
   const visits = useCollection(journeyVisits);
@@ -169,6 +179,16 @@ export function useJournal(): JournalView {
   const stored = plans.get(PLAN_ID) ?? null;
   const ids = useMemo(() => new Set([...visits.values()].map((v) => v.poiId)), [visits]);
   const seen = useCallback((id: string) => ids.has(id), [ids]);
+  const has = !!stored;
+  useEffect(() => {
+    if (!ready) return;
+    try {
+      if (has) localStorage.setItem(HAD_TRIP, '1');
+      else localStorage.removeItem(HAD_TRIP);
+    } catch {
+      /* private session */
+    }
+  }, [ready, has]);
   return { ready, stored, plan: stored && !stored.paused ? stored : null, seen, visits: ids, pins };
 }
 

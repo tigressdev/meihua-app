@@ -88,7 +88,7 @@ Toda ida a uma ficha leva um bilhete de volta em `?ret=` (por exemplo `ret=song:
 
 ## Dependências
 
-Em uso: React, React Router, Zod, Lucide, `idb` (acesso ao IndexedDB, cerca de 1 kB compactado) e as fontes. Entraram nesta fase apenas `idb` e, para testes, `fake-indexeddb`.
+Em uso: React, React Router, Zod, Lucide (só para o que o conjunto próprio de [ícones](IDENTITY.md) não desenha), `idb` (acesso ao IndexedDB, cerca de 1 kB compactado) e as fontes. Entraram nesta fase apenas `idb` e, para testes, `fake-indexeddb`.
 
 ## Pontos de extensão
 

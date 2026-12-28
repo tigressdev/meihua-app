@@ -1,6 +1,7 @@
 import { Signpost, Stamp } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Icon } from '../components/Icon';
 import { LexemeList } from '../components/InlineLexeme';
 import { PassportStamp } from '../components/PassportStamp';
 import { MediaCredits, SourceList } from '../components/Refs';
@@ -10,11 +11,12 @@ import { useContent, useSoft } from '../content/ContentProvider';
 import type { JourneyStop } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { dayLabel } from '../journeyGuide/core/chinaTime';
+import { passportState } from '../meihuaJourney/passport';
 import { MediaVisuals, cityArt } from '../meihuaUX/integration';
 import { SaveButton } from '../pocket/SaveButton';
 import { PracticeLink } from '../practice/PracticeLink';
 import { SituationLinks } from '../scenes/SituationLinks';
-import { updateProgress, useProgress, withStamp } from '../state/progress';
+import { currentProgress, updateProgress, useProgress, withStamp } from '../state/progress';
 
 /** What to read about a city: its introduction, sights, words, scenes and topics. `ways` adds the ways on to practice and to travel mode. */
 export function CityReading({ stop, ways = false }: { stop: JourneyStop; ways?: boolean }) {
@@ -122,31 +124,53 @@ export function StampControl({ stop }: { stop: JourneyStop }) {
   const progress = useProgress();
   const stamped = progress.stamps.includes(stop.city);
   const day = progress.stampedOn?.[stop.city];
-  // Pressed just now, on this page: only then does the stamp come down on the paper.
-  const [fresh, setFresh] = useState(false);
+  const { bonus } = passportState(new Set(progress.stamps));
+  // Pressed just now, on this page: only then does the stamp come down on the paper, and the award with the last one.
+  const [pressed, setPressed] = useState<{ city: string; award: boolean }>();
+  const fresh = stamped && pressed?.city === stop.city;
+  const award = fresh && bonus && pressed.award;
   const press = () => {
-    setFresh(!stamped);
     updateProgress((q) => withStamp(q, stop.city, !stamped));
+    setPressed(stamped ? undefined : { city: stop.city, award: !bonus && passportState(new Set(currentProgress().stamps)).bonus });
     // Taking a stamp back would lose its day: it can be put back as it was.
     if (stamped) say(t('tripNotVisited'), { label: t('undo'), run: () => updateProgress((q) => withStamp(q, stop.city, true, day)) });
   };
   return (
     <>
-      <PassportStamp text={stop.stamp} city={stop.city} day={day} faded={!stamped} fresh={fresh && stamped} />
-      <p className="stamp-state">{stamped ? t('tripStamped') : t('tripNotVisited')}
-        {stamped && day && `, ${dayLabel(day, locale, { day: 'numeric', month: 'long', year: 'numeric' })}`}
-      </p>
-      <button
-        type="button"
-        className={`btn ${stamped ? '' : 'btn-primary'}`}
-        onClick={press}
-      >
-        <Stamp size={24} strokeWidth={1.7} aria-hidden="true" /> {stamped ? t('tripUnstamp') : t('tripStamp')}
-      </button>
+      <div className="stamp-set">
+        <PassportStamp key={stop.city} text={stop.stamp} city={stop.city} day={day} faded={!stamped} fresh={fresh} />
+        <div className="stamp-words">
+          <p className="stamp-state">
+            {stamped ? t('tripStamped') : t('tripNotVisited')}
+            {stamped && day && `, ${dayLabel(day, locale, { day: 'numeric', month: 'long', year: 'numeric' })}`}
+          </p>
+          <button type="button" className={`btn ${stamped ? '' : 'btn-primary'}`} onClick={press}>
+            <Stamp size={24} strokeWidth={1.7} aria-hidden="true" /> {stamped ? t('tripUnstamp') : t('tripStamp')}
+          </button>
+        </div>
+      </div>
+      {award && <StampAward earned fresh />}
       <p role="status" className="sr-only">
         {stamped ? t('tripStamped') : ''}
+        {award && `. ${t('stampAward')}. ${t('stampAll')}`}
       </p>
     </>
+  );
+}
+
+/** The award for the eleven cities. It is worked out from their stamps: it adds no stop, and no stamp to the count. */
+export function StampAward({ earned, fresh, as: Heading = 'h3' }: { earned: boolean; fresh?: boolean; as?: 'h2' | 'h3' }) {
+  const { t } = useLocale();
+  return (
+    <section className="stamp-award" data-earned={earned} aria-labelledby="award-h">
+      <PassportStamp text="梅花" city={null} faded={!earned} fresh={fresh} />
+      <div>
+        <Heading id="award-h">
+          <Icon of="plum" /> {t('stampAward')}
+        </Heading>
+        <p>{t(earned ? 'stampAll' : 'stampHint')}</p>
+      </div>
+    </section>
   );
 }
 

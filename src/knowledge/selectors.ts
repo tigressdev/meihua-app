@@ -4,7 +4,7 @@ import { canonicalId, isEntryId, isVisible } from './nodes';
 import type { Knowledge } from './registry';
 import type { KnowledgeEdge, KnowledgeNode } from './types';
 
-const TRAVEL_TOPICS = new Set(['location', 'heritage', 'airport', 'rail', 'street', 'hotel', 'food', 'shops', 'health', 'journey', 'help', 'music']);
+const TRAVEL_TOPICS = new Set(['location', 'heritage', 'airport', 'rail', 'street', 'hotel', 'food', 'shops', 'health', 'journey', 'help', 'music', 'nationality']);
 
 /**
  * Which entries come first in a short list: cities of the trip, then words an approved study route goes

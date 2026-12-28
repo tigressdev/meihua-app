@@ -1,4 +1,5 @@
-import { Loader2, Pause, Volume2 } from 'lucide-react';
+import { Loader2, Pause } from 'lucide-react';
+import { Icon } from '../components/Icon';
 import { useLocale } from '../i18n/locale';
 import { isOnline } from '../offline/online';
 import { SpeedControl } from './SpeedControl';
@@ -33,7 +34,7 @@ export function AudioButton({
   return (
     <span className="audio-btn-wrap">
       <button type="button" className="icon-btn audio-btn" onClick={toggle} data-state={state} aria-busy={state === 'loading'}>
-        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} size={15} /> : <Volume2 {...icon} />}
+        {state === 'loading' ? <Loader2 {...icon} className="spin" /> : state === 'playing' ? <Pause {...icon} size={15} /> : <Icon of="audio" size={20} />}
         <Wave />
         <span className="sr-only">
           {state === 'playing' ? t('pause') : t('play')}: {label}

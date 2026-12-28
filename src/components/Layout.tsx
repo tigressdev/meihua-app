@@ -1,10 +1,11 @@
-import { CloudDownload, CloudOff, Settings2, Signpost, Star } from 'lucide-react';
+import { CloudDownload, CloudOff, Settings2, Signpost } from 'lucide-react';
 import { Suspense, useEffect, useRef, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useContent } from '../content/ContentProvider';
 import { activeChild, macroFor, visibleChildren } from '../content/nav';
 import { useLocale, type ReadingHelp, type UiLocale } from '../i18n/locale';
 import { UI_LOCALES, type LocaleMode } from '../i18n/preferences';
+import { Icon } from './Icon';
 import { SearchField } from './SearchField';
 import { Seal } from './Seal';
 import { Rail } from '../meihuaUX/Context';
@@ -52,6 +53,11 @@ export function Layout() {
   const tabs = activeMacro ? visibleChildren(nav, activeMacro) : [];
   const currentTab = activeChild(tabs, location.pathname);
   const travel = nav.global.travelShortcut;
+  // A scene, a city and the words of one place have a way back of their own: on a phone the row of areas stays out.
+  const ownWay =
+    location.pathname.startsWith(`${travel.route}/`) ||
+    (JOURNEY_GUIDE && location.pathname.startsWith('/journey/')) ||
+    (location.pathname === '/dictionary' && new URLSearchParams(location.search).has('fromPoi'));
   const railPaths = RAIL.map((id) => nav.primary.find((m) => m.id === id)?.route ?? `/${id}`) as [string, string, string, string];
   const railActive = RAIL.indexOf(active as (typeof RAIL)[number]);
   // On a phone the tabs are wider than the screen: the current one is brought into view.
@@ -119,7 +125,7 @@ export function Layout() {
         </div>
         <nav aria-label={t('menuMore')} className="prefs-links">
           <Link to="/pocket">
-            <Star {...icon} size={20} /> {t('pocket')}
+            <Icon of="saved" size={20} /> {t('pocket')}
           </Link>
           <Link to="/offline">
             <CloudDownload {...icon} size={20} /> {t('offline')}
@@ -135,7 +141,7 @@ export function Layout() {
         <Rail locale={locale} paths={railPaths} active={railActive} />
         <main id="main" ref={main} tabIndex={-1}>
           {activeMacro && tabs.length > 1 && (
-            <nav ref={tabBar} className={`subnav ${location.pathname.startsWith(`${travel.route}/`) || (JOURNEY_GUIDE && location.pathname.startsWith('/journey/')) ? 'subnav-scene' : ''} ${tabs.length > 3 ? 'subnav-many' : ''}`} aria-label={pick(activeMacro.label)}>
+            <nav ref={tabBar} className={`subnav ${ownWay ? 'subnav-scene' : ''} ${tabs.length > 3 ? 'subnav-many' : ''}`} aria-label={pick(activeMacro.label)}>
               <ul>
                 {tabs.map((ch) => (
                   <li key={ch.route}>

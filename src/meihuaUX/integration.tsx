@@ -38,5 +38,5 @@ export function CultureCover({ topic, mediaIds }: { topic: string; mediaIds: str
   const c = useContent();
   const own = mediaIds.map((id) => c.localMedia.get(id)).find((x) => !!x);
   const art = topicArt(c, topic);
-  return <TopicCover topic={topic as Parameters<typeof TopicCover>[0]['topic']} src={own ? coverSrc(own) : art} fallback={art} />;
+  return <TopicCover topic={topic} src={own ? coverSrc(own) : art} fallback={art} />;
 }

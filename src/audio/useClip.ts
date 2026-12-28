@@ -1,8 +1,12 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useContent, useSoft } from '../content/ContentProvider';
 import { recordExposure } from '../learning/persistence/record';
 import { clipFor, clipUrl, currentClip, DEFAULT_VOICE, onExclusiveChange, playExclusive } from './clips';
 import { applySpeed, onSpeedChange } from './speed';
+
+/** E0225 to E0232: heard at a counter, never offered as something to say. */
+const STAFF = /^E02(2[5-9]|3[0-2])$/;
+const STAFF_VOICE = 'zh-CN-YunxiNeural';
 
 export type ClipState = 'idle' | 'loading' | 'playing' | 'error';
 
@@ -10,7 +14,9 @@ export type ClipState = 'idle' | 'loading' | 'playing' | 'error';
 export function useClip(refId: string, voice = DEFAULT_VOICE) {
   const c = useContent();
   const known = useSoft('AUDIO');
-  const job = known ? clipFor(c.audio, refId, voice) : undefined;
+  const own = known ? clipFor(c.audio, refId, voice) : undefined;
+  // What staff answer was recorded in the other voice only. A voice that was asked for by name is never exchanged.
+  const job = own ?? (known && voice === DEFAULT_VOICE && STAFF.test(refId) ? clipFor(c.audio, refId, STAFF_VOICE) : undefined);
   const url = job ? clipUrl(import.meta.env.BASE_URL, job) : null;
   const [state, setState] = useState<ClipState>('idle');
   const el = useRef<HTMLAudioElement | null>(null);
@@ -68,6 +74,8 @@ export function useClip(refId: string, voice = DEFAULT_VOICE) {
   };
 
   const stop = () => el.current?.pause();
+  /** The second that is being heard. */
+  const at = useCallback(() => el.current?.currentTime ?? 0, []);
 
-  return { known, url, state, toggle, stop };
+  return { known, url, state, toggle, stop, at };
 }

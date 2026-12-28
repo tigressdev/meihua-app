@@ -1,8 +1,9 @@
-import { ArrowDown, ArrowUp, Briefcase, Pin, PinOff, Signpost, Star } from 'lucide-react';
+import { ArrowDown, ArrowUp, Briefcase, Pin, PinOff, Signpost } from 'lucide-react';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
+import { Icon } from '../components/Icon';
 import { ShowCard } from '../components/ShowCard';
 import { InlineLexeme, LexemeList, useOneOpen } from '../components/InlineLexeme';
 import { Zh } from '../components/Zh';
@@ -317,7 +318,7 @@ export function PocketStrip() {
         </ul>
       ) : (
         <p className="muted small">
-          <Star {...icon} size={16} /> {t('pocketHint')}
+          <Icon of="saved" size={16} /> {t('pocketHint')}
         </p>
       )}
       {showing && <ShowCard cards={deck} start={showing} onClose={() => setShowing(null)} />}

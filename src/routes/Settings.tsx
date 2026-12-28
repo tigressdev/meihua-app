@@ -22,6 +22,7 @@ const LICENCES = [
   ['Jost', 'Jost-OFL.txt'],
   ['Forum', 'Forum-OFL.txt'],
   ['Parisienne', 'Parisienne-OFL.txt'],
+  ['Roboto', 'Roboto-OFL.txt'],
 ] as const;
 
 export function SettingsPage() {

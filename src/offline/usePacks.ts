@@ -1,4 +1,5 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { readLocal, writeLocal } from '../persistence/settings';
 import { packManager, type PackView } from './packManager';
 import { loadPackList } from './packs';
 
@@ -20,6 +21,16 @@ function openPacks(): Promise<State> {
       if (s === 'none') opening = null;
       return s;
     }));
+}
+
+const ON_DEVICE = 'meihua.packs';
+const noted = () => (readLocal(ON_DEVICE) ?? '').split(' ').filter(Boolean);
+/** Whether this pack was whole the last time a page showed it. Known before the files are looked at, so that the page keeps the right room. */
+export const wasOnDevice = (id: string) => noted().includes(id);
+export function noteOnDevice(id: string, on: boolean) {
+  if (on === wasOnDevice(id)) return;
+  const left = noted().filter((x) => x !== id);
+  writeLocal(ON_DEVICE, (on ? [...left, id] : left).join(' ') || null);
 }
 
 /** The packs and where each one stands, live. */

@@ -1,0 +1,464 @@
+{
+  "561fdd9e97db3f35": {
+    "source": "国籍",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7001"
+    ],
+    "path": "public/audio/zh-CN/fichas/561fdd9e97db3f35.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2fc0f19f1f96b1c4": {
+    "source": "俄罗斯",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7002"
+    ],
+    "path": "public/audio/zh-CN/fichas/2fc0f19f1f96b1c4.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "c4b766ab0b17dbc3": {
+    "source": "俄罗斯人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7003"
+    ],
+    "path": "public/audio/zh-CN/fichas/c4b766ab0b17dbc3.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ec7a27116a5b2326": {
+    "source": "法国",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7004"
+    ],
+    "path": "public/audio/zh-CN/fichas/ec7a27116a5b2326.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a8d5f03c5623d54b": {
+    "source": "法国人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7005"
+    ],
+    "path": "public/audio/zh-CN/fichas/a8d5f03c5623d54b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9be4c62d3bf44730": {
+    "source": "美国",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7006"
+    ],
+    "path": "public/audio/zh-CN/fichas/9be4c62d3bf44730.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "97872e120673b0b6": {
+    "source": "美国人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7007"
+    ],
+    "path": "public/audio/zh-CN/fichas/97872e120673b0b6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "9cd92e059152031b": {
+    "source": "英国",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7008"
+    ],
+    "path": "public/audio/zh-CN/fichas/9cd92e059152031b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e25b3a6fecb0bec7": {
+    "source": "英国人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7009"
+    ],
+    "path": "public/audio/zh-CN/fichas/e25b3a6fecb0bec7.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "5a07e021461a1a5a": {
+    "source": "日本",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7010"
+    ],
+    "path": "public/audio/zh-CN/fichas/5a07e021461a1a5a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7e3644ed926755c1": {
+    "source": "日本人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7011"
+    ],
+    "path": "public/audio/zh-CN/fichas/7e3644ed926755c1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8293217206091061": {
+    "source": "德国",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7012"
+    ],
+    "path": "public/audio/zh-CN/fichas/8293217206091061.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3874fd0a2ae02f52": {
+    "source": "德国人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7013"
+    ],
+    "path": "public/audio/zh-CN/fichas/3874fd0a2ae02f52.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a402a057f5e057f6": {
+    "source": "西班牙",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7014"
+    ],
+    "path": "public/audio/zh-CN/fichas/a402a057f5e057f6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "edf1256c6dfc0fc6": {
+    "source": "西班牙人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7015"
+    ],
+    "path": "public/audio/zh-CN/fichas/edf1256c6dfc0fc6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ba18a3104dc98770": {
+    "source": "意大利",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7016"
+    ],
+    "path": "public/audio/zh-CN/fichas/ba18a3104dc98770.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "05bc5675bb9b84df": {
+    "source": "意大利人",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7017"
+    ],
+    "path": "public/audio/zh-CN/fichas/05bc5675bb9b84df.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "7dc193c2fbf9c563": {
+    "source": "您是哪国人？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7001"
+    ],
+    "path": "public/audio/zh-CN/fichas/7dc193c2fbf9c563.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "4fab25f9c8277284": {
+    "source": "我是巴西人。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7002"
+    ],
+    "path": "public/audio/zh-CN/fichas/4fab25f9c8277284.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "665cd39e3f8ba247": {
+    "source": "你呢？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7003"
+    ],
+    "path": "public/audio/zh-CN/fichas/665cd39e3f8ba247.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "873b38eda9e5afde": {
+    "source": "生煎包",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7018"
+    ],
+    "path": "public/audio/zh-CN/fichas/873b38eda9e5afde.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "ac73fd79685f36e6": {
+    "source": "葱油拌面",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7019"
+    ],
+    "path": "public/audio/zh-CN/fichas/ac73fd79685f36e6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "e42b82e715b96e0d": {
+    "source": "鸭血粉丝汤",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7020"
+    ],
+    "path": "public/audio/zh-CN/fichas/e42b82e715b96e0d.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "53ce897f8384cba1": {
+    "source": "糖芋苗",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7021"
+    ],
+    "path": "public/audio/zh-CN/fichas/53ce897f8384cba1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "3c4308c431924ecc": {
+    "source": "双皮奶",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7022"
+    ],
+    "path": "public/audio/zh-CN/fichas/3c4308c431924ecc.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "bfad4c7c6d24ac4b": {
+    "source": "艇仔粥",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7023"
+    ],
+    "path": "public/audio/zh-CN/fichas/bfad4c7c6d24ac4b.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f7339eb8321b215a": {
+    "source": "叉烧包",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7024"
+    ],
+    "path": "public/audio/zh-CN/fichas/f7339eb8321b215a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "67504e3ff10979c1": {
+    "source": "蛋挞",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7025"
+    ],
+    "path": "public/audio/zh-CN/fichas/67504e3ff10979c1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "80452e8a7e336bf6": {
+    "source": "桂花糕",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7026"
+    ],
+    "path": "public/audio/zh-CN/fichas/80452e8a7e336bf6.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "f16942db4747c63f": {
+    "source": "酸笋",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7027"
+    ],
+    "path": "public/audio/zh-CN/fichas/f16942db4747c63f.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "1c8027c1da1ea52e": {
+    "source": "啤酒鱼",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7028"
+    ],
+    "path": "public/audio/zh-CN/fichas/1c8027c1da1ea52e.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "2a086f346ef77293": {
+    "source": "配料",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7029"
+    ],
+    "path": "public/audio/zh-CN/fichas/2a086f346ef77293.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "58d7b05f7416733a": {
+    "source": "蘸料",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7030"
+    ],
+    "path": "public/audio/zh-CN/fichas/58d7b05f7416733a.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "a37658f6abaccbdd": {
+    "source": "堂食",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "W7031"
+    ],
+    "path": "public/audio/zh-CN/fichas/a37658f6abaccbdd.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "6ffabb52d815c0ab": {
+    "source": "请给我一份生煎包。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7004"
+    ],
+    "path": "public/audio/zh-CN/fichas/6ffabb52d815c0ab.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8c9c83fe639128de": {
+    "source": "这里面有肉吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7005"
+    ],
+    "path": "public/audio/zh-CN/fichas/8c9c83fe639128de.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "718244eebe03f9c1": {
+    "source": "可以做成微辣的吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7006"
+    ],
+    "path": "public/audio/zh-CN/fichas/718244eebe03f9c1.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "63868c38811a1c68": {
+    "source": "请把蘸料分开放。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7007"
+    ],
+    "path": "public/audio/zh-CN/fichas/63868c38811a1c68.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d3f328f52444e9d0": {
+    "source": "我想尝尝当地菜。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7008"
+    ],
+    "path": "public/audio/zh-CN/fichas/d3f328f52444e9d0.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "5788fd045b24cf79": {
+    "source": "这个怎么吃？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7009"
+    ],
+    "path": "public/audio/zh-CN/fichas/5788fd045b24cf79.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "8ce3d40bc6c1f9ec": {
+    "source": "我们在这里吃。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7010"
+    ],
+    "path": "public/audio/zh-CN/fichas/8ce3d40bc6c1f9ec.mp3",
+    "check": "listening",
+    "status": "planned"
+  },
+  "d7bc70b77e8b062a": {
+    "source": "可以分开结账吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+0%",
+    "refs": [
+      "E7011"
+    ],
+    "path": "public/audio/zh-CN/fichas/d7bc70b77e8b062a.mp3",
+    "check": "listening",
+    "status": "planned"
+  }
+}

@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Briefcase, Languages, Star, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Briefcase, Languages, X } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
@@ -8,6 +8,7 @@ import { useLocale } from '../i18n/locale';
 import { useInPocket, useSaved } from '../pocket/SaveButton';
 import { canShow, savedIdOf } from '../pocket/items';
 import { hangs, layoutCard } from './cardLines';
+import { Icon } from './Icon';
 import { Zh } from './Zh';
 
 const icon = { size: 24, strokeWidth: 1.7, 'aria-hidden': true } as const;
@@ -143,7 +144,7 @@ function Marks({ id, label }: { id: string; label: string }) {
   return (
     <>
       <button type="button" className="icon-btn" aria-pressed={saved} onClick={toggle} title={t(saved ? 'unsave' : 'save')}>
-        <Star {...icon} fill={saved ? 'currentColor' : 'none'} />
+        <Icon of="saved" size={icon.size} filled={saved} />
         <span className="sr-only">
           {t('save')}: {label}
         </span>

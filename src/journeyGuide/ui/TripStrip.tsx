@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarDays, CircleAlert, FolderOpen, Plus } from 'lucide-react';
+import { ArrowRight, CircleAlert } from 'lucide-react';
 import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Icon, type AnyIcon } from '../../components/Icon';
@@ -6,7 +6,7 @@ import { useContent } from '../../content/ContentProvider';
 import { daysBetween } from '../core/chinaTime';
 import { choose, dayView, nextStep, phaseOf, settleDay, type DayView, type Plan, type Step } from '../core/trip';
 import { guide } from '../data';
-import { chooseDay, editPlan, useChosenDay, useJournal, useToday, useWaiting } from '../store/journal';
+import { chooseDay, editPlan, expectsTrip, useChosenDay, useJournal, useToday, useWaiting } from '../store/journal';
 import { wordsOf } from '../words';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
@@ -42,10 +42,10 @@ export function TripStrip({ cityId, d, onOpen, onStamp }: { cityId: string; d: C
       <p className="jg-notice" role="status">
         {t('jg_waiting')}
       </p>
-    ) : (
+    ) : expectsTrip() ? (
       <section className="jg-strip jg-strip-wait" aria-hidden="true" />
-    );
-  if (!plan) return <NoPlan paused={!!d.stored} />;
+    ) : null;
+  if (!plan) return <Paused />;
   const first = plan.days[0]?.date;
   const last = plan.days.at(-1)?.date;
   /** The number of the day in view; without one, how far the trip is. */
@@ -124,7 +124,7 @@ function Card({ icon, eyebrow, title, zh, name, children, actions, tone, heading
 function Nothing({ here }: { here: boolean }) {
   const { t } = useWords();
   return (
-    <Card icon={here ? 'check' : CalendarDays} title={t(here ? 'jg_allClear' : 'jg_notInPlan')}>
+    <Card icon={here ? 'check' : 'calendar'} title={t(here ? 'jg_allClear' : 'jg_notInPlan')}>
       {here && <p>{t('jg_allClearText')}</p>}
     </Card>
   );
@@ -169,13 +169,13 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
     case 'stay':
       card = (
         <Card
-          icon="stay"
+          icon="hotel"
           tone="open"
           eyebrow={when ?? day(view.date)}
           title={t('jg_stayOpen')}
           actions={
             <button type="button" className="act act-main" onClick={() => show({ kind: 'stay', draft: step.stay })}>
-              <Icon of="stay" size={19} /> {t('jg_stayFix')}
+              <Icon of="hotel" size={19} /> {t('jg_stayFix')}
             </button>
           }
         >
@@ -201,11 +201,11 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
             <>
               {away === cityId ? (
                 <button type="button" className="act act-main" onClick={() => onOpen(place.id)}>
-                  <Icon of="next" size={19} /> {t('jg_openCard')}
+                  <Icon of="portal" size={19} /> {t('jg_openCard')}
                 </button>
               ) : (
                 <Link className="act act-main" to={`/journey/${away}?poi=${place.id}`}>
-                  <Icon of="next" size={19} /> {t('jg_openCard')}
+                  <Icon of="portal" size={19} /> {t('jg_openCard')}
                 </Link>
               )}
               <button type="button" className="act" onClick={() => show({ kind: 'card', zh: place.name['zh-CN'] })}>
@@ -253,7 +253,7 @@ function Decision({ cityId, view, plan, d, onOpen, onStamp, dated }: { cityId: s
       break;
     case 'past':
       card = (
-        <Card icon={CalendarDays} eyebrow={when ?? day(view.date)} title={t(step.of ? 'jg_past' : 'jg_free')}>
+        <Card icon="calendar" eyebrow={when ?? day(view.date)} title={t(step.of ? 'jg_past' : 'jg_free')}>
           {step.of > 0 && <p>{t('jg_pastText', { n: step.seen, m: step.of })}</p>}
         </Card>
       );
@@ -354,32 +354,21 @@ function CityLine({ to, text }: { to: string; text: string }) {
   );
 }
 
-function NoPlan({ paused }: { paused: boolean }) {
+function Paused() {
   const { t } = useWords();
   return (
     <section className="jg-strip" aria-labelledby="jg-trip">
       <Card
-        icon={CalendarDays}
+        icon="calendar"
         headingId="jg-trip"
-        title={t(paused ? 'jg_paused' : 'jg_noPlan')}
+        title={t('jg_paused')}
         actions={
-          paused ? (
-            <Link className="act" to="/journey/plan">
-              <Icon of={CalendarDays} size={19} /> {t('jg_openPlan')}
-            </Link>
-          ) : (
-            <>
-              <Link className="act" to="/journey/plan#import">
-                <Icon of={FolderOpen} size={19} /> {t('jg_import')}
-              </Link>
-              <Link className="act" to="/journey/plan#blank">
-                <Icon of={Plus} size={19} /> {t('jg_startBlank')}
-              </Link>
-            </>
-          )
+          <Link className="act" to="/journey/plan">
+            <Icon of="calendar" size={19} /> {t('jg_openPlan')}
+          </Link>
         }
       >
-        <p>{t(paused ? 'jg_pausedText' : 'jg_noPlanText')}</p>
+        <p>{t('jg_pausedText')}</p>
       </Card>
     </section>
   );

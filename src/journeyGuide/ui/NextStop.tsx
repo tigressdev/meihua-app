@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarDays, Smartphone } from 'lucide-react';
+import { ArrowRight, Smartphone } from 'lucide-react';
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ListenButton } from '../../audio/ListenButton';
@@ -117,7 +117,7 @@ export function TripLinks() {
     <ul className="jg-rows">
       <li>
         <Link to="/journey/plan">
-          <Icon of={CalendarDays} />
+          <Icon of="calendar" />
           <span>
             <b>{t('jg_fullPlan')}</b>
             <small>{!ready ? ' ' : (line ?? t(stored?.paused ? 'jg_pausedShort' : stored ? 'jg_stays' : 'jg_noPlanShort'))}</small>

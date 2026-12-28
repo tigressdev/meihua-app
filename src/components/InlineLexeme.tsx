@@ -2,6 +2,7 @@ import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type Reac
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { ListenButton } from '../audio/ListenButton';
 import { useContent } from '../content/ContentProvider';
+import { phraseParts } from '../content/phraseParts';
 import type { Trilingual } from '../content/schemas';
 import { isAutoHidden } from '../content/store';
 import { useLocale } from '../i18n/locale';
@@ -72,8 +73,21 @@ export function InlineLexeme({
   );
 }
 
-function LexemeFace({ item, mark, hideGuide }: { item: Lexeme; mark?: ReactNode; hideGuide?: boolean }) {
+/** With nothing left to open: a touch anywhere on the word starts its sound. */
+function LexemeTold({ item }: { item: Lexeme }) {
+  return (
+    <div className="lexeme" data-id={item.id}>
+      <div className="lexeme-word">
+        <LexemeFace item={item} told />
+        <ListenButton refId={item.id} label={item.text['zh-CN']} always />
+      </div>
+    </div>
+  );
+}
+
+function LexemeFace({ item, mark, hideGuide, told }: { item: Lexeme; mark?: ReactNode; hideGuide?: boolean; told?: boolean }) {
   const { readingHelp } = useLocale();
+  const { lang, gloss } = useGloss();
   return (
     <>
       {mark}
@@ -82,6 +96,11 @@ function LexemeFace({ item, mark, hideGuide }: { item: Lexeme; mark?: ReactNode;
         {!hideGuide && readingHelp !== 'none' && (
           <span className="lexeme-guide" lang={readingHelp}>
             {item.guide[readingHelp]}
+          </span>
+        )}
+        {told && (
+          <span className="lexeme-says" lang={lang}>
+            {gloss(item.text)}
           </span>
         )}
       </span>
@@ -97,12 +116,31 @@ export function LexemeAnswer({ item }: { item: Lexeme }) {
   const twin = item.id[0] === 'R' ? c.byGlyph.get(item.text['zh-CN']) : undefined;
   const refId = twin && twin.guide['pt-BR'] === item.guide['pt-BR'] ? twin.id : item.id;
   return (
-    <div className="lexeme-answer">
-      <ListenButton refId={refId} label={item.text['zh-CN']} always />
-      <p className="lexeme-gloss" lang={lang}>
-        {gloss(item.text)}
-      </p>
-    </div>
+    <>
+      <div className="lexeme-answer">
+        <ListenButton refId={refId} label={item.text['zh-CN']} always />
+        <p className="lexeme-gloss" lang={lang}>
+          {gloss(item.text)}
+        </p>
+      </div>
+      <Parts id={item.id} />
+    </>
+  );
+}
+
+/** The phrase in blocks, each with what it says. For a reader of Chinese a block is repeated only when it is explained. */
+function Parts({ id }: { id: string }) {
+  const { locale } = useLocale();
+  const parts = phraseParts(id);
+  if (!parts) return null;
+  return (
+    <ul className="mh-parts">
+      {parts.map(({ zh, gloss }) => (
+        <li key={zh}>
+          <b lang="zh-CN">{zh}</b> {gloss[locale] !== zh && <span lang={locale}>{gloss[locale]}</span>}
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -141,6 +179,7 @@ export function useOneOpen(ret?: string | null, quiet = false, first: string | n
 }
 
 const BACK = 'meihua.lexeme.return';
+const isGlyph = (x: Lexeme | undefined) => x?.id[0] === 'C';
 
 /**
  * Words of one group, one open at a time. `study` adds the way to the full pages, outside the quick answer: a
@@ -153,7 +192,9 @@ export function LexemeList({
   ret,
   study,
   grid = false,
+  told = false,
   mark,
+  foot,
   className = '',
   quiet = false,
   first,
@@ -167,7 +208,11 @@ export function LexemeList({
   study?: boolean | 'on' | 'off';
   /** Cells side by side, for single characters. */
   grid?: boolean;
+  /** Reading, translation and sound in sight from the start. Characters that follow one another stand side by side. */
+  told?: boolean;
   mark?: (item: Lexeme) => ReactNode;
+  /** What follows the list, with the switch in the place the page has for it. */
+  foot?: (turn: ReactNode) => ReactNode;
   className?: string;
   /** Does not count as recently seen: the list is the list of recent words itself. */
   quiet?: boolean;
@@ -187,13 +232,14 @@ export function LexemeList({
   );
   const { box, open, gone, toggle } = useOneOpen(back, quiet, first ?? null);
   const key = `${pathname}${search}|${label ?? ''}|${list[0]?.id ?? ''}`;
-  const [came] = useState(() => (study === true ? takeBack(key) : null));
+  const [came] = useState(() => (study === true ? backAt(key) : null));
   const [own, setOwn] = useState(!!came);
   const links = study === 'on' || (study === true && own);
 
   // Back from a full page opened here: the same list, the same word at the same height, and the focus on it.
   useEffect(() => {
     if (!came) return;
+    dropBack();
     const place = () => {
       const a = box.current?.querySelector<HTMLElement>(`[data-id="${came.id}"] .lexeme-word`);
       if (!a) return;
@@ -209,11 +255,16 @@ export function LexemeList({
   }, [came, box]);
 
   if (!list.length) return null;
+  const turn = study === true && (
+    <button type="button" className="text-btn lexemes-study" aria-pressed={own} onClick={() => setOwn(!own)}>
+      <Icon of="book" size={18} /> {t(own ? 'lx_quick' : 'lx_study')}
+    </button>
+  );
   return (
     <>
-      <ul ref={(el) => void (box.current = el)} className={`lexemes ${grid ? 'lexemes-grid' : ''} ${className}`} aria-label={label}>
-        {list.map((item) => (
-          <li key={item.id}>
+      <ul ref={(el) => void (box.current = el)} className={`lexemes ${grid ? 'lexemes-grid' : ''} ${told ? 'lexemes-told' : ''} ${className}`} aria-label={label}>
+        {list.map((item, i) => (
+          <li key={item.id} className={told && isGlyph(item) && (isGlyph(list[i - 1]) || isGlyph(list[i + 1])) ? 'lexemes-cell' : undefined}>
             {links ? (
               <div className="lexeme" data-id={item.id}>
                 <Link
@@ -221,21 +272,19 @@ export function LexemeList({
                   to={studyPath(item.id, back)}
                   onClick={(e) => study === true && keepBack({ key, id: item.id, top: e.currentTarget.getBoundingClientRect().top })}
                 >
-                  <LexemeFace item={item} mark={mark?.(item)} />
+                  <LexemeFace item={item} mark={mark?.(item)} told={told} />
                   <Icon of="book" size={18} className="lexeme-go" />
                 </Link>
               </div>
+            ) : told ? (
+              <LexemeTold item={item} />
             ) : (
               <InlineLexeme item={item} open={open === item.id} instant={gone === item.id} mark={mark?.(item)} onToggle={(b) => (toggle(item, b), onOpen?.(open === item.id ? null : item.id))} />
             )}
           </li>
         ))}
       </ul>
-      {study === true && (
-        <button type="button" className="text-btn lexemes-study" aria-pressed={own} onClick={() => setOwn(!own)}>
-          <Icon of="book" size={18} /> {t(own ? 'lx_quick' : 'lx_study')}
-        </button>
-      )}
+      {foot ? foot(turn) : turn}
     </>
   );
 }
@@ -258,13 +307,19 @@ function keepBack(b: Back) {
     /* private session: the list simply opens at the top */
   }
 }
-function takeBack(key: string): Back | null {
+/** Reading changes nothing, since a list may be drawn twice before it is seen; it is dropped once it is on the screen. */
+function backAt(key: string): Back | null {
   try {
     const b = JSON.parse(sessionStorage.getItem(BACK) ?? 'null') as Back | null;
-    if (b?.key !== key) return null;
-    sessionStorage.removeItem(BACK);
-    return b;
+    return b?.key === key ? b : null;
   } catch {
     return null;
+  }
+}
+function dropBack() {
+  try {
+    sessionStorage.removeItem(BACK);
+  } catch {
+    /* nothing was kept */
   }
 }

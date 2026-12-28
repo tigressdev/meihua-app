@@ -1,4 +1,4 @@
-import { CircleAlert, Circle, CircleCheck, CloudDownload, Pause, Play, WifiOff } from 'lucide-react';
+import { CircleAlert, Circle, CircleCheck, CloudDownload, Download, Pause, Play, WifiOff } from 'lucide-react';
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Icon } from '../../components/Icon';
@@ -115,7 +115,7 @@ export function PreparePage() {
           <p>{!ready ? ' ' : !stored ? t('jg_p_planNone') : open ? count('jg_p_planOpen', open) : stored.stays.length ? t('jg_p_planDone') : t('jg_noStay')}</p>
           <div className="acts">
             <Link className="act" to={stored ? '/journey/plan#stays' : '/journey/plan#import'}>
-              <Icon of="stay" size={19} /> {t(stored ? 'jg_openPlan' : 'jg_import')}
+              <Icon of="calendar" size={19} /> {t(stored ? 'jg_openPlan' : 'jg_import')}
             </Link>
           </div>
         </>
@@ -131,7 +131,7 @@ export function PreparePage() {
           {stored && (
             <div className="acts">
               <Link className="act" to="/journey/plan#private">
-                <Icon of="bookmark" size={19} /> {t('jg_privateCopy')}
+                <Icon of={Download} size={19} /> {t('jg_privateCopy')}
               </Link>
             </div>
           )}

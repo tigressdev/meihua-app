@@ -12,6 +12,7 @@
 | 768×1024, 1024×768 | tablet |
 | 1366×768, 1440×900 | computador |
 | 683×384 | computador com zoom de 200% |
+| 195×422, 220×478 | celular com a página a 200%: um item embaixo do outro, e nada some |
 
 Em todos eles:
 
@@ -78,6 +79,14 @@ Use a viagem de exemplo `src/journeyGuide/test/trip.json` se for fotografar a te
 - [ ] Abrir Amap e Apple Maps pelos links de uma ficha. Anotar se o lugar certo aparece.
 - [ ] Exportar o ponto em GPX e abrir no Organic Maps.
 - [ ] Em modo avião, com o app fechado e aberto de novo: cidade, ficha, áudio, plano, cartão do motorista e Preparar para a China.
+
+### Palavras de um lugar e carimbos
+
+- [ ] Em Nanjing, abrir 梅花山 e tocar em Palavras deste lugar. O nome toca pelo botão da onda, e cada ficha toca onde quer que se encoste nela.
+- [ ] Voltar à colina, e depois o gesto de voltar do iPhone: a mesma ficha, na mesma altura.
+- [ ] No fim da página, o desenho termina na barra de baixo, sem faixa vazia.
+- [ ] Carimbar uma cidade: o carimbo bate uma vez. Fechar e abrir o Passaporte: ele está lá, com a data, sem bater de novo.
+- [ ] Em modo avião, os doze carimbos aparecem no Passaporte.
 
 ### Cenas de viagem
 

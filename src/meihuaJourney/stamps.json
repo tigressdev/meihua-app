@@ -1,0 +1,14 @@
+[
+  {"slug": "beijing", "zh": "北京", "cityId": "W0001", "file": "stamps/beijing.webp"},
+  {"slug": "nanjing", "zh": "南京", "cityId": "W0002", "file": "stamps/nanjing.webp"},
+  {"slug": "zhangjiajie", "zh": "张家界", "cityId": "W0004", "file": "stamps/zhangjiajie.webp"},
+  {"slug": "furong", "zh": "芙蓉镇", "cityId": "W0005", "file": "stamps/furong.webp"},
+  {"slug": "fenghuang", "zh": "凤凰", "cityId": "W0006", "file": "stamps/fenghuang.webp"},
+  {"slug": "guilin", "zh": "桂林", "cityId": "W0007", "file": "stamps/guilin.webp"},
+  {"slug": "yangshuo", "zh": "阳朔", "cityId": "W0008", "file": "stamps/yangshuo.webp"},
+  {"slug": "guangzhou", "zh": "广州", "cityId": "W0009", "file": "stamps/guangzhou.webp"},
+  {"slug": "conghua", "zh": "从化", "cityId": "W0010", "file": "stamps/conghua.webp"},
+  {"slug": "shenzhen", "zh": "深圳", "cityId": "W0011", "file": "stamps/shenzhen.webp"},
+  {"slug": "shanghai", "zh": "上海", "cityId": "W0003", "file": "stamps/shanghai.webp"},
+  {"slug": "meihua", "zh": "梅花", "cityId": null, "file": "stamps/meihua.webp"}
+]

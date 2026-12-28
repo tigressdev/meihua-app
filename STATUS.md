@@ -272,10 +272,28 @@ Done: new gate and lighter veil, icons, brush-marked titles; one-touch bookmarks
 
 Waiting on Helen: nine place names to hear (`reports/v5/audio/ouvir-9-nomes.html`), Chinese wording still shown in English, free photographs for W0011-poi-06 and W0011-poi-07, test on a real iPhone. Report: `reports/v5/RELATORIO.md`. Checkpoints: `reports/v5/00-checkpoint/`.
 
-## Primeira visita com a Xiaomei (2026-12-28, branch `feature/meihua-tour`)
+## Primeira visita com a Xiaomei (2026-12-28, na `main` pelo pull request 4, publicada)
 
 Um passeio de quatro passos para quem abre o app pela primeira vez, nos quatro idiomas, com a arte e os textos entregues por Helen. Quem já usa o app não é interrompido e encontra o passeio em Preferências. Como funciona e o que ele nunca muda: `docs/TOUR.md`.
 
 - O teste da Jornada que falhou no GitHub (v4 e v5) media a página antes de ela parar em computadores lentos. A correção é só do teste.
 - O app não abria com o armazenamento do navegador bloqueado (`src/audio/speed.ts`). Corrigido.
 - Falta: iPhone real, e a revisão dos rótulos acessíveis em chinês e em russo.
+
+## Fichário v6 (2026-12-28, ramo `feature/meihua-v7`, sobre a `main` com a v5 e o tour)
+
+O Dicionário vira um fichário com abas por tema, seis frases abrem em blocos, e a mesma linguagem compacta passa pelas cidades, pelos lugares e pelas demais telas. 42 verbetes novos: acervo de 1.827. Como funciona: `docs/CARDS.md`. Relatório: `reports/fichas/RELATORIO.md`.
+
+- As oito respostas de atendente (E0225 a E0232) tinham gravação só na voz Yunxi e diziam "Áudio ainda não disponível". Agora tocam, sem virar fala de quem viaja.
+- Falta: Helen ouvir as 42 gravações novas (`reports/fichas/audio/ouvir-42-audios.html`) antes de instalar. Até lá os 42 verbetes mostram o alto-falante riscado.
+- Falta: decidir a transliteração. O pacote escreve algumas sílabas de um jeito diferente do resto do app. A lista está no relatório.
+- Falta: iPhone real e VoiceOver.
+
+## Meihua v7 (2026-12-28, no mesmo ramo, sobre o Fichário v6)
+
+A identidade visual das três pranchas entregues por Helen: 24 ícones próprios, os carimbos ilustrados das onze cidades com o especial 梅花, a cidade e a atração redesenhadas e as palavras de cada um dos 61 lugares, com volta à mesma ficha. Como funciona: `docs/IDENTITY.md`. Relatório: `reports/v7/RELATORIO.md`.
+
+- O que não mudou: áudios, fonética, tour, favoritos, datas, ordem das cidades e o formato da cópia de segurança. O carimbo especial é calculado na hora e não é guardado.
+- O pacote de cada cidade ganhou o som das palavras dos lugares dela (de 0,1 a 0,9 MB). Quem já tinha a cidade baixada vê "Atualização disponível" e baixa só o que falta.
+- Falta: nove nomes de lugares ainda sem gravação aprovada. Depois da escuta, `node tools/media/voice_waves.mjs` desenha o som deles.
+- Falta: iPhone real e VoiceOver.

@@ -19,8 +19,8 @@ const { load, close } = await appModules();
 let problems;
 try {
   const { guideProblems } = await load('/src/journeyGuide/core/guide.ts');
-  const { PATHS } = await load('/src/components/Icon.tsx');
-  problems = guideProblems(guide, { cities, icons: Object.keys(PATHS) });
+  const { GUIDE_DRAWINGS } = await load('/src/journeyGuide/ui/moodIcon.ts');
+  problems = guideProblems(guide, { cities, icons: GUIDE_DRAWINGS });
 } finally {
   await close();
 }
