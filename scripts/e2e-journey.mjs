@@ -1373,6 +1373,14 @@ for (const [name, cities] of [['photos-1', GUIDE.cities.slice(0, 7)], ['photos-2
         await openCard(page, p.id);
         const wanted = links.filter(Boolean);
         const figs = c.locator('.jg-photo');
+        // The photograph that the landscape took the place of is kept, folded, further down.
+        const folded = !!(scene?.gate && scene.fold && PHOTOS[p.id]);
+        const other = c.locator('.mh-otherview');
+        if ((await other.count()) !== (folded ? 1 : 0)) bad.push(`${p.id}: ${await other.count()} other views`);
+        else if (folded) {
+          if (await figs.nth(1).locator('img').isVisible()) bad.push(`${p.id}: the other view starts open`);
+          await other.locator(':scope > summary').click();
+        }
         if ((await figs.count()) !== Math.max(1, wanted.length)) bad.push(`${p.id}: ${await figs.count()} large photos`);
         if (!wanted.length && (!(await figs.first().innerText()).includes('Ilustração') || !(await drawn(figs.locator('img'))) || (await figs.locator('a').count()))) bad.push(`${p.id}: the drawing is not said to be one`);
         for (const [n, link] of wanted.entries()) {
@@ -1386,7 +1394,7 @@ for (const [name, cities] of [['photos-1', GUIDE.cities.slice(0, 7)], ['photos-2
         const got = await fig.evaluate((el) => ({ text: el.textContent, links: [...el.querySelectorAll('a')].map((a) => a.href), alt: el.querySelector('img').alt }));
         if (!got.text.includes(m.author) || !got.text.includes(m.license) || !got.links.includes(m.licenseUrl) || !got.links.includes(new URL(m.sourcePage).href)) bad.push(`${p.id}: credit is ${got.text} ${got.links}`);
         if (!got.alt || (note && !got.text.includes(note))) bad.push(`${p.id}: does not say what it shows`);
-        if (await c.locator(`.jg-more img[src*="${link.media}"]`).count()) bad.push(`${p.id}: the same photo twice`);
+        if ((await c.locator(`.jg-more img[src*="${link.media}"]`).count()) !== (folded && n === 1 ? 1 : 0)) bad.push(`${p.id}: the same photo twice`);
         }
       }
       const shown = city.places.map((p) => gateOf(p.id));
@@ -1436,28 +1444,43 @@ await part('photos-gate', async () => {
   const wide = await page.evaluate(() => [...document.querySelectorAll('.jg-place-btn')].filter((b) => b.scrollWidth > b.clientWidth + 1).length + (document.documentElement.scrollWidth > innerWidth ? 1 : 0));
   check('letters at 200%: nothing is pushed out', !wide, wide);
   const btn = card(page, 'W0002-poi-03').locator('.jg-place-btn');
-  check('a screen reader hears the names, not the picture', (await btn.locator('.mh-portal').getAttribute('aria-hidden')) === 'true' && !/Entrada do Templo/.test(await btn.innerText()));
+  check('a screen reader hears the names, not the picture', (await btn.locator('.mh-portal').getAttribute('aria-hidden')) === 'true' && !/Entrada do Templo|Pavilhão Juxing/.test(await btn.innerText()));
   const steps = await page.evaluate(() => history.length);
   await openCard(page, 'W0002-poi-03');
   await card(page, 'W0002-poi-03').locator('.lexeme-word').first().click();
   await card(page, 'W0002-poi-03').locator('.lexeme [aria-expanded=true]').first().waitFor();
   check('the words of the open place still open in place', new URL(page.url()).pathname === '/journey/W0002' && (await page.evaluate(() => history.length)) === steps);
+  // A device that was updated without a network has the photograph of before and not the landscape.
+  await page.route('**/culture/scenic/**/atlas-203.webp', (r) => r.abort());
+  await s.go('/journey/W0002');
+  const lost = card(page, 'W0002-poi-03');
+  await lost.scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => /journey-w0002-poi-03/.test(document.querySelector('.jg-place[data-poi="W0002-poi-03"] .mh-portal-photo')?.src ?? ''));
+  check('a landscape that is not there: the gate shows the photograph of the place', (await drawn(lost.locator('.mh-portal-photo'))) > 0);
+  await openCard(page, 'W0002-poi-03');
+  await page.waitForFunction(() => document.querySelectorAll('.jg-place[data-open] .jg-photo').length === 1);
+  check('and so does the open card, unfolded and with its own credit', (await drawn(lost.locator('.jg-photo img'))) > 0 && (await lost.locator('.jg-photo').innerText()).includes('Entrada do Templo') && (await lost.locator('.jg-photo').innerText()).includes(MEDIA.get('journey-w0002-poi-03').author) && !(await lost.locator('.mh-otherview').count()), await lost.locator('.jg-photo').innerText());
   await page.route('**/culture/**/journey-w0002-poi-03.webp', (r) => r.abort());
   await page.route('**/culture/journey-w0002-poi-03.webp', (r) => r.abort());
   await s.go('/journey/W0002');
-  const lost = card(page, 'W0002-poi-03');
   await lost.scrollIntoViewIfNeeded();
   await lost.locator('.jg-place-ic svg').waitFor();
   await openCard(page, 'W0002-poi-03');
   await page.waitForFunction(() => !document.querySelector('.jg-place[data-open] .jg-photo'));
   check('a missing file: the icon is back, and nobody is credited for a picture that is not there', !(await lost.locator('.mh-portal, .jg-photo').count()) && (await page.locator('.mh-portal').count()) === 6);
   await s.ctx.close();
-  for (const [lang, want, of] of [['en', 'Entrance of the Confucius Temple in Nanjing', 'en'], ['ru', 'Вход в Храм Конфуция в Нанкине', 'ru'], ['zh-CN', '夫子庙', 'zh-CN']]) {
+  for (const [lang, want, of] of [
+    ['en', ['Juxing Pavilion at night, Fuzimiao', 'Context view. Use the map for the exact location.', 'Another view', 'Entrance of the Confucius Temple in Nanjing'], 'en'],
+    ['ru', ['Вечерний павильон Цзюйсин в Фуцзымяо', 'Для ориентира. Точное место указано на карте.', 'Другой ракурс', 'Вход в Храм Конфуция в Нанкине'], 'ru'],
+    ['zh-CN', ['夫子庙聚星亭夜景', '图片仅供参考，具体位置请查看地图。', '更多实景', '夫子庙'], 'zh-CN'],
+  ]) {
     const o = await start({ lang });
     await o.go('/journey/W0002');
     await openCard(o.page, 'W0002-poi-03');
-    const cap = o.page.locator('.jg-place[data-open] .jg-photo figcaption > span').first();
-    check(`${lang}: the caption is marked with the language it is in`, (await cap.innerText()) === want && (await cap.getAttribute('lang')) === of, `${await cap.innerText()} ${await cap.getAttribute('lang')}`);
+    const place = o.page.locator('.jg-place[data-open]');
+    await place.locator('.mh-otherview > summary').click();
+    const said = await place.evaluate((el) => { const [a, b] = el.querySelectorAll('.jg-photo'); const s = [...a.querySelectorAll('figcaption > span')].slice(0, 2); const o = b.querySelector('figcaption > span'); return { text: [s[0].textContent, s[1].textContent, el.querySelector('.mh-otherview > summary').textContent, o.textContent], lang: [s[0].lang, s[1].lang, o.lang] }; });
+    check(`${lang}: the captions of both photographs are marked with the language they are in`, said.text.join('|') === want.join('|') && said.lang.every((x) => x === of), JSON.stringify(said));
     const found = (await new AxeBuilder({ page: o.page }).include('.jg-places').analyze()).violations.map((v) => `${v.id}: ${v.nodes[0]?.html.slice(0, 120)}`);
     check(`${lang}: no accessibility faults in the list`, !found.length, found.join(' | '));
     await o.ctx.close();
@@ -1516,7 +1539,9 @@ await part('photos-offline', async () => {
   const c = card(page, 'W0005-poi-01');
   const small = await drawn(c.locator('.mh-portal-photo'));
   await openCard(page, 'W0005-poi-01');
-  check('flight mode: the small and the large photo come from the pack', small > 0 && (await drawn(c.locator('.jg-photo img'))) > 0, small);
+  check('flight mode: the small and the large photo come from the pack', small > 0 && /atlas-501/.test(await c.locator('.mh-portal-photo').getAttribute('src')) && (await drawn(c.locator('.jg-photo img').first())) > 0, small);
+  await c.locator('.mh-otherview > summary').click();
+  check('flight mode: and so does the other view', (await drawn(c.locator('.mh-otherview img'))) > 0);
   await s.go('/journey/W0009');
   await page.locator('.jg-place').first().waitFor();
   for (const p of await page.locator('.jg-place').all()) await p.scrollIntoViewIfNeeded();

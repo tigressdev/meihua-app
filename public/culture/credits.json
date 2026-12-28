@@ -1174,5 +1174,419 @@
     "localSrc": "/culture/scenic/reading/yulong-mist.webp",
     "local": true,
     "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-105",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Shichahai junto à ponte Yinding",
+      "en": "Shichahai by Yinding Bridge",
+      "ru": "Шичахай у моста Иньдин",
+      "zh-CN": "银锭桥畔的什刹海"
+    },
+    "author": "MarcBogonovich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:YindingBridge20181209142049.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-105.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-103",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Pavilhão sobre a colina de Jingshan",
+      "en": "Pavilion on Jingshan Hill",
+      "ru": "Павильон на холме Цзиншань",
+      "zh-CN": "景山上的亭阁"
+    },
+    "author": "Nelson Pérez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ciudad_Prohibida,_Beijing,_China_-_panoramio_(12).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-103.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-104",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "A subida pela muralha em Mutianyu",
+      "en": "Climbing the wall at Mutianyu",
+      "ru": "Подъём по стене в Мутяньюе",
+      "zh-CN": "慕田峪长城的坡道"
+    },
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20210502_Great_Wall_of_China_at_Mutianyu.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-104.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-203",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Pavilhão Juxing à noite em Fuzimiao",
+      "en": "Juxing Pavilion at night, Fuzimiao",
+      "ru": "Вечерний павильон Цзюйсин в Фуцзымяо",
+      "zh-CN": "夫子庙聚星亭夜景"
+    },
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20240118_Juxing_Pavilion_of_Fuzi_Miao.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-203.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-205",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Ameixeiras em flor na colina Meihua",
+      "en": "Blossom on Plum Blossom Hill",
+      "ru": "Цветущая слива на холме Мэйхуашань",
+      "zh-CN": "梅花山的梅花"
+    },
+    "author": "西安兵马俑",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B1%E6%A2%85%E8%8A%B103.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-205.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-401",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Do alto de Tianmen",
+      "en": "View from Tianmen Mountain",
+      "ru": "Вид с горы Тяньмэнь",
+      "zh-CN": "天门山远眺"
+    },
+    "author": "NeleHendrickx97",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tianmen_mountain.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-401.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-402",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Vale do parque florestal de Zhangjiajie",
+      "en": "Valley in Zhangjiajie Forest Park",
+      "ru": "Долина в лесопарке Чжанцзяцзе",
+      "zh-CN": "张家界森林公园山谷"
+    },
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avatar_World_38118-Zhangjiajie_(49047318556).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-402.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-405",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Pilares de arenito em Zhangjiajie",
+      "en": "Sandstone pillars in Zhangjiajie",
+      "ru": "Скалы из песчаника в Чжанцзяцзе",
+      "zh-CN": "张家界砂岩峰柱"
+    },
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park_38006-Zhangjiajie_(48757767262).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-405.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-406",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Névoa entre os picos de Tianzi",
+      "en": "Mist among the peaks of Tianzi",
+      "ru": "Туман между вершинами Тяньцзы",
+      "zh-CN": "天子山云雾"
+    },
+    "author": "Jörg Radestock",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:China_Tianzi_Gebirge.JPG",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-406.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-501",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Furong ao anoitecer",
+      "en": "Dusk in Furong",
+      "ru": "Сумерки в Фужуне",
+      "zh-CN": "芙蓉镇暮色"
+    },
+    "author": "Codas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_in_Furong_1.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-501.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-602",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Reflexos no Tuojiang em Fenghuang",
+      "en": "Reflections on the Tuo in Fenghuang",
+      "ru": "Отражения в реке Тоцзян в Фэнхуане",
+      "zh-CN": "凤凰沱江倒影"
+    },
+    "author": "Ludger Heide",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fenghuang_IV_(30211755471).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-602.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-603",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Barqueiro em Fenghuang",
+      "en": "Boatman in Fenghuang",
+      "ru": "Лодочник в Фэнхуане",
+      "zh-CN": "凤凰船夫"
+    },
+    "author": "Robert Baxter from China（中国）",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Boatman_Fenghuang,_Hunan_(9449805344).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-603.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-903",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Torre de Cantão à noite",
+      "en": "Canton Tower at night",
+      "ru": "Гуанчжоуская телебашня ночью",
+      "zh-CN": "广州塔夜色"
+    },
+    "author": "Tim Wu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canton_Tower_at_Night_20230722.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-903.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-905",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Seleção de dim sum · exemplo de pratos, sem vínculo com o restaurante",
+      "en": "Dim sum selection · illustrative, not from this restaurant",
+      "ru": "Ассорти димсамов · пример блюд, не из этого ресторана",
+      "zh-CN": "点心拼盘示意图，非该餐厅实拍"
+    },
+    "author": "BrokenSphere",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KS_Dim_Sum_platter.JPG",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-905.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-1001",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Pavilhão à beira do Liuxi em Conghua",
+      "en": "Pavilion by the Liuxi in Conghua",
+      "ru": "Павильон у реки Люси в Цунхуа",
+      "zh-CN": "从化流溪河畔的亭子"
+    },
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavillion_in_Conghua_Spring_and_beside_the_Liuxi_River.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-1001.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-1108",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "À sombra das árvores do Parque Central de Shenzhen",
+      "en": "Under the trees in Shenzhen Central Park",
+      "ru": "В тени деревьев Центрального парка Шэньчжэня",
+      "zh-CN": "深圳中心公园的树荫"
+    },
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SHENZHEN_CENTRAL_PARK_(29).jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-1108.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-302",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Janela circular no Jardim Yu",
+      "en": "Round window in Yu Garden",
+      "ru": "Круглое окно в саду Юйюань",
+      "zh-CN": "豫园圆窗"
+    },
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20090510_Shanghai_Yuyan_6565.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-302.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-303",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Templo do Deus da Cidade em Xangai",
+      "en": "Shanghai City God Temple",
+      "ru": "Храм бога города в Шанхае",
+      "zh-CN": "上海城隍庙"
+    },
+    "author": "Yuqi Qiao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chenghuang_Temple.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-303.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-304",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Edifício Wukang na esquina",
+      "en": "Wukang Mansion on the corner",
+      "ru": "Дом Укан на углу улицы",
+      "zh-CN": "街角的武康大楼"
+    },
+    "author": "Suicasmo",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Wukang_Mansion_20250504-3.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-304.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-307",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Arcos da ponte Fangsheng",
+      "en": "Arches of Fangsheng Bridge",
+      "ru": "Арки моста Фаншэн",
+      "zh-CN": "放生桥的桥拱"
+    },
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fangsheng_Bridge.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-307.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-308",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Luzes de Lujiazui vistas do outro lado do Huangpu",
+      "en": "Lujiazui lights across the Huangpu",
+      "ru": "Огни Луцзяцзуя с другого берега Хуанпу",
+      "zh-CN": "隔江遥望陆家嘴灯火"
+    },
+    "author": "Daniel Lu (User:dllu)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-308.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-310",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Margem de Pudong iluminada",
+      "en": "Pudong waterfront after dark",
+      "ru": "Вечерняя набережная Пудуна",
+      "zh-CN": "浦东滨江夜景"
+    },
+    "author": "Hermann Luyken",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2014.11.15.191338_Shanghai_International_Conference_Center_ship_night_Shanghai.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-310.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "atlas-313",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Shanghai Tower vista de baixo",
+      "en": "Shanghai Tower seen from below",
+      "ru": "Шанхайская башня снизу",
+      "zh-CN": "仰望上海中心大厦"
+    },
+    "author": "Benjamin Ceci",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Shanghai_tower_2021_summer.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/atlas-313.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
   }
 ]

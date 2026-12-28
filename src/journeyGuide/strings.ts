@@ -50,6 +50,7 @@ export const JOURNEY_STRINGS = {
   jg_words: { 'pt-BR': 'Palavras de {title}', en: 'Words from {title}' },
   jg_cityName: { 'pt-BR': 'O nome da cidade', en: 'The name of the city' },
   jg_story: { 'pt-BR': 'História curta', en: 'A little history' },
+  jg_otherView: { 'pt-BR': 'Outra referência visual', en: 'Another view', 'zh-CN': '更多实景' },
   jg_aboutSpot: { 'pt-BR': 'Sobre este lugar', en: 'About this place' },
   jg_aboutArea: { 'pt-BR': 'Sobre a região: {title}', en: 'About the area: {title}' },
   jg_photoNear: { 'pt-BR': 'A foto e o texto são de {title}, ligado a esta visita. Não mostram este endereço.', en: 'The photo and the text are about {title}, related to this visit. They do not show this address.' },

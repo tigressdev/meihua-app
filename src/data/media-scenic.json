@@ -293,5 +293,1362 @@
         "sha256": "9e1ecabb9ee38b5bf0e3f2742d6ce1ff4b4fa7b105d58f022cc62d82ed037dff"
       }
     }
+  },
+  {
+    "id": "atlas-105",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0001-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Shichahai junto à ponte Yinding",
+      "en": "Shichahai by Yinding Bridge",
+      "ru": "Шичахай у моста Иньдин",
+      "zh-CN": "银锭桥畔的什刹海"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:YindingBridge20181209142049.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YindingBridge20181209142049.jpg/960px-YindingBridge20181209142049.jpg",
+    "author": "MarcBogonovich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:40:13Z",
+    "sha256": "e96d545b5147494ec8d58d2210fafae02959679ed9f9908c941f5af7c7c2eb38",
+    "width": 960,
+    "height": 720,
+    "bytes": 200724,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4032,
+      "height": 3024,
+      "bytes": 4737500
+    },
+    "localSrc": "/culture/scenic/reading/atlas-105.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-105.webp",
+    "cardSrc": "/culture/scenic/card/atlas-105.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-105.webp",
+    "tint": "#867e72",
+    "status": "local",
+    "attribution": "Shichahai by Yinding Bridge · MarcBogonovich · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 46442,
+        "sha256": "83c9992c45e1fe21773f5dc5389b2a004e674e515fb1e59db0639a5dcfa78afa"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 135986,
+        "sha256": "1dc34a3a299a5332d78ea592b8394d6d8d958ee8381a908df87bf624414d8f1b"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 200724,
+        "sha256": "0b32a1a200a7717fa2f43f66d4a56973a0af5d3725ce1789450e78eb3e0e7c56"
+      }
+    }
+  },
+  {
+    "id": "atlas-103",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0001-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Pavilhão sobre a colina de Jingshan",
+      "en": "Pavilion on Jingshan Hill",
+      "ru": "Павильон на холме Цзиншань",
+      "zh-CN": "景山上的亭阁"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ciudad_Prohibida,_Beijing,_China_-_panoramio_(12).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Ciudad_Prohibida%2C_Beijing%2C_China_-_panoramio_%2812%29.jpg/960px-Ciudad_Prohibida%2C_Beijing%2C_China_-_panoramio_%2812%29.jpg",
+    "author": "Nelson Pérez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrievedAt": "2026-12-28T09:40:18Z",
+    "sha256": "61b1d5975007d1631169d07da165909f5b43ae918c550fde8f2e3f70ef9b80e7",
+    "width": 960,
+    "height": 720,
+    "bytes": 150202,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4288,
+      "height": 3216,
+      "bytes": 4524859
+    },
+    "localSrc": "/culture/scenic/reading/atlas-103.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-103.webp",
+    "cardSrc": "/culture/scenic/card/atlas-103.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-103.webp",
+    "tint": "#6d818c",
+    "status": "local",
+    "attribution": "Pavilion on Jingshan Hill · Nelson Pérez · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 37296,
+        "sha256": "e64974c4b842df5b31efc5a3d6435a59e9cc4d08cdc73fbd6bf5d7ca02d00a20"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 103246,
+        "sha256": "5def1f93e7b518b4c500a9c15ffddcf9d1a97bd386855506fd391a107c9efd38"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 150202,
+        "sha256": "a46de0ba67e7839d179352fdfed38297bc2a8244126a1a908efab131e1f4c137"
+      }
+    }
+  },
+  {
+    "id": "atlas-104",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0001-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "A subida pela muralha em Mutianyu",
+      "en": "Climbing the wall at Mutianyu",
+      "ru": "Подъём по стене в Мутяньюе",
+      "zh-CN": "慕田峪长城的坡道"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20210502_Great_Wall_of_China_at_Mutianyu.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/20210502_Great_Wall_of_China_at_Mutianyu.jpg/960px-20210502_Great_Wall_of_China_at_Mutianyu.jpg",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:41:36Z",
+    "sha256": "f22c7f1ffc2cd72db182854d52b722bd2e0c134e8010e4ce871139530dc47bb1",
+    "width": 960,
+    "height": 1280,
+    "bytes": 282496,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4224,
+      "height": 5632,
+      "bytes": 7328224
+    },
+    "localSrc": "/culture/scenic/reading/atlas-104.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-104.webp",
+    "cardSrc": "/culture/scenic/card/atlas-104.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-104.webp",
+    "tint": "#8a99a7",
+    "status": "local",
+    "attribution": "Climbing the wall at Mutianyu · Yumeto · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 35070,
+        "sha256": "aca2f671437c3403859634a73ef6bf0c240865e6ce7fc611c12283b3beadb451"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 102994,
+        "sha256": "7495046bb9f4f9a7917ab70175bf7459bdd7f3b853c82396003662d0dc0ed6b5"
+      },
+      "reading": {
+        "width": 960,
+        "height": 1280,
+        "bytes": 282496,
+        "sha256": "3c5044c2e1d327202780129b51403b144ee5f8c717f7a78ce02b64f925121281"
+      }
+    }
+  },
+  {
+    "id": "atlas-203",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0002-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Pavilhão Juxing à noite em Fuzimiao",
+      "en": "Juxing Pavilion at night, Fuzimiao",
+      "ru": "Вечерний павильон Цзюйсин в Фуцзымяо",
+      "zh-CN": "夫子庙聚星亭夜景"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20240118_Juxing_Pavilion_of_Fuzi_Miao.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/20240118_Juxing_Pavilion_of_Fuzi_Miao.jpg/960px-20240118_Juxing_Pavilion_of_Fuzi_Miao.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:42:56Z",
+    "sha256": "7a7744fe67630857093531a9ef57b8a17517a773442b46b779c53a53b1e9861c",
+    "width": 960,
+    "height": 640,
+    "bytes": 203642,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1800,
+      "height": 1200,
+      "bytes": 2516200
+    },
+    "localSrc": "/culture/scenic/reading/atlas-203.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-203.webp",
+    "cardSrc": "/culture/scenic/card/atlas-203.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-203.webp",
+    "tint": "#484442",
+    "status": "local",
+    "attribution": "Juxing Pavilion at night, Fuzimiao · Windmemories · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 45582,
+        "sha256": "ee066a913ed116a2761fbf839fc57ff19159d944d3734552269ff6a2f8b918b0"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 134158,
+        "sha256": "90f077043e14989a1c85be87d0e1d82c02172ce91fb104ec2f61c86a3b073a35"
+      },
+      "reading": {
+        "width": 960,
+        "height": 640,
+        "bytes": 203642,
+        "sha256": "2ebbc0718b30bf091272809acb31d87a2142cf1c8e40bb71f3fde19b27ac33b5"
+      }
+    }
+  },
+  {
+    "id": "atlas-205",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0002-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Ameixeiras em flor na colina Meihua",
+      "en": "Blossom on Plum Blossom Hill",
+      "ru": "Цветущая слива на холме Мэйхуашань",
+      "zh-CN": "梅花山的梅花"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B1%E6%A2%85%E8%8A%B103.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B1%E6%A2%85%E8%8A%B103.jpg/960px-2019%E5%8D%97%E4%BA%AC%E6%A2%85%E8%8A%B1%E5%B1%B1%E6%A2%85%E8%8A%B103.jpg",
+    "author": "西安兵马俑",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:41:15Z",
+    "sha256": "bde53902b10c24194d11a6230d7ea8d6eda74bc8d02bc3f7cbec1f3114e192a7",
+    "width": 960,
+    "height": 1280,
+    "bytes": 418586,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3000,
+      "height": 4000,
+      "bytes": 6964400
+    },
+    "localSrc": "/culture/scenic/reading/atlas-205.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-205.webp",
+    "cardSrc": "/culture/scenic/card/atlas-205.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-205.webp",
+    "tint": "#8a8597",
+    "status": "local",
+    "attribution": "Blossom on Plum Blossom Hill · 西安兵马俑 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 360,
+        "height": 480,
+        "bytes": 59780,
+        "sha256": "8709b796cf988852758d7ba900de2d51e89c4581b9bf467524e94eb61f40bdab"
+      },
+      "card": {
+        "width": 600,
+        "height": 800,
+        "bytes": 164860,
+        "sha256": "d5d7cc1d9284d68a832e8725eac8b0739623cf739b4f2f9faf332a74f570aab7"
+      },
+      "reading": {
+        "width": 960,
+        "height": 1280,
+        "bytes": 418586,
+        "sha256": "9f63dd7260c2e3e3c6fe2d73042847502ca06c5b1023a1d2768c8a6122e12daf"
+      }
+    }
+  },
+  {
+    "id": "atlas-401",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0004-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Do alto de Tianmen",
+      "en": "View from Tianmen Mountain",
+      "ru": "Вид с горы Тяньмэнь",
+      "zh-CN": "天门山远眺"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tianmen_mountain.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Tianmen_mountain.jpg/960px-Tianmen_mountain.jpg",
+    "author": "NeleHendrickx97",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:40:27Z",
+    "sha256": "81bc8b81772ce26f0e4dad5d165ecc56d7d1dc6839bb4fe59d1241bfadc559bf",
+    "width": 960,
+    "height": 960,
+    "bytes": 218090,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2448,
+      "height": 2448,
+      "bytes": 2018830
+    },
+    "localSrc": "/culture/scenic/reading/atlas-401.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-401.webp",
+    "cardSrc": "/culture/scenic/card/atlas-401.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-401.webp",
+    "tint": "#5e6f80",
+    "status": "local",
+    "attribution": "View from Tianmen Mountain · NeleHendrickx97 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 480,
+        "bytes": 54606,
+        "sha256": "5f16e0f9340464bde7afaabac3d00a7ecf9861977c962aaaf2e06ce90b8f21d0"
+      },
+      "card": {
+        "width": 800,
+        "height": 800,
+        "bytes": 150182,
+        "sha256": "fa176ea726bc73ccbb33e8bb80c6c4b09470e6b13ff3ca48c6734d9e89b3e60b"
+      },
+      "reading": {
+        "width": 960,
+        "height": 960,
+        "bytes": 218090,
+        "sha256": "1ade2697917b765fb93acaed71abdcde82e250b49ab360cf9cf2b26557ce5ca7"
+      }
+    }
+  },
+  {
+    "id": "atlas-402",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0004-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Vale do parque florestal de Zhangjiajie",
+      "en": "Valley in Zhangjiajie Forest Park",
+      "ru": "Долина в лесопарке Чжанцзяцзе",
+      "zh-CN": "张家界森林公园山谷"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Avatar_World_38118-Zhangjiajie_(49047318556).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Avatar_World_38118-Zhangjiajie_%2849047318556%29.jpg/960px-Avatar_World_38118-Zhangjiajie_%2849047318556%29.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "retrievedAt": "2026-12-28T09:40:22Z",
+    "sha256": "25cb60d64a3a255b7a844455d51281d5c263c7f165832362de2957be30b3ed41",
+    "width": 960,
+    "height": 641,
+    "bytes": 179258,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3000,
+      "height": 2004,
+      "bytes": 2522973
+    },
+    "localSrc": "/culture/scenic/reading/atlas-402.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-402.webp",
+    "cardSrc": "/culture/scenic/card/atlas-402.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-402.webp",
+    "tint": "#617053",
+    "status": "local",
+    "attribution": "Valley in Zhangjiajie Forest Park · xiquinhosilva · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 321,
+        "bytes": 40718,
+        "sha256": "5b79a9c3396f7e7a4696c0d98209c0b56ce8ced3f5760f74a6b9e73b634600bf"
+      },
+      "card": {
+        "width": 800,
+        "height": 534,
+        "bytes": 120034,
+        "sha256": "49d2076f84b01ee5ed527fbd85abc18b43b5ddd7bc6dccf3ef3ae08499a3afd0"
+      },
+      "reading": {
+        "width": 960,
+        "height": 641,
+        "bytes": 179258,
+        "sha256": "96f664c36d88115e23f28caaad286da8b0dfc065f4ce8708bb01fd28b4d8de3b"
+      }
+    }
+  },
+  {
+    "id": "atlas-405",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0004-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Pilares de arenito em Zhangjiajie",
+      "en": "Sandstone pillars in Zhangjiajie",
+      "ru": "Скалы из песчаника в Чжанцзяцзе",
+      "zh-CN": "张家界砂岩峰柱"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park_38006-Zhangjiajie_(48757767262).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Zhangjiajie_National_Forest_Park_38006-Zhangjiajie_%2848757767262%29.jpg/960px-Zhangjiajie_National_Forest_Park_38006-Zhangjiajie_%2848757767262%29.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "retrievedAt": "2026-12-28T09:42:25Z",
+    "sha256": "b279ed182d3c13ec9eb61a7ad29183d0cdadc44b13ce4a977a1a98a3e37e88af",
+    "width": 960,
+    "height": 639,
+    "bytes": 240328,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3000,
+      "height": 1996,
+      "bytes": 2851526
+    },
+    "localSrc": "/culture/scenic/reading/atlas-405.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-405.webp",
+    "cardSrc": "/culture/scenic/card/atlas-405.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-405.webp",
+    "tint": "#6f726c",
+    "status": "local",
+    "attribution": "Sandstone pillars in Zhangjiajie · xiquinhosilva · Wikimedia Commons · CC BY 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 56874,
+        "sha256": "dc20d448db417a5ce223e54f6186bba98aae69f7448d4a9fe47b4306e43f733f"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 163862,
+        "sha256": "fe7648b4c23f197a7f120b9b4abd8896a3e7484835c2a948bfd33f736e9f35e2"
+      },
+      "reading": {
+        "width": 960,
+        "height": 639,
+        "bytes": 240328,
+        "sha256": "40fdfa2e31a58a4ba9934186cf38d6ac147b2e8cea6050f5fa047036ee66317a"
+      }
+    }
+  },
+  {
+    "id": "atlas-406",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0004-poi-06"
+    ],
+    "caption": {
+      "pt-BR": "Névoa entre os picos de Tianzi",
+      "en": "Mist among the peaks of Tianzi",
+      "ru": "Туман между вершинами Тяньцзы",
+      "zh-CN": "天子山云雾"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:China_Tianzi_Gebirge.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/China_Tianzi_Gebirge.JPG/960px-China_Tianzi_Gebirge.JPG",
+    "author": "Jörg Radestock",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-28T09:41:52Z",
+    "sha256": "3a2276efb3274e50ccc250c222d52530ccd273cb527646082fe85f4d53004d28",
+    "width": 960,
+    "height": 720,
+    "bytes": 20964,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2848,
+      "height": 2136,
+      "bytes": 3310384
+    },
+    "localSrc": "/culture/scenic/reading/atlas-406.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-406.webp",
+    "cardSrc": "/culture/scenic/card/atlas-406.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-406.webp",
+    "tint": "#606870",
+    "status": "local",
+    "attribution": "Mist among the peaks of Tianzi · Jörg Radestock · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 5984,
+        "sha256": "38d7359d453f8d07fda5d9673c75f79eca656f5decf8830ec05ea133319be539"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 14614,
+        "sha256": "888bb5efc0e6b67539d379989d9bf02de7402d9f98b9e55061a989d8339041a9"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 20964,
+        "sha256": "544c218bddd3a758dd53d69e6fcbc553d4beffc05db6e261ef7d33343f32501a"
+      }
+    }
+  },
+  {
+    "id": "atlas-501",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0005-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Furong ao anoitecer",
+      "en": "Dusk in Furong",
+      "ru": "Сумерки в Фужуне",
+      "zh-CN": "芙蓉镇暮色"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Building_in_Furong_1.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Building_in_Furong_1.jpg/960px-Building_in_Furong_1.jpg",
+    "author": "Codas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:39:00Z",
+    "sha256": "899127ef022b720233fc712c17f64e76da31a3e4222aec601d7655c777bbe7c2",
+    "width": 960,
+    "height": 720,
+    "bytes": 191256,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 5712,
+      "height": 4284,
+      "bytes": 7280277
+    },
+    "localSrc": "/culture/scenic/reading/atlas-501.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-501.webp",
+    "cardSrc": "/culture/scenic/card/atlas-501.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-501.webp",
+    "tint": "#684f31",
+    "status": "local",
+    "attribution": "Dusk in Furong · Codas · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 47318,
+        "sha256": "ade12ef1a2dec0b126ff14fb6ce741e269e620a639b43d41ad7347e563a5b988"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 131386,
+        "sha256": "18d9e48fc877a712f94148e09d5ffdfbb8e00521713bab10e59f602481e1ed41"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 191256,
+        "sha256": "0c49081a773b094894aa5c1d6511185f20236d962b33a842159c14ce91cb2a34"
+      }
+    }
+  },
+  {
+    "id": "atlas-602",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0006-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Reflexos no Tuojiang em Fenghuang",
+      "en": "Reflections on the Tuo in Fenghuang",
+      "ru": "Отражения в реке Тоцзян в Фэнхуане",
+      "zh-CN": "凤凰沱江倒影"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fenghuang_IV_(30211755471).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Fenghuang_IV_%2830211755471%29.jpg",
+    "author": "Ludger Heide",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "retrievedAt": "2026-12-28T09:37:15Z",
+    "sha256": "ee0bb0e457892acdd932bd0065a2344c172adf95a1cb863c79376fefa98492c2",
+    "width": 1440,
+    "height": 930,
+    "bytes": 167954,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4310,
+      "height": 2784,
+      "bytes": 3040250
+    },
+    "localSrc": "/culture/scenic/reading/atlas-602.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-602.webp",
+    "cardSrc": "/culture/scenic/card/atlas-602.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-602.webp",
+    "tint": "#49443e",
+    "status": "local",
+    "attribution": "Reflections on the Tuo in Fenghuang · Ludger Heide · Wikimedia Commons · CC BY-SA 2.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 310,
+        "bytes": 24506,
+        "sha256": "e12b01301853faf3ace1d8ed271d8e0b5afe56aa320c614590a67309d7d86332"
+      },
+      "card": {
+        "width": 800,
+        "height": 517,
+        "bytes": 59564,
+        "sha256": "ae89a1659808ec82ec541b282c5709ae14908081f84204c55c7b162dbb797c4c"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 930,
+        "bytes": 167954,
+        "sha256": "484a3f6ea179d97a986633478642a6496c5ebdd70cdbce40c7376f2f7b9f14c6"
+      }
+    }
+  },
+  {
+    "id": "atlas-603",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0006-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Barqueiro em Fenghuang",
+      "en": "Boatman in Fenghuang",
+      "ru": "Лодочник в Фэнхуане",
+      "zh-CN": "凤凰船夫"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Boatman_Fenghuang,_Hunan_(9449805344).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Boatman_Fenghuang%2C_Hunan_%289449805344%29.jpg",
+    "author": "Robert Baxter from China（中国）",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "retrievedAt": "2026-12-28T09:37:15Z",
+    "sha256": "15bbc7e03ee17f65d569afd89c42fa62a99ad87a6e5dd55a18c564ee99d079a0",
+    "width": 1440,
+    "height": 1080,
+    "bytes": 168340,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3600,
+      "height": 2700,
+      "bytes": 4574255
+    },
+    "localSrc": "/culture/scenic/reading/atlas-603.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-603.webp",
+    "cardSrc": "/culture/scenic/card/atlas-603.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-603.webp",
+    "tint": "#9f9f9f",
+    "status": "local",
+    "attribution": "Boatman in Fenghuang · Robert Baxter from China（中国） · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 22882,
+        "sha256": "c23e8bd48f072ceff88033d8bb94d231a3c5b7672962da5bf9e16c199985ebd6"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 57498,
+        "sha256": "51dd9a028caa1e9a9c97258a69604b85a8a9b662a964e5190eb433d0178095da"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 1080,
+        "bytes": 168340,
+        "sha256": "9a383624f4b0ba6fc34832dde37a0b72a697ca8eb502a330f58b1069fe23a71c"
+      }
+    }
+  },
+  {
+    "id": "atlas-903",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0009-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Torre de Cantão à noite",
+      "en": "Canton Tower at night",
+      "ru": "Гуанчжоуская телебашня ночью",
+      "zh-CN": "广州塔夜色"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Canton_Tower_at_Night_20230722.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/7/76/Canton_Tower_at_Night_20230722.jpg",
+    "author": "Tim Wu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:37:32Z",
+    "sha256": "e92897466756e9f631ea9de2a937cb7ec99234d420abbb79e1dfabac09826847",
+    "width": 1440,
+    "height": 960,
+    "bytes": 186974,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 2667,
+      "bytes": 6259428
+    },
+    "localSrc": "/culture/scenic/reading/atlas-903.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-903.webp",
+    "cardSrc": "/culture/scenic/card/atlas-903.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-903.webp",
+    "tint": "#2b2725",
+    "status": "local",
+    "attribution": "Canton Tower at night · Tim Wu · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 29896,
+        "sha256": "94d0cadb8b0adc342b98176de4c24924a31f804ef0f65f6fea024ca4b8ca8cb4"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 72494,
+        "sha256": "a9d72642ce22c97d363bf8246a4788f99066e734518995cdee47e61917e201cf"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 960,
+        "bytes": 186974,
+        "sha256": "cc3ab6357070b9784f5cb9ab8add48c1bbe124716d4489865beefd696e5b47c5"
+      }
+    }
+  },
+  {
+    "id": "atlas-905",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0009-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Seleção de dim sum · exemplo de pratos, sem vínculo com o restaurante",
+      "en": "Dim sum selection · illustrative, not from this restaurant",
+      "ru": "Ассорти димсамов · пример блюд, не из этого ресторана",
+      "zh-CN": "点心拼盘示意图，非该餐厅实拍"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:KS_Dim_Sum_platter.JPG",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/KS_Dim_Sum_platter.JPG/960px-KS_Dim_Sum_platter.JPG",
+    "author": "BrokenSphere",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrievedAt": "2026-12-28T09:40:36Z",
+    "sha256": "3cae2fc57fcf74877adedb04a8ed3083bea02ac298db3d92877d3fa5ba6a31e9",
+    "width": 960,
+    "height": 720,
+    "bytes": 118412,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3264,
+      "height": 2448,
+      "bytes": 1725160
+    },
+    "localSrc": "/culture/scenic/reading/atlas-905.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-905.webp",
+    "cardSrc": "/culture/scenic/card/atlas-905.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-905.webp",
+    "tint": "#80654e",
+    "status": "local",
+    "attribution": "Dim sum selection · illustrative, not from this restaurant · BrokenSphere · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 31878,
+        "sha256": "1a9e6ffb1ec41c332726266628e7900ebc664bc0e3bc0574f5730fa9adb4613a"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 81580,
+        "sha256": "7f2e4d71b9d247130ca6c12ff1f4d0151daf19a7f3b1afdf154d8a084de7e5d6"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 118412,
+        "sha256": "d1cd722c9495ae18709ca26f2e79f2bc9ff7759b01af98b487a6439285771158"
+      }
+    }
+  },
+  {
+    "id": "atlas-1001",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0010-poi-01"
+    ],
+    "caption": {
+      "pt-BR": "Pavilhão à beira do Liuxi em Conghua",
+      "en": "Pavilion by the Liuxi in Conghua",
+      "ru": "Павильон у реки Люси в Цунхуа",
+      "zh-CN": "从化流溪河畔的亭子"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pavillion_in_Conghua_Spring_and_beside_the_Liuxi_River.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Pavillion_in_Conghua_Spring_and_beside_the_Liuxi_River.jpg/960px-Pavillion_in_Conghua_Spring_and_beside_the_Liuxi_River.jpg",
+    "author": "PQ77wd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:40:32Z",
+    "sha256": "1f450a41379dfea834bb2e2561dd822c6b36b583be7bcbc76f8717f3fc4a238a",
+    "width": 960,
+    "height": 540,
+    "bytes": 129450,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4128,
+      "height": 2322,
+      "bytes": 1931153
+    },
+    "localSrc": "/culture/scenic/reading/atlas-1001.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-1001.webp",
+    "cardSrc": "/culture/scenic/card/atlas-1001.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-1001.webp",
+    "tint": "#5a5955",
+    "status": "local",
+    "attribution": "Pavilion by the Liuxi in Conghua · PQ77wd · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 270,
+        "bytes": 33130,
+        "sha256": "f2347522317864a7da01a2341f0bf3aa1d3420795528c5b5987eb337304328f4"
+      },
+      "card": {
+        "width": 800,
+        "height": 450,
+        "bytes": 89506,
+        "sha256": "f9434f111f589a3b79f80b092a1a1287da12fe535f6d61f982f391fdcc2bce59"
+      },
+      "reading": {
+        "width": 960,
+        "height": 540,
+        "bytes": 129450,
+        "sha256": "46279a7ab526a108073457b4fb8ad777c5492e540b16a649084ec7d243f0afd5"
+      }
+    }
+  },
+  {
+    "id": "atlas-1108",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0011-poi-08"
+    ],
+    "caption": {
+      "pt-BR": "À sombra das árvores do Parque Central de Shenzhen",
+      "en": "Under the trees in Shenzhen Central Park",
+      "ru": "В тени деревьев Центрального парка Шэньчжэня",
+      "zh-CN": "深圳中心公园的树荫"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SHENZHEN_CENTRAL_PARK_(29).jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/SHENZHEN_CENTRAL_PARK_%2829%29.jpg/960px-SHENZHEN_CENTRAL_PARK_%2829%29.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:42:32Z",
+    "sha256": "fa1da0d6d3f1364934fbc9e0c8c7e40c9c59279b20abc7776e00668076260e14",
+    "width": 960,
+    "height": 593,
+    "bytes": 287668,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 8192,
+      "height": 5058,
+      "bytes": 19251519
+    },
+    "localSrc": "/culture/scenic/reading/atlas-1108.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-1108.webp",
+    "cardSrc": "/culture/scenic/card/atlas-1108.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-1108.webp",
+    "tint": "#595a33",
+    "status": "local",
+    "attribution": "Under the trees in Shenzhen Central Park · Dinkun Chen · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 297,
+        "bytes": 66582,
+        "sha256": "1bfee2a9ec0a35b1bbfcb7e1351b7a9e0f6f1e732e90efe0bcea29a86b6a987a"
+      },
+      "card": {
+        "width": 800,
+        "height": 494,
+        "bytes": 191968,
+        "sha256": "d370bce465a75d3b081607f504b0ece49b46c08843f00ca07d22763eb357a6d1"
+      },
+      "reading": {
+        "width": 960,
+        "height": 593,
+        "bytes": 287668,
+        "sha256": "c786bc9be1b6a87cd26c092377c8dc75f8c97f37d252aeba1e81da55357f57c5"
+      }
+    }
+  },
+  {
+    "id": "atlas-302",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-02"
+    ],
+    "caption": {
+      "pt-BR": "Janela circular no Jardim Yu",
+      "en": "Round window in Yu Garden",
+      "ru": "Круглое окно в саду Юйюань",
+      "zh-CN": "豫园圆窗"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20090510_Shanghai_Yuyan_6565.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/20090510_Shanghai_Yuyan_6565.jpg/960px-20090510_Shanghai_Yuyan_6565.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrievedAt": "2026-12-28T09:43:06Z",
+    "sha256": "4d0c7411e76e4d153bdf0b28e17aa07ddead1bab5ead374379fad30320a602aa",
+    "width": 960,
+    "height": 638,
+    "bytes": 186440,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 3008,
+      "height": 2000,
+      "bytes": 2493284
+    },
+    "localSrc": "/culture/scenic/reading/atlas-302.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-302.webp",
+    "cardSrc": "/culture/scenic/card/atlas-302.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-302.webp",
+    "tint": "#656861",
+    "status": "local",
+    "attribution": "Round window in Yu Garden · Jakub Hałun · Wikimedia Commons · CC BY-SA 3.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 319,
+        "bytes": 45542,
+        "sha256": "11ac145b148aed9a9b37fd0c5c7d12caca1f308ab7746bf4babae64c55913e70"
+      },
+      "card": {
+        "width": 800,
+        "height": 532,
+        "bytes": 127398,
+        "sha256": "30b4f835db57dc82bbd0aa64d5be65053a002ddf97c4090656ab592103d2aaa7"
+      },
+      "reading": {
+        "width": 960,
+        "height": 638,
+        "bytes": 186440,
+        "sha256": "2d962dea70149367d04ac9225b231a5093d156984cb258457755e4d28b15ffc0"
+      }
+    }
+  },
+  {
+    "id": "atlas-303",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-03"
+    ],
+    "caption": {
+      "pt-BR": "Templo do Deus da Cidade em Xangai",
+      "en": "Shanghai City God Temple",
+      "ru": "Храм бога города в Шанхае",
+      "zh-CN": "上海城隍庙"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chenghuang_Temple.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chenghuang_Temple.jpg/960px-Chenghuang_Temple.jpg",
+    "author": "Yuqi Qiao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:43:01Z",
+    "sha256": "8c2a34409a045af1a855b591223c9b35bdc7e34739d674799343b7d7622c5fc2",
+    "width": 960,
+    "height": 720,
+    "bytes": 195486,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2032,
+      "height": 1524,
+      "bytes": 724114
+    },
+    "localSrc": "/culture/scenic/reading/atlas-303.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-303.webp",
+    "cardSrc": "/culture/scenic/card/atlas-303.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-303.webp",
+    "tint": "#7b7475",
+    "status": "local",
+    "attribution": "Shanghai City God Temple · Yuqi Qiao · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 50518,
+        "sha256": "ac15aab7150d8c9f740b440d003212a0a3d3619acca17584a408c149375af38a"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 135036,
+        "sha256": "b594bbab646a2419e3c21eadfe7873f0d90209d47f89e72d08a79d27abea7635"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 195486,
+        "sha256": "f527540903611197c6d920108d6f3c28734b9094ca912d273b2f3b5ea0fbac3b"
+      }
+    }
+  },
+  {
+    "id": "atlas-304",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-04"
+    ],
+    "caption": {
+      "pt-BR": "Edifício Wukang na esquina",
+      "en": "Wukang Mansion on the corner",
+      "ru": "Дом Укан на углу улицы",
+      "zh-CN": "街角的武康大楼"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wukang_Mansion_20250504-3.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Wukang_Mansion_20250504-3.jpg/960px-Wukang_Mansion_20250504-3.jpg",
+    "author": "Suicasmo",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "retrievedAt": "2026-12-28T09:42:37Z",
+    "sha256": "ae285d5d8e99367ca595902a0e0e33165920706fe7c4e60c00ad6d9a14f6a042",
+    "width": 960,
+    "height": 640,
+    "bytes": 165348,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 5184,
+      "height": 3456,
+      "bytes": 7832215
+    },
+    "localSrc": "/culture/scenic/reading/atlas-304.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-304.webp",
+    "cardSrc": "/culture/scenic/card/atlas-304.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-304.webp",
+    "tint": "#8d8c87",
+    "status": "local",
+    "attribution": "Wukang Mansion on the corner · Suicasmo · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 42354,
+        "sha256": "2b63c307fed823845e70a471dd2d51a879b8dba55ff92a1ff3d15a85843ea298"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 114244,
+        "sha256": "2c34459a5ca7e90c93fdcbb6e3069821559bddc9c946ed003f3d80c64d22dc9c"
+      },
+      "reading": {
+        "width": 960,
+        "height": 640,
+        "bytes": 165348,
+        "sha256": "3bb8651842666240f257e34cc3f24fd06351204a3e6088beb285128b9f318f12"
+      }
+    }
+  },
+  {
+    "id": "atlas-307",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-07"
+    ],
+    "caption": {
+      "pt-BR": "Arcos da ponte Fangsheng",
+      "en": "Arches of Fangsheng Bridge",
+      "ru": "Арки моста Фаншэн",
+      "zh-CN": "放生桥的桥拱"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fangsheng_Bridge.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Fangsheng_Bridge.jpg/960px-Fangsheng_Bridge.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:42:03Z",
+    "sha256": "c02d410d3ea251baf6dc627f56b3b2617acd2e03a32c80b3bcaa9101a71adfc1",
+    "width": 960,
+    "height": 720,
+    "bytes": 141036,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 4000,
+      "height": 3000,
+      "bytes": 3832943
+    },
+    "localSrc": "/culture/scenic/reading/atlas-307.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-307.webp",
+    "cardSrc": "/culture/scenic/card/atlas-307.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-307.webp",
+    "tint": "#7e868f",
+    "status": "local",
+    "attribution": "Arches of Fangsheng Bridge · 钉钉 · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 31864,
+        "sha256": "d6ba86fdb10a1f8e371512fcd0a0d7f4eb47865e3d4f55e88284aa1c1bac5a98"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 94234,
+        "sha256": "fcc9e4bd4ea149a37c91ccbfd2d3d3513bc1c10cc515cc6ba7b41493a42d4285"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 141036,
+        "sha256": "ebd0d992b0cda13d63a6b916487082aa5cd00664e9ef3ce0b38262120ca8ca56"
+      }
+    }
+  },
+  {
+    "id": "atlas-308",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-08"
+    ],
+    "caption": {
+      "pt-BR": "Luzes de Lujiazui vistas do outro lado do Huangpu",
+      "en": "Lujiazui lights across the Huangpu",
+      "ru": "Огни Луцзяцзуя с другого берега Хуанпу",
+      "zh-CN": "隔江遥望陆家嘴灯火"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg/960px-Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+    "author": "Daniel Lu (User:dllu)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrievedAt": "2026-12-28T09:40:55Z",
+    "sha256": "489615466c3137e9252cbdb11674e40dcf4a398160b66c0bc278f8ce9082d102",
+    "width": 960,
+    "height": 692,
+    "bytes": 112806,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 7580,
+      "height": 5461,
+      "bytes": 10691350
+    },
+    "localSrc": "/culture/scenic/reading/atlas-308.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-308.webp",
+    "cardSrc": "/culture/scenic/card/atlas-308.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-308.webp",
+    "tint": "#343e55",
+    "status": "local",
+    "attribution": "Lujiazui lights across the Huangpu · Daniel Lu (User:dllu) · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 346,
+        "bytes": 28680,
+        "sha256": "5adce83b98c6fa9cbb2f434a4744b20e6397a4b82dbaec1713ef02e9d78621fc"
+      },
+      "card": {
+        "width": 800,
+        "height": 577,
+        "bytes": 76902,
+        "sha256": "837c8bca8cbba32c00c1f4df08ee7f4c0148cc352df494c2af3c96e991904056"
+      },
+      "reading": {
+        "width": 960,
+        "height": 692,
+        "bytes": 112806,
+        "sha256": "1f5318968870641e7550498060fcd0a4e1a8a5063b50bff46ca863b7da34f380"
+      }
+    }
+  },
+  {
+    "id": "atlas-310",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-10"
+    ],
+    "caption": {
+      "pt-BR": "Margem de Pudong iluminada",
+      "en": "Pudong waterfront after dark",
+      "ru": "Вечерняя набережная Пудуна",
+      "zh-CN": "浦东滨江夜景"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2014.11.15.191338_Shanghai_International_Conference_Center_ship_night_Shanghai.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/2014.11.15.191338_Shanghai_International_Conference_Center_ship_night_Shanghai.jpg/960px-2014.11.15.191338_Shanghai_International_Conference_Center_ship_night_Shanghai.jpg",
+    "author": "Hermann Luyken",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "retrievedAt": "2026-12-28T09:41:40Z",
+    "sha256": "8671a7474683c81899ce30b241fa4117b4b2285d85766e019bad2eadf9f275dd",
+    "width": 960,
+    "height": 640,
+    "bytes": 164824,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2736,
+      "height": 1824,
+      "bytes": 1565960
+    },
+    "localSrc": "/culture/scenic/reading/atlas-310.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-310.webp",
+    "cardSrc": "/culture/scenic/card/atlas-310.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-310.webp",
+    "tint": "#3e3a49",
+    "status": "local",
+    "attribution": "Pudong waterfront after dark · Hermann Luyken · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 320,
+        "bytes": 46900,
+        "sha256": "1eff8f1e762dff195c5ce061e8d93c97de2562e9d6c17b48f1ac28ebabe21af8"
+      },
+      "card": {
+        "width": 800,
+        "height": 533,
+        "bytes": 118068,
+        "sha256": "c58e6eb26eecbdcd3ca2ce75955ccabadb1a8856de4e9a9ff0feaf9d48eaa6be"
+      },
+      "reading": {
+        "width": 960,
+        "height": 640,
+        "bytes": 164824,
+        "sha256": "fd93e74d60a5ee71a629ac67489f92fd1837e50db724b60a23a011b2a388d07f"
+      }
+    }
+  },
+  {
+    "id": "atlas-313",
+    "kind": "photograph",
+    "origin": "commons",
+    "role": "scenic",
+    "entityIds": [
+      "poi:W0003-poi-13"
+    ],
+    "caption": {
+      "pt-BR": "Shanghai Tower vista de baixo",
+      "en": "Shanghai Tower seen from below",
+      "ru": "Шанхайская башня снизу",
+      "zh-CN": "仰望上海中心大厦"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_tower_2021_summer.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Shanghai_tower_2021_summer.jpg/960px-Shanghai_tower_2021_summer.jpg",
+    "author": "Benjamin Ceci",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "retrievedAt": "2026-12-28T09:42:20Z",
+    "sha256": "ef86a4aa684141fd5f0403ca0b1d92df771da9df224d726ca3cd65997acccc92",
+    "width": 960,
+    "height": 720,
+    "bytes": 129514,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 2048,
+      "height": 1536,
+      "bytes": 863530
+    },
+    "localSrc": "/culture/scenic/reading/atlas-313.webp",
+    "thumbnailSrc": "/culture/scenic/thumb/atlas-313.webp",
+    "cardSrc": "/culture/scenic/card/atlas-313.webp",
+    "readingSrc": "/culture/scenic/reading/atlas-313.webp",
+    "tint": "#45414a",
+    "status": "local",
+    "attribution": "Shanghai Tower seen from below · Benjamin Ceci · Wikimedia Commons · CC0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 360,
+        "bytes": 30058,
+        "sha256": "7decc5e001d13e5ec0c588f84082417a24e2ce7870b2c87fd98e61319f95fd6d"
+      },
+      "card": {
+        "width": 800,
+        "height": 600,
+        "bytes": 85982,
+        "sha256": "c8b2d4e524dc324dfd0bd1a52dd6e597668a40b5febd6cf39fabe99e1b9925e3"
+      },
+      "reading": {
+        "width": 960,
+        "height": 720,
+        "bytes": 129514,
+        "sha256": "b9b1278c44050d0296a7dc59326c03b2d66227968b90892e382003b41db34485"
+      }
+    }
   }
 ]

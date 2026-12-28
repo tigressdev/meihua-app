@@ -48,6 +48,7 @@ for (const [id, link] of Object.entries(scenes)) {
   const m = landscapes.find((x) => x.id === link.media);
   if (!placeIds.has(id) || m?.entityIds[0] !== `poi:${id}`) problems.push(`scenic.json: ${link.media} was not chosen for ${id}`);
   if (m?.role !== 'scenic' || m.status !== 'local' || registered.has(link.media)) problems.push(`scenic.json: ${link.media} is not a landscape in the app`);
+  if (link.fold && !(link.gate && photos[id])) problems.push(`scenic.json: ${id} folds a photograph that it does not have`);
   if (!['pt-BR', 'en', 'ru'].every((l) => link.note?.[l])) problems.push(`scenic.json: ${id} has to say in three languages what the landscape does not show`);
 }
 for (const m of landscapes) if (!Object.values(scenes).some((l) => l.media === m.id)) problems.push(`media-scenic.json: no place uses ${m.id}`);

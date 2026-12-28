@@ -33,13 +33,21 @@ export function PlaceFigure({ place, photo }: { place: Place; photo: PlacePhoto 
 }
 
 /** A landscape of the region. It has its own note, because it does not identify the place. */
-export function SceneFigure({ scene }: { scene: PlaceScene }) {
+export function SceneFigure({ scene, onLost }: { scene: PlaceScene; onLost?: () => void }) {
   const { locale } = useWords();
-  const lang = locale === 'zh-CN' ? 'en' : locale;
-  return <Figure of={scene} scenic caption={{ lang: locale, text: scene.record.caption[locale] }} note={{ lang, text: scene.note[lang] }} />;
+  const lang = locale === 'zh-CN' && !scene.note['zh-CN'] ? 'en' : locale;
+  return <Figure of={scene} scenic onLost={onLost} caption={{ lang: locale, text: scene.record.caption[locale] }} note={{ lang, text: scene.note[lang] ?? scene.note.en }} />;
 }
 
-function Figure({ of, caption, note, scenic }: { of: Pick<PlacePhoto, 'file' | 'id'> & { record: { author: string; license: string; licenseUrl: string; url: string } }; caption: Text; note?: Text; scenic?: boolean }) {
+interface FigureProps {
+  of: Pick<PlacePhoto, 'file' | 'id'> & { record: { author: string; license: string; licenseUrl: string; url: string } };
+  caption: Text;
+  note?: Text;
+  scenic?: boolean;
+  /** The file could not be read, and nothing is shown for it. */
+  onLost?: () => void;
+}
+function Figure({ of, caption, note, scenic, onLost }: FigureProps) {
   const { t } = useWords();
   const [failed, setFailed] = useState(false);
   if (failed) return null;
@@ -85,7 +93,10 @@ function Figure({ of, caption, note, scenic }: { of: Pick<PlacePhoto, 'file' | '
         onLoad={(e) => {
           e.currentTarget.style.backgroundColor = '';
         }}
-        onError={() => setFailed(true)}
+        onError={() => {
+          setFailed(true);
+          onLost?.();
+        }}
       />
     </Zoomable>
   );

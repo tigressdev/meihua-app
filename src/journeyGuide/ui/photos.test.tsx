@@ -4,7 +4,7 @@ import { ContentProvider } from '../../content/ContentProvider';
 import { LocaleProvider } from '../../i18n/locale';
 import { realContent, realStore } from '../../test/content';
 import { guide } from '../data';
-import { gateOf, photoOf, sceneOf } from '../photos';
+import { gatesOf, photoOf, sceneOf } from '../photos';
 import { PlaceArt, PlaceFigure, SceneFigure } from './PlaceFigure';
 import { PortalThumb } from './PortalThumb';
 
@@ -22,13 +22,20 @@ describe('the photograph of a place', () => {
     expect(photoOf(place('W0002-poi-03'), { media: c.media, localMedia: new Map() })).toBeNull();
   });
   it('gives its place back to the icon when it cannot be read, and tries again with another file', () => {
-    const { container, rerender } = render(<PortalThumb src="/culture/thumb/a.webp" fallback={<i>icon</i>} />);
+    const of = (...names: string[]) => <PortalThumb pictures={names.map((x) => ({ src: `/culture/thumb/${x}.webp` }))} fallback={<i>icon</i>} />;
+    const { container, rerender } = render(of('a'));
+    const shown = () => container.querySelector('.mh-portal-photo')?.getAttribute('src');
     expect(screen.queryByText('icon')).toBeNull();
     fireEvent.error(container.querySelector('.mh-portal-photo')!);
     expect(screen.getByText('icon')).toBeTruthy();
     expect(container.querySelector('.mh-portal')).toBeNull();
-    rerender(<PortalThumb src="/culture/thumb/b.webp" fallback={<i>icon</i>} />);
-    expect(container.querySelector('.mh-portal-photo')?.getAttribute('src')).toBe('/culture/thumb/b.webp');
+    rerender(of('b', 'c'));
+    expect(shown()).toBe('/culture/thumb/b.webp');
+    // The second picture stands in for the first, and only then comes the icon.
+    fireEvent.error(container.querySelector('.mh-portal-photo')!);
+    expect(shown()).toBe('/culture/thumb/c.webp');
+    fireEvent.error(container.querySelector('.mh-portal-photo')!);
+    expect(screen.getByText('icon')).toBeTruthy();
   });
   it('names author, licence and source, and nobody when the picture is not there', async () => {
     const p = place('W0002-poi-03');
@@ -45,12 +52,26 @@ describe('the photograph of a place', () => {
     expect(container.querySelector('figure')).toBeNull();
   });
   it('leaves the gate to the landscape chosen for it, and only there', () => {
-    expect(gateOf(place('W0003-poi-15'), c)?.file.id).toBe('huangpu-glow');
-    expect(gateOf(place('W0003-poi-01'), c)?.file.id).toBe('huangpu-ship');
+    const gateOf = (id: string) => gatesOf(place(id), c).map((x) => x.file.id);
+    expect(gateOf('W0003-poi-15')[0]).toBe('huangpu-glow');
+    expect(gateOf('W0003-poi-01')[0]).toBe('huangpu-ship');
     // Gongnong Bridge has a photograph of its own: the misty hills only join it inside.
-    expect(gateOf(place('W0008-poi-01'), c)?.file.id).toBe('journey-w0008-poi-01');
+    expect(gateOf('W0008-poi-01')).toEqual(['journey-w0008-poi-01']);
     expect(sceneOf(place('W0008-poi-01'), c)?.id).toBe('yulong-mist');
-    expect(gateOf(place('W0011-poi-06'), c)).toBeNull();
+    expect(gateOf('W0011-poi-06')).toEqual([]);
+    // The photograph of the place stays behind the landscape, for a device that does not have it yet.
+    expect(gateOf('W0002-poi-05')).toEqual(['atlas-205', 'journey-w0002-poi-05']);
+  });
+  it('has 23 landscapes of the atlas, each with its own file, credit, four languages and the older photograph folded behind it', () => {
+    const atlas = guide.guide.cities.flatMap((x) => x.places).map((p) => ({ p, scene: sceneOf(p, c) })).filter((x) => x.scene?.id.startsWith('atlas-'));
+    expect(atlas).toHaveLength(23);
+    expect(new Set(atlas.map((x) => x.scene!.id)).size).toBe(23);
+    for (const { p, scene } of atlas) {
+      expect(scene!.id, p.id).toBe(`atlas-${Number(p.id.slice(1, 5))}${p.id.slice(-2)}`);
+      expect(scene).toMatchObject({ gate: true, fold: true, record: { url: expect.stringMatching(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/), licenseUrl: expect.stringMatching(/^https?:\/\/creativecommons\.org\//) } });
+      for (const l of ['pt-BR', 'en', 'ru', 'zh-CN'] as const) expect(scene!.record.caption[l] && scene!.note[l], `${p.id} ${l}`).toBeTruthy();
+      expect(photoOf(p, c), p.id).not.toBeNull();
+    }
   });
   it('opens on the whole screen, grows by steps and keeps its credit', async () => {
     render(
