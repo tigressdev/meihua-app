@@ -1,6 +1,7 @@
 import { Search, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
+import { askedNow } from '../content/address';
 import { useLocale } from '../i18n/locale';
 
 const icon = { size: 22, strokeWidth: 1.7, 'aria-hidden': true } as const;
@@ -24,7 +25,7 @@ export function SearchField() {
   const ask = (value: string) => {
     setQ(value);
     if (!here) return;
-    const next = new URLSearchParams(search);
+    const next = askedNow({ pathname, search });
     if (value.trim()) next.set('q', value);
     else next.delete('q');
     void navigate({ search: next.toString() }, { replace: true, state });

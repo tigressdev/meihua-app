@@ -339,8 +339,13 @@ await part('narrow', async () => {
   await page.locator('#q').fill('dumpling');
   await page.locator('.mh-file p', { hasText: 'Nada encontrado' }).waitFor({ timeout: 3000 }).catch(() => {});
   check('what is not among them is said', (await page.locator('.lexemes-told').count()) === 0 && (await page.locator('.mh-file-back').count()) === 1, await page.locator('.mh-file').innerText());
-  await page.locator('#q').fill('饺子');
-  await page.locator('.mh-file-more button', { hasText: 'Ver todo o dicionário' }).click();
+  // The last letters and the button in one breath, as when a keyboard for Chinese lets go of a word at the tap.
+  await page.evaluate(() => {
+    const field = document.querySelector('#q');
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(field, '饺子');
+    field.dispatchEvent(new Event('input', { bubbles: true }));
+    [...document.querySelectorAll('.mh-file-more button')].find((b) => b.textContent.includes('Ver todo o dicionário')).click();
+  });
   await page.locator('.results .lexeme').first().waitFor();
   check('the whole dictionary is one touch away, with the same question', new URL(page.url()).searchParams.get('q') === '饺子' && !page.url().includes('fromPoi') && (await page.locator('.results .lexeme').count()) > 0, page.url());
   await go(words(HILL), '.lexemes-told .lexeme');

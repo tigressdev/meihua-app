@@ -4,6 +4,7 @@ import { useLocation, useSearchParams } from 'react-router-dom';
 import { Icon, type AnyIcon } from '../components/Icon';
 import { IconButton } from '../components/IconButton';
 import { LexemeList, StudySwitch, type Lexeme } from '../components/InlineLexeme';
+import { askedNow } from '../content/address';
 import { useContent, useSoft } from '../content/ContentProvider';
 import { search } from '../content/search';
 import type { Entry } from '../content/schemas';
@@ -57,7 +58,7 @@ const FIRST = ['food', 'nationality'];
 export function Dictionary() {
   const c = useContent();
   const { t, pick, locale } = useLocale();
-  const { state } = useLocation();
+  const { pathname, state } = useLocation();
   const [params, setParams] = useSearchParams();
   const poi = params.get('fromPoi');
   /** The words of one place. An id that the guide does not know is the dictionary as it always is. */
@@ -119,7 +120,8 @@ export function Dictionary() {
     latest.current = params;
   }, [params]);
   const set = (patch: Record<string, string>) => {
-    const next = new URLSearchParams(latest.current);
+    // A letter typed a moment ago is in the address before it is on the page.
+    const next = askedNow({ pathname, search: latest.current.toString() });
     for (const [k, v] of Object.entries(patch)) {
       if (v) next.set(k, v);
       else next.delete(k);
