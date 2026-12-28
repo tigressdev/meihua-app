@@ -88,14 +88,25 @@ html:has(.jg-prepare) {
   font-size: 1rem;
   cursor: pointer;
 }
-.jg-pack {
-  position: relative;
+.jg-pack-room {
   flex: none;
+  display: inline-grid;
+  justify-items: end;
+  margin-left: auto;
+}
+.jg-pack-room > * {
+  grid-area: 1 / 1;
+}
+.jg-pack-held {
+  visibility: hidden;
+}
+.jg-pack,
+.jg-pack-held {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 6px;
   min-height: 44px;
-  margin-left: auto;
   padding: 0 12px;
   border: 1px solid var(--edge);
   border-radius: 14px;
@@ -108,7 +119,8 @@ html:has(.jg-prepare) {
   white-space: nowrap;
   cursor: pointer;
 }
-.jg-pack[data-on] {
+.jg-pack[data-on],
+.jg-pack-held[data-on] {
   border-color: transparent;
   background: transparent;
   color: var(--mineral);

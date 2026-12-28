@@ -21,10 +21,10 @@ import { useWide, useWords } from '../journeyGuide/ui/parts';
 import { PlaceCard } from '../journeyGuide/ui/Place';
 import { PickFace } from '../journeyGuide/ui/PlaceName';
 import { TripStrip, useCityDays, WHOLE, type CityDays } from '../journeyGuide/ui/TripStrip';
-import { takeVisit, type Visit } from '../meihuaJourney/visit';
-import { packManager } from '../offline/packManager';
+import { dropVisit, visitAt, type Visit } from '../meihuaJourney/visit';
+import { packManager, type PackView } from '../offline/packManager';
 import { formatBytes } from '../offline/packs';
-import { usePacks } from '../offline/usePacks';
+import { noteOnDevice, usePacks, wasOnDevice } from '../offline/usePacks';
 import { favorites, useCollection } from '../persistence/collection';
 import { SaveButton } from '../pocket/SaveButton';
 import { noteBookmark } from '../pocket/saved';
@@ -76,9 +76,11 @@ function CityPage({ stop, city, stops }: { stop: JourneyStop; city: Entry; stops
   const toDay = () => bring(document.getElementById('jg-trip'));
   // Back from the words of a place: the card, the filter and the day are the ones that were left.
   const { key } = useLocation();
-  const [left] = useState(() => takeVisit(key));
+  const [left] = useState(() => visitAt(key));
   useLayoutEffect(() => {
-    if (left?.day) chooseDay(left.day);
+    if (!left) return;
+    dropVisit();
+    if (left.day) chooseDay(left.day);
   }, [left]);
   const { open, openPlace } = useOpenPlace(page, left);
   const summary = <CitySummary stop={stop} />;
@@ -136,17 +138,47 @@ function CityBar({ stop, stops, children }: { stop: JourneyStop; stops: JourneyS
   );
 }
 
-/** The city's download, where the city is. Anything out of the ordinary leads to the page of downloads. */
+/**
+ * The city's download, where the city is. The list of downloads comes after the page, so the button has its room from
+ * the first moment, as wide as it gets: nothing under it moves when it arrives, nor from one city to the next.
+ */
 function PackChip({ stop }: { stop: JourneyStop }) {
-  const c = useContent();
-  const { t, pick, locale } = useWords();
+  const { t, locale } = useWords();
   const { state, views } = usePacks();
   const id = `city-${stop.city}`;
   const v = state === 'ready' ? views.find((x) => x.pack.packageId === id) : undefined;
-  if (!v) return null;
+  const stored = !!v && (v.status === 'installed' || (v.status === 'absent' && v.haveFiles === v.pack.files.length));
+  const known = !!v;
+  useEffect(() => {
+    if (known) noteOnDevice(id, stored);
+  }, [id, known, stored]);
+  if (state === 'unsupported') return null;
+  const on = v ? stored : wasOnDevice(id);
+  return (
+    <span className="jg-pack-room">
+      <span className="jg-pack-held" data-on={on || undefined} aria-hidden="true">
+        <Icon of={on ? CloudCheck : CloudDownload} size={20} />{' '}
+        {on ? (
+          <span>{t('jg_packOn')}</span>
+        ) : (
+          <span>
+            <span className="jg-pack-verb">{t('doDownload')} </span>
+            {formatBytes(88_800_000, locale)}
+          </span>
+        )}
+      </span>
+      {v && <PackButton stop={stop} v={v} stored={stored} />}
+    </span>
+  );
+}
+
+/** Anything out of the ordinary leads to the page of downloads. */
+function PackButton({ stop, v, stored }: { stop: JourneyStop; v: PackView; stored: boolean }) {
+  const c = useContent();
+  const { t, pick, locale } = useWords();
+  const id = v.pack.packageId;
   const name = pick(c.entries.get(stop.city)!.text);
   const to = `/offline#${id}`;
-  const stored = v.status === 'installed' || (v.status === 'absent' && v.haveFiles === v.pack.files.length);
   if (stored)
     return (
       <Link className="jg-pack" data-on to={to}>

@@ -12,8 +12,26 @@ import { answerFrom, parseRange } from '../sw/range';
 import { HASH_HEADER, isGoodFile, otherSizes, PACK_CACHE, routeFor } from '../sw/routing';
 import { PackManager, type Env } from './packManager';
 import { formatBytes, parsePackList, type PackList } from './packs';
+import { noteOnDevice, wasOnDevice } from './usePacks';
 
 const hash = (s: string) => createHash('sha256').update(s).digest('hex').slice(0, 16);
+
+// ------------------------------------------------------------------ what a page knows before the files are looked at
+
+describe('the packs that were on the device', () => {
+  beforeEach(() => localStorage.clear());
+  it('are known at once the next time, until one is no longer there', () => {
+    expect(wasOnDevice('city-W0002')).toBe(false);
+    noteOnDevice('city-W0002', true);
+    noteOnDevice('city-W0003', true);
+    noteOnDevice('city-W0003', true);
+    expect([wasOnDevice('city-W0002'), wasOnDevice('city-W0003'), wasOnDevice('city-W000')]).toEqual([true, true, false]);
+    noteOnDevice('city-W0002', false);
+    expect([wasOnDevice('city-W0002'), wasOnDevice('city-W0003')]).toEqual([false, true]);
+    noteOnDevice('city-W0003', false);
+    expect(localStorage).toHaveLength(0);
+  });
+});
 
 // ------------------------------------------------------------------ service worker rules
 

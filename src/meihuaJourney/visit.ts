@@ -28,17 +28,20 @@ export function keepVisit(v: Visit) {
   }
 }
 
-/** The card that this step of the history was left on. Read once: the next arrival is a new one. */
-export function takeVisit(at: string): Visit | null {
+/** The card that this step of the history was left on. Reading it changes nothing: a page may be drawn twice before it is seen. */
+export function visitAt(at: string): Visit | null {
   const v = last ?? stored();
-  if (v?.at !== at) return null;
+  return v?.at === at ? v : null;
+}
+
+/** For when the card is back on the screen: the next arrival at that step is a new one. */
+export function dropVisit() {
   last = null;
   try {
     sessionStorage.removeItem(KEY);
   } catch {
     /* nothing was kept */
   }
-  return v;
 }
 
 function stored(): Visit | null {

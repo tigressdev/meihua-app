@@ -171,8 +171,10 @@
 .jg-cover-foot .jg-theme {
   flex: 1 1 9rem;
 }
+.jg-cover-foot .jg-pack-room {
+  margin-block: 4px;
+}
 .jg-cover-foot .jg-pack {
-  margin: 4px 0;
   border-color: transparent;
   background: none;
 }
@@ -691,9 +693,6 @@ p.mh-voice {
   mask-image: linear-gradient(to bottom, transparent, #000 34%);
 }
 @media (max-width: 760px) {
-  main:has(.mh-file) > .subnav {
-    display: none;
-  }
   .page.dict:has(.mh-file) {
     padding-top: 14px;
     padding-bottom: 0;
@@ -755,6 +754,8 @@ p.mh-voice {
   color: var(--wine);
 }
 .passport-grid {
+  /* Two in a row on a phone, and as many as fit the longest name once the letters grow. */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(150px, 6.2rem)), 1fr));
   gap: 12px;
 }
 .passport-grid > li {

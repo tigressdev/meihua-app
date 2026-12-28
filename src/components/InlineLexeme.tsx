@@ -232,13 +232,14 @@ export function LexemeList({
   );
   const { box, open, gone, toggle } = useOneOpen(back, quiet, first ?? null);
   const key = `${pathname}${search}|${label ?? ''}|${list[0]?.id ?? ''}`;
-  const [came] = useState(() => (study === true ? takeBack(key) : null));
+  const [came] = useState(() => (study === true ? backAt(key) : null));
   const [own, setOwn] = useState(!!came);
   const links = study === 'on' || (study === true && own);
 
   // Back from a full page opened here: the same list, the same word at the same height, and the focus on it.
   useEffect(() => {
     if (!came) return;
+    dropBack();
     const place = () => {
       const a = box.current?.querySelector<HTMLElement>(`[data-id="${came.id}"] .lexeme-word`);
       if (!a) return;
@@ -306,13 +307,19 @@ function keepBack(b: Back) {
     /* private session: the list simply opens at the top */
   }
 }
-function takeBack(key: string): Back | null {
+/** Reading changes nothing, since a list may be drawn twice before it is seen; it is dropped once it is on the screen. */
+function backAt(key: string): Back | null {
   try {
     const b = JSON.parse(sessionStorage.getItem(BACK) ?? 'null') as Back | null;
-    if (b?.key !== key) return null;
-    sessionStorage.removeItem(BACK);
-    return b;
+    return b?.key === key ? b : null;
   } catch {
     return null;
+  }
+}
+function dropBack() {
+  try {
+    sessionStorage.removeItem(BACK);
+  } catch {
+    /* nothing was kept */
   }
 }

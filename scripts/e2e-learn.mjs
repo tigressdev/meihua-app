@@ -36,7 +36,8 @@ const UNHEARD = ['W0001-poi-04', 'W0001-poi-05', 'W0003-poi-06', 'W0003-poi-13',
 const words = (poi) => `/dictionary?fromPoi=${poi}`;
 
 // ENGINE=webkit: Safari's engine. It has no sound here and no stored app, so "sound" and "offline" stay with Chrome.
-const browser = process.env.ENGINE === 'webkit' ? await webkit.launch() : await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+const SAFARI = process.env.ENGINE === 'webkit';
+const browser = SAFARI ? await webkit.launch() : await chromium.launch({ executablePath: chrome, args: ['--disable-gpu', '--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const start = async ({ w = 440, h = 956, lang = 'pt-BR', at = null, ...extra } = {}) => {
   const phone = Math.min(w, h) < 600;
   const ctx = await knowsXiaomei(await browser.newContext({ serviceWorkers: 'block', viewport: { width: w, height: h }, locale: 'pt-BR', reducedMotion: 'reduce', isMobile: phone, hasTouch: phone, ...extra }));
@@ -103,6 +104,16 @@ const toEnd = (page) =>
       await new Promise(requestAnimationFrame);
     }
   });
+/** What a city needs beyond the basic content comes almost a second late, until the function returned is called. */
+const late = async (page) => {
+  const files = /\/content\/(journey|culture)-extension\.json/;
+  await page.route(files, async (r) => {
+    await new Promise((ok) => setTimeout(ok, 900));
+    // Let go already, if the route was taken away meanwhile.
+    await r.continue().catch(() => {});
+  });
+  return () => page.unroute(files);
+};
 /** The card is back once its link stands still where it was. */
 const landed = async (page) => {
   await page.locator('.jg-place[data-open] .mh-words').waitFor();
@@ -155,12 +166,15 @@ await part('round', async () => {
   await landed(page);
   check('after two filters the way back is still one step', same(before, await cardNow(page)), JSON.stringify(await cardNow(page)));
 
-  // The page of the words read again from the network, and the app with it.
+  // The page of the words read again from the network, and the app with it. What the city needs comes late, so that
+  // the city is drawn once without it.
   await toWords(page);
+  let onTime = await late(page);
   await page.reload();
   await page.locator('.mh-file-back').waitFor();
   await page.locator('.mh-file-back').click();
   await landed(page);
+  await onTime();
   now = await cardNow(page);
   check('after a reload of the words, the way back still finds the card, its filter and its height', same(before, now), `${JSON.stringify(before)} → ${JSON.stringify(now)}`);
 
@@ -178,6 +192,17 @@ await part('round', async () => {
   await settle(page, () => document.activeElement?.classList.contains('lexeme-word'));
   const list = await page.evaluate(() => ({ focus: document.activeElement.closest('.lexeme')?.querySelector('.lexeme-zh').textContent, top: document.activeElement.getBoundingClientRect().top }));
   check('and back from it the list is as it was, at the same word', list.focus === '山' && Math.abs(list.top - top) <= 2, `${JSON.stringify(list)} was ${top}`);
+  // The same when the full card was read again from the network, and what the list needs comes late.
+  await page.locator('.lexemes-told .lexeme', { hasText: '山' }).locator('a').first().click();
+  await page.locator('.return-bar a').waitFor();
+  onTime = await late(page);
+  await page.reload();
+  await page.locator('.return-bar a').waitFor();
+  await page.goBack();
+  await page.locator('.lexemes-told a.lexeme-word').first().waitFor();
+  await onTime();
+  const focused = await settle(page, () => document.activeElement?.closest('.lexeme')?.querySelector('.lexeme-zh').textContent === '山').then(() => true, () => false);
+  check('also when the card was read again from the network', focused && Math.abs((await page.evaluate(() => document.activeElement.getBoundingClientRect().top)) - top) <= 2);
   await page.locator('.mh-file-back').click();
   await landed(page);
   check('from there the hill is one step away, as it was left', same(before, await cardNow(page)), JSON.stringify(await cardNow(page)));
@@ -329,7 +354,8 @@ await part('narrow', async () => {
   await page.locator('.mh-file-name .mh-bookmark').click();
   await page.locator('.mh-file-name .mh-bookmark[aria-pressed=true]').waitFor();
   await go('/journey/W0002', '.jg-place');
-  check('the mark on the page of the words is the mark of the place', (await page.locator(`.jg-place[data-poi="${HILL}"] .mh-bookmark[aria-pressed=true]`).count()) === 1);
+  const marked = page.locator(`.jg-place[data-poi="${HILL}"] .mh-bookmark[aria-pressed=true]`);
+  check('the mark on the page of the words is the mark of the place', await marked.waitFor({ timeout: 5000 }).then(() => true, () => false));
   check('narrow: no page errors', !errors.length, errors.join(' | '));
   await ctx.close();
 });
@@ -658,7 +684,7 @@ await part('bar', async () => {
   const held = new Set();
   for (const [w, h] of [[320, 568], [390, 844], [440, 956]]) {
     // 62 and 34 are what an iPhone 17 Pro Max keeps for itself, as far as Chrome can stand for it.
-    for (const bottom of process.env.ENGINE === 'webkit' ? [0] : [0, 34]) {
+    for (const bottom of SAFARI ? [0] : [0, 34]) {
       const { ctx, page, go } = await start({ w, h });
       if (bottom) await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 62, bottom, left: 0, right: 0 } });
       const tag = `${w} px, ${bottom} kept`;
@@ -689,6 +715,39 @@ await part('bar', async () => {
     }
   }
   check('the drawing of a place and the button of the practice end on the bar, with and without the margins of an iPhone', !off.length && held.has(320), off.join(' | ') || [...held].join());
+
+  // The list of what can be downloaded comes after the page: its button must not push what is under it. Only a built
+  // app has that list.
+  const moved = [];
+  const built = /json/.test((await fetch(`${BASE}/pwa/packs.json`)).headers.get('content-type') ?? '');
+  for (const [w, h, lang] of !built ? [] : [[440, 956, 'pt-BR'], [320, 568, 'ru'], [390, 844, 'zh-CN'], [1366, 768, 'en']]) {
+    const { ctx, page, go } = await start({ w, h, lang });
+    let send;
+    await page.route('**/pwa/packs.json', async (r) => (await new Promise((ok) => (send = ok)), r.continue()));
+    for (const id of ['W0001', 'W0002', 'W0004']) {
+      await go(`/journey/${id}`, '.jg-place');
+      await page.locator('.jg-cover-foot').waitFor();
+      const foot = () => page.evaluate(() => document.querySelector('.jg-cover-foot').getBoundingClientRect().height);
+      const before = await foot();
+      send();
+      await page.locator('button.jg-pack').waitFor();
+      if (Math.abs((await foot()) - before) > 0.5) moved.push(`${w} ${lang} ${id}: ${before} → ${await foot()}`);
+    }
+    await ctx.close();
+  }
+  if (built) check('nothing in a city moves when its download is offered', !moved.length, moved.join(' | '));
+  {
+    const { ctx, page, go } = await start();
+    let send;
+    await page.route(/PlaceFile/, async (r) => (await new Promise((ok) => (send = ok)), r.continue()));
+    await go(words(HILL), '.page.dict .loading-line');
+    const top = () => page.evaluate(() => document.querySelector('.page.dict').getBoundingClientRect().top);
+    const before = await top();
+    send();
+    await page.locator('.mh-file').waitFor();
+    check('and the page of the words stands where it began', (await top()) === before, `${before} → ${await top()}`);
+    await ctx.close();
+  }
 
   const peeks = [];
   for (const size of [{}, { w: 320, h: 568 }, { w: 1366, h: 768 }]) {
@@ -743,6 +802,8 @@ await part('keys', async () => {
   const s = await start({ w: 1366, h: 860 });
   const { page, go, errors } = s;
   await go(`/journey/W0002?poi=${HILL}`, '.jg-place[data-open] .mh-words');
+  // The page puts the focus on the card it was asked for; the reader goes on from there.
+  await settle(page, () => !!document.activeElement?.closest('.jg-place'));
   await page.locator('.mh-words').focus();
   await page.keyboard.press('Enter');
   await page.locator('.mh-file-back').waitFor();
@@ -753,13 +814,15 @@ await part('keys', async () => {
       const e = document.activeElement;
       const o = getComputedStyle(e);
       const inside = !!e.closest('.page');
-      return { inside, name: (e.getAttribute('aria-label') || e.textContent || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 40), ring: o.outlineStyle !== 'none' && parseFloat(o.outlineWidth) >= 2, tag: e.tagName, back: e.classList.contains('mh-file-back') };
+      return { inside, name: (e.getAttribute('aria-label') || e.textContent || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 40), ring: o.outlineStyle !== 'none' && parseFloat(o.outlineWidth) >= 2, tag: e.tagName, back: e.classList.contains('mh-file-back'), after: !!e.closest('.mh-file-more') };
     });
     if (x.inside) seen.push(x);
-    if (x.back) break;
+    if (x.back || x.after) break;
   }
-  check('with the keyboard: place, filters, mark, name, each word in its order, and the way back', seen.length === 1 + 4 + 1 + 1 + 7 + 1 && seen[0].tag === 'SELECT' && seen.at(-1).back, seen.map((x) => x.name).join(' > '));
+  // Safari's Tab passes over every link; on a Mac, Option+Tab reaches them, and this engine has no such key here.
+  check('with the keyboard: place, filters, mark, name, each word in its order, and the way back', seen.length === 1 + 4 + 1 + 1 + 7 + 1 && seen[0].tag === 'SELECT' && seen.at(-1)[SAFARI ? 'after' : 'back'], seen.map((x) => x.name).join(' > '));
   check('and the focus is always seen', seen.every((x) => x.ring), seen.filter((x) => !x.ring).map((x) => x.name).join(' | '));
+  if (SAFARI) await page.locator('.mh-file-back').focus();
   await page.keyboard.press('Enter');
   await landed(page);
   check('Enter goes back to the link that was pressed', (await cardNow(page)).focus === 'mh-words', JSON.stringify(await cardNow(page)));
@@ -820,6 +883,21 @@ await part('offline', async () => {
     }
   }
   check('flight mode: with the pack of the city, the name and every word of its places sound', !quiet.length && heard > 10, `${heard} heard, quiet: ${quiet.join(' | ')}`);
+  // Opened again on a small phone, the city keeps the room of what its button will say.
+  await page.setViewportSize({ width: 320, height: 693 });
+  await page.addInitScript(() => {
+    window.__foot = new Set();
+    const look = () => {
+      const foot = document.querySelector('.jg-cover-foot');
+      if (foot && document.fonts.status === 'loaded') window.__foot.add(foot.getBoundingClientRect().height);
+      requestAnimationFrame(look);
+    };
+    look();
+  });
+  await go('/journey/W0002', '.jg-pack[data-on]');
+  await page.waitForTimeout(300);
+  const feet = await page.evaluate(() => [...window.__foot]);
+  check('a city that is on the device opens with the room of its button', feet.length === 1, feet.join(' → '));
   check('nothing was asked of another site', !away.length, away.join(' '));
   check('offline: no page errors', !errors.length, errors.join(' | '));
   await ctx.close();

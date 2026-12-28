@@ -15,7 +15,7 @@ import { realContent, realStore } from '../test/content';
 import { inkOf, passportState } from './passport';
 import places from './places.json';
 import stamps from './stamps.json';
-import { cameFrom, fromPlace, keepVisit, takeVisit } from './visit';
+import { cameFrom, dropVisit, fromPlace, keepVisit, visitAt } from './visit';
 import waves from './waves.json';
 import { forPlace, HILL, inName } from './words';
 
@@ -167,25 +167,27 @@ describe('the words of a place', () => {
 describe('the way back to a place', () => {
   const visit = { at: 'k1', poi: HILL, mood: 'nature', day: '2031-05-02', top: 412.5 };
   beforeEach(() => sessionStorage.clear());
-  it('is kept for one step of the history and read once', () => {
+  it('is kept for one step of the history, until the card is back on the screen', () => {
     keepVisit(visit);
-    expect(takeVisit('another')).toBeNull();
-    expect(takeVisit('k1')).toEqual(visit);
-    expect(takeVisit('k1')).toBeNull();
+    expect(visitAt('another')).toBeNull();
+    // A page that waits for its content is drawn again from nothing: the second drawing reads the same.
+    expect([visitAt('k1'), visitAt('k1')]).toEqual([visit, visit]);
+    dropVisit();
+    expect(visitAt('k1')).toBeNull();
     expect(sessionStorage).toHaveLength(0);
   });
   it('is found again after a restart, and only what makes sense of it', () => {
     const store = (x: unknown) => sessionStorage.setItem('meihua.words.visit', typeof x === 'string' ? x : JSON.stringify(x));
     store(visit);
-    expect(takeVisit('k1')).toEqual(visit);
+    expect(visitAt('k1')).toEqual(visit);
     store({ ...visit, day: 'whole', mood: null });
-    expect(takeVisit('k1')).toEqual({ ...visit, day: 'whole', mood: null });
+    expect(visitAt('k1')).toEqual({ ...visit, day: 'whole', mood: null });
     store({ ...visit, day: '2031-13-40', mood: 7 });
-    expect(takeVisit('k1')).toEqual({ ...visit, day: null, mood: null });
+    expect(visitAt('k1')).toEqual({ ...visit, day: null, mood: null });
     for (const bad of ['', '{', 'null', '[]', { ...visit, top: 'x' }, { ...visit, poi: 3 }]) {
       sessionStorage.clear();
       store(bad);
-      expect(takeVisit('k1'), JSON.stringify(bad)).toBeNull();
+      expect(visitAt('k1'), JSON.stringify(bad)).toBeNull();
     }
   });
   it('is one step long only when that step is the card of the very same place', () => {
