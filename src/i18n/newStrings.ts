@@ -9,9 +9,13 @@ export interface NewString {
   'pt-BR': string;
   en: string;
   'zh-CN'?: string;
+  ru?: string;
 }
 
 export const NEW_STRINGS = {
+  langAuto: { 'pt-BR': 'Automático', en: 'Automatic', 'zh-CN': '自动', ru: 'Автоматически' },
+  readingHelpNote: { 'pt-BR': 'O app ainda não tem uma leitura escrita em letras russas.', en: 'The app has no reading written in Russian letters yet.', ru: 'Чтения русскими буквами в приложении пока нет.' },
+  group_places: { 'pt-BR': 'Lugares', en: 'Places', 'zh-CN': '景点' },
   /* ---- loading and connection ---- */
   notOnDevice: { 'pt-BR': 'Você está sem conexão e esta parte ainda não foi baixada.', en: 'You are offline and this part has not been downloaded yet.' },
   notOnDeviceHint: { 'pt-BR': 'Quando houver internet, baixe o pacote em', en: 'When you have internet, download the pack in' },
@@ -28,6 +32,10 @@ export const NEW_STRINGS = {
   photoLabel: { 'pt-BR': 'Fotografia', en: 'Photograph' },
   artworkLabel: { 'pt-BR': 'Obra de museu', en: 'Museum artwork' },
   creditToggle: { 'pt-BR': 'Crédito', en: 'Credit' },
+  landscapeLabel: { 'pt-BR': 'Paisagem', en: 'Landscape', ru: 'Пейзаж' },
+  photoOpen: { 'pt-BR': 'Ampliar', en: 'Enlarge', ru: 'Увеличить' },
+  photoLarger: { 'pt-BR': 'Aumentar', en: 'Zoom in', ru: 'Крупнее' },
+  photoSmaller: { 'pt-BR': 'Diminuir', en: 'Zoom out', ru: 'Мельче' },
   imageSource: { 'pt-BR': 'Página de origem', en: 'Source page' },
   imageChanges: { 'pt-BR': 'Alterações: redimensionada e convertida para WebP, sem cortes nem retoques.', en: 'Changes: resized and converted to WebP, not cropped or retouched.' },
   panorama: { 'pt-BR': 'Imagem panorâmica: arraste para o lado', en: 'Panorama: drag sideways' },
@@ -365,7 +373,7 @@ export const NEW_STRINGS = {
   count_learningState: { 'pt-BR': 'Itens em revisão', en: 'Items under review' },
   count_sessions: { 'pt-BR': 'Sessões de prática', en: 'Practice sessions' },
   count_settings: { 'pt-BR': 'Preferências', en: 'Preferences' },
-  appVersion: { 'pt-BR': 'Conteúdo {content}', en: 'Content {content}' },
+  appVersion: { 'pt-BR': 'Conteúdo {content}', en: 'Content {content}', ru: 'Содержание {content}' },
 } satisfies Record<string, NewString>;
 
 export type NewStringKey = keyof typeof NEW_STRINGS;

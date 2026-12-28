@@ -452,7 +452,7 @@ await part('languages', async () => {
     const read = box.locator('.reading-guide');
     const lead = (await read.count()) ? await read.textContent() : null;
     const said = await page.locator('.reply-gloss').textContent();
-    const want = reply.text[guide ?? 'pt-BR'];
+    const want = reply.text[guide ?? 'en'];
     check(`${name}: the answer, its reading and its translation in the right language`, !early && lead === (guide ? reply.guide[guide] : null) && said === want, JSON.stringify({ lead, said, want }));
     const missing = [];
     for (const [q, ids] of Object.entries(found)) {

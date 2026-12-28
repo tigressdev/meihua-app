@@ -1,16 +1,19 @@
 import { useSyncExternalStore } from 'react';
+import { chinaDate, isDay } from '../journeyGuide/core/chinaTime';
 import { tryWrite, type Db } from '../persistence/db';
 import { readLocal, writeLocal } from '../persistence/settings';
 
 /**
- * Local-only travel progress: stop order, explicit stamps and how many culture topics were opened. No dates,
- * bookings or personal data. localStorage holds the copy read at start-up (same key and shape as always);
+ * Local-only travel progress: stop order, explicit stamps and how many culture topics were opened. The day of a
+ * stamp is the one it was pressed on, in China; no bookings or personal data. localStorage holds the copy read at start-up (same key and shape as always);
  * IndexedDB holds the durable one. `updatedAt` decides between the two when they differ.
  */
 export interface Progress {
   v: 1;
   order: string[] | null;
   stamps: string[];
+  /** The day in China each stamp was pressed. Stamps from before this was kept have none. */
+  stampedOn?: Record<string, string>;
   cultureShown: number;
   discovery: number;
   /** Epoch ms of the last change; absent in data written before IndexedDB. */
@@ -23,14 +26,33 @@ export const EMPTY: Progress = { v: 1, order: null, stamps: [], cultureShown: 1,
 export function toProgress(p: Partial<Progress> | null | undefined): Progress {
   if (!p || typeof p !== 'object' || p.v !== 1) return EMPTY;
   const strings = (x: unknown) => (Array.isArray(x) ? [...new Set(x.filter((s): s is string => typeof s === 'string' && /^W\d{4}$/.test(s)))] : []);
+  const stamps = strings(p.stamps);
+  const stampedOn = days(p.stampedOn, stamps);
   return {
     v: 1,
     order: Array.isArray(p.order) ? strings(p.order) : null,
-    stamps: strings(p.stamps),
+    stamps,
+    ...(stampedOn ? { stampedOn } : {}),
     cultureShown: Number.isInteger(p.cultureShown) && p.cultureShown! > 0 ? p.cultureShown! : 1,
     discovery: Number.isInteger(p.discovery) && p.discovery! >= 0 ? p.discovery! : 0,
     ...(Number.isFinite(p.updatedAt) && p.updatedAt! > 0 ? { updatedAt: p.updatedAt! } : {}),
   };
+}
+
+/** Only real days, and only of the cities that are stamped. */
+function days(x: unknown, stamps: string[]): Record<string, string> | undefined {
+  if (!x || typeof x !== 'object') return undefined;
+  const kept = Object.entries(x).filter(([city, day]) => stamps.includes(city) && isDay(day)) as [string, string][];
+  return kept.length ? Object.fromEntries(kept) : undefined;
+}
+
+/** Presses the stamp of a city, or takes it back. */
+export function withStamp(p: Progress, city: string, on: boolean, day = chinaDate()): Progress {
+  const stamps = on ? [...new Set([...p.stamps, city])] : p.stamps.filter((s) => s !== city);
+  const stampedOn = days(on ? { ...p.stampedOn, [city]: day } : p.stampedOn, stamps);
+  const next = { ...p, stamps };
+  delete next.stampedOn;
+  return stampedOn ? { ...next, stampedOn } : next;
 }
 
 export function parseProgress(raw: string | null): Progress {
@@ -45,10 +67,13 @@ export function parseProgress(raw: string | null): Progress {
 /** Stamps and discoveries add up; for the order, which is one choice, the newer one wins. */
 export function mergeProgress(a: Progress, b: Progress): Progress {
   const [older, newer] = (a.updatedAt ?? 0) <= (b.updatedAt ?? 0) ? [a, b] : [b, a];
+  const stamps = [...new Set([...older.stamps, ...newer.stamps])];
+  const stampedOn = days({ ...older.stampedOn, ...newer.stampedOn }, stamps);
   return {
     v: 1,
     order: newer.order ?? older.order,
-    stamps: [...new Set([...older.stamps, ...newer.stamps])],
+    stamps,
+    ...(stampedOn ? { stampedOn } : {}),
     cultureShown: Math.max(a.cultureShown, b.cultureShown),
     discovery: newer.discovery,
     ...(newer.updatedAt ? { updatedAt: newer.updatedAt } : {}),

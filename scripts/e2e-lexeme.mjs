@@ -86,6 +86,8 @@ await part('places', async () => {
         check(`${name}: 2. playing leaves the word open`, (await a.getAttribute('aria-expanded')) === 'true' && ['playing', 'loading', 'idle'].includes(await play.getAttribute('data-state')), await play.getAttribute('data-state'));
       }
       await page.waitForTimeout(220);
+      // On the screen before it is measured: otherwise the tap itself brings it there, which is not the page moving.
+      await centre(page, b);
       const y = await top(b);
       await b.tap();
       // From the first frame to the last, the word under the finger stays where it was.

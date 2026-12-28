@@ -157,10 +157,10 @@ function Verse({ q, answered }: { q: Question; answered: boolean }) {
 function HintView({ q }: { q: Question }) {
   const c = useContent();
   const { t } = useLocale();
-  const { lang, gloss } = useGloss();
+  const { lang, helpLang, gloss } = useGloss();
   const e = c.entries.get(q.entityId)!;
   let body: ReactNode = null;
-  if (q.hint === 'reading') body = <span lang={lang}>{e.guide[lang]}</span>;
+  if (q.hint === 'reading') body = <span lang={helpLang}>{e.guide[helpLang]}</span>;
   if (q.hint === 'meaning') body = <span lang={lang}>{gloss(e.text)}</span>;
   if (q.hint === 'sound') body = <AudioButton refId={e.id} label={t('px_theClip')} />;
   if (q.hint === 'first')
@@ -183,7 +183,7 @@ function HintView({ q }: { q: Question }) {
 /** Answers. Number keys choose too. After the answer each one says what it was, in words as well as colour. */
 function Choices({ q, answered, onChoose }: { q: Question; answered: Answered | null; onChoose: (id: string) => void }) {
   const { t } = useLocale();
-  const { lang, gloss } = useGloss();
+  const { lang, helpLang, gloss } = useGloss();
   useEffect(() => {
     if (answered) return;
     const press = (e: KeyboardEvent) => {
@@ -196,7 +196,7 @@ function Choices({ q, answered, onChoose }: { q: Question; answered: Answered | 
   }, [q, answered, onChoose]);
   const face = (o: Choice): ReactNode => {
     if (o.tones) return <ToneContour tones={o.tones} />;
-    if (o.guide) return <span lang={lang}>{o.guide[lang]}</span>;
+    if (o.guide) return <span lang={helpLang}>{o.guide[helpLang]}</span>;
     if (o.zh) return q.type === 'song' ? <span lang="zh-Hant">{o.zh}</span> : <Zh>{o.zh}</Zh>;
     return <span lang={lang}>{o.text ? gloss(o.text) : ''}</span>;
   };

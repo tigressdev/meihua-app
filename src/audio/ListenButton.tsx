@@ -3,6 +3,7 @@ import { Icon } from '../components/Icon';
 import { useLocale } from '../i18n/locale';
 import { isOnline } from '../offline/online';
 import { useClip } from './useClip';
+import { Wave } from './Wave';
 
 /**
  * The same player as AudioButton with the loudspeaker of the scenes: a round button beside a title, or the main
@@ -41,9 +42,11 @@ export function ListenFace({ clip, label, wide = false, always = false }: { clip
       <button type="button" className={`audio-btn ${wide ? 'act act-main' : 'ib ib-glass'}`} data-state={away ? 'offline' : state} onClick={toggle} aria-busy={state === 'loading'}>
         {state === 'loading' ? (
           <Loader2 size={20} strokeWidth={1.65} aria-hidden="true" className="spin" />
-        ) : (
-          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'speaker'} size={20} />
+        ) : wide && state === 'playing' ? null : (
+          <Icon of={away ? CloudOff : state === 'playing' ? 'pause' : 'speaker'} size={state === 'playing' ? 15 : 20} />
         )}
+        {/* The wide button says "Pause" in words; the round one keeps the sign beside the bars. */}
+        <Wave />
         {wide && word}
         <span className="sr-only">{wide ? `: ${label}` : `${word}: ${label}`}</span>
       </button>

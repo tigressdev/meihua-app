@@ -15,7 +15,7 @@ const dist = join(root, 'dist');
 const BASE = process.env.BASE_URL ?? 'http://localhost:4173';
 const SHOTS = process.env.SHOTS ?? join(root, 'e2e-shots');
 mkdirSync(SHOTS, { recursive: true });
-const only = (process.env.E2E_ONLY ?? 'places-1,places-2,places-3,routes,files,calendar,days,hotels,return,gestures,sizes-phone,sizes-small,sizes-wide,letters,languages,axe,privacy,offline,upgrade,rollback,photos-1,photos-2,photos-gate,photos-offline').split(',');
+const only = (process.env.E2E_ONLY ?? 'places-1,places-2,places-3,routes,files,calendar,days,hotels,return,gestures,sizes-phone,sizes-small,sizes-wide,letters,languages,axe,privacy,offline,upgrade,rollback,photos-1,photos-2,photos-gate,viewer,photos-offline').split(',');
 const chrome = process.env.CHROME_PATH ?? ['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', '/usr/bin/google-chrome'].find((p) => existsSync(p));
 const results = [];
 const check = (name, ok, detail = '') => {
@@ -27,8 +27,11 @@ const GUIDE = json('src/journeyGuide/data/guide.json');
 const TRIP = json('src/journeyGuide/test/trip.json');
 const PLACES = GUIDE.cities.flatMap((c) => c.places);
 const placeOf = (id) => PLACES.find((p) => p.id === id);
-/** The places whose exact name was recorded for the dictionary. Every other card has no sound, and says nothing about it. */
-const RECORDED = { 'W0001-poi-06': 'W0057', 'W0002-poi-03': 'W0059', 'W0002-poi-07': 'W0061', 'W0003-poi-01': 'W0071', 'W0003-poi-02': 'W0078', 'W0003-poi-08': 'W0073' };
+/** The reference each name is played by: the word of the dictionary that is exactly it, or a clip of its own. */
+const WORD_CLIPS = { 'W0001-poi-06': 'W0057', 'W0002-poi-03': 'W0059', 'W0002-poi-07': 'W0061', 'W0003-poi-01': 'W0071', 'W0003-poi-02': 'W0078', 'W0003-poi-08': 'W0073' };
+/** Names nobody has listened to yet, with more than one possible reading. Their cards say that there is no audio. */
+const UNHEARD = ['W0001-poi-04', 'W0001-poi-05', 'W0003-poi-06', 'W0003-poi-13', 'W0003-poi-14', 'W0008-poi-05', 'W0010-poi-02', 'W0011-poi-06', 'W0011-poi-07'];
+const RECORDED = Object.fromEntries(PLACES.filter((p) => !UNHEARD.includes(p.id)).map((p) => [p.id, WORD_CLIPS[p.id] ?? `poi:${p.id}`]));
 /** The same trip with every hotel checked, for the days that are about something else. */
 const SETTLED = { ...TRIP, stays: TRIP.stays.map((s) => ({ ...s, address: s.address ?? '示例大道8号', status: 'confirmed' })) };
 /** Everything in the invented trip that would be personal in a real one. */
@@ -179,7 +182,8 @@ for (const [name, cities] of [['places-1', GUIDE.cities.slice(0, 4)], ['places-2
 
       const moods = [];
       for (const [i, m] of GUIDE.moods.entries()) {
-        await page.locator('.jg-moods button').nth(i + 1).click();
+        // All, Saved, then the moods of the guide.
+        await page.locator('.jg-moods button').nth(i + 2).click();
         const want = city.places.filter((p) => p.moods.includes(m.id)).map((p) => p.id);
         const now = await page.evaluate(() => ({ ids: [...document.querySelectorAll('.jg-place')].map((x) => x.dataset.poi), said: document.querySelector('.jg-count [role=status]').textContent, on: document.querySelectorAll('.jg-moods [aria-pressed=true]').length }));
         if (now.ids.join() !== want.join() || now.said !== `${want.length} de ${city.places.length} lugares` || now.on !== 1) moods.push(`${m.id}: ${now.ids.join()} "${now.said}" ${now.on}`);
@@ -1153,6 +1157,7 @@ await part('letters', async () => {
 await part('languages', async () => {
   const { JOURNEY_STRINGS } = await import('../src/journeyGuide/strings.ts');
   const own = (lang) => Object.values(JOURNEY_STRINGS).filter((v) => v['pt-BR'] !== v[lang] && !v['pt-BR'].includes('{') && v['pt-BR'].length > 3);
+  const WORDS = json('src/journeyGuide/data/places.i18n.json').places;
   const PAGES = ['/journey', '/journey/W0003?poi=W0003-poi-01', '/journey/W0011?poi=W0011-poi-04', '/journey/plan', '/journey/prepare'];
   for (const [lang, city] of [['en', 'Shanghai'], ['zh-CN', '上海']]) {
     const s = await start({ lang, at: '2031-05-07T02:00:00Z' });
@@ -1178,8 +1183,9 @@ await part('languages', async () => {
     check(`${lang}: the notes in Portuguese are marked as Portuguese`, !plain.length, [...new Set(plain)].slice(0, 8).join(' | '));
     await s.go('/journey/W0003?poi=W0003-poi-01');
     await page.locator('.jg-place[data-open]').waitFor();
-    check(`${lang}: the card says that its details are in Portuguese`, (await page.locator('.jg-place[data-open] .jg-lang').innerText()).trim().length > 3 && (await page.locator('main').innerText()).includes(city));
-    check(`${lang}: what is already translated is open from the start`, (await page.locator('.jg-place[data-open] .jg-more').first().getAttribute('open')) !== null);
+    // The long texts have an English version, which readers of Chinese get as well, marked as English.
+    const note = page.locator('.jg-place[data-open] .jg-place-in h4 + p').first();
+    check(`${lang}: the notes are in English and say so`, (await note.getAttribute('lang')) === 'en' && (await note.innerText()) === WORDS['W0003-poi-01'].en.visit && (await page.locator('main').innerText()).includes(city), await note.innerText());
     const bad = await faults(page);
     check(`${lang}: nothing is cut`, !bad.length, bad.slice(0, 5).join(' | '));
     check(`${lang}: no page errors`, !clean(s.errors).length, s.errors.join(' | '));
@@ -1320,7 +1326,10 @@ await part('privacy', async () => {
 // ------------------------------------------------------------------ in China, without internet
 // ------------------------------------------------------------------ the photographs of the places
 const PHOTOS = json('src/journeyGuide/data/photos.json');
-const MEDIA = new Map(json('src/data/media-manifest.json').map((m) => [m.id, m]));
+const SCENES = json('src/journeyGuide/data/scenic.json');
+const MEDIA = new Map([...json('src/data/media-manifest.json'), ...json('src/data/media-scenic.json')].map((m) => [m.id, m]));
+/** The picture in the gate of the closed card: the landscape chosen for it, or a photograph that shows the place. */
+const gateOf = (id) => (SCENES[id]?.gate ? SCENES[id].media : PHOTOS[id]?.use === 'subject' ? PHOTOS[id].media : null);
 const drawn = (img) => img.evaluate(async (el) => { el.scrollIntoView({ block: 'center' }); el.loading = 'eager'; for (let i = 0; i < 80 && !(el.complete && el.naturalWidth); i++) await new Promise((r) => setTimeout(r, 50)); return el.naturalWidth; }).catch(() => 0);
 for (const [name, cities] of [['photos-1', GUIDE.cities.slice(0, 7)], ['photos-2', GUIDE.cities.slice(7)]]) {
   await part(name, async () => {
@@ -1333,27 +1342,34 @@ for (const [name, cities] of [['photos-1', GUIDE.cities.slice(0, 7)], ['photos-2
       await page.locator('.jg-place').first().waitFor();
       const bad = [];
       for (const p of city.places) {
-        const link = PHOTOS[p.id];
-        const m = link && MEDIA.get(link.media);
+        const scene = SCENES[p.id];
+        const links = scene?.gate ? [scene, PHOTOS[p.id]] : [PHOTOS[p.id], scene];
+        const gate = MEDIA.get(gateOf(p.id));
         const c = card(page, p.id);
         const small = c.locator('.mh-portal-photo');
-        if (link?.use === 'subject') {
-          if (!(await small.count()) || (await small.getAttribute('src')) !== m.thumbnailSrc || !(await drawn(small))) bad.push(`${p.id}: the small photo is not there`);
+        if (gate) {
+          if (!(await small.count()) || (await small.getAttribute('src')) !== gate.thumbnailSrc || !(await drawn(small))) bad.push(`${p.id}: the small photo is not there`);
         } else if ((await c.locator('.mh-portal').count()) || !(await c.locator('.jg-place-ic svg').count())) bad.push(`${p.id}: should keep its icon`);
         await openCard(page, p.id);
-        const fig = c.locator('.jg-photo');
-        if ((await fig.count()) !== (link ? 1 : 0)) bad.push(`${p.id}: ${await fig.count()} large photos`);
-        if (!link) continue;
+        const wanted = links.filter(Boolean);
+        const figs = c.locator('.jg-photo');
+        if ((await figs.count()) !== Math.max(1, wanted.length)) bad.push(`${p.id}: ${await figs.count()} large photos`);
+        if (!wanted.length && (!(await figs.first().innerText()).includes('Ilustração') || !(await drawn(figs.locator('img'))) || (await figs.locator('a').count()))) bad.push(`${p.id}: the drawing is not said to be one`);
+        for (const [n, link] of wanted.entries()) {
+        const m = MEDIA.get(link.media);
+        const note = link.note?.['pt-BR'] ?? link.note;
+        const fig = figs.nth(n);
         const big = fig.locator('img');
         const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
         if (wide > 0) bad.push(`${p.id}: the open card is ${wide}px wider than the screen`);
         if (!(await drawn(big))) bad.push(`${p.id}: the large photo does not open`);
         const got = await fig.evaluate((el) => ({ text: el.textContent, links: [...el.querySelectorAll('a')].map((a) => a.href), alt: el.querySelector('img').alt }));
         if (!got.text.includes(m.author) || !got.text.includes(m.license) || !got.links.includes(m.licenseUrl) || !got.links.includes(new URL(m.sourcePage).href)) bad.push(`${p.id}: credit is ${got.text} ${got.links}`);
-        if (!got.alt || (link.note && !got.text.includes(link.note))) bad.push(`${p.id}: does not say what it shows`);
+        if (!got.alt || (note && !got.text.includes(note))) bad.push(`${p.id}: does not say what it shows`);
         if (await c.locator(`.jg-more img[src*="${link.media}"]`).count()) bad.push(`${p.id}: the same photo twice`);
+        }
       }
-      const shown = city.places.map((p) => (PHOTOS[p.id]?.use === 'subject' ? PHOTOS[p.id].media : null));
+      const shown = city.places.map((p) => gateOf(p.id));
       if (shown.some((x, i) => x && x === shown[i - 1])) bad.push('the same small photo twice in a row');
       check(`${city.cityId}: photographs of ${shown.filter(Boolean).length} of ${city.places.length} places in the gate, each large one with its credit`, !bad.length, bad.join(' | '));
     }
@@ -1416,7 +1432,7 @@ await part('photos-gate', async () => {
   await page.waitForFunction(() => !document.querySelector('.jg-place[data-open] .jg-photo'));
   check('a missing file: the icon is back, and nobody is credited for a picture that is not there', !(await lost.locator('.mh-portal, .jg-photo').count()) && (await page.locator('.mh-portal').count()) === 6);
   await s.ctx.close();
-  for (const [lang, want, of] of [['en', 'Entrada do Templo de Confúcio em Nanjing', 'pt-BR'], ['zh-CN', '夫子庙', 'zh-CN']]) {
+  for (const [lang, want, of] of [['en', 'Entrance of the Confucius Temple in Nanjing', 'en'], ['ru', 'Вход в Храм Конфуция в Нанкине', 'ru'], ['zh-CN', '夫子庙', 'zh-CN']]) {
     const o = await start({ lang });
     await o.go('/journey/W0002');
     await openCard(o.page, 'W0002-poi-03');
@@ -1425,6 +1441,45 @@ await part('photos-gate', async () => {
     const found = (await new AxeBuilder({ page: o.page }).include('.jg-places').analyze()).violations.map((v) => `${v.id}: ${v.nodes[0]?.html.slice(0, 120)}`);
     check(`${lang}: no accessibility faults in the list`, !found.length, found.join(' | '));
     await o.ctx.close();
+  }
+});
+await part('viewer', async () => {
+  for (const [w, h] of [[320, 568], [390, 844], [1440, 900]]) {
+    const s = await start({ w, h });
+    const { page } = s;
+    const large = [];
+    page.on('request', (r) => /culture\/scenic\/reading\//.test(r.url()) && large.push(r.url()));
+    await s.go('/journey/W0003');
+    await openCard(page, 'W0003-poi-15');
+    const c = card(page, 'W0003-poi-15');
+    const pic = c.locator('.mh-zoomable').first();
+    await drawn(pic.locator('img'));
+    check(`${w}px viewer: the large file waits for the touch`, !large.length, large.join(' '));
+    await pic.focus();
+    await page.keyboard.press('Enter');
+    const v = page.locator('dialog.mh-viewer');
+    await v.waitFor();
+    await page.waitForFunction(() => /reading/.test(document.querySelector('.mh-viewer-stage img').src));
+    const fit = await page.evaluate(() => { const i = document.querySelector('.mh-viewer-stage img').getBoundingClientRect(); const s = document.querySelector('.mh-viewer-stage').getBoundingClientRect(); return { inside: i.left >= s.left - 1 && i.right <= s.right + 1 && i.top >= s.top - 1 && i.bottom <= s.bottom + 1, w: i.width, over: document.querySelector('.mh-viewer').scrollWidth - innerWidth }; });
+    check(`${w}px viewer: the whole picture fits`, fit.inside && fit.over <= 0 && fit.w > 200, JSON.stringify(fit));
+    if (w === 390) await page.screenshot({ path: join(SHOTS, 'journey-viewer-390.png') });
+    await page.keyboard.press('+');
+    await page.keyboard.press('+');
+    const grown = await page.locator('.mh-viewer-stage img').evaluate((el) => el.getBoundingClientRect().width);
+    const moved = await page.locator('.mh-viewer-stage').evaluate((el) => { const a = el.scrollLeft; el.scrollBy(60, 0); return { a, b: el.scrollLeft, room: el.scrollWidth - el.clientWidth }; });
+    check(`${w}px viewer: grows to twice the size and scrolls`, Math.abs(grown / fit.w - 2) < 0.02 && (moved.room <= 0 || moved.b > moved.a), JSON.stringify({ grown, ...moved }));
+    const text = await v.innerText();
+    check(`${w}px viewer: caption, author, licence and what it is not`, ['Pérola Oriental', 'Thiago Hirai', 'CC BY 2.0', 'não é a balsa'].every((x) => text.includes(x)), text);
+    const found = (await new AxeBuilder({ page }).include('.mh-viewer').analyze()).violations.map((x) => `${x.id}: ${x.nodes[0]?.html.slice(0, 120)}`);
+    check(`${w}px viewer: no accessibility faults`, !found.length, found.join(' | '));
+    await page.keyboard.press('Escape');
+    await v.waitFor({ state: 'detached' });
+    check(`${w}px viewer: Escape closes it and the focus is back on the picture`, await pic.evaluate((el) => el === document.activeElement));
+    await pic.click();
+    await v.getByRole('button', { name: 'Fechar' }).click();
+    await v.waitFor({ state: 'detached' });
+    check(`${w}px viewer: no script errors`, !clean(s.errors).length, s.errors.join(' | '));
+    await s.ctx.close();
   }
 });
 await part('photos-offline', async () => {

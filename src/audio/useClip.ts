@@ -41,6 +41,8 @@ export function useClip(refId: string, voice = DEFAULT_VOICE) {
         setState('playing');
         void recordExposure(refId, 'heard');
       });
+      // The sound stopped to wait for the rest of the file: it is not playing.
+      a.addEventListener('waiting', () => setState((s) => (s === 'playing' ? 'loading' : s)));
       a.addEventListener('ended', () => setState('idle'));
       a.addEventListener('pause', () => setState((s) => (s === 'error' ? s : 'idle')));
       a.addEventListener('error', () => {
@@ -51,7 +53,7 @@ export function useClip(refId: string, voice = DEFAULT_VOICE) {
       el.current = a;
     }
     const a = el.current;
-    if (state === 'playing') {
+    if (state === 'playing' || (state === 'loading' && !a.paused)) {
       a.pause();
       return;
     }

@@ -21,7 +21,7 @@ export function contentGlyphs() {
   for (const d of ['src/i18n', 'src/meihuaUX', 'src/data', 'src/learning', 'src/practice', 'src/knowledge', 'src/editorial', 'src/routes', 'src/components', 'src/offline', 'src/pocket', 'src/audio', 'src/journeyGuide', 'src/journeyGuide/data', 'src/journeyGuide/core', 'src/journeyGuide/ui'])
     if (existsSync(join(root, d))) for (const f of readdirSync(join(root, d))) if (/\.(tsx?|json)$/.test(f) && !/audio-manifest|\.test\./.test(f)) files.push(join(root, d, f));
   const set = new Set();
-  for (const f of files) for (const ch of readFileSync(f, 'utf8')) if (wanted(ch.codePointAt(0))) set.add(ch);
+  for (const f of files) for (const ch of readFileSync(f, 'utf8').replace(/"fontGap":"[^"]*"/, '')) if (wanted(ch.codePointAt(0))) set.add(ch);
   return [...set].sort((a, b) => a.codePointAt(0) - b.codePointAt(0));
 }
 

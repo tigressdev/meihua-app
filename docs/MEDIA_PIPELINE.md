@@ -80,6 +80,22 @@ Use um pacote editorial com a seção `media` ([EDITORIAL_IMPORT.md](EDITORIAL_I
 
 Para trazer uma foto: registre em `media-extra.json` (página de origem, autor, licença, legenda), rode os quatro passos, **olhe a foto**, ligue em `photos.json` e rode `npm run validate:guide`. O build para se a foto não existir, se a nota faltar ou se a mesma miniatura aparecer duas vezes seguidas. Sem foto, o lugar fica com o ícone.
 
+### Paisagens, uma camada à parte
+
+Uma paisagem é escolhida pela luz e mostra a região, não o ponto. Por isso não entra em `media-manifest.json`.
+
+| Arquivo | O que tem |
+| --- | --- |
+| `src/data/media-scenic.json` | autor, licença, página, SHA-256 do original e das três versões, legenda em quatro idiomas |
+| `src/journeyGuide/data/scenic.json` | que lugar usa qual paisagem, se ela ocupa o pórtico (`gate`), `focus` e a nota do que ela não mostra, em português, inglês e russo |
+| `public/culture/scenic/{thumb,card,reading}/` | os arquivos |
+
+`tools/media/import_scenic.py <kit>/media` importa: confere os hashes do kit, a licença e o original na página de origem, com pausa entre os pedidos. `validate:media` e `validate:guide` conferem as duas camadas. Quando a paisagem ocupa o pórtico, a foto do lugar aparece na ficha aberta, junto do que fazer lá.
+
+Sem foto livre, a ficha aberta mostra a arte da cidade com a legenda "Ilustração Meihua", e o cartão fechado fica com o ícone.
+
+Tocar numa foto abre `src/components/PhotoViewer.tsx`. Só ali a versão de 1440 px é pedida.
+
 As fotos CC BY-SA continuam sob a licença delas, também nas versões redimensionadas. A licença do código não se aplica a elas.
 
 ## Ilustrações Meihua

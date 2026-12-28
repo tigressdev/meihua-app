@@ -14,6 +14,7 @@ import { daysBetween } from '../core/chinaTime';
 import { dayView, nextStep, phaseOf, type Plan } from '../core/trip';
 import { guide } from '../data';
 import { chooseDay, useJournal, useToday } from '../store/journal';
+import { wordsOf } from '../words';
 import { useWords } from './parts';
 
 /** How far along the trip is, in a few words. Null without a calendar. */
@@ -78,7 +79,7 @@ export function NextStop() {
             <span>
               <small>{t('jg_nextPlace')}</small>
               <b lang="zh-CN">{place.name['zh-CN']}</b>
-              {locale !== 'zh-CN' && <span lang="pt-BR">{place.name['pt-BR']}</span>}
+              {locale !== 'zh-CN' && <span lang={locale}>{wordsOf(place, locale).name}</span>}
             </span>
             <Icon of="next" size={20} />
           </Link>

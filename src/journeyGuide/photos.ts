@@ -1,9 +1,11 @@
 import type { Content } from '../content/store';
 import type { LocalMedia } from '../content/schemas';
 import extra from '../data/media-extra.json';
+import landscapes from '../data/media-scenic.json';
 import type { Place } from './core/guide';
 import { guide } from './data';
 import table from './data/photos.json';
+import scenes from './data/scenic.json';
 
 /**
  * Which photograph belongs to which place, by the place's own id.
@@ -46,6 +48,36 @@ export function photoOf(place: Place, c: Pick<Content, 'media' | 'localMedia'>):
   const file = c.localMedia.get(id);
   const record = records.get(id) ?? c.media.get(id);
   return file && record ? { id, ...rest, file, record } : null;
+}
+
+/** A landscape of the region, for its light. `gate`: it stands in the gate of the closed card, before the documentary photograph. */
+export interface PlaceScene {
+  id: string;
+  file: LocalMedia;
+  record: { url: string; author: string; license: string; licenseUrl: string; caption: Record<'pt-BR' | 'en' | 'ru' | 'zh-CN', string> };
+  gate: boolean;
+  focus?: string;
+  /** What it does not show. */
+  note: Record<'pt-BR' | 'en' | 'ru', string>;
+}
+type SceneLink = Omit<PlaceScene, 'id' | 'file' | 'record'> & { media: string };
+const sceneRecords = new Map(landscapes.map((m) => [m.id, { ...m, url: m.sourcePage }]));
+
+export function sceneOf(place: Place, c: Pick<Content, 'localMedia'>): PlaceScene | null {
+  const link = (scenes as Record<string, SceneLink>)[place.id];
+  if (!link) return null;
+  const { media: id, ...rest } = link;
+  const file = c.localMedia.get(id);
+  const record = sceneRecords.get(id);
+  return file && record ? { id, ...rest, file, record } : null;
+}
+
+/** The small picture of the closed card: the landscape chosen for it, or a photograph that does show the place. */
+export function gateOf(place: Place, c: Pick<Content, 'media' | 'localMedia'>): { file: LocalMedia; focus?: string } | null {
+  const scene = sceneOf(place, c);
+  if (scene?.gate) return scene;
+  const photo = photoOf(place, c);
+  return photo?.use === 'subject' ? photo : null;
 }
 
 /** The place a photograph was taken of, for the one that borrows it as a view of the surroundings. */

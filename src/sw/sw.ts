@@ -115,7 +115,7 @@ async function page(req: Request, only: boolean): Promise<Response> {
     }
   }
   return new Response(
-    '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meihua</title><body style="font:18px/1.6 sans-serif;background:#F7F6F2;color:#292828;margin:15vh auto;max-width:34rem;padding:0 24px"><p>O Meihua precisa de internet uma vez para se guardar neste aparelho. Conecte e abra de novo.</p><p lang="en">Meihua needs the internet once to save itself on this device. Connect and open it again.</p>',
+    '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meihua</title><body style="font:18px/1.6 sans-serif;background:#F7F6F2;color:#292828;margin:15vh auto;max-width:34rem;padding:0 24px"><p>O Meihua precisa de internet uma vez para se guardar neste aparelho. Conecte e abra de novo.</p><p lang="en">Meihua needs the internet once to save itself on this device. Connect and open it again.</p><p lang="ru">Meihua нужен интернет один раз, чтобы сохраниться на этом устройстве. Подключитесь и откройте снова.</p>',
     { status: 503, headers: { 'content-type': 'text/html; charset=utf-8' } },
   );
 }

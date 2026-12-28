@@ -72,6 +72,7 @@ content.song = json(join(dist, 'media/song/pinyin.json'));
 content.relations = json(join(root, 'src/meihuaUX/relations.json'));
 content.guide = json(join(root, 'src/journeyGuide/data/guide.json'));
 content.placePhotos = json(join(root, 'src/journeyGuide/data/photos.json'));
+content.placeScenes = json(join(root, 'src/journeyGuide/data/scenic.json'));
 content.bodies = Object.fromEntries(content['culture-extension'].flatMap((a) => (a.bodySrc ? [[a.bodySrc, json(join(dist, 'content', a.bodySrc))]] : [])));
 /** The date of the source, so that building the same source twice gives the same files. */
 const createdAt = (() => {

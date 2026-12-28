@@ -12,6 +12,7 @@ import { editPlan, eraseTrip, readJournal, useJournal, useToday, useWaiting } fr
 import { Calendar } from '../journeyGuide/ui/Calendar';
 import { ImportTrip } from '../journeyGuide/ui/ImportTrip';
 import { usePhaseLine } from '../journeyGuide/ui/NextStop';
+import { nameIn } from '../journeyGuide/words';
 import { usePanel } from '../journeyGuide/ui/panelContext';
 import { Panels } from '../journeyGuide/ui/panels';
 import { useAct, useWords } from '../journeyGuide/ui/parts';
@@ -203,7 +204,7 @@ function Filled({ plan, today }: { plan: Plan; today: string }) {
 
 /** What the plan still asks of her, each line leading to where it is solved. */
 function ToSettle({ plan, findings, today, onDay }: { plan: Plan; findings: Finding[]; today: string; onDay: (date: string) => void }) {
-  const { t, count, day } = useWords();
+  const { t, count, day, locale } = useWords();
   const show = usePanel();
   const [all, setAll] = useState(false);
   // What is over cannot be settled any more.
@@ -229,7 +230,7 @@ function ToSettle({ plan, findings, today, onDay }: { plan: Plan; findings: Find
         <ul className="jg-rows">
           {few.map((f) => {
             const stay = 'stayId' in f ? plan.stays.find((s) => s.id === f.stayId) : undefined;
-            const names = 'ids' in f ? f.ids.map((x) => guide.place(x)!.name['pt-BR']).join(' / ') : '';
+            const names = 'ids' in f ? f.ids.map((x) => nameIn(guide.place(x)!, locale)).join(' / ') : '';
             const run = () => {
               if (stay) show({ kind: 'stay', draft: stay });
               else if (f.kind === 'no-stay') show({ kind: 'stay', draft: draftFor(plan, cityOn(plan, f.dates[0]!), f.dates[0]!, today) });
@@ -246,7 +247,7 @@ function ToSettle({ plan, findings, today, onDay }: { plan: Plan; findings: Find
                       {names && (
                         <>
                           {' · '}
-                          <span lang="pt-BR">{names}</span>
+                          <span lang={locale}>{names}</span>
                         </>
                       )}
                     </small>

@@ -2,11 +2,10 @@ import { CircleAlert, CloudDownload, Download, FolderOpen } from 'lucide-react';
 import { useEffect, useState, type ChangeEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { SpeedControl } from '../audio/SpeedControl';
-import { HelpSelect, LOCALE_NAMES } from '../components/Layout';
+import { HelpSelect, LocaleSelect } from '../components/Layout';
 import { handFile } from '../components/handFile';
 import { say } from '../components/Toaster';
 import { useContent } from '../content/ContentProvider';
-import { LOCALES, type Locale } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
 import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 import { useConnectionLine } from '../offline/status';
@@ -20,11 +19,12 @@ const LICENCES = [
   ['Belleza', 'Belleza-OFL.txt'],
   ['Marcellus', 'Marcellus-OFL.txt'],
   ['Jost', 'Jost-OFL.txt'],
+  ['Forum', 'Forum-OFL.txt'],
   ['Parisienne', 'Parisienne-OFL.txt'],
 ] as const;
 
 export function SettingsPage() {
-  const { t, locale, setLocale, zhHelp, setZhHelp } = useLocale();
+  const { t, locale, readingHelp, setReadingHelp } = useLocale();
   const c = useContent();
   const line = useConnectionLine();
   const [durable, setDurable] = useState(true);
@@ -41,14 +41,14 @@ export function SettingsPage() {
       <div className="settings-rows">
         <div className="settings-row">
           <label htmlFor="set-lang">{t('lang')}</label>
-          <select id="set-lang" value={locale} onChange={(e) => setLocale(e.target.value as Locale)}>
-            {LOCALES.map((l) => (
-              <option key={l} value={l} lang={l}>
-                {LOCALE_NAMES[l]}
-              </option>
-            ))}
-          </select>
-          {locale === 'zh-CN' && <HelpSelect id="set-help" value={zhHelp} onChange={setZhHelp} t={t} />}
+          <LocaleSelect id="set-lang" />
+        </div>
+        <div className="settings-row">
+          <span>
+            {t('readingHelp')}
+            {locale === 'ru' && <span className="muted small settings-hint">{t('readingHelpNote')}</span>}
+          </span>
+          <HelpSelect id="set-help" value={readingHelp} onChange={setReadingHelp} t={t} />
         </div>
         <div className="settings-row">
           <span>{t('audioSpeed')}</span>

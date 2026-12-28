@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowUp, Briefcase, Pin, PinOff, Signpost, Star } from 'lucide-react';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { AudioButton } from '../audio/AudioButton';
 import { SpeedControl } from '../audio/SpeedControl';
 import { ShowCard } from '../components/ShowCard';
@@ -10,6 +10,7 @@ import { useContent, useSoft } from '../content/ContentProvider';
 import { fold } from '../content/search';
 import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
+import { allTexts } from '../i18n/russian';
 import { JOURNEY_GUIDE } from '../journeyGuide/flag';
 import { PracticeLink } from '../practice/PracticeLink';
 import { bookmarks, favorites, recentEntries, travelPocket, useCollection } from '../persistence/collection';
@@ -113,7 +114,7 @@ export function Pocket() {
                   <PocketText v={v}>
                     <Zh className="pocket-zh">{v.zh}</Zh>
                     {locale !== 'zh-CN' && (
-                      <span className="phrase-gloss" lang={v.lang ?? locale}>
+                      <span className="phrase-gloss" lang={locale}>
                         {pick(v.text)}
                       </span>
                     )}
@@ -159,7 +160,8 @@ function Favourites() {
   const { t, locale, pick } = useLocale();
   const view = useSavedView();
   const saved = useCollection(favorites);
-  const [group, setGroup] = useState<Group | 'all'>('all');
+  const [params] = useSearchParams();
+  const [group, setGroup] = useState<Group | 'all'>(() => GROUPS.find((g) => g === params.get('group')) ?? 'all');
   const [q, setQ] = useState('');
   const [order, setOrder] = useState<Order>('recent');
   const words = useOneOpen();
@@ -175,12 +177,12 @@ function Favourites() {
   const chosen = group !== 'all' && present.includes(group) ? group : 'all';
   const f = fold(q.trim());
   const list = arrange(
-    rows.filter((r) => (chosen === 'all' || r.view.groups.includes(chosen)) && (!f || fold(`${r.view.zh} ${r.view.text['pt-BR']} ${r.view.text.en}`).includes(f))),
+    rows.filter((r) => (chosen === 'all' || r.view.groups.includes(chosen)) && (!f || fold(allTexts(r.view.text).join(' ')).includes(f))),
     order,
     (v) => pick(v.text),
     locale,
   );
-  const groupLabel = (g: Group) => t(g === 'travel' ? 'pack_travel' : g === 'transport' ? 'group_transport' : g);
+  const groupLabel = (g: Group) => t(g === 'places' ? 'group_places' : g === 'travel' ? 'pack_travel' : g === 'transport' ? 'group_transport' : g);
   return (
     <section aria-labelledby="fav-h">
       <h2 id="fav-h">{t('count_favorites')}</h2>
@@ -221,7 +223,7 @@ function Favourites() {
                 ) : (
                   <Link to={v.to} className="fav-text">
                     <Zh className="entry-link-zh">{v.zh}</Zh>
-                    {locale !== 'zh-CN' && <span lang={v.lang ?? locale}>{pick(v.text)}</span>}
+                    {locale !== 'zh-CN' && <span lang={locale}>{pick(v.text)}</span>}
                     <span className="muted small">{t(`kind_${v.kind}`)}</span>
                   </Link>
                 )}

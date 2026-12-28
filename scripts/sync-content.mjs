@@ -10,7 +10,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { missingGlyphs } from './font-coverage.mjs';
 import { installedPacks, overlay } from './lib/editorial.mjs';
-import { clipProblem, planProblems, VOICE_FILE } from './lib/voice.mjs';
+import { clipProblem, placeEntries, placesPlan, planProblems, VOICE_FILE } from './lib/voice.mjs';
 import { problemsOf, readComplements, signsOf, situationsOf } from './lib/travel-modules.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -125,6 +125,14 @@ for (const { packId, audioPlan } of complements) {
   const bad = planProblems(audioPlan, { audio, entries: known.entries });
   if (bad.length) throw new Error(`${packId}: ${bad.length} problem(s) in its audio plan\n${bad.join('\n')}`);
   Object.assign(audio, structuredClone(audioPlan));
+}
+// The names of the places of the journey guide.
+{
+  const guide = read(join(root, 'src', 'journeyGuide', 'data', 'guide.json'));
+  const plan = placesPlan(guide, dictionary.words);
+  const bad = planProblems(plan, { audio, entries: new Map([...known.entries, ...placeEntries(guide)]) });
+  if (bad.length) throw new Error(`Names of places: ${bad.length} problem(s) in the audio plan\n${bad.join('\n')}`);
+  Object.assign(audio, plan);
 }
 // Approval lives in app-root audio/approved.csv (file,approved,notes), like art: a clip is
 // "verified" only after a human listened to it and the MP3 is in public/audio. Planned != ready.
@@ -311,7 +319,8 @@ write(
 
 // Documentary pictures that really are in public/culture (tools/media writes the manifest).
 const mediaManifest = join(root, 'src', 'data', 'media-manifest.json');
-const pictures = existsSync(mediaManifest) ? read(mediaManifest) : [];
+const mediaScenic = join(root, 'src', 'data', 'media-scenic.json');
+const pictures = [mediaManifest, mediaScenic].flatMap((f) => (existsSync(f) ? read(f) : []));
 write(
   'media-local.json',
   pictures

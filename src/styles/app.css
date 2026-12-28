@@ -9,12 +9,13 @@
   --field: rgb(45 35 35 / 0.16);
   --ink: #292625;
   --ink-2: #626361;
+  --ink-wine: #49323b; /* titles inside a place */
   --wine: #922145;
   --interact: #721832;
   --rose: #c98491; /* decorative only, never text */
 
-  --f-brand: 'Belleza', 'Jost', system-ui, sans-serif;
-  --f-title: 'Marcellus', Georgia, serif;
+  --f-brand: 'Belleza', 'Forum', 'Jost', system-ui, sans-serif;
+  --f-title: 'Marcellus', 'Forum', Georgia, serif;
   --f-text: 'Jost', system-ui, sans-serif;
   --f-aside: 'Parisienne', cursive;
   /* "Meihua …" are the approved typefaces cut to the glyphs the content uses (tools/fonts); the complete

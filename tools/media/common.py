@@ -33,6 +33,8 @@ PACKS = ROOT / "editorial" / "packs"
 PLACE_PHOTOS = ROOT / "src" / "journeyGuide" / "data" / "photos.json"
 RELATIONS = ROOT / "src" / "meihuaUX" / "relations.json"
 MANIFEST = ROOT / "src" / "data" / "media-manifest.json"
+#: Landscapes of the region, kept apart from the pictures that document a place (import_scenic.py).
+SCENIC = ROOT / "src" / "data" / "media-scenic.json"
 CREDITS = ROOT / "public" / "culture" / "credits.json"
 PUBLIC = ROOT / "public"
 WORK = ROOT / "media-work"

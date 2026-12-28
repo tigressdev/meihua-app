@@ -1,18 +1,19 @@
 import type { Content } from './store';
 import type { Entry, Radical } from './schemas';
+import { allTexts, hasRussian } from '../i18n/russian';
 
 /** Radicals join the results once KNOWLEDGE has loaded; the dictionary alone is enough to search. */
 export type Searchable = Pick<Content, 'entries' | 'staffOnly'> & { radicals?: Content['radicals']; radicalList?: Radical[] };
 
 /** Accent-free PT/EN glosses and guides, folded once per dictionary instead of on every keystroke. */
-const foldedFields = new WeakMap<Content['entries'], Map<string, string[]>>();
+const foldedFields = new WeakMap<Content['entries'], { ru: boolean; m: Map<string, string[]> }>();
 function fieldsOf(entries: Content['entries']): Map<string, string[]> {
-  let m = foldedFields.get(entries);
-  if (!m) {
-    m = new Map();
-    for (const e of entries.values()) m.set(e.id, [e.text['pt-BR'], e.text.en, e.guide['pt-BR'], e.guide.en].map(fold));
-    foldedFields.set(entries, m);
-  }
+  const kept = foldedFields.get(entries);
+  // Once more when the Russian texts arrive.
+  if (kept && kept.ru === hasRussian()) return kept.m;
+  const m = new Map<string, string[]>();
+  for (const e of entries.values()) m.set(e.id, [...allTexts(e.text), e.guide['pt-BR'], e.guide.en].map(fold));
+  foldedFields.set(entries, { ru: hasRussian(), m });
   return m;
 }
 
@@ -62,7 +63,7 @@ export function search(c: Searchable, raw: string, limit = 60): Hit[] {
     if (score >= 0) hits.push({ kind: 'entry', entry: e, score: score + (e.id[0] === 'C' ? 0 : e.id[0] === 'W' ? 0.1 : 0.2) });
   }
   for (const r of c.radicalList ?? []) {
-    if (hasCjk ? r.text['zh-CN'] === q || r.forms.includes(q) : fold(r.text['pt-BR']) === f || fold(r.text.en) === f)
+    if (hasCjk ? r.text['zh-CN'] === q || r.forms.includes(q) : allTexts(r.text).some((x) => fold(x) === f))
       if (!hits.some((h) => h.kind === 'radical' && h.radical.id === r.id)) hits.push({ kind: 'radical', radical: r, score: 4 });
   }
   return hits.sort((a, b) => a.score - b.score).slice(0, limit);

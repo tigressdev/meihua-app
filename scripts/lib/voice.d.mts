@@ -9,3 +9,6 @@ export function withVoice(manifest: { meta: object; items: Record<string, VoiceI
 export interface PlannedClip { source: string; voice: string; rate: string; refs: string[]; path: string; check: string; status: string }
 export function planProblems(plan: Record<string, PlannedClip>, known: { audio: Record<string, { voice: string; refs: string[] }>; entries: Entries }): string[];
 export function clipProblem(item: VoiceItem, job: PlannedClip, bytes: Buffer | null): string | null;
+interface GuideNames { cities: { places: { id: string; name: Record<string, string> }[] }[] }
+export function placesPlan(guide: GuideNames, words: { text: Record<string, string> }[], voice?: string, rate?: string): Record<string, { source: string; voice: string; rate: string; refs: string[]; path: string; check: string; status: string }>;
+export function placeEntries(guide: GuideNames): [string, { text: Record<string, string> }][];

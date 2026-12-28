@@ -265,3 +265,9 @@ Fases 4.5, 5, 5.1, 6 e 6.1. Os detalhes estão em `docs/`; aqui fica o resumo.
 **Pendências editoriais novas**
 - 31. 606 textos novos da interface e 72 textos do guia da jornada esperam tradução aprovada: `reports/editorial/linguistic-backlog.csv`.
 - 32. 255 relações prováveis entre caracteres esperam decisão; nenhuma aparece no app.
+
+## Meihua v5 (2026-12-27, branch `feature/meihua-v5`, pull request opened 2026-12-28)
+
+Done: new gate and lighter veil, icons, brush-marked titles; one-touch bookmarks, saved filter, drawn and dated stamps; Portuguese, English and Russian across the interface, guide, lexicon and culture; five landscapes, a free photograph for Impression Liu Sanjie, a photo viewer with zoom; 46 new recordings of place names and a playing indicator.
+
+Waiting on Helen: nine place names to hear (`reports/v5/audio/ouvir-9-nomes.html`), Chinese wording still shown in English, free photographs for W0011-poi-06 and W0011-poi-07, test on a real iPhone. Report: `reports/v5/RELATORIO.md`. Checkpoints: `reports/v5/00-checkpoint/`.

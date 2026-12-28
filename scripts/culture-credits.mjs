@@ -1,5 +1,5 @@
 // Writes public/culture/credits.json from src/data/media-manifest.json, the single record of every
-// documentary image (built by tools/media). Runs with `npm run content`, so `local` always tells the
+// documentary image (built by tools/media), and src/data/media-scenic.json, the landscapes. Runs with `npm run content`, so `local` always tells the
 // truth about the files on this machine. Records of the UX kit and of editorial packs that are not in the
 // manifest yet stay listed as missing.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { installedPacks } from './lib/editorial.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p, fallback) => (existsSync(join(root, p)) ? JSON.parse(readFileSync(join(root, p), 'utf8')) : fallback);
-const manifest = read('src/data/media-manifest.json', []);
+const manifest = [...read('src/data/media-manifest.json', []), ...read('src/data/media-scenic.json', [])];
 const known = new Set(manifest.map((m) => m.id));
 const pending = [...read('src/meihuaUX/media.json', []), ...read('src/data/media-extra.json', []), ...installedPacks(join(root, 'editorial')).flatMap((p) => p.media ?? [])]
   .filter((m) => !known.has(m.id))

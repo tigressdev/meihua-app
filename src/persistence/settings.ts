@@ -5,7 +5,7 @@ import { getDb, tryWrite, type Db, type SettingRow } from './db';
  * localStorage is the fast copy every module already uses. IndexedDB keeps the durable one: Safari may clear
  * script-written localStorage after a week without a visit, and then the durable copy brings it back.
  */
-export const SETTING_KEYS = ['meihua.locale.v1', 'meihua.rail', 'meihua.audioSpeed', 'meihua.song.view.v1', 'meihua.song.cues.v1', 'meihua.song.sections.v1', 'meihua.lastEntry', 'meihua.here'] as const;
+export const SETTING_KEYS = ['meihua.locale.v1', 'meihua.locale.v2', 'meihua.rail', 'meihua.audioSpeed', 'meihua.song.view.v1', 'meihua.song.cues.v1', 'meihua.song.sections.v1', 'meihua.lastEntry', 'meihua.here'] as const;
 export type SettingKey = (typeof SETTING_KEYS)[number];
 
 export function readLocal(key: string): string | null {
@@ -48,6 +48,8 @@ export async function restoreSettings(db: Db): Promise<SettingRow[]> {
     if (!(SETTING_KEYS as readonly string[]).includes(row.key) || readLocal(row.key) !== null) continue;
     if (writeLocal(row.key, row.value)) back.push(row);
   }
+  // The page was already drawn without them: the provider of the language listens to this.
+  if (back.some((r) => r.key.startsWith('meihua.locale'))) window.dispatchEvent(new StorageEvent('storage', { key: null }));
   return back;
 }
 

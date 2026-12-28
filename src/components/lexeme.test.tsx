@@ -153,7 +153,7 @@ describe('a word consulted in place', () => {
     await waitFor(() => expect(word('W0001')).toBeTruthy());
     expect(word('W0001').textContent).toBe('北京');
     fireEvent.click(face('W0001'));
-    expect(word('W0001')).toHaveTextContent('Pequim');
+    expect(word('W0001')).toHaveTextContent('Beijing');
   });
 });
 

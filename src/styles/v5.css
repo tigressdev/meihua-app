@@ -1,0 +1,322 @@
+/* Meihua v5: the parts of the visual identity that sit on top of the journey and of the shell.
+   Comes after journey.css and portal.css. Colours are the tokens of app.css, offline.css and scene.css. */
+
+/* ---- place cards ---- */
+.jg-places:has(.mh-portal) .jg-place-btn .jg-place-names,
+.jg-place-btn:has(.mh-portal) .jg-place-names {
+  overflow-wrap: anywhere;
+  padding-inline-start: clamp(9px, 4vw, 16px);
+}
+@media (max-width: 365px) {
+  .jg-places:has(.mh-portal) .jg-place-btn .jg-place-names,
+  .jg-place-btn:has(.mh-portal) .jg-place-names {
+    padding-inline-start: 6px;
+  }
+}
+.jg-place-in h4 {
+  color: var(--ink-wine);
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.36;
+}
+/* One stroke of thinned ink under the words, repeated on each line when a title breaks. */
+.mh-marker {
+  padding-inline: 0.13em;
+  margin-inline: -0.13em;
+  background: linear-gradient(178deg, transparent 54%, rgb(128 99 108 / 0.17) 56% 91%, transparent 94%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .jg-place[data-open] .jg-place-in {
+    animation: mh-appear 0.16s ease-out;
+  }
+}
+@keyframes mh-appear {
+  from {
+    opacity: 0.25;
+    transform: translateY(3px);
+  }
+}
+@media (forced-colors: active) {
+  .mh-marker {
+    text-decoration: underline;
+  }
+}
+
+/* ---- saving with one touch: the bookmark sits beside the button that opens the place, never inside it ---- */
+.jg-place-head {
+  position: relative;
+}
+.jg-place .jg-place-btn {
+  grid-template-columns: 40px minmax(0, 1fr) 36px;
+}
+.jg-place .jg-place-btn:has(.mh-portal) {
+  grid-template-columns: auto minmax(0, 1fr) 36px;
+  padding-right: 4px;
+}
+.jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
+  grid-template-columns: clamp(94px, 32vw, 128px) minmax(0, 1fr) 36px;
+  padding-right: 4px;
+}
+.jg-place .jg-chev {
+  place-self: end center;
+  margin-bottom: 9px;
+}
+.mh-bookmark {
+  position: absolute;
+  top: 3px;
+  right: 1px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--wine);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mh-bookmark:active {
+  background: var(--tint);
+}
+.jg-pin {
+  margin-top: 4px;
+}
+.jg-mark:nth-child(2)[aria-pressed='true'] {
+  color: var(--interact);
+}
+@media (max-width: 365px), (max-width: 24em) {
+  .jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
+    grid-template-columns: 94px minmax(0, 1fr) 36px;
+  }
+}
+
+/* ---- the passport: ink pressed on paper ---- */
+.pstamp {
+  gap: 4px;
+}
+.pstamp:not(.pstamp-faded) {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 10px;
+  /* Where the pad left no ink: a few specks, never over a whole stroke. */
+  -webkit-mask-image: var(--dry-ink);
+  mask-image: var(--dry-ink);
+  -webkit-mask-size: 61px 53px;
+  mask-size: 61px 53px;
+  -webkit-mask-clip: no-clip;
+  mask-clip: no-clip;
+  --dry-ink: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='61' height='53'%3E%3Cpath fill-rule='evenodd' d='M0 0h61v53H0zM7 9h1v1H7zM21 4h1.4v.8H21zM38 13h1v1.3h-1zM52 7h.9v.9H52zM13 24h1.2v.8H13zM30 29h.9v1h-.9zM46 26h1.3v.9H46zM57 35h.9v1H57zM5 41h1v1H5zM24 45h1.2v.9H24zM40 43h.9v.9H40z'/%3E%3C/svg%3E");
+}
+.pstamp-text {
+  line-height: 1.15;
+}
+.pstamp-day {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.pstamp-faded .pstamp-motif {
+  opacity: 0.55;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pstamp-fresh {
+    animation: mh-press 0.2s ease-out;
+  }
+}
+@keyframes mh-press {
+  from {
+    opacity: 0;
+    transform: rotate(-4deg) scale(1.22);
+  }
+}
+
+/* ---- the four destinations ---- */
+@media (max-width: 760px) {
+  .mh-mobile-rail a {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mh-mobile-rail a:active {
+    background: var(--tint);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mh-bookmark,
+  .jg-mark,
+  .mh-rail a {
+    transition:
+      background-color 0.14s ease,
+      color 0.14s ease;
+  }
+}
+@media (hover: hover) {
+  .mh-bookmark:hover {
+    box-shadow: inset 0 0 0 1px rgb(146 33 69 / 0.33);
+  }
+}
+
+/* ---- a photograph on the whole screen ---- */
+.mh-zoomable {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  cursor: zoom-in;
+}
+.pano > .mh-zoomable {
+  max-width: none;
+}
+.mh-zoomable-ic {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.88);
+  color: var(--interact);
+}
+.mh-viewer {
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  border: 0;
+  background: var(--opal);
+  color: var(--ink);
+}
+.mh-viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.mh-viewer-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+}
+.mh-viewer-bar > :last-child {
+  margin-left: auto;
+}
+.mh-viewer-bar [aria-disabled='true'] {
+  opacity: 0.4;
+}
+.mh-viewer-size {
+  min-width: 3.4em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.mh-viewer-stage {
+  container-type: size;
+  display: flex;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.mh-viewer-stage > img {
+  flex: none;
+  width: calc(min(100cqw, 100cqh * var(--r)) * var(--z));
+  max-width: none;
+  height: auto;
+  margin: auto;
+}
+.mh-viewer-credit {
+  max-height: 34dvh;
+  padding: 10px 16px 14px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  font-size: 0.94rem;
+  line-height: 1.4;
+}
+.mh-viewer-credit > span:not(.photo-kind) {
+  display: block;
+}
+.mh-viewer-credit a {
+  display: inline-block;
+  padding-block: 4px;
+  color: var(--interact);
+}
+
+/* ---- a clip that is sounding ---- */
+.mh-player-wave {
+  display: none;
+  align-items: center;
+  height: 16px;
+  gap: 2px;
+}
+.audio-btn[data-state='playing'] .mh-player-wave {
+  display: inline-flex;
+}
+.audio-btn.act .mh-player-wave {
+  margin-inline: 2px;
+}
+.mh-player-wave i {
+  display: block;
+  width: 2px;
+  height: 12px;
+  border-radius: 2px;
+  background: currentColor;
+}
+.mh-player-wave i:nth-child(2) {
+  height: 16px;
+  animation-delay: -0.38s;
+}
+.mh-player-wave i:nth-child(3) {
+  height: 8px;
+  animation-delay: -0.15s;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .audio-btn[data-state='playing'] .mh-player-wave i {
+    animation-name: mh-beat;
+    animation-duration: 0.65s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+  }
+}
+@keyframes mh-beat {
+  to {
+    transform: scaleY(0.32);
+  }
+}
+
+/* ---- a phone with the page at twice its size: about 195 px left ---- */
+@media (max-width: 260px) {
+  .acts,
+  .jg-marks {
+    flex-direction: column;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main select,
+  main img,
+  .speed-control {
+    max-width: 100%;
+  }
+  main :is(li, a, p, h2, h3, span, button) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  main .guide-figure {
+    display: none;
+  }
+  main .btn,
+  main .act,
+  main .jg-mark {
+    max-width: 100%;
+    white-space: normal;
+  }
+}

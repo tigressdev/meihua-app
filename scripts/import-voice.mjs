@@ -5,7 +5,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { planVoice, withVoice } from './lib/voice.mjs';
+import { placeEntries, planVoice, withVoice } from './lib/voice.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [folder] = process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -20,7 +20,7 @@ const bytes = (p) => (existsSync(p) ? readFileSync(p) : null);
 const result = json(join(folder, 'resultado.json'));
 const target = join(root, 'src', 'data', 'audio-manifest.json');
 const manifest = json(target);
-const entries = new Map(Object.values(json(join(root, 'public', 'content', 'dictionary.json'))).flat().map((e) => [e.id, e]));
+const entries = new Map([...Object.values(json(join(root, 'public', 'content', 'dictionary.json'))).flat().map((e) => [e.id, e]), ...placeEntries(json(join(root, 'src', 'journeyGuide', 'data', 'guide.json')))]);
 const plan = planVoice(result.items ?? {}, { entries, manifest: manifest.items, source: (f) => bytes(join(folder, 'public', f)), target: (f) => bytes(join(root, 'public', f)) });
 const pending = result.pending ?? [];
 if (!dry) {

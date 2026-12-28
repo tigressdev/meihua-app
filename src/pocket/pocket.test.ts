@@ -28,7 +28,7 @@ describe('saved things are references', () => {
     };
     expect(seen('entry:W0304')).toEqual(['出口', '/e/W0304', 'transport,travel']);
     expect(seen('entry:C0043')).toEqual(['海', '/e/C0043', 'characters']);
-    expect(seen('city:W0001')).toEqual(['北京', '/journey/W0001', 'travel']);
+    expect(seen('city:W0001')).toEqual(['北京', '/journey/W0001', 'places,travel']);
     expect(seen('landmark:forbidden')?.[1]).toBe('/journey/W0001#hl-forbidden');
     expect(seen('scene:scene-hotel')).toEqual(['酒店', '/travel/scene-hotel', 'travel,hotel']);
     expect(seen('article:north-south')?.[1]).toBe('/culture/history/north-south');
@@ -36,11 +36,11 @@ describe('saved things are references', () => {
     const d = c.dialogues[0]!;
     expect(seen(`dialogue:${d.id}`)?.[1]).toBe(`/travel/${d.sceneId}#${d.id}`);
   });
-  it('names a place of the guide once its names have arrived, in the only language they have', () => {
+  it('names a place of the guide once its names have arrived, in three languages', () => {
     expect(parseSaved('poi:W0003-poi-13')).toEqual({ kind: 'poi', ref: 'W0003-poi-13' });
     expect(viewOf(c, 'poi:W0003-poi-13')).toBeNull();
     const v = viewOf({ ...c, places: placeNames }, 'poi:W0003-poi-13')!;
-    expect([v.zh, v.to, v.groups.join(), v.lang, v.entry]).toEqual([placeNames.get('W0003-poi-13')!.zh, '/journey/W0003?poi=W0003-poi-13', 'travel', 'pt-BR', undefined]);
+    expect([v.zh, v.to, v.groups.join(), v.text.en, v.entry]).toEqual([placeNames.get('W0003-poi-13')!.zh, '/journey/W0003?poi=W0003-poi-13', 'places,travel', 'Shanghai Tower · Top of Shanghai', undefined]);
     expect(v.text['pt-BR']).toBe(placeNames.get('W0003-poi-13')!.pt);
     expect(placeNames.size).toBe(61);
     expect(viewOf({ ...c, places: placeNames }, 'poi:W0003-poi-99')).toBeNull();

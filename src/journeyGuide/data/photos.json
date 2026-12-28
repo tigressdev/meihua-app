@@ -139,6 +139,11 @@
     "media": "journey-w0008-poi-02",
     "use": "subject"
   },
+  "W0008-poi-05": {
+    "media": "journey-w0008-poi-05",
+    "use": "subject",
+    "focus": "60% 50%"
+  },
   "W0009-poi-01": {
     "media": "journey-w0009-poi-01",
     "use": "subject"

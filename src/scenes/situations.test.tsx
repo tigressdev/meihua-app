@@ -213,7 +213,7 @@ describe('what may be answered', () => {
   it.each([
     ['pt-BR', 'pt-BR'],
     ['en', 'en'],
-    ['none', 'pt-BR'],
+    ['none', 'en'],
   ] as const)('in Chinese with help in %s, translates into %s', async (zhHelp, lang) => {
     const e = c.entries.get('E0234')!;
     const box = await open({ locale: 'zh-CN', zhHelp });

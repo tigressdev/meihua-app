@@ -10,6 +10,7 @@ import { deviceOf, mapLinks, type MapSearch } from '../core/maps';
 import { addPlace, dayOf, dayView, moveCheck, movePlace, phaseOf, takeOut, visitsIn, type MoveCheck } from '../core/trip';
 import { guide } from '../data';
 import { editPlan, useJournal, useToday } from '../store/journal';
+import { nameIn } from '../words';
 import { PanelContext, type Panel } from './panelContext';
 import { cityLine, copyText, useAct, useShut, useWords } from './parts';
 import { ReturnSheet } from './returnPoint';
@@ -124,7 +125,7 @@ function MapSheet({ search, hotel = false, address, onClose }: { search: MapSear
 /** Puts a place on a day, or takes it to another. Says what goes along, and what has to be looked at again. */
 function DaySheet({ id, onClose }: { id: string; onClose: () => void }) {
   const c = useContent();
-  const { t, count, day, pick } = useWords();
+  const { t, count, day, pick, locale } = useWords();
   const act = useAct();
   const { stored } = useJournal();
   const today = useToday();
@@ -166,8 +167,8 @@ function DaySheet({ id, onClose }: { id: string; onClose: () => void }) {
           {place.name['zh-CN']}
         </p>
         {along.length > 0 && !asking && (
-          <p className="small muted" lang="pt-BR">
-            {t('jg_goesAlong', { names: along.map((x) => guide.place(x)!.name['pt-BR']).join(', ') })}
+          <p className="small muted">
+            {t('jg_goesAlong', { names: along.map((x) => nameIn(guide.place(x)!, locale)).join(', ') })}
           </p>
         )}
         {asking ? (
@@ -176,9 +177,9 @@ function DaySheet({ id, onClose }: { id: string; onClose: () => void }) {
             {asking.check.optional.length > 0 && (
               <>
                 <p>{t('jg_moveBusy')}</p>
-                <ul className="jg-names" lang="pt-BR">
+                <ul className="jg-names" lang={locale}>
                   {asking.check.optional.map((x) => (
-                    <li key={x}>{guide.place(x)!.name['pt-BR']}</li>
+                    <li key={x}>{nameIn(guide.place(x)!, locale)}</li>
                   ))}
                 </ul>
               </>

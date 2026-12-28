@@ -3883,5 +3883,60 @@
         "sha256": "5efb5fe6791e3526efc14a6c09f13b66c3838bc66f7b08dc5e1aa57f42aa633c"
       }
     }
+  },
+  {
+    "id": "journey-w0008-poi-05",
+    "kind": "photograph",
+    "origin": "commons",
+    "entityIds": [
+      "poi:W0008-poi-05"
+    ],
+    "caption": {
+      "pt-BR": "Cena do espetáculo Impression Liu Sanjie sobre o rio Li"
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yangshuo-Impression_Sanjie_Liu-26-2012-gje.jpg",
+    "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yangshuo-Impression_Sanjie_Liu-26-2012-gje.jpg",
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-28T02:22:59Z",
+    "sha256": "0609c4e9b92a08532d83e1bfd8da8f7b0000cd9932eee557cf1d647a2bbaafae",
+    "width": 1440,
+    "height": 836,
+    "bytes": 191556,
+    "originalFormat": "JPEG",
+    "original": {
+      "width": 1920,
+      "height": 1115,
+      "bytes": 575766
+    },
+    "localSrc": "/culture/journey-w0008-poi-05.webp",
+    "thumbnailSrc": "/culture/thumb/journey-w0008-poi-05.webp",
+    "cardSrc": "/culture/card/journey-w0008-poi-05.webp",
+    "readingSrc": "/culture/journey-w0008-poi-05.webp",
+    "tint": "#5a312b",
+    "status": "local",
+    "attribution": "Yangshuo-Impression Sanjie Liu-26-2012-gje.jpg · Gerd Eichmann · Wikimedia Commons · CC BY-SA 4.0",
+    "transformation": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched",
+    "renditions": {
+      "thumb": {
+        "width": 480,
+        "height": 279,
+        "bytes": 19440,
+        "sha256": "1fdcac202624271ae73da325809739f803576c3c245fd503b54bc38022e78276"
+      },
+      "card": {
+        "width": 800,
+        "height": 465,
+        "bytes": 47314,
+        "sha256": "ed183b5c9ce41de9944850ba0b38478a6f5dc091e05626f78ba91e4b5ff6490d"
+      },
+      "reading": {
+        "width": 1440,
+        "height": 836,
+        "bytes": 191556,
+        "sha256": "093d217809ca2c55c86f472a2d6e9ef55d3e4ba39ca4efa6830dd085db1e263c"
+      }
+    }
   }
 ]

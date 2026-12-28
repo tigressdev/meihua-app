@@ -16,7 +16,7 @@ export function parseSaved(id: string): { kind: SavedKind; ref: string } | null 
 export const savedIdOf = (c: Pick<Content, 'cityIds'>, e: Entry) => (c.cityIds.has(e.id) ? `city:${e.id}` : `entry:${e.id}`);
 
 /** Groups of the pocket, taken from the topics the content already has. */
-export const GROUPS = ['travel', 'transport', 'hotel', 'food', 'shops', 'health', 'culture', 'music', 'characters'] as const;
+export const GROUPS = ['places', 'travel', 'transport', 'hotel', 'food', 'shops', 'health', 'culture', 'music', 'characters'] as const;
 export type Group = (typeof GROUPS)[number];
 
 const BY_TOPIC: Record<string, Group[]> = {
@@ -70,8 +70,6 @@ export interface SavedView {
   kind: SavedKind;
   zh: string;
   text: Trilingual;
-  /** Set when the name beside the Chinese one exists in this language only, whatever the reader's. */
-  lang?: 'pt-BR';
   to: string;
   groups: Group[];
   /** The entry behind it, when there is one: reading guide, audio, card. */
@@ -83,6 +81,7 @@ export interface PlaceName {
   cityId: string;
   zh: string;
   pt: string;
+  en: string;
 }
 
 /** Fields that may not have arrived yet; a saved item they describe is simply not listed until then. */
@@ -100,17 +99,17 @@ export function viewOf(c: Names, id: string): SavedView | null {
     }
     case 'city': {
       const e = c.cityIds.has(p.ref) ? c.entries.get(p.ref) : undefined;
-      return e ? of(e.text, `/journey/${e.id}`, ['travel'], e) : null;
+      return e ? of(e.text, `/journey/${e.id}`, ['places', 'travel'], e) : null;
     }
     case 'landmark':
       for (const [cityId, city] of c.cityExt ?? []) {
         const h = city.highlights.find((x) => x.id === p.ref);
-        if (h) return of(h.title, `/journey/${cityId}#hl-${h.id}`, ['travel', 'culture']);
+        if (h) return of(h.title, `/journey/${cityId}#hl-${h.id}`, ['places', 'travel', 'culture']);
       }
       return null;
     case 'poi': {
       const x = c.places?.get(p.ref);
-      return x ? { ...of({ 'pt-BR': x.pt, en: x.pt, 'zh-CN': x.zh }, `/journey/${x.cityId}?poi=${p.ref}`, ['travel']), lang: 'pt-BR' } : null;
+      return x ? of({ 'pt-BR': x.pt, en: x.en, 'zh-CN': x.zh }, `/journey/${x.cityId}?poi=${p.ref}`, ['places', 'travel']) : null;
     }
     case 'scene': {
       const s = c.scenes?.find((x) => x.id === p.ref);

@@ -172,7 +172,7 @@ export function Passport() {
           return (
             <li key={s.city}>
               <Link to={`/journey/${s.city}`} className={`passport-cell ${on ? '' : 'passport-empty'}`}>
-                <PassportStamp text={s.stamp} faded={!on} />
+                <PassportStamp text={s.stamp} city={s.city} day={p.stampedOn?.[s.city]} faded={!on} />
                 <span lang={locale}>{city && locale !== 'zh-CN' ? pick(city.text) : ''}</span>
                 <span className="sr-only">{on ? t('tripStamped') : t('tripNotVisited')}</span>
               </Link>

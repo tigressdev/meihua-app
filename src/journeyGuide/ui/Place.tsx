@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, CalendarDays, CircleMinus, ExternalLink } from 'lucide-react';
+import { ArrowDown, ArrowUp, CalendarDays, CircleMinus, ExternalLink, Pin, PinOff } from 'lucide-react';
 import { useId, useMemo, type ReactNode } from 'react';
 import { ListenButton } from '../../audio/ListenButton';
 import { fileUrl } from '../../components/DocPicture';
@@ -7,21 +7,28 @@ import { LexemeList } from '../../components/InlineLexeme';
 import { MediaCredits, SourceList } from '../../components/Refs';
 import { useContent } from '../../content/ContentProvider';
 import { MediaVisuals, cityArt } from '../../meihuaUX/integration';
+import { favorites, useCollection } from '../../persistence/collection';
 import { ItemMenu, useSaved } from '../../pocket/SaveButton';
+import { setPinned } from '../../pocket/saved';
 import { isSameSpot, type GuideCity, type Place } from '../core/guide';
 import { dayOf, dayView, shift, takeOut, type Plan } from '../core/trip';
 import { guide } from '../data';
-import { photoOf } from '../photos';
+import { gateOf, photoOf, sceneOf } from '../photos';
 import { editPlan, toggleVisit, useJournal } from '../store/journal';
+import { nameIn, wordsOf } from '../words';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
-import { PlaceFigure } from './PlaceFigure';
+import { PlaceArt, PlaceFigure, SceneFigure } from './PlaceFigure';
 import { PortalThumb } from './PortalThumb';
 
-/** The recording of exactly this name, when the dictionary has one. A recording of something close is not offered. */
-function useNameClip(zh: string): string | undefined {
+/**
+ * What to ask the player for: the word of the dictionary that is exactly this name, or the clip made for the place.
+ * A recording of something close is not offered, and a name still waiting to be heard by a person says it has no audio.
+ */
+function useNameClip({ id, name }: Place): string {
   const c = useContent();
-  return useMemo(() => [...c.entries.values()].find((e) => e.id[0] === 'W' && e.text['zh-CN'] === zh)?.id, [c, zh]);
+  const zh = name['zh-CN'];
+  return useMemo(() => [...c.entries.values()].find((e) => e.id[0] === 'W' && e.text['zh-CN'] === zh)?.id ?? `poi:${id}`, [c, id, zh]);
 }
 
 export interface PlaceProps {
@@ -40,7 +47,9 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
   const { plan, seen } = useJournal();
   const c = useContent();
   const id = useId();
-  const photo = photoOf(place, c);
+  const gate = gateOf(place, c);
+  const w = wordsOf(place, locale);
+  const named = (p: Place) => nameIn(p, locale);
   const city = guide.cityOf(place.id)!;
   const mood = guide.guide.moods.find((m) => m.id === place.moods[0]);
   const date = plan && dayOf(plan, place.id)?.date;
@@ -49,51 +58,54 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
   const other = guide.options(place.id).filter((x) => x !== place.id).map((x) => guide.place(x)!);
   return (
     <article className="jg-place" data-poi={place.id} data-open={open || undefined} data-seen={visited || undefined}>
-      <h3 className="jg-place-h">
-        <button type="button" className="jg-place-btn" aria-expanded={open} aria-controls={id} onClick={(e) => onToggle(place.id, e.currentTarget)}>
-          <PortalThumb
-            src={photo?.use === 'subject' ? fileUrl(photo.file.thumbnailSrc) : undefined}
-            focus={photo?.focus}
-            fallback={
-              <span className="jg-place-ic">
-                <Icon of={(mood?.icon ?? 'pin') as IconName} />
+      <div className="jg-place-head">
+        <h3 className="jg-place-h">
+          <button type="button" className="jg-place-btn" aria-expanded={open} aria-controls={id} onClick={(e) => onToggle(place.id, e.currentTarget)}>
+            <PortalThumb
+              src={gate ? fileUrl(gate.file.thumbnailSrc) : undefined}
+              focus={gate?.focus}
+              fallback={
+                <span className="jg-place-ic">
+                  <Icon of={(mood?.icon ?? 'pin') as IconName} />
+                </span>
+              }
+            />
+            <span className="jg-place-names">
+              <span className="jg-place-zh" lang="zh-CN">
+                {place.name['zh-CN']}
               </span>
-            }
-          />
-          <span className="jg-place-names">
-            <span className="jg-place-zh" lang="zh-CN">
-              {place.name['zh-CN']}
-            </span>
-            {locale !== 'zh-CN' && (
-              <span className="jg-place-pt" lang="pt-BR">
-                {place.name['pt-BR']}
-              </span>
-            )}
-            <span className="jg-place-meta">
-              <span lang="pt-BR">{place.durationLabelPt}</span>
-              {ordered ? <span>{t(`jg_pr_${place.priorityPt}`)}</span> : <span>{date ? day(date) : t(`jg_pr_${place.priorityPt}`)}</span>}
-              {visited && (
-                <span className="jg-seen">
-                  <Icon of="check" size={16} /> {t('jg_visited')}
+              {locale !== 'zh-CN' && (
+                <span className="jg-place-pt" lang={w.lang}>
+                  {w.name}
                 </span>
               )}
+              <span className="jg-place-meta">
+                <span lang={w.lang}>{w.duration}</span>
+                {ordered ? <span>{t(`jg_pr_${place.priorityPt}`)}</span> : <span>{date ? day(date) : t(`jg_pr_${place.priorityPt}`)}</span>}
+                {visited && (
+                  <span className="jg-seen">
+                    <Icon of="check" size={16} /> {t('jg_visited')}
+                  </span>
+                )}
+              </span>
             </span>
-          </span>
-          <Icon of="next" size={20} className="jg-chev" />
-        </button>
-      </h3>
+            <Icon of="next" size={20} className="jg-chev" />
+          </button>
+        </h3>
+        <PlaceBookmark place={place} />
+      </div>
       <div id={id} hidden={!open}>
         {open && (
           <div className="jg-place-in">
             {lead}
             {head && (
               <p className="small muted">
-                {t('jg_partOf')} <span lang={locale === 'zh-CN' ? 'zh-CN' : 'pt-BR'}>{head.name[locale === 'zh-CN' ? 'zh-CN' : 'pt-BR']}</span>
+                {t('jg_partOf')} <span lang={locale}>{named(head)}</span>
               </p>
             )}
             {other.length > 0 && !lead && (
               <p className="small muted">
-                {t('jg_either')} <span lang={locale === 'zh-CN' ? 'zh-CN' : 'pt-BR'}>{other.map((o) => o.name[locale === 'zh-CN' ? 'zh-CN' : 'pt-BR']).join(', ')}</span>
+                {t('jg_either')} <span lang={locale}>{other.map(named).join(', ')}</span>
               </p>
             )}
             <PlaceBody place={place} city={city} plan={plan} ordered={ordered} />
@@ -117,6 +129,20 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
   );
 }
 
+/** Saved with one touch, without opening the place. */
+function PlaceBookmark({ place }: { place: Place }) {
+  const { t } = useWords();
+  const { saved, toggle } = useSaved(`poi:${place.id}`);
+  return (
+    <button type="button" className="mh-bookmark" aria-pressed={saved} onClick={toggle}>
+      <Icon of="bookmark" size={21} filled={saved} />
+      <span className="sr-only">
+        {t('jg_save')}: <span lang="zh-CN">{place.name['zh-CN']}</span>
+      </span>
+    </button>
+  );
+}
+
 function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCity; plan: Plan | null; ordered?: boolean }) {
   const c = useContent();
   const { t, pick, locale } = useWords();
@@ -124,13 +150,18 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
   const { seen } = useJournal();
   const act = useAct();
   const zh = place.name['zh-CN'];
-  const clip = useNameClip(zh);
+  const clip = useNameClip(place);
+  const w = wordsOf(place, locale);
   const { saved, toggle } = useSaved(`poi:${place.id}`);
+  const row = useCollection(favorites).get(`poi:${place.id}`);
   const visited = seen(place.id);
   const h = c.cityExt.get(city.cityId)?.highlights.find((x) => x.id === place.relatedHighlightId);
   const same = !!h && isSameSpot(place, h.title);
   const title = h ? pick(h.title) : '';
   const photo = photoOf(place, c);
+  const scene = sceneOf(place, c);
+  const figure = photo && <PlaceFigure key={photo.id} place={place} photo={photo} />;
+  const landscape = scene && <SceneFigure key={scene.id} scene={scene} />;
   // The same picture is not shown twice on one card.
   const pictures = h?.mediaIds.filter((x) => x !== photo?.id) ?? [];
   const words = h?.entryIds.length ? h.entryIds : [city.cityId];
@@ -140,7 +171,7 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
         <button type="button" className="act act-main" onClick={() => show({ kind: 'card', zh })}>
           <Icon of="expand" size={19} /> {t('jg_show')}
         </button>
-        {clip && <ListenButton refId={clip} label={zh} wide />}
+        <ListenButton refId={clip} label={zh} wide />
         <button type="button" className="act" onClick={() => show({ kind: 'map', search: { zh, area: city.searchArea, full: place.queryZh } })}>
           <Icon of="map" size={19} /> {t('jg_map')}
         </button>
@@ -153,25 +184,38 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
           <Icon of="bookmark" size={19} filled={saved} /> {t('jg_save')}
         </button>
       </div>
+      {row && (
+        <button type="button" className="link-btn jg-pin" aria-pressed={row.pinned} onClick={() => setPinned(row, !row.pinned)}>
+          <Icon of={row.pinned ? PinOff : Pin} size={18} /> {t(row.pinned ? 'unpin' : 'pin')}
+        </button>
+      )}
       {plan && <PlaceDay place={place} plan={plan} ordered={ordered} />}
-      {photo && <PlaceFigure key={photo.id} place={place} photo={photo} />}
-      {locale !== 'pt-BR' && <p className="jg-lang">{t('jg_inPortuguese')}</p>}
-      <h4>{t('jg_do')}</h4>
-      <p lang="pt-BR">{place.visitNotePt}</p>
+      {/* The picture of the closed card opens it. The other one comes with what to do there: at the ferry, that is the door to look for. */}
+      {scene?.gate ? landscape : (figure ?? <PlaceArt src={cityArt(c, city.cityId)} />)}
+      <h4>
+        <span className="mh-marker">{t('jg_do')}</span>
+      </h4>
+      <p lang={w.lang}>{w.visit}</p>
+      {scene?.gate ? figure : landscape}
       <div className="jg-tips">
-        <h4>{t('jg_tips')}</h4>
-        <p lang="pt-BR">{place.planningTipPt}</p>
+        <h4>
+        <span className="mh-marker">{t('jg_tips')}</span>
+      </h4>
+        <p lang={w.lang}>{w.tip}</p>
         <p className="small muted">{t('jg_checkBefore')}</p>
       </div>
-      <h4>{t('jg_look')}</h4>
+      <h4>
+        <span className="mh-marker">{t('jg_look')}</span>
+      </h4>
       {h && same && <p lang={locale}>{pick(h.observe)}</p>}
       <p className="jg-words">{h ? t('jg_words', { title }) : t('jg_cityName')}</p>
       <LexemeList ids={words} ret={`city:${city.cityId}`} label={h ? t('jg_words', { title }) : t('jg_cityName')} />
-      <h4>{t('jg_story')}</h4>
-      <p lang="pt-BR">{place.contextPt}</p>
+      <h4>
+        <span className="mh-marker">{t('jg_story')}</span>
+      </h4>
+      <p lang={w.lang}>{w.context}</p>
       {h && (
-        // Readers of the other languages get the part that is already translated without having to look for it.
-        <details className="jg-more" open={locale !== 'pt-BR'}>
+        <details className="jg-more">
           <summary>{same ? t('jg_aboutSpot') : t('jg_aboutArea', { title })}</summary>
           <MediaVisuals ids={pictures} fallback={cityArt(c, city.cityId)} />
           {!same && pictures.length > 0 && <p className="small muted">{t('jg_photoNear', { title })}</p>}

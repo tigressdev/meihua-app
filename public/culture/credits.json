@@ -1069,5 +1069,110 @@
     "localSrc": "/culture/journey-w0003-poi-11.webp",
     "local": true,
     "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
+  },
+  {
+    "id": "journey-w0008-poi-05",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Cena do espetáculo Impression Liu Sanjie sobre o rio Li"
+    },
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Yangshuo-Impression_Sanjie_Liu-26-2012-gje.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/journey-w0008-poi-05.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 80); not cropped or retouched"
+  },
+  {
+    "id": "huangpu-glow",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Barco iluminado no Huangpu com a Pérola Oriental ao fundo",
+      "en": "An illuminated boat on the Huangpu with the Oriental Pearl behind it",
+      "ru": "Освещённый корабль на Хуанпу на фоне телебашни «Восточная жемчужина»",
+      "zh-CN": "黄浦江上的灯船与东方明珠塔"
+    },
+    "author": "Thiago Hirai from Seattle, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huangpu_River_-_Flickr_-_Thiago_Hirai.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/huangpu-glow.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "huangpu-ship",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Barco no Huangpu visto do Bund à noite",
+      "en": "Boat on the Huangpu seen from the Bund at night",
+      "ru": "Вид на судно на Хуанпу с набережной Вайтань ночью",
+      "zh-CN": "从外滩看黄浦江夜景"
+    },
+    "author": "Hermann Luyken",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2014.11.15.191258_View_Night_Ship_Pudong_Bund_Shanghai.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/huangpu-ship.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "yulong-valley",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Vale do Yulong entre picos de calcário",
+      "en": "The Yulong valley between limestone peaks",
+      "ru": "Долина Юйлун среди известняковых вершин",
+      "zh-CN": "遇龙河谷与喀斯特山峰"
+    },
+    "author": "HodgsonB at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Yulong_River_Valley.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yulong_River_Valley.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/yulong-valley.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "yulong-arch",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Ponte de pedra e jangadas no Yulong",
+      "en": "Stone bridge and rafts on the Yulong",
+      "ru": "Каменный мост и плоты на реке Юйлун",
+      "zh-CN": "遇龙河上的石桥和竹筏"
+    },
+    "author": "HALUK COMERTEL",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yulong_River-Yangshuo-Guilin-China_-_panoramio.jpg",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/yulong-arch.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
+  },
+  {
+    "id": "yulong-mist",
+    "kind": "photograph",
+    "caption": {
+      "pt-BR": "Montanhas na névoa junto ao Yulong",
+      "en": "Misty hills along the Yulong",
+      "ru": "Горы в тумане у реки Юйлун",
+      "zh-CN": "遇龙河畔的雾中群山"
+    },
+    "author": "Kebailan",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Yangshuo_Yulong_River.JPG",
+    "origin": "commons",
+    "localSrc": "/culture/scenic/reading/yulong-mist.webp",
+    "local": true,
+    "resized": "Resized to at most 1440, 800 and 480 px on the longest side, converted to sRGB WebP (quality 82); not cropped or retouched"
   }
 ]

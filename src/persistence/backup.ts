@@ -191,6 +191,7 @@ export function preview(mine: BackupData, theirs: BackupData): PreviewRow[] {
 
 async function writeAll(d: BackupData): Promise<boolean> {
   for (const k of SETTING_KEYS) if (d.settings[k] !== undefined) saveSetting(k, d.settings[k]!);
+  window.dispatchEvent(new StorageEvent('storage', { key: null }));
   const ok = await Promise.all([
     setProgress(d.progress),
     favorites.replaceAll(d.favorites),
