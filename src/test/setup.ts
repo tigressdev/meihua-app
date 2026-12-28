@@ -1,4 +1,8 @@
 import '@testing-library/jest-dom/vitest';
+import { configure } from '@testing-library/react';
+
+// The code of a page is loaded and compiled when a test first opens it: on a busy machine that takes more than the usual second.
+configure({ asyncUtilTimeout: 5000 });
 
 // The tests read the interface in Portuguese; jsdom says it is an American browser.
 Object.defineProperty(navigator, 'languages', { value: ['pt-BR'], configurable: true });

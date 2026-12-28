@@ -59,6 +59,8 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
+    // Longer than what a test may wait for one thing to appear (src/test/setup.ts), so that the report says which thing it was.
+    testTimeout: 20_000,
     include: ['src/**/*.test.{ts,tsx}'],
   },
 });

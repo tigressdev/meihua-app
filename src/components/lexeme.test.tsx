@@ -97,7 +97,6 @@ describe('a word consulted in place', () => {
   it('keeps one word open in a group, and groups apart', async () => {
     const user = userEvent.setup();
     at('/journey/W0001');
-    await screen.findByRole('heading', { level: 2, name: 'Palavras desta cidade' }).catch(() => null);
     await waitFor(() => expect(document.querySelectorAll('.lexemes').length).toBeGreaterThan(1));
     const [one, two] = [...document.querySelectorAll<HTMLElement>('.lexemes')];
     const [a, b] = [...one!.querySelectorAll<HTMLButtonElement>('.lexeme-word')];
