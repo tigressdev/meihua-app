@@ -43,7 +43,7 @@ npm run e2e
 | `cards` | o fichário: abas nos quatro idiomas, tema mantido na troca, frases reservadas, blocos inteiros até com letras em dobro, voz das respostas de atendente, cidade sem plano, com plano e em pausa, a linha de ações de 320 a 440 px, dez tamanhos, Axe e modo avião |
 | `tour` | a primeira visita com a Xiaomei: quem recebe o convite e quem não recebe, os quatro passos nos quatro idiomas, oito tamanhos e letras em dobro, sair, retomar e rever, chegada à colina e ao verbete, viagem sem Nanjing, som, armazenamento bloqueado, conexão lenta e modo avião |
 | `learn` | do lugar às palavras dele e de volta à mesma ficha (filtro, dia, altura e foco), os 61 lugares, endereço direto e inventado, o que cada toque faz soar, os carimbos com 0, 10 e 11 cidades, cópia em outro aparelho, ícones, seis páginas em doze telas e quatro idiomas, duas delas um celular com a página a 200%, nada que se mexe sozinho depois de abrir, teclado, leitor de tela e modo avião |
-| `culture` | as leituras de Cultura: 23 textos nos quatro idiomas, três páginas em doze telas, dobradas e com tudo aberto, a busca, o endereço direto, as fontes que vêm com o app, teclado, Axe e modo avião |
+| `culture` | as leituras de Cultura: 32 textos e 25 desenhos nos quatro idiomas, quatro páginas em doze telas, dobradas e com tudo aberto, a busca, o endereço direto, o álbum de símbolos na ida e na volta, as fontes que vêm com o app, teclado, Axe e modo avião |
 | `song` | a música com a gravação: duração, estrofes, refrão, solo, última linha, salto para trás e para frente, troca de idioma e de fonética, retorno ao trecho |
 
 Rodar só uma parte:
