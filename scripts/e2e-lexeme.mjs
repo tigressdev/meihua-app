@@ -46,6 +46,18 @@ const centre = async (page, l) => {
   await page.waitForTimeout(60);
 };
 
+/** Where a thing comes to rest. On a slow machine an answer is still unfolding after any fixed pause. */
+const rest = async (page, l) => {
+  let was = await top(l);
+  for (let still = 0, t = 0; still < 5 && t < 5000; t += 60) {
+    await page.waitForTimeout(60);
+    const y = await top(l);
+    still = y === was ? still + 1 : 0;
+    was = y;
+  }
+  return was;
+};
+
 /** Every kind of page where a word used to lead away. The group is the list whose words close one another. */
 const PLACES = {
   dictionary: ['/dictionary', '.results'],
@@ -117,17 +129,16 @@ await part('rules', async () => {
   const word = (n) => page.locator('.results .lexeme-word').nth(n);
   await centre(page, word(20));
   await word(20).tap();
-  await page.waitForTimeout(260);
-  const [scroll, y] = [await page.evaluate(() => scrollY), await top(word(24))];
+  const [y, scroll] = [await rest(page, word(24)), await page.evaluate(() => scrollY)];
   await word(24).tap();
-  await page.waitForTimeout(420);
-  check('7. opening a word further down keeps it at the same height', Math.abs((await top(word(24))) - y) <= 1 && scroll > 200, `${await top(word(24))} ${y}`);
-  const yUp = await top(word(22));
+  const yDown = await rest(page, word(24));
+  check('7. opening a word further down keeps it at the same height', Math.abs(yDown - y) <= 1 && scroll > 200, `${yDown} ${y}`);
+  const yUp = await rest(page, word(22));
   await word(22).tap();
-  await page.waitForTimeout(420);
-  check('7. and a word further up', Math.abs((await top(word(22))) - yUp) <= 1);
+  const yUpAfter = await rest(page, word(22));
+  check('7. and a word further up', Math.abs(yUpAfter - yUp) <= 1, `${yUpAfter} ${yUp}`);
   await word(22).tap();
-  await page.waitForTimeout(300);
+  await rest(page, word(30));
   await page.evaluate(() => {
     const bar = document.querySelector('.mh-rail').getBoundingClientRect().top;
     const w = document.querySelectorAll('.results .lexeme-word')[30];

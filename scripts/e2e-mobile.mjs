@@ -157,6 +157,8 @@ for (const spec of only.filter((x) => /^\d+x\d+$/.test(x))) {
 
   // Four destinations, search, language and travel mode are one or two taps away at every size.
   await page.goto(`${BASE}/dictionary`);
+  // The page is there before the app has drawn anything on it.
+  for (const l of [page.locator('.mh-rail a').last(), page.locator('#q')]) await l.waitFor({ timeout: 8000 }).catch(() => {});
   check(`four destinations ${at}`, (await page.locator('.mh-rail a').count()) === 4 && (await page.locator('.mh-rail a').last().isVisible()));
   check(`search and travel mode in the top bar ${at}`, (await page.locator('#q').isVisible()) && (await page.locator('.travel-shortcut').isVisible()));
   if (!(await page.locator('#lang').isVisible())) await page.locator('.prefs-toggle').click();

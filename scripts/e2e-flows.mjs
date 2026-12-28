@@ -386,11 +386,24 @@ for (const [tag, viewport] of [['390', PHONE], ['1366', DESKTOP]]) {
     check(`4 its clip plays ${tag}`, await playing(page, page.locator('.entry-meta .audio-btn').first()));
     await page.locator('.entry-actions .save-btn').click();
     check(`5 it is a favourite now ${tag}`, (await page.locator('.entry-actions .save-btn').getAttribute('aria-pressed')) === 'true');
-    // Left at once, without giving the page time: five words saved this way, none of them lost.
+    // Left right after the tap: five words saved this way, none of them lost. A page whose own first record is on the
+    // disk has its storage open, which on a slow machine happens after the title is drawn.
     const quick = ['C0044', 'W0106', 'E0014', 'W0305', 'C0022'];
+    const writes = (id) =>
+      page.waitForFunction(
+        async (key) => {
+          const db = await new Promise((ok) => { const r = indexedDB.open('meihua'); r.onsuccess = () => ok(r.result); });
+          const row = await new Promise((ok) => { const r = db.transaction('recentEntries').objectStore('recentEntries').get(key); r.onsuccess = () => ok(r.result); });
+          db.close();
+          return !!row;
+        },
+        `entry:${id}`,
+        { polling: 100 },
+      );
     for (const id of quick) {
       await page.goto(`${BASE}/e/${id}`);
       await page.locator('#entry-title').waitFor();
+      await writes(id);
       await page.locator('.entry-actions .save-btn').click();
     }
     await page.goto(`${BASE}/pocket`);

@@ -146,7 +146,7 @@ for (const [name, cities] of [['places-1', GUIDE.cities.slice(0, 4)], ['places-2
         else if (RECORDED[p.id]) {
           asked.length = 0;
           await listen.click();
-          await c.locator('.acts .audio-btn[data-state=playing]').waitFor({ timeout: 6000 }).catch(() => wrong.sound.push(`${p.id} does not play`));
+          await c.locator('.acts .audio-btn[data-state=playing]').waitFor({ timeout: 15000 }).catch(() => wrong.sound.push(`${p.id} does not play`));
           const own = clips.find(([, , , refs]) => refs.includes(RECORDED[p.id]))[0];
           if (!asked.some((u) => decodeURIComponent(u).includes(own))) wrong.sound.push(`${p.id} played ${asked.join(' ')}, not ${own}`);
         }
@@ -568,12 +568,14 @@ await part('days', async () => {
 
   // The itinerary knows the day too.
   await s.go('/journey');
-  await page.locator('.dest h2').waitFor();
+  // The card is drawn before the trip was read from the disk: what is checked is the card that knows it.
+  const knows = () => page.locator('.dest .jg-elsewhere').first().waitFor().catch(() => {});
+  await knows();
   check('the next stop is the city of today', (await page.locator('.dest h2').innerText()).includes('张家界') || (await page.locator('.dest h2').innerText()).includes('阳朔'), await text(page.locator('.dest')));
   check('the other city of the day is named', (await page.locator('.dest .jg-elsewhere').count()) === 1);
   await page.evaluate(() => localStorage.setItem('meihua.here', 'W0009'));
   await page.reload();
-  await page.locator('.dest h2').waitFor();
+  await knows();
   check('"Estou em" still wins, and the plan of today is said', (await page.locator('.dest h2').innerText()).includes('广州') && (await text(page.locator('.dest'))).includes('O plano de hoje está em'), await text(page.locator('.dest')));
   await s.ctx.close();
 
@@ -920,7 +922,7 @@ await part('gestures', async () => {
 
   await openCard(page, 'W0003-poi-01');
   await card(page, 'W0003-poi-01').locator('.audio-btn').first().click();
-  await card(page, 'W0003-poi-01').locator('.acts .audio-btn[data-state=playing]').waitFor();
+  await card(page, 'W0003-poi-01').locator('.acts .audio-btn[data-state=playing]').waitFor({ timeout: 15000 });
   check('playing the name keeps the card open and the page where it is', page.url() === `${url}?poi=W0003-poi-01` && (await playing()) === 1);
   const later = card(page, 'W0003-poi-02').locator('.jg-place-btn');
   await later.scrollIntoViewIfNeeded();
@@ -1051,8 +1053,16 @@ const ending = (page) =>
       const r = last.getBoundingClientRect();
       return r.bottom > innerHeight + 1 ? `the end of the sheet is ${Math.round(r.bottom - innerHeight)}px too low` : '';
     }
-    scrollTo(0, document.documentElement.scrollHeight);
-    await wait();
+    // The end of a page at rest. One opened at a place still goes to it once the trip was read from the disk, and grows
+    // while its pictures arrive: on a slow machine that happens after the first scroll. A covered end stays covered.
+    for (let still = 0, before = '', until = performance.now() + 4000; still < 5 && performance.now() < until; ) {
+      scrollTo(0, document.documentElement.scrollHeight);
+      await wait();
+      await new Promise((ok) => setTimeout(ok, 40));
+      const at = `${document.documentElement.scrollHeight} ${Math.round(scrollY)}`;
+      still = at === before && scrollY + innerHeight > document.documentElement.scrollHeight - 2 ? still + 1 : 0;
+      before = at;
+    }
     const rail = document.querySelector('.mh-rail');
     const bar = rail && getComputedStyle(rail).position === 'fixed' ? rail.getBoundingClientRect() : null;
     const floor = bar && bar.width > bar.height ? bar.top : innerHeight;
