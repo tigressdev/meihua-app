@@ -1,37 +1,32 @@
 import { ArrowDown, ArrowUp, CircleMinus, ExternalLink, Pin, PinOff } from 'lucide-react';
-import { useId, useMemo, type ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { ListenButton } from '../../audio/ListenButton';
 import { fileUrl } from '../../components/DocPicture';
 import { Icon } from '../../components/Icon';
 import { LexemeList } from '../../components/InlineLexeme';
 import { MediaCredits, SourceList } from '../../components/Refs';
+import { withChinese } from '../../components/Zh';
 import { useContent } from '../../content/ContentProvider';
+import { fromPlace, keepVisit } from '../../meihuaJourney/visit';
+import { forPlace, HILL, inName } from '../../meihuaJourney/words';
 import { MediaVisuals, cityArt } from '../../meihuaUX/integration';
 import { favorites, useCollection } from '../../persistence/collection';
-import { ItemMenu, useSaved } from '../../pocket/SaveButton';
+import { ItemMenu } from '../../pocket/SaveButton';
 import { setPinned } from '../../pocket/saved';
 import { isSameSpot, type GuideCity, type Place } from '../core/guide';
 import { dayOf, dayView, shift, takeOut, type Plan } from '../core/trip';
 import { guide } from '../data';
 import { gateOf, photoOf, sceneOf } from '../photos';
-import { editPlan, toggleVisit, useJournal } from '../store/journal';
+import { editPlan, toggleVisit, useChosenDay, useJournal } from '../store/journal';
 import { nameIn, wordsOf } from '../words';
 import { TourHint } from '../../tour/parts';
 import { moodIcon } from './moodIcon';
 import { usePanel } from './panelContext';
 import { useAct, useWords } from './parts';
 import { PlaceArt, PlaceFigure, SceneFigure } from './PlaceFigure';
+import { PlaceBookmark, useNameClip } from './PlaceName';
 import { PortalThumb } from './PortalThumb';
-
-/**
- * What to ask the player for: the word of the dictionary that is exactly this name, or the clip made for the place.
- * A recording of something close is not offered, and a name still waiting to be heard by a person says it has no audio.
- */
-function useNameClip({ id, name }: Place): string {
-  const c = useContent();
-  const zh = name['zh-CN'];
-  return useMemo(() => [...c.entries.values()].find((e) => e.id[0] === 'W' && e.text['zh-CN'] === zh)?.id ?? `poi:${id}`, [c, id, zh]);
-}
 
 export interface PlaceProps {
   place: Place;
@@ -41,10 +36,12 @@ export interface PlaceProps {
   ordered?: boolean;
   /** Shown first when the card opens: the button that settles a choice. */
   lead?: ReactNode;
+  /** The filter of the list that the card is in, to find the same list on the way back. */
+  mood?: string | null;
 }
 
 /** One visit. Closed: its names, how long it takes and where it stands. Open: what to do with it, then what to know. */
-export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) {
+export function PlaceCard({ place, open, onToggle, ordered, lead, mood: filter = null }: PlaceProps) {
   const { t, locale, day } = useWords();
   const { plan, seen } = useJournal();
   const c = useContent();
@@ -91,10 +88,10 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
                 )}
               </span>
             </span>
-            <Icon of="next" size={20} className="jg-chev" />
           </button>
         </h3>
         <PlaceBookmark place={place} />
+        {open && <PlaceSeen place={place} />}
       </div>
       <div id={id} hidden={!open}>
         {open && (
@@ -110,7 +107,7 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
                 {t('jg_either')} <span lang={locale}>{other.map(named).join(', ')}</span>
               </p>
             )}
-            <PlaceBody place={place} city={city} plan={plan} ordered={ordered} />
+            <PlaceBody place={place} city={city} plan={plan} ordered={ordered} filter={filter} />
             <button
               type="button"
               className="btn btn-quiet jg-place-close"
@@ -131,31 +128,62 @@ export function PlaceCard({ place, open, onToggle, ordered, lead }: PlaceProps) 
   );
 }
 
-/** Saved with one touch, without opening the place. */
-function PlaceBookmark({ place }: { place: Place }) {
+/** "I was here": beside the name, and a decision of its own, which neither saves the place nor stamps the city. */
+function PlaceSeen({ place }: { place: Place }) {
   const { t } = useWords();
-  const { saved, toggle } = useSaved(`poi:${place.id}`);
+  const { seen } = useJournal();
+  const act = useAct();
+  const visited = seen(place.id);
   return (
-    <button type="button" className="mh-bookmark" aria-pressed={saved} onClick={toggle}>
-      <Icon of="saved" size={21} filled={saved} />
-      <span className="sr-only">
-        {t('jg_save')}: <span lang="zh-CN">{place.name['zh-CN']}</span>
+    <button type="button" className="mh-seen" aria-pressed={visited} onClick={() => void act(toggleVisit(place.id))}>
+      <span className="mh-seen-ic" aria-hidden="true">
+        {visited && <Icon of="check" size={20} />}
       </span>
+      {t('jg_visited')}
     </button>
   );
 }
 
-function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCity; plan: Plan | null; ordered?: boolean }) {
+/** What to look at, and the way to the words of the place in the dictionary. */
+function PlaceWords({ place, observe, filter }: { place: Place; observe?: string; filter: string | null }) {
+  const c = useContent();
+  const { t, locale } = useWords();
+  const { key } = useLocation();
+  const day = useChosenDay();
+  const view = forPlace(place.id, c.entries);
+  const part = view && inName(place.name['zh-CN'], view.items);
+  return (
+    <>
+      {(observe || part) && (
+        <h4>
+          <span className="mh-marker">{t('cultureObserve')}</span>
+        </h4>
+      )}
+      {observe && <p lang={locale}>{withChinese(observe)}</p>}
+      {part && <p className="mh-inname">{withChinese(t(place.id === HILL ? 'jg_inHill' : 'jg_inName', { zh: part }))}</p>}
+      {!!view?.items.length && (
+        <Link
+          className="mh-words"
+          to={view.toWords}
+          state={fromPlace(place.id)}
+          onClick={(e) => keepVisit({ at: key, poi: place.id, mood: filter, day, top: e.currentTarget.getBoundingClientRect().top })}
+        >
+          <Icon of="book" size={24} /> <span>{t('placeWords')}</span>
+          <Icon of="next" size={20} />
+        </Link>
+      )}
+    </>
+  );
+}
+
+function PlaceBody({ place, city, plan, ordered, filter }: { place: Place; city: GuideCity; plan: Plan | null; ordered?: boolean; filter: string | null }) {
   const c = useContent();
   const { t, pick, locale } = useWords();
   const show = usePanel();
-  const { seen } = useJournal();
-  const act = useAct();
   const zh = place.name['zh-CN'];
   const clip = useNameClip(place);
   const w = wordsOf(place, locale);
   const row = useCollection(favorites).get(`poi:${place.id}`);
-  const visited = seen(place.id);
   const h = c.cityExt.get(city.cityId)?.highlights.find((x) => x.id === place.relatedHighlightId);
   const same = !!h && isSameSpot(place, h.title);
   const title = h ? pick(h.title) : '';
@@ -171,16 +199,13 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
       <div className="mh-actions">
         <div className="acts">
           <button type="button" className="act act-main" onClick={() => show({ kind: 'card', zh })}>
-            <Icon of="expand" size={16} /> {t('jg_show')}
+            <Icon of="expand" size={20} /> {t('jg_showZh')}
           </button>
           <ListenButton refId={clip} label={zh} wide />
           <button type="button" className="act" onClick={() => show({ kind: 'map', search: { zh, area: city.searchArea, full: place.queryZh } })}>
-            <Icon of="map" size={16} /> <span className="act-word">{t('jg_map')}</span>
+            <Icon of="map" size={20} /> <span className="act-word">{t('jg_map')}</span>
           </button>
         </div>
-        <button type="button" className="mh-seen" aria-pressed={visited} onClick={() => void act(toggleVisit(place.id))}>
-          <Icon of="check" size={16} /> <span>{t('jg_visited')}</span>
-        </button>
       </div>
       <TourHint placeId={place.id} />
       {row && (
@@ -191,6 +216,7 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
       {plan && <PlaceDay place={place} plan={plan} ordered={ordered} />}
       {/* The picture of the closed card opens it. The other one comes with what to do there: at the ferry, that is the door to look for. */}
       {scene?.gate ? landscape : (figure ?? <PlaceArt src={cityArt(c, city.cityId)} />)}
+      <PlaceWords place={place} observe={h && same ? pick(h.observe) : undefined} filter={filter} />
       <h4>
         <span className="mh-marker">{t('jg_do')}</span>
       </h4>
@@ -198,16 +224,14 @@ function PlaceBody({ place, city, plan, ordered }: { place: Place; city: GuideCi
       {scene?.gate ? figure : landscape}
       <div className="jg-tips">
         <h4>
-        <span className="mh-marker">{t('jg_tips')}</span>
-      </h4>
+          <span className="mh-marker">{t('jg_tips')}</span>
+        </h4>
         <p lang={w.lang}>{w.tip}</p>
         <p className="small muted">{t('jg_checkBefore')}</p>
       </div>
       <h4>
-        <span className="mh-marker">{t('jg_look')}</span>
+        <span className="mh-marker">{h ? t('jg_words', { title }) : t('jg_cityName')}</span>
       </h4>
-      {h && same && <p lang={locale}>{pick(h.observe)}</p>}
-      <p className="jg-words">{h ? t('jg_words', { title }) : t('jg_cityName')}</p>
       <LexemeList ids={words} ret={`city:${city.cityId}`} label={h ? t('jg_words', { title }) : t('jg_cityName')} />
       <h4>
         <span className="mh-marker">{t('jg_story')}</span>

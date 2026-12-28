@@ -1,15 +1,17 @@
 /* The photograph of a place inside a paifang gate: ink eaves, wine posts, whole up to a breath of white at its right and lower edges. */
-.jg-place-btn:has(.mh-portal) {
-  grid-template-columns: auto minmax(0, 1fr) 20px;
-  gap: 8px;
-  min-height: 94px;
-  padding: 3px 12px 3px 5px;
+/* The gate is the door of the row, and as wide in every one of them. A list without a single photograph has its icons only. */
+.jg-places {
+  --gate: clamp(94px, 32vw, 148px);
+  --gate-gap: clamp(8px, 3.4vw, 16px);
+}
+.jg-places:not(:has(.mh-portal)) {
+  --gate: 40px;
 }
 .mh-portal {
   position: relative;
   isolation: isolate;
   display: block;
-  width: clamp(94px, 32vw, 128px);
+  width: var(--gate);
   aspect-ratio: 4 / 3;
   overflow: hidden;
   pointer-events: none;
@@ -44,28 +46,11 @@
   height: 100%;
   object-fit: contain;
 }
-/* A place without a photograph keeps its icon, and its name starts where the others do. */
-.jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
-  grid-template-columns: clamp(94px, 32vw, 128px) minmax(0, 1fr) 20px;
-  gap: 8px;
-  padding: 12px 12px 12px 5px;
-}
-.jg-places:has(.mh-portal) .jg-place-btn > .jg-place-ic {
-  place-self: center;
-}
-/* Narrow phones and large letters: the words keep the room. */
-@media (max-width: 365px), (max-width: 24em) {
-  .jg-place-btn:has(.mh-portal) {
-    gap: 6px;
-    padding-right: 8px;
-  }
-  .jg-places:has(.mh-portal) .jg-place-btn:not(:has(.mh-portal)) {
-    grid-template-columns: 94px minmax(0, 1fr) 20px;
-    gap: 6px;
-    padding-right: 8px;
-  }
-  .mh-portal {
-    width: 94px;
+/* Large letters: the words keep the room. */
+@media (max-width: 24em) {
+  .jg-places {
+    --gate: 94px;
+    --gate-gap: 8px;
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {

@@ -73,8 +73,21 @@ export function InlineLexeme({
   );
 }
 
-function LexemeFace({ item, mark, hideGuide }: { item: Lexeme; mark?: ReactNode; hideGuide?: boolean }) {
+/** With nothing left to open: a touch anywhere on the word starts its sound. */
+function LexemeTold({ item }: { item: Lexeme }) {
+  return (
+    <div className="lexeme" data-id={item.id}>
+      <div className="lexeme-word">
+        <LexemeFace item={item} told />
+        <ListenButton refId={item.id} label={item.text['zh-CN']} always />
+      </div>
+    </div>
+  );
+}
+
+function LexemeFace({ item, mark, hideGuide, told }: { item: Lexeme; mark?: ReactNode; hideGuide?: boolean; told?: boolean }) {
   const { readingHelp } = useLocale();
+  const { lang, gloss } = useGloss();
   return (
     <>
       {mark}
@@ -83,6 +96,11 @@ function LexemeFace({ item, mark, hideGuide }: { item: Lexeme; mark?: ReactNode;
         {!hideGuide && readingHelp !== 'none' && (
           <span className="lexeme-guide" lang={readingHelp}>
             {item.guide[readingHelp]}
+          </span>
+        )}
+        {told && (
+          <span className="lexeme-says" lang={lang}>
+            {gloss(item.text)}
           </span>
         )}
       </span>
@@ -161,6 +179,7 @@ export function useOneOpen(ret?: string | null, quiet = false, first: string | n
 }
 
 const BACK = 'meihua.lexeme.return';
+const isGlyph = (x: Lexeme | undefined) => x?.id[0] === 'C';
 
 /**
  * Words of one group, one open at a time. `study` adds the way to the full pages, outside the quick answer: a
@@ -173,7 +192,9 @@ export function LexemeList({
   ret,
   study,
   grid = false,
+  told = false,
   mark,
+  foot,
   className = '',
   quiet = false,
   first,
@@ -187,7 +208,11 @@ export function LexemeList({
   study?: boolean | 'on' | 'off';
   /** Cells side by side, for single characters. */
   grid?: boolean;
+  /** Reading, translation and sound in sight from the start. Characters that follow one another stand side by side. */
+  told?: boolean;
   mark?: (item: Lexeme) => ReactNode;
+  /** What follows the list, with the switch in the place the page has for it. */
+  foot?: (turn: ReactNode) => ReactNode;
   className?: string;
   /** Does not count as recently seen: the list is the list of recent words itself. */
   quiet?: boolean;
@@ -229,11 +254,16 @@ export function LexemeList({
   }, [came, box]);
 
   if (!list.length) return null;
+  const turn = study === true && (
+    <button type="button" className="text-btn lexemes-study" aria-pressed={own} onClick={() => setOwn(!own)}>
+      <Icon of="book" size={18} /> {t(own ? 'lx_quick' : 'lx_study')}
+    </button>
+  );
   return (
     <>
-      <ul ref={(el) => void (box.current = el)} className={`lexemes ${grid ? 'lexemes-grid' : ''} ${className}`} aria-label={label}>
-        {list.map((item) => (
-          <li key={item.id}>
+      <ul ref={(el) => void (box.current = el)} className={`lexemes ${grid ? 'lexemes-grid' : ''} ${told ? 'lexemes-told' : ''} ${className}`} aria-label={label}>
+        {list.map((item, i) => (
+          <li key={item.id} className={told && isGlyph(item) && (isGlyph(list[i - 1]) || isGlyph(list[i + 1])) ? 'lexemes-cell' : undefined}>
             {links ? (
               <div className="lexeme" data-id={item.id}>
                 <Link
@@ -241,21 +271,19 @@ export function LexemeList({
                   to={studyPath(item.id, back)}
                   onClick={(e) => study === true && keepBack({ key, id: item.id, top: e.currentTarget.getBoundingClientRect().top })}
                 >
-                  <LexemeFace item={item} mark={mark?.(item)} />
+                  <LexemeFace item={item} mark={mark?.(item)} told={told} />
                   <Icon of="book" size={18} className="lexeme-go" />
                 </Link>
               </div>
+            ) : told ? (
+              <LexemeTold item={item} />
             ) : (
               <InlineLexeme item={item} open={open === item.id} instant={gone === item.id} mark={mark?.(item)} onToggle={(b) => (toggle(item, b), onOpen?.(open === item.id ? null : item.id))} />
             )}
           </li>
         ))}
       </ul>
-      {study === true && (
-        <button type="button" className="text-btn lexemes-study" aria-pressed={own} onClick={() => setOwn(!own)}>
-          <Icon of="book" size={18} /> {t(own ? 'lx_quick' : 'lx_study')}
-        </button>
-      )}
+      {foot ? foot(turn) : turn}
     </>
   );
 }

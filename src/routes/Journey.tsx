@@ -13,6 +13,7 @@ import { CityDates, NextStop, TripLinks } from '../journeyGuide/ui/NextStop';
 import { passportState } from '../meihuaJourney/passport';
 import { DestinationCard } from '../scenes/DestinationCard';
 import { move, updateProgress, useProgress } from '../state/progress';
+import { artUrl } from '../meihuaUX/integration';
 import { useOrderedStops } from '../state/stops';
 import { usePhone } from '../state/usePhone';
 import { JOURNEY_GUIDE } from '../journeyGuide/flag';
@@ -28,10 +29,14 @@ export function Journey() {
   const stops = useOrderedStops();
   const ids = stops.map((s) => s.city);
   const phone = usePhone();
+  const branch = artUrl(c, 'hero');
   const custom = p.order !== null && ids.join() !== c.journey.map((s) => s.city).join();
   return (
     <div className="page">
-      <h1>{t('navItinerary')}</h1>
+      <header className="journey-head">
+        <h1>{t('trip')}</h1>
+        {branch && <img src={branch} alt="" decoding="async" onError={(e) => (e.currentTarget.hidden = true)} />}
+      </header>
       {JOURNEY_GUIDE ? <NextStop /> : phone && <DestinationCard />}
       {JOURNEY_GUIDE && <TripLinks />}
       <div className="journey-layout">

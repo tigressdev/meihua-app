@@ -10,7 +10,7 @@ export const JOURNEY_STRINGS = {
   /* ---- guide: the city ---- */
   jg_city: { 'pt-BR': 'Cidade', en: 'City', 'zh-CN': '城市' },
   jg_explore: { 'pt-BR': 'Como você quer explorar?', en: 'What are you in the mood for?', 'zh-CN': '想怎么逛？' },
-  jg_all: { 'pt-BR': 'Tudo', en: 'All', 'zh-CN': '全部' },
+  jg_all: { 'pt-BR': 'Todos', en: 'All', 'zh-CN': '全部' },
   jg_savedOnes: { 'pt-BR': 'Salvos', en: 'Saved', 'zh-CN': '收藏' },
   jg_noSaved: { 'pt-BR': 'Nada salvo nesta cidade. Toque no marcador ao lado do nome de um lugar.', en: 'Nothing saved in this city. Tap the bookmark beside the name of a place.' },
   jg_allSaved: { 'pt-BR': 'Todos os lugares salvos', en: 'All saved places' },
@@ -38,12 +38,15 @@ export const JOURNEY_STRINGS = {
   jg_packFix: { 'pt-BR': 'Ver problema', en: 'See problem' },
   /* ---- guide: a place ---- */
   jg_show: { 'pt-BR': 'Mostrar', en: 'Show in Chinese', 'zh-CN': '出示' },
+  jg_showZh: { 'pt-BR': 'Mostrar em chinês', en: 'Show in Chinese', 'zh-CN': '出示中文', ru: 'Показать' },
   jg_map: { 'pt-BR': 'Mapa', en: 'Map', 'zh-CN': '地图搜索' },
   jg_save: { 'pt-BR': 'Salvar', en: 'Save', 'zh-CN': '收藏' },
-  jg_visited: { 'pt-BR': 'Visitei', en: 'Visited', 'zh-CN': '去过' },
+  jg_visited: { 'pt-BR': 'Visitado', en: 'Visited', 'zh-CN': '去过' },
   jg_do: { 'pt-BR': 'O que fazer', en: 'What to do' },
   jg_tips: { 'pt-BR': 'Para organizar', en: 'Good to know' },
-  jg_look: { 'pt-BR': 'Olhe de perto', en: 'Look closer', 'zh-CN': '观察要点' },
+  /** A question that the name itself answers: the word is part of it. */
+  jg_inName: { 'pt-BR': 'Reconhece {zh} no nome deste lugar?', en: 'Can you spot {zh} in the name of this place?', 'zh-CN': '你能在名称中认出“{zh}”吗？', ru: 'Узнаёте {zh} в названии этого места?' },
+  jg_inHill: { 'pt-BR': 'Reconhece {zh} no nome da colina?', en: 'Can you spot {zh} in the name of the hill?', 'zh-CN': '你能在山名中认出“{zh}”吗？', ru: 'Узнаёте {zh} в названии холма?' },
   jg_words: { 'pt-BR': 'Palavras de {title}', en: 'Words from {title}' },
   jg_cityName: { 'pt-BR': 'O nome da cidade', en: 'The name of the city' },
   jg_story: { 'pt-BR': 'História curta', en: 'A little history' },

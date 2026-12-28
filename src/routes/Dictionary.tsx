@@ -1,6 +1,6 @@
 import { Cloud, Folder, LifeBuoy, ListFilter, Palette, Signpost } from 'lucide-react';
-import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { lazy, Suspense, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useLocation, useSearchParams } from 'react-router-dom';
 import { Icon, type AnyIcon } from '../components/Icon';
 import { IconButton } from '../components/IconButton';
 import { LexemeList, StudySwitch, type Lexeme } from '../components/InlineLexeme';
@@ -10,8 +10,12 @@ import type { Entry } from '../content/schemas';
 import { isAutoHidden, kindOf, type EntryKind } from '../content/store';
 import { inTopic, topicsOf } from '../content/topics';
 import { useLocale } from '../i18n/locale';
+import { forPlace } from '../meihuaJourney/words';
 import { ensureGlyphs } from '../styles/fullFonts';
 import { TourResume } from '../tour/parts';
+
+/** Brings the guide with it, which a visit to the dictionary alone does not need. */
+const PlaceFile = lazy(() => import('../meihuaJourney/PlaceFile'));
 
 const PAGE = 80;
 const KINDS: { kind: EntryKind; key: string }[] = [
@@ -47,16 +51,24 @@ const FIRST = ['food', 'nationality'];
 
 /**
  * The list of words, consulted in place. The one search field is in the top bar: what is typed there arrives here
- * as `q` and looks through everything, characters and index radicals too, unless one kind is chosen.
+ * as `q` and looks through everything, characters and index radicals too, unless one kind is chosen. Asked for from
+ * a place of the journey (`fromPoi`), it has only the words of that place, and all of them, until that is cleared.
  */
 export function Dictionary() {
   const c = useContent();
   const { t, pick, locale } = useLocale();
+  const { state } = useLocation();
   const [params, setParams] = useSearchParams();
+  const poi = params.get('fromPoi');
+  /** The words of one place. An id that the guide does not know is the dictionary as it always is. */
+  const view = useMemo(() => {
+    const v = poi ? forPlace(poi, c.entries) : null;
+    return v?.items.length ? v : null;
+  }, [poi, c]);
   const label = c.nav.primary.find((m) => m.id === 'dictionary')?.children.find((x) => x.route === '/dictionary')?.label;
   const q = (params.get('q') ?? '').trim();
   const asked = KINDS.find((k) => k.kind === params.get('kind'))?.kind;
-  const kind: EntryKind | null = asked ?? (q ? null : 'word');
+  const kind: EntryKind | null = asked ?? (q || view ? null : 'word');
   const topic = params.get('topic') ?? '';
   /** A word somebody was sent here to see: open, and brought into view once. */
   const wanted = params.get('open');
@@ -66,7 +78,7 @@ export function Dictionary() {
   const [full, setFull] = useState(false);
   const panel = useId();
   // Radicals join the results when they arrive; the dictionary alone is enough to search.
-  const withRadicals = useSoft(...(q ? (['KNOWLEDGE'] as const) : []));
+  const withRadicals = useSoft(...(q && !view ? (['KNOWLEDGE'] as const) : []));
   useEffect(() => void ensureGlyphs(q).catch(() => {}), [q]);
   useEffect(() => setLimit(PAGE), [q, kind, topic]);
   useEffect(() => {
@@ -82,12 +94,16 @@ export function Dictionary() {
   /** Everything of the chosen kind, or everything that the search found, before one topic is taken out of it. */
   const found = useMemo<Lexeme[]>(() => {
     const fits = (e: Entry) => (kind === null || kindOf(e.id) === kind) && !isAutoHidden(e);
+    if (view) {
+      const its = q ? new Set(search({ entries: new Map(view.items.map((e) => [e.id, e])), staffOnly: c.staffOnly }, q).map((h) => (h.kind === 'entry' ? h.entry.id : ''))) : null;
+      return view.items.filter((e) => fits(e) && (!its || its.has(e.id)));
+    }
     if (!q) return rowsOf(c, kind).filter(fits);
     // An exact search may find what the lists leave out, such as her own sample phrases.
     return search(withRadicals ? c : { entries: c.entries, staffOnly: c.staffOnly }, q, 2000).flatMap((h): Lexeme[] =>
       h.kind === 'radical' ? (kind === null ? [h.radical] : []) : kind === null || fits(h.entry) ? [h.entry] : [],
     );
-  }, [c, q, kind, withRadicals]);
+  }, [c, q, kind, view, withRadicals]);
   /** Only topics with something behind them: no divider opens on nothing. */
   const topics = useMemo(() => {
     const all = new Set(found.flatMap((x) => (isEntry(x) && !isAutoHidden(x) ? topicsOf(x) : [])));
@@ -109,13 +125,57 @@ export function Dictionary() {
       else next.delete(k);
     }
     latest.current = next;
-    setParams(next, { replace: true });
+    // Where the reader came from stays with the page while it rewrites its own address.
+    setParams(next, { replace: true, state });
   };
+  const lost = !!poi && !view;
+  useEffect(() => {
+    if (lost) set({ fromPoi: '' });
+    // Once, when the address asks for a place that is not there.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lost]);
   /** The topic stays when the other kind has it too. */
   const turnTo = (next: EntryKind | null) => {
     const on = latest.current.get('topic') ?? '';
     set({ kind: next ?? '', topic: rowsOf(c, next).some((e) => !isAutoHidden(e) && inTopic(e, on)) ? on : '' });
   };
+
+  if (view && poi) {
+    const kinds = KINDS.filter((k) => view.items.some((e) => kindOf(e.id) === k.kind)).map((k) => ({ key: k.kind as string, name: t(k.key) }));
+    return (
+      <div className="page dict" ref={page}>
+        <Suspense
+          fallback={
+            <p className="muted loading-line" role="status">
+              {t('loading')}
+            </p>
+          }
+        >
+          <PlaceFile
+            key={poi}
+            poi={poi}
+            view={view}
+            filters={
+              <>
+                <Folders
+                  label={t('filter')}
+                  tabs={[{ key: '', name: t('all') }, ...kinds, ...(topic ? [{ key: topic, name: t(topic), icon: FOLDERS[topic] ?? Folder }] : [])]}
+                  on={topic || (kind ?? '')}
+                  count={list.length}
+                  onPick={(key) => set(key === topic ? { kind: '' } : { kind: key, topic: '' })}
+                />
+                <p className="sr-only" role="status">
+                  {list.length} {t('results')}
+                </p>
+              </>
+            }
+            items={list}
+            onAll={() => set({ fromPoi: '', kind: '', topic: '' })}
+          />
+        </Suspense>
+      </div>
+    );
+  }
 
   return (
     <div className="page dict" ref={page}>
@@ -154,7 +214,15 @@ export function Dictionary() {
         {topic && `: ${t(topic)}`}
       </p>
       {full && <p className="muted small">{t('lx_studyHint')}</p>}
-      {tabs && <Folders topics={topics} topic={topic} count={list.length} onPick={(key) => set({ topic: key })} />}
+      {tabs && (
+        <Folders
+          label={t('topic')}
+          tabs={[{ key: '', name: t('all'), icon: 'folders' }, ...topics.map((key) => ({ key, name: t(key), icon: FOLDERS[key] ?? Folder }))]}
+          on={topic}
+          count={list.length}
+          onPick={(key) => set({ topic: key })}
+        />
+      )}
       {list.length === 0 ? <p>{t('noResults')}</p> : <LexemeList key={wanted} items={list.slice(0, limit)} first={wanted ?? undefined} className="results" study={full ? 'on' : 'off'} />}
       {list.length > limit && (
         <button type="button" className="btn" onClick={() => setLimit((l) => l + PAGE)}>
@@ -170,24 +238,24 @@ const rowsOf = (c: ReturnType<typeof useContent>, kind: EntryKind | null): Entry
   kind === null ? [...c.entries.values()] : kind === 'character' ? c.characters : kind === 'word' ? c.words : c.expressions;
 
 /** The dividers of the card file, in one row that slides. The chosen one is always in sight, wherever it was chosen. */
-function Folders({ topics, topic, count, onPick }: { topics: string[]; topic: string; count: number; onPick: (topic: string) => void }) {
-  const { t, locale } = useLocale();
+function Folders({ label, tabs, on, count, onPick }: { label: string; tabs: { key: string; name: string; icon?: AnyIcon }[]; on: string; count: number; onPick: (key: string) => void }) {
   const row = useRef<HTMLDivElement>(null);
+  const names = tabs.map((x) => x.name).join();
   useLayoutEffect(() => {
     const box = row.current;
-    const on = box?.querySelector('[aria-pressed="true"]');
-    if (!box || !on) return;
-    const [a, b] = [on.getBoundingClientRect(), box.getBoundingClientRect()];
+    const chosen = box?.querySelector('[aria-pressed="true"]');
+    if (!box || !chosen) return;
+    const [a, b] = [chosen.getBoundingClientRect(), box.getBoundingClientRect()];
     // Only the row moves, never the page, and only when part of the divider is out of sight.
     if (a.left < b.left + 24 || a.right > b.right - 24) box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
-  }, [topic, topics, locale]);
+  }, [on, names]);
   return (
-    <div className="mh-folders" role="group" aria-label={t('topic')} ref={row}>
-      {['', ...topics].map((key) => (
-        <button key={key} type="button" aria-pressed={topic === key} onClick={() => onPick(key)}>
-          <Icon of={key ? (FOLDERS[key] ?? Folder) : 'folders'} size={16} />
-          {t(key || 'all')}
-          {topic === key && <small aria-hidden="true">{count}</small>}
+    <div className="mh-folders" role="group" aria-label={label} ref={row}>
+      {tabs.map(({ key, name, icon }) => (
+        <button key={key} type="button" aria-pressed={on === key} onClick={() => onPick(key)}>
+          {icon && <Icon of={icon} size={16} />}
+          {name}
+          {on === key && <small aria-hidden="true">{count}</small>}
         </button>
       ))}
     </div>

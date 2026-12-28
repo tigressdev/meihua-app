@@ -1,5 +1,692 @@
 /* The three boards of Meihua (v7): the icons, the stamps and the way from choosing a place to its words. Loaded last. */
 
+/* ---- the search: a pill with its glass in front ---- */
+.search {
+  padding: 0 4px;
+  border-color: #dfd9da;
+  border-radius: 999px;
+  background: var(--card);
+}
+.search .icon-btn {
+  flex: none;
+  width: 40px;
+  border-radius: 50%;
+}
+.prefs-toggle {
+  color: var(--wine);
+}
+
+/* ---- the shell of a phone: one sheet of paper, with a thin line above the four destinations ---- */
+@media (max-width: 760px) {
+  .topbar,
+  .subnav {
+    border-bottom-color: rgb(73 32 56 / 0.07);
+    background: var(--opal);
+  }
+  .topbar .travel-shortcut {
+    border-color: transparent;
+    background: none;
+  }
+  .topbar .travel-shortcut[aria-current='page'] {
+    background: var(--tint);
+  }
+  .shell-body > .mh-rail {
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 3px max(6px, env(safe-area-inset-right, 0px)) max(3px, calc(env(safe-area-inset-bottom, 0px) - 8px)) max(6px, env(safe-area-inset-left, 0px));
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    background: var(--opal);
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .shell-body > .mh-rail .selected {
+    background: none;
+    font-weight: 500;
+  }
+  .shell-body::after {
+    display: none;
+  }
+}
+
+/* ---- the journey: its title, and the plum branch that comes in from the edge ---- */
+.journey-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 84px;
+  margin: -8px 0 12px;
+}
+.journey-head h1 {
+  flex: 0 1 auto;
+  margin: 0;
+}
+/* As large as the title leaves room for, and never under it. */
+.journey-head img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 330px;
+  aspect-ratio: 500 / 316;
+  margin: -14px calc(-1 * clamp(16px, 4vw, 40px)) -12px auto;
+  object-fit: cover;
+  object-position: right top;
+  mix-blend-mode: darken;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 22%), linear-gradient(to top, transparent, #000 22%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 22%), linear-gradient(to top, transparent, #000 22%);
+  mask-composite: intersect;
+}
+
+/* ---- choosing: the bar of a city, with what is needed on the street ---- */
+.jg-bar {
+  gap: 2px;
+  border-bottom-color: rgb(73 32 56 / 0.07);
+}
+.jg-bar > .ib {
+  flex: none;
+  width: 44px;
+  margin-left: -4px;
+}
+.jg-pick {
+  flex: 0 1 19rem;
+  padding: 0 10px 0 12px;
+  border: 1px solid #dfd9da;
+  border-radius: 16px;
+  background: var(--card);
+}
+.jg-pick-face {
+  width: 100%;
+  gap: 7px;
+}
+.jg-pin-ic {
+  flex: none;
+  color: var(--wine);
+}
+.jg-pin-ic path {
+  fill: currentColor;
+  fill-rule: evenodd;
+  stroke-width: 1.2;
+}
+.jg-pick-names {
+  flex: 1 1 auto;
+}
+.jg-pick-own {
+  color: var(--ink);
+}
+@media (max-width: 760px) {
+  .jg-pick {
+    flex: 1 1 0;
+  }
+  .jg-cover {
+    --cover: clamp(178px, 43vw, 300px);
+  }
+  .jg-cover .city-hero-art,
+  .jg-cover-in {
+    height: var(--cover);
+  }
+  .jg-cover-acts {
+    top: calc(var(--cover) - 54px);
+  }
+  .jg-cover-in .reading-xl .syllables {
+    font-size: clamp(2.3rem, 10.6vw, 3.05rem);
+  }
+  .jg-places {
+    margin-top: 14px;
+  }
+  /* The filters say what they are for. The title stays for who goes from one to the next. */
+  .jg-explore,
+  .jg-count[data-plain] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+.jg-cover-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-right: 8px;
+}
+.jg-cover-foot:empty {
+  display: none;
+}
+.jg-cover-foot .jg-theme {
+  flex: 1 1 auto;
+}
+.jg-cover-foot .jg-pack {
+  margin: 4px 0;
+  border-color: transparent;
+  background: none;
+}
+
+/* ---- the filters, and the folders of the dictionary ---- */
+.jg-moods {
+  gap: 7px;
+}
+.jg-moods button,
+.mh-folders button {
+  border: 1px solid #ecd9df;
+  border-radius: 14px;
+  background: var(--tint);
+  color: var(--interact);
+}
+:is(.jg-moods, .mh-folders) button[aria-pressed='true'] {
+  border-color: var(--wine);
+  background: var(--wine);
+  color: #fff;
+  box-shadow: none;
+}
+.jg-moods [aria-pressed='true'] svg {
+  color: inherit;
+}
+.jg-moods [aria-pressed='true'] .jg-n {
+  background: rgb(255 255 255 / 0.2);
+  color: #fff;
+}
+
+/* ---- the gates, one under the other on the same paper ---- */
+.jg-list {
+  gap: 0;
+}
+.jg-place {
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.jg-place[data-open] {
+  box-shadow: none;
+}
+.jg-list > li + li,
+.jg-choice > .jg-place + .jg-place,
+.jg-steps > .jg-place + .jg-place {
+  border-top: 1px solid var(--line);
+}
+.jg-place-btn {
+  grid-template-columns: var(--gate) minmax(0, 1fr);
+  gap: var(--gate-gap);
+  padding: 7px 46px 7px 0;
+  border-radius: 12px;
+}
+.jg-place-btn > .jg-place-ic {
+  place-self: center;
+}
+.jg-place-zh {
+  font-size: 1.36rem;
+  line-height: 1.28;
+}
+.jg-place-names {
+  overflow-wrap: anywhere;
+}
+.jg-seen {
+  color: var(--wine);
+}
+.mh-bookmark {
+  top: 10px;
+  right: -4px;
+}
+
+/* ---- a place that is open ---- */
+.jg-place[data-open] .jg-place-names {
+  padding-bottom: 42px;
+}
+.mh-seen {
+  position: absolute;
+  left: calc(var(--gate) + var(--gate-gap) - 6px);
+  bottom: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 4px 12px 4px 6px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--ink-2);
+  font: 500 0.98rem/1.2 var(--f-ui);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mh-seen-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.mh-seen[aria-pressed='false'] .mh-seen-ic {
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
+.mh-seen[aria-pressed='true'] {
+  color: var(--wine);
+}
+.mh-seen:active {
+  background: var(--tint);
+}
+.jg-place-in {
+  padding: 0 0 10px;
+}
+/* Three pills of the same weight, in one row while the words fit. */
+.mh-actions {
+  container-type: inline-size;
+}
+.mh-actions .acts {
+  gap: 8px;
+  margin: 2px 0 0;
+}
+.mh-actions :is(.act, .act-none) {
+  position: relative;
+  flex: 1 1 auto;
+  gap: 6px;
+  min-height: 46px;
+  padding: 4px 10px;
+  border: 1px solid #ecd9df;
+  border-radius: 15px;
+  background: var(--tint);
+  color: var(--interact);
+  font: 500 0.9rem/1.2 var(--f-ui);
+}
+.mh-actions .act-none {
+  border-color: transparent;
+  background: none;
+  color: var(--ink-2);
+  font-weight: 400;
+}
+.mh-actions svg {
+  flex: none;
+}
+@container (max-width: 23.6rem) {
+  .mh-actions .acts {
+    gap: 6px;
+  }
+  .mh-actions :is(.act, .act-none) {
+    gap: 5px;
+    padding-inline: 7px;
+    font-size: 0.86rem;
+  }
+  .mh-actions svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+/* One wide and two beside each other, before a word would break. */
+@container (max-width: 19.9rem) {
+  .mh-actions .act:first-child {
+    flex-basis: 100%;
+  }
+}
+.jg-photo {
+  margin-top: 10px;
+}
+.mh-zoomable-ic {
+  top: 10px;
+  right: 10px;
+  bottom: auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgb(41 38 37 / 0.62);
+  color: #fff;
+}
+.mh-inname [lang='zh-CN'] {
+  padding-inline: 0.12em;
+  font-size: 1.22em;
+  font-weight: 700;
+}
+/* The way from a place to its words. */
+.mh-words {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 50px;
+  margin: 12px 0 4px;
+  padding: 6px 14px 6px 18px;
+  border: 1px solid #d9d2d4;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--wine);
+  font-size: 1.06rem;
+  font-weight: 500;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.mh-words > span {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.mh-words svg {
+  flex: none;
+}
+.mh-words:active {
+  background: var(--tint);
+}
+.jg-tips {
+  margin-top: 16px;
+  padding: 6px 14px 6px;
+  background: var(--xuan);
+}
+
+/* ---- learning: the card file open at one place ---- */
+.mh-file-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin: 0 0 2px;
+}
+.mh-file-head h1 {
+  margin: 0;
+}
+/* Beside the title while there is room for the characters of the city; what does not fit of its other name is left out. */
+.mh-file-head .jg-pick {
+  position: relative;
+  display: flex;
+  flex: 1 1 8rem;
+  align-items: center;
+  min-width: 0;
+  max-width: max-content;
+  min-height: 44px;
+}
+.mh-file-head + .mh-folders {
+  max-width: none;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.mh-file {
+  padding-top: 14px;
+}
+.mh-file-name {
+  position: relative;
+  padding-right: 52px;
+}
+.mh-file-name h2 {
+  margin: 0;
+  font-size: clamp(2rem, 10vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.mh-file-name h2[data-long] {
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  line-height: 1.28;
+}
+.mh-file-name p {
+  margin: 2px 0 0;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+.mh-file-name .mh-bookmark {
+  top: 4px;
+  right: -6px;
+}
+.mh-file-name .mh-bookmark svg {
+  width: 25px;
+  height: 25px;
+}
+
+/* The recording, to be started and followed. */
+.mh-voice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 460px;
+  min-height: 52px;
+  margin: 12px 0 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 26px;
+  background: none;
+  color: var(--wine);
+  font: inherit;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+}
+button.mh-voice {
+  cursor: pointer;
+}
+p.mh-voice {
+  gap: 8px;
+  color: var(--ink-2);
+}
+.mh-voice-btn {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--wine);
+  color: #fff;
+}
+.mh-voice:active .mh-voice-btn {
+  background: var(--interact);
+}
+.mh-voice-line {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 40px;
+}
+.mh-voice-line svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.mh-voice-line path {
+  fill: none;
+  stroke: #dfb1be;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+}
+.mh-voice-line svg + svg {
+  clip-path: inset(-4px calc(100% - var(--heard, 100%)) -4px 0);
+}
+.mh-voice-line svg + svg path {
+  stroke: var(--wine);
+}
+
+/* The words of the place: characters side by side, the others one under the other. */
+.lexemes-told {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: none;
+  margin: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.lexemes-told > li {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+.lexemes-told > li.lexemes-cell {
+  flex: 1 1 5rem;
+}
+.lexemes-told > li + li {
+  border: 0;
+}
+.lexemes-told .lexeme {
+  height: 100%;
+}
+.lexemes-told .lexeme-word {
+  position: relative;
+  height: 100%;
+  min-height: 54px;
+  padding: 7px 44px 7px 18px;
+  border: 1px solid #dfd9da;
+  border-radius: 15px;
+  background: var(--reading);
+}
+.lexemes-told a.lexeme-word {
+  padding-right: 14px;
+}
+.lexemes-told .lexeme-text {
+  gap: 0 14px;
+}
+.lexemes-told .lexeme-zh {
+  font-weight: 700;
+}
+.lexeme-says {
+  min-width: 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+/* The button is as large as the card, over its text, and shows its sign at the end of the line: a touch anywhere sounds. */
+.lexemes-told .audio-btn {
+  position: absolute;
+  inset: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 15px;
+  background: none;
+  box-shadow: none;
+  color: var(--wine);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.lexemes-told .audio-btn:active {
+  background: rgb(146 33 69 / 0.06);
+  transform: none;
+}
+/* The card that sounds is the coloured one: its sign only offers to stop it. */
+.lexemes-told .audio-btn .mh-player-wave {
+  display: none;
+}
+.lexemes-told .audio-btn[data-state='playing'] svg {
+  width: 19px;
+  height: 19px;
+}
+.lexemes-told .lexeme-word:has(.audio-btn[data-state='playing']) {
+  border-color: var(--wine);
+  background: var(--tint);
+}
+.lexemes-told .act-error {
+  position: relative;
+  flex: none;
+  max-width: 55%;
+}
+.lexemes-cell .lexeme-word {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0;
+  padding: 9px 6px 8px;
+  text-align: center;
+}
+/* On a narrow card the sign stands in the corner, out of the way of the character. */
+.lexemes-cell .audio-btn {
+  align-items: flex-start;
+  padding: 7px 8px;
+}
+.lexemes-cell :is(.audio-btn svg, .lexeme-go) {
+  width: 17px;
+  height: 17px;
+}
+.lexemes-cell .lexeme-go {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+}
+.lexemes-cell .act-error {
+  max-width: none;
+}
+.lexemes-cell .lexeme-text {
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+}
+.lexemes-cell .lexeme-zh {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.lexemes-cell .lexeme-guide {
+  font-size: 0.92rem;
+}
+
+.mh-file-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  margin: 18px clamp(0px, 4.5vw, 24px) 4px;
+  padding: 6px 16px;
+  border: 1.5px solid var(--wine);
+  border-radius: 16px;
+  color: var(--wine);
+  font-size: 1.06rem;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.mh-file-back:active {
+  background: var(--tint);
+}
+.mh-file-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 12px;
+}
+.mh-file-more .lexemes-study {
+  margin: 0;
+}
+:is(.mh-file-art, .journey-head img)[hidden] {
+  display: none;
+}
+/* The drawing closes the page, down to the edge of the paper. */
+.mh-file-art {
+  display: block;
+  width: calc(100% + 2 * clamp(16px, 4vw, 40px));
+  height: clamp(150px, 42vw, 300px);
+  margin: -8px calc(-1 * clamp(16px, 4vw, 40px)) 0;
+  object-fit: cover;
+  object-position: right bottom;
+  mix-blend-mode: darken;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 34%);
+  mask-image: linear-gradient(to bottom, transparent, #000 34%);
+}
+@media (max-width: 760px) {
+  main:has(.mh-file) > .subnav {
+    display: none;
+  }
+  .page.dict:has(.mh-file) {
+    padding-top: 14px;
+    padding-bottom: 0;
+  }
+  .page.dict:has(.mh-file) h1 {
+    position: static;
+  }
+  body:has(.mh-file) main {
+    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 /* ---- the stamps of the passport ---- */
 .mh-ink-stamp {
   display: block;

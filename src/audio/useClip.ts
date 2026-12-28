@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useContent, useSoft } from '../content/ContentProvider';
 import { recordExposure } from '../learning/persistence/record';
 import { clipFor, clipUrl, currentClip, DEFAULT_VOICE, onExclusiveChange, playExclusive } from './clips';
@@ -74,6 +74,8 @@ export function useClip(refId: string, voice = DEFAULT_VOICE) {
   };
 
   const stop = () => el.current?.pause();
+  /** The second that is being heard. */
+  const at = useCallback(() => el.current?.currentTime ?? 0, []);
 
-  return { known, url, state, toggle, stop };
+  return { known, url, state, toggle, stop, at };
 }

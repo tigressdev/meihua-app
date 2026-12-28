@@ -5,7 +5,7 @@ import { useClip } from '../audio/useClip';
 import { LocaleSelect } from '../components/Layout';
 import { Seal } from '../components/Seal';
 import { say } from '../components/Toaster';
-import { Zh } from '../components/Zh';
+import { withChinese, Zh } from '../components/Zh';
 import { useContent, useSoft } from '../content/ContentProvider';
 import type { Entry } from '../content/schemas';
 import { useLocale } from '../i18n/locale';
@@ -242,6 +242,5 @@ function Sound({ entry, name }: { entry: Entry; name: string }) {
 
 /** The characters inside a sentence of another language, marked as Chinese for the voice and the typeface. */
 function WithChinese({ text, plain }: { text: string; plain: boolean }) {
-  if (plain) return text;
-  return text.split(/(\p{Script=Han}+)/u).map((part, i) => (i % 2 ? <Zh key={i}>{part}</Zh> : part));
+  return plain ? text : withChinese(text);
 }

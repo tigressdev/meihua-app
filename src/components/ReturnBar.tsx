@@ -4,6 +4,7 @@ import { useContent } from '../content/ContentProvider';
 import { domainsForReturn } from '../content/domains';
 import { Need } from '../content/Need';
 import { useLocale } from '../i18n/locale';
+import { forPlace } from '../meihuaJourney/words';
 import type { Content } from '../content/store';
 
 export interface ReturnTarget {
@@ -25,6 +26,10 @@ export function resolveReturn(token: string | null, c: Content, t: (k: string) =
   if (kind === 'city' && arg && c.cityIds.has(arg)) {
     const e = c.entries.get(arg);
     return { to: `/journey/${arg}`, label: `${t('returnTo')} ${e ? e.text['zh-CN'] : ''}` };
+  }
+  if (kind === 'poi' && arg) {
+    const place = forPlace(arg, c.entries);
+    if (place?.items.length) return { to: place.toWords, label: `${t('returnTo')} ${place.meta.zh}` };
   }
   if (kind === 'scene' && arg) {
     const s = c.scenes.find((x) => x.id === arg);
