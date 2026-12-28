@@ -81,7 +81,7 @@ describe('ranges, for seeking in stored audio', () => {
 
 describe('packs', () => {
   const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, 'utf8'));
-  const content = { ...Object.fromEntries(APP_CONTENT.map((f) => [f.replace('.json', ''), read(f)])), song: JSON.parse(readFileSync('public/media/song/pinyin.json', 'utf8')), relations: JSON.parse(readFileSync('src/meihuaUX/relations.json', 'utf8')), guide: JSON.parse(readFileSync('src/journeyGuide/data/guide.json', 'utf8')), placePhotos: JSON.parse(readFileSync('src/journeyGuide/data/photos.json', 'utf8')), placeScenes: JSON.parse(readFileSync('src/journeyGuide/data/scenic.json', 'utf8')) } as Record<string, unknown>;
+  const content = { ...Object.fromEntries(APP_CONTENT.map((f) => [f.replace('.json', ''), read(f)])), song: JSON.parse(readFileSync('public/media/song/pinyin.json', 'utf8')), relations: JSON.parse(readFileSync('src/meihuaUX/relations.json', 'utf8')), guide: JSON.parse(readFileSync('src/journeyGuide/data/guide.json', 'utf8')), placePhotos: JSON.parse(readFileSync('src/journeyGuide/data/photos.json', 'utf8')), placeScenes: JSON.parse(readFileSync('src/journeyGuide/data/scenic.json', 'utf8')), placeWords: JSON.parse(readFileSync('src/meihuaJourney/places.json', 'utf8')) } as Record<string, unknown>;
   const clips = read('audio-index.json') as { folders: string[]; clips: [string, number, number, string[]][] };
   const files = new Map<string, { bytes: number; hash: string }>();
   for (const [id, f] of clips.clips) files.set(`/${clips.folders[f]!.replace('public/', '')}${id}.mp3`, { bytes: 1000, hash: hash(id) });
@@ -128,6 +128,19 @@ describe('packs', () => {
         heard.push(p.id);
       }
     expect(heard.sort()).toEqual(['W0001-poi-06', 'W0002-poi-03', 'W0002-poi-07', 'W0003-poi-01', 'W0003-poi-02', 'W0003-poi-08']);
+  });
+  it('takes the recordings of the words of a place, with the city and with the journey', () => {
+    const list = make();
+    const inside = (id: string) => new Set(list.packs.find((p) => p.packageId === id)!.files.map((i) => list.files[i]![0]));
+    const journey = inside('journey');
+    const places = Object.entries(content.placeWords as Record<string, { cityId: string; refs: string[] }>);
+    expect(places).toHaveLength(61);
+    for (const [place, { cityId, refs }] of places)
+      for (const ref of refs) {
+        const found = clips.clips.filter(([, , , heard]) => heard.includes(ref));
+        expect(found.length, `${ref} has a recording`).toBeGreaterThan(0);
+        for (const [id, f] of found) for (const pack of [journey, inside(`city-${cityId}`)]) expect(pack.has(`/${clips.folders[f]!.replace('public/', '')}${id}.mp3`), `${ref} of ${place}`).toBe(true);
+      }
   });
   it('takes the photographs of the places, with the city and with the journey', () => {
     const list = make();

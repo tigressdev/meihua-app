@@ -31,7 +31,7 @@ Os mapas do Amap e da Apple não fazem parte do app e não funcionam só porque 
 
 ## Pacotes
 
-`scripts/pwa-packs.mjs` calcula o que cada pacote precisa a partir do próprio conteúdo, e `scripts/build-pwa.mjs` grava `dist/pwa/packs.json` com tamanho e hash de cada arquivo. Um arquivo usado por vários pacotes é guardado uma vez. Mudar um artigo muda só os arquivos dele.
+`scripts/pwa-packs.mjs` calcula o que cada pacote precisa a partir do próprio conteúdo (o de uma cidade leva também o som das palavras sugeridas para os lugares dela, em `src/meihuaJourney/places.json`), e `scripts/build-pwa.mjs` grava `dist/pwa/packs.json` com tamanho e hash de cada arquivo. Um arquivo usado por vários pacotes é guardado uma vez. Mudar um artigo muda só os arquivos dele.
 
 O download retoma de onde parou, tenta de novo o que falhou, para quando falta espaço sem perder o que chegou e confere o hash antes de guardar. "Conferir" relê tudo; "Reparar" busca só o que falta ou está danificado.
 

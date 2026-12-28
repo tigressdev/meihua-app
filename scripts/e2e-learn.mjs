@@ -92,6 +92,17 @@ const toWords = async (page) => {
   await page.locator('.mh-file-back').waitFor();
   return before;
 };
+/** The last line of the page, once nothing that arrives late makes it longer. */
+const toEnd = (page) =>
+  page.evaluate(async () => {
+    for (let last = 0, still = 0, n = 0; still < 6 && n < 180; n++) {
+      const h = document.documentElement.scrollHeight;
+      still = h === last ? still + 1 : 0;
+      last = h;
+      window.scrollTo(0, h);
+      await new Promise(requestAnimationFrame);
+    }
+  });
 /** The card is back once its link stands still where it was. */
 const landed = async (page) => {
   await page.locator('.jg-place[data-open] .mh-words').waitFor();
@@ -290,7 +301,8 @@ await part('narrow', async () => {
     await page.locator('.mh-folders button', { hasText: name }).click();
     await settle(page, (k) => new URL(location.href).searchParams.get('kind') === k && document.querySelector('.mh-folders [aria-pressed=true] small'), kind);
     const want = refs.filter((r) => r[0] === letter).join();
-    await settle(page, (n) => document.querySelectorAll('.lexemes-told .lexeme').length === n, want.split(',').length);
+    // By name and not by number: there are as many characters as words.
+    await settle(page, (w) => [...document.querySelectorAll('.lexemes-told .lexeme')].map((x) => x.dataset.id).join() === w, want).catch(() => {});
     check(`${name}: only those of the place, in the same order`, (await told(page)).join() === want, (await told(page)).join());
   }
   await page.locator('.mh-folders button', { hasText: 'Todos' }).click();
@@ -618,7 +630,7 @@ for (const lang of LANGS)
           return [...new Set(out)];
         });
         // The end of the page stands above the bar at the bottom.
-        await s.page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+        await toEnd(s.page);
         const under = await s.page.evaluate(() => {
           const rail = document.querySelector('.mh-rail').getBoundingClientRect();
           if (rail.height > innerHeight / 2) return [];
@@ -652,7 +664,7 @@ await part('bar', async () => {
       const tag = `${w} px, ${bottom} kept`;
       await go(words(HILL), '.mh-file-art');
       await settle(page, () => document.querySelector('.mh-file-art').naturalWidth > 0);
-      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+      await toEnd(page);
       const end = await page.evaluate(() => ({ rail: document.querySelector('.mh-rail').getBoundingClientRect().top, art: document.querySelector('.mh-file-art').getBoundingClientRect().bottom, vh: innerHeight, foot: document.querySelector('.mh-rail').getBoundingClientRect().bottom }));
       if (end.foot !== end.vh || end.art < end.rail || end.art > end.rail + 8) off.push(`${tag}: drawing ${JSON.stringify(end)}`);
       await go('/dictionary/review', '.px-main');
@@ -677,6 +689,23 @@ await part('bar', async () => {
     }
   }
   check('the drawing of a place and the button of the practice end on the bar, with and without the margins of an iPhone', !off.length && held.has(320), off.join(' | ') || [...held].join());
+
+  const peeks = [];
+  for (const size of [{}, { w: 320, h: 568 }, { w: 1366, h: 768 }]) {
+    const { ctx, page, go } = await start(size);
+    for (const id of [HILL, 'W0008-poi-02', 'W0003-poi-09']) {
+      await go(`/journey/${id.slice(0, 5)}?poi=${id}`, `.jg-place[data-poi="${id}"][data-open]`);
+      await landed(page);
+      const left = await page.evaluate((x) => {
+        const all = [...document.querySelectorAll('.jg-place')];
+        const before = all[all.findIndex((p) => p.dataset.poi === x) - 1];
+        return before.querySelector('.jg-place-btn').firstElementChild.getBoundingClientRect().bottom - document.querySelector('.jg-bar').getBoundingClientRect().bottom;
+      }, id);
+      if (left > 0.5) peeks.push(`${size.w ?? 440} ${id}: ${left}`);
+    }
+    await ctx.close();
+  }
+  check('an opened place shows nothing of the one before it under the bar at the top', !peeks.length, peeks.join(' | '));
 });
 
 // ------------------------------------------------------------------ readers and rules
@@ -699,7 +728,12 @@ await part('axe', async () => {
     ]) {
       await s.go(path, ready);
       const { violations } = await new AxeBuilder({ page: s.page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
-      for (const v of violations) bad.push(`${path}: ${v.id} ${v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' ; ')}`);
+      for (const v of violations) {
+        const at = v.nodes.map((n) => n.target.join(' '));
+        // A button that went under the bar at the top is no target there, whichever button of the bar covers it.
+        const left = v.id !== 'target-size' ? at : await s.page.evaluate((l) => { const bar = document.querySelector('.jg-bar')?.getBoundingClientRect().bottom ?? 0; return l.filter((x) => document.querySelector(x).getBoundingClientRect().bottom > bar); }, at);
+        if (left.length) bad.push(`${path}: ${v.id} ${left.slice(0, 2).join(' ; ')}`);
+      }
     }
     check(`${lang} ${w}: axe finds nothing on the words, an open place, the passport and the trip`, !bad.length, bad.join(' | '));
     await s.ctx.close();
@@ -768,6 +802,24 @@ await part('offline', async () => {
   await press(page, go, 'W0002');
   await go('/passport', '.passport-grid .mh-ink-stamp[data-earned=true]');
   check('flight mode: a city is stamped', (await passport(page)).earned === 1);
+  // With the pack of the city on the device, the page of a place's words has its whole voice.
+  await ctx.setOffline(false);
+  await go('/journey/W0002', 'button.jg-pack');
+  await page.locator('button.jg-pack').click();
+  await page.locator('.jg-pack[data-on]').waitFor({ timeout: 60000 });
+  await ctx.setOffline(true);
+  const quiet = [];
+  let heard = 0;
+  for (const id of [HILL, 'W0002-poi-01']) {
+    await go(words(id), '.lexemes-told .lexeme');
+    for (const button of [page.locator('.mh-voice'), ...(await page.locator('.lexemes-told .audio-btn').all())]) {
+      await button.click();
+      const sounds = await page.waitForFunction((b) => b.dataset.state === 'playing', await button.elementHandle(), { timeout: 5000 }).then(() => true, () => false);
+      if (sounds) heard++;
+      else quiet.push(`${id} ${await button.innerText()}`);
+    }
+  }
+  check('flight mode: with the pack of the city, the name and every word of its places sound', !quiet.length && heard > 10, `${heard} heard, quiet: ${quiet.join(' | ')}`);
   check('nothing was asked of another site', !away.length, away.join(' '));
   check('offline: no page errors', !errors.length, errors.join(' | '));
   await ctx.close();

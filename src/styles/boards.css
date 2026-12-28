@@ -206,6 +206,8 @@
   gap: 0;
 }
 .jg-place {
+  /* The rows touch: brought under the bar, one of them shows nothing of the one before it. */
+  scroll-margin-top: -8px;
   border: 0;
   border-radius: 0;
   background: none;
